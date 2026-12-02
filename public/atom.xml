@@ -4,8 +4,24 @@
     <link rel="self" type="application/atom+xml" href="https://lynndotpy.dev/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://lynndotpy.dev/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-11-21T00:00:00+00:00</updated>
+    <updated>2026-12-02T00:00:00+00:00</updated>
     <id>https://lynndotpy.dev/atom.xml</id>
+    <entry xml:lang="en">
+        <title>It might be December, but October 2026 will never end, huh</title>
+        <published>2026-12-02T00:00:00+00:00</published>
+        <updated>2026-12-02T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://lynndotpy.dev/posts/eternal-october-2026/"/>
+        <id>https://lynndotpy.dev/posts/eternal-october-2026/</id>
+        
+        <summary type="html">&lt;p&gt;Hi, this post was written hastily. It&#39;s not a technical post. This is a blogpost about the emotional turmoil of the AI-driven cybersecurity era of late 2026, and the foreboding of what is to come.&lt;/p&gt;
+&lt;p&gt;I feel stressed right now, and I wanted to chronicle this moment in time.&lt;/p&gt;</summary>
+        
+    </entry>
     <entry xml:lang="en">
         <title>These words aren&#39;t intensifiers</title>
         <published>2026-11-21T00:00:00+00:00</published>

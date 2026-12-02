@@ -1,3 +1,12 @@
+
+- [ ] Smaller font; ET-Book
+
+- [ ] Monospace font
+
+- [ ] Go through old TODOs
+
+---
+
 Stack:
 - [ ] "Test your internal SMTP"
 -
