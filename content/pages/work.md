@@ -375,6 +375,8 @@ I took the opportunity to build [Demake86](https://carrion.0xpossum.dev/demake86
 
 Solventum (formerly 3M Health Care). I was a member of Team Foundation Services. I was responsible for full-stack software lifecycle and deployments for internal services used throughout the company. I was also responsible for data analysis, monitoring, and reconciliation for inconsistencies between on-prem databases as we brought customers onto our cloud offerings.
 
+Some projects I worked on were porting our core administration service from a Windows-only .NET 6 deployment to Docker on Linux; *Sentinel*, a Go tool unifying our database reconciliation and monitoring; a Rust parity-test suite comparing our legacy and ported REST APIs; and a custom fuzzy string matcher for reconciling hospital names across databases.
+
 </div>
 
 <div class="milestone">
