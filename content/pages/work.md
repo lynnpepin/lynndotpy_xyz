@@ -320,6 +320,14 @@ For use in [Reso v1](#resolang-v1).
 
 </div>
 
+<div class="misc-item">
+
+**Smaller open source contributions**
+
+* [Bython](https://github.com/lynnpepin/bython) *2017*: "python with braces" improvement which hooks into Python's tokenizer and AST
+
+</div>
+
 </div>
 
 ---
