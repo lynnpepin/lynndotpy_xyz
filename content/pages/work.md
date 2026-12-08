@@ -350,13 +350,13 @@ Solventum (formerly 3M Health Care). I was a member of Team Foundation Services.
 
 <div class="milestone">
 
-**2024**: Graduated from the University of Connecticut School of Engineering: M.S. in Computer Science & Engineering.
+**2024**: **M.S. in Computer Science & Engineering.** Graduated from the University of Connecticut School of Engineering.
 
 </div>
 
 <div class="milestone">
 
-**2022**: Took a leave of absence from the PhD program and artificial intelligence research.
+**2022**: Took a leave of absence from the PhD program and artificial intelligence research to pursue industry.
 
 </div>
 
@@ -370,7 +370,7 @@ Under Prof. Fei Miao. See [academic publications below](#academic-research). I w
 
 <div class="milestone">
 
-**2018**: Graduated *summa cum laude* from the University of Connecticut School of Engineering: B.S.E. in Computer Science & Engineering, minor in Math, GPA 3.98.
+**2018**: **B.S.E. in Computer Science & Engineering, minor in Math.** Graduated *summa cum laude* from the University of Connecticut School of Engineering, GPA 3.98.
 
 </div>
 
