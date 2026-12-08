@@ -202,6 +202,14 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 
 <div class="misc-item">
 
+**Postmill contributions and community sysadmin** *2024-present*
+
+I have made minor documentation and reporting contributions to [Postmill](https://codeberg.org/Postmill/Postmill), a FOSS Reddit-style link aggregator. This work is used by institutions including Microsoft, MIT, Carnegie Mellon, NYU, and more in multi-agent AI training arenas.
+
+</div>
+
+<div class="misc-item">
+
 [Atkinson Hyperlegible Next Rounded](https://github.com/lynnpepin/lynndotpy_xyz/tree/main/static/fonts/atkinson-round) *2026*
 
 A modification of the Atkinson Hyperlegible Next ([wikipedia](https://en.wikipedia.org/wiki/Atkinson_Hyperlegible#Atkinson_Hyperlegible_Next), [font](https://www.brailleinstitute.org/freefont/)) font, with round endings, made just for this site.
