@@ -163,7 +163,7 @@ Roses are red, violets are blue. Unregistered HyperCam 2? I'm leaving you, [for 
 
 OBS is a simple and powerful tool for recording or streaming your desktop on Windows, Mac, and Linux. I've gotten lots of happy use out of it. It has native integrations for popular APIs such as Twitch, it's FOSS, and it's easy to use.
 
-It's top-of-class, so much so that [TikTok illegally used the codebase for its own streaming app.](https://www.protocol.com/bulletins/tiktok-obs-gpl-violation)
+It's top-of-class, so much so that [TikTok illegally used the codebase for its own streaming app.](https://web.archive.org/web/20211228042828/https://www.protocol.com/bulletins/tiktok-obs-gpl-violation)
 
 As a side note: You want [OBS](https://obsproject.com/) and *not* "Streamlabs", a monetized fork which has a prettier interface but with worse performance, a [forced arbitration clause and class action waiver which users cannot opt out of](https://streamlabs.com/terms), a [broad and vague privacy policy that allows them to collect and share users demographic information such as sexual orientation, what files are on their computers, information from contacts including children](https://streamlabs.com/privacy) and more (as the policy is open ended.) Do not use Streamlabs OBS. [You can't sue Streamlabs](https://github.com/lynnpepin/arbitration-opt-out-templates/) when they do you wrong.
 

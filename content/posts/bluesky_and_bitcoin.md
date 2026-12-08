@@ -24,7 +24,7 @@ When Bitcoin came out in 2009, it became immediately evident that it Did Not Wor
 
 A solution was proposed in 2015, called the "Lightning network". The solution was to centralize payments to a few processor nodes and to bundle individual transactions as one single payment.
 
-The Lightning network started [being used in earnest January 19th 2019 when a few notable people kicked off the Lightning Network, including Jack Dorsey.](https://cointelegraph.com/news/the-lightning-torch-how-the-community-united-to-teach-jack-dorsey-about-feeless-rapid-off-chain-transactions).
+The Lightning network started being used in earnest January 19th 2019 when a few notable people kicked off the Lightning Network, including Jack Dorsey.
 
 Later in that same year, [Jack Dorsey announced what would ultimately become BlueSky](https://www.theverge.com/2019/12/11/21010856/twitter-jack-dorsey-bluesky-decentralized-social-network-research-moderation):
 
@@ -48,7 +48,7 @@ During the many-tweet thread announcing Blue Sky, Jack emphasized the importance
 
 Some context: These tweets came out when Jack was the CEO of Twitter. The `@ParagA` is Parag Agrawal, former-CTO and now-CEO of Twitter, [who is also a fan of Bitcoin](https://twitter.com/paraga/status/1193248318249414656).)
 
-Over the years, Jack has continued to promote Bitcoin and its' Lightning network. On June 10th 2021, [he said it's "only a matter of time"](https://twitter.com/jack/status/1403174877444587523) until the Bitcoin Lightning Network is integrated into BlueSky or Twitter. Later in 2021, [BlueSky started the "Satellite" contest to reward BlueSky users with Bitcoin and NFTs.](https://blueskyweb.xyz/blog/satellite).^4
+Over the years, Jack has continued to promote Bitcoin and its' Lightning network. On June 10th 2021, [he said it's "only a matter of time"](https://twitter.com/jack/status/1403174877444587523) until the Bitcoin Lightning Network is integrated into BlueSky or Twitter. Later in 2021, BlueSky started the "Satellite" contest to reward BlueSky users with Bitcoin and NFTs.^4
 
 You probably already know the more recent history: In 2022, they kept Elon Musk to his promise to buy Twitter for $44 billion. That [caused immediate issues](https://twitterisgoinggreat.com/), prompting a mass exodus to other platforms^5, and prompting Jack and BlueSky to speed up their launch.
 

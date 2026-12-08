@@ -56,7 +56,7 @@ Software engineer with an emphasis on the "engineer" part, data-scientist with a
   - bash, of course. what else are you going to do, haha. fish?
 
 
-Between 2020 and 2023, this site ran on my [diy-static-site-generator](https://github.com/diy-static-site-generator) from 2020 to 2023 until I switched to [Zola](https://getzola.org).
+Between 2020 and 2023, this site ran on my [diy-static-site-generator](https://github.com/lynnpepin/diy-static-site-generator) from 2020 to 2023 until I switched to [Zola](https://getzola.org).
 </details>
 
 

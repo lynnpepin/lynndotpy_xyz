@@ -25,6 +25,8 @@ aliases = ["/projects/", "/projects.html/"]
 
 <!-- Demale86, Data analysis and scraping in New Haven, rayhunter -->
 
+# Projects
+
 <!-- Each project: a <div class="project-section"> bubble. Keep the blank lines inside so the Markdown renders. -->
 
 <div class="project-section">
@@ -278,7 +280,7 @@ A small hosted data-vis project.
 
 <div class="misc-item">
 
-[Numpy circlespacing](https://github.com/lynnpepin/numpy-circlespace) *2020*
+Numpy circlespacing *2020*
 
 Like `numpy.linspace`, but with values spaced according to a circle.
 
