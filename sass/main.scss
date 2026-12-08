@@ -408,16 +408,44 @@ hr {
   margin: 20px 0;
   padding-left: 30px;
 
-  &::before {
-    content: "";
-    position: absolute;
-    left: 9px;
-    top: 10px;
-    bottom: 10px;
-    width: 3px;
-    border-radius: 2px;
-    background: linear-gradient(to bottom, var(--accent), var(--link));
-    opacity: .45;
+  // The line is drawn per entry so it starts at the first dot and ends at the last:
+  // each entry draws from its top (or its own dot, if first) down through the gap below it
+  // (or only down to its dot, if last). --dot-y is the dot's center from the entry's top.
+  > * {
+    position: relative;
+    --dot-y: 21.5px;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: -22px;
+      width: 3px;
+      top: 0;
+      bottom: -14px; // the flex gap
+      background: color-mix(in srgb, var(--accent) 45%, var(--link));
+      opacity: .45;
+    }
+
+    &:first-child::after {
+      top: var(--dot-y);
+    }
+
+    &:last-child::after {
+      bottom: auto;
+      height: var(--dot-y);
+    }
+
+    &:only-child::after {
+      display: none;
+    }
+
+    &::before {
+      z-index: 1;
+    }
+  }
+
+  > .milestone {
+    --dot-y: calc(.45em + 4.5px);
   }
 
   // small milestone lines between bubbles (graduations etc.), with a hollow dot
