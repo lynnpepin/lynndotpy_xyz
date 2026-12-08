@@ -340,19 +340,17 @@ For use in [Reso v1](#resolang-v1).
 <!-- Timeline, newest first. Each entry: a misc-item with a title line (**role, org** *dates*) and the description. Keep the blank lines. -->
 <div class="timeline">
 
+<div class="milestone">
+
+**2026-present**: Development of [JoeysBoard](https://joeysboard.app/) for iOS.
+
+</div>
+
 <div class="misc-item">
 
 **Sabbatical** *2026*
 
 I took the opportunity to build [Demake86](https://carrion.0xpossum.dev/demake86/), travel to places I've never been before, visit family and loved ones, and to hike new-to-me peaks.
-
-<div class="sub-item">
-
-**JoeysBoard** *2026-present*
-
-Development and release of [JoeysBoard](https://joeysboard.app/) for iOS.
-
-</div>
 
 </div>
 
