@@ -31,6 +31,10 @@
   --shadow-sm: 0 1px 2px rgba(60, 40, 20, .12), 0 1px 1px rgba(60, 40, 20, .06);
   --shadow-md: 0 2px 4px rgba(60, 40, 20, .08), 0 10px 24px -8px rgba(60, 40, 20, .25);
   --gloss: linear-gradient(to bottom, rgba(255, 255, 255, .55), rgba(255, 255, 255, 0) 55%);
+
+  // Academia section on /work/: the page background shifts to these while it's in view
+  --academia-bg: #f6dcc2;                          // warmer, more orange paper
+  --academia-glow: rgba(232, 128, 72, .22);
 }
 
 @mixin night {
@@ -61,6 +65,9 @@
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, .35);
   --shadow-md: 0 2px 4px rgba(0, 0, 0, .25), 0 12px 28px -8px rgba(0, 0, 0, .55);
   --gloss: linear-gradient(to bottom, rgba(255, 255, 255, .1), rgba(255, 255, 255, 0) 55%);
+
+  --academia-bg: #131419;                          // darker, desaturated ink
+  --academia-glow: rgba(200, 190, 175, .04);
 }
 
 @media (prefers-color-scheme: dark) {

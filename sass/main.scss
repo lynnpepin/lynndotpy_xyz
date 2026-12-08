@@ -356,6 +356,49 @@ hr {
 }
 
 // Miscellaneous projects: small bubbles, title line then text.
+// Academia section on /work/: the whole page background shifts while the section is in view.
+// Scroll-driven (no JS): a fixed layer behind everything fades in on the section's view timeline.
+// Colors come from --academia-bg / --academia-glow in the color scheme.
+@supports (animation-timeline: view()) and (timeline-scope: none) {
+  body {
+    timeline-scope: --academia;
+
+    &::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 0%, var(--academia-glow), transparent 70%),
+        var(--academia-bg);
+      opacity: 0;
+      animation: academia-tint linear both;
+      animation-timeline: --academia;
+      // fades in as the section scrolls up into view; it's the last thing on the page, so no fade-out
+      animation-range: entry 0% entry 60%;
+    }
+  }
+
+  .academia {
+    view-timeline: --academia block;
+  }
+}
+
+@keyframes academia-tint {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+// Browsers without scroll timelines get a full-width band behind the section instead.
+@supports not ((animation-timeline: view()) and (timeline-scope: none)) {
+  .academia {
+    background: var(--academia-bg);
+    box-shadow: 0 0 0 100vmax var(--academia-bg);
+    clip-path: inset(-1.5em -100vmax);
+  }
+}
+
 .misc-grid {
   display: grid;
   grid-template-columns: 1fr;
