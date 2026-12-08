@@ -298,16 +298,20 @@ For use in [Reso v1](#resolang-v1).
 
 # Academic Research
 
-<!-- Each paper: title line (link, *venue, pages, date*), author line (my name in bold), then description. -->
+<!-- Each bubble: one <div class="pub"> per publication (title line with *venue, pages, date*, then authors with my name in bold), then the description. Related versions of one work share a bubble. Keep the blank lines. -->
 <div class="misc-grid">
 
 <div class="year-divider">2023</div>
 
 <div class="misc-item">
 
+<div class="pub">
+
 [A Multi-Agent Reinforcement Learning Approach for Safe and Efficient Behavior Planning of Connected Autonomous Vehicles](https://arxiv.org/pdf/2003.04371) *IEEE Transactions on Intelligent Transportation Systems, 25(5): 3654–3670, Dec 2023*
 
 Songyang Han, Shanglin Zhou, **Lynn Pepin**, Jiangwei Wang, Caiwen Ding, Jie Fu, and Fei Miao
+
+</div>
 
 I was responsible for the design of CARLA simulator experiments, the Linux GPU AI server system administration, and much of the AI experimental design (neural network reinforcement learning architecture and training).
 
@@ -315,17 +319,43 @@ I was responsible for the design of CARLA simulator experiments, the Linux GPU A
 
 <div class="misc-item">
 
+<div class="pub">
+
 [Surrogate Lagrangian Relaxation: A Path to Retrain-free Deep Neural Network Pruning](https://dl.acm.org/doi/10.1145/3624476) *ACM Transactions on Design Automation of Electronic Systems (TODAES), Sept 2023*
 
 Shanglin Zhou, Mikhail Bragin, Deniz Gurevin, **Lynn Pepin**, Fei Miao, and Caiwen Ding
 
 </div>
 
+<div class="pub">
+
+[Enabling Retrain-free Deep Neural Network Pruning using Surrogate Lagrangian Relaxation](https://www.ijcai.org/proceedings/2021/344) *International Joint Conference on Artificial Intelligence (IJCAI), pp. 2497–2504, Aug 2021*
+
+Deniz Gurevin, Mikhail Bragin, Caiwen Ding, Shanglin Zhou, **Lynn Pepin**, Bingbing Li, and Fei Miao
+
+</div>
+
+A neural network weight-pruning method that improved on the state of the art in both accuracy and compression, achieving 15% better accuracy and a 9.5x model compression ratio. I was responsible for AI experimental design, architecture, and training.
+
+</div>
+
 <div class="misc-item">
+
+<div class="pub">
 
 [Data-Driven Distributionally Robust Electric Vehicle Balancing for Autonomous Mobility-on-Demand Systems under Demand and Supply Uncertainties](https://arxiv.org/pdf/2211.13797) *IEEE Transactions on Intelligent Transportation Systems, 24(5): 5199–5215, May 2023*
 
 Sihong He, Zhili Zhang, Shuo Han, **Lynn Pepin**, Guang Wang, Desheng Zhang, John Stankovic, and Fei Miao
+
+</div>
+
+<div class="pub">
+
+[Data-Driven Distributionally Robust Electric Vehicle Balancing for Mobility-on-Demand Systems under Demand and Supply Uncertainties](https://ieeexplore.ieee.org/document/9341481) *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 2165–2172, Oct 2020*
+
+Sihong He, **Lynn Pepin**, Guang Wang, Desheng Zhang, and Fei Miao
+
+</div>
 
 Responsible for AI experimental design (neural network based prediction model and training setup).
 
@@ -333,9 +363,13 @@ Responsible for AI experimental design (neural network based prediction model an
 
 <div class="misc-item">
 
+<div class="pub">
+
 [Shared Information-Based Safe and Efficient Behavior Planning for Connected Autonomous Vehicles](https://arxiv.org/abs/2302.04321) *DCAA Workshop at the 37th AAAI Conference on Artificial Intelligence (Best Paper Award), 2023*
 
 Songyang Han, Shanglin Zhou, Jiangwei Wang, **Lynn Pepin**, Jie Fu, Caiwen Ding, and Fei Miao
+
+</div>
 
 Reinforcement learning for autonomous vehicle behavior planning using information shared vehicle-to-vehicle (V2V). Responsible for CARLA experimental design, technical design, and AI experimental design (data collection and normalization, neural network training and architecture).
 
@@ -345,9 +379,13 @@ Reinforcement learning for autonomous vehicle behavior planning using informatio
 
 <div class="misc-item">
 
+<div class="pub">
+
 [Botnets Breaking Transformers: Localization of Power Botnet Attacks Against the Distribution Grid](https://arxiv.org/pdf/2203.10158) *IEEE PESGM, 2022*
 
 **Lynn Pepin**, Lizhi Wang, Jiangwei Wang, Songyang Han, Pranav Pishawikar, Amir Herzberg, Peng Zhang, and Fei Miao
+
+</div>
 
 The design and implementation of a stealthy "power botnet" attack allowing overseas hackers to silently and expensively degrade power infrastructure by compromising consumer devices, simulated with RTDS. This paper also presents a deep-learning, AI-based solution enabling power grid operators to detect and locate compromised devices even with only aggregate-level reporting.
 
@@ -357,15 +395,7 @@ The design and implementation of a stealthy "power botnet" attack allowing overs
 
 <div class="misc-item">
 
-[Enabling Retrain-free Deep Neural Network Pruning using Surrogate Lagrangian Relaxation](https://www.ijcai.org/proceedings/2021/344) *International Joint Conference on Artificial Intelligence (IJCAI), pp. 2497–2504, Aug 2021*
-
-Deniz Gurevin, Mikhail Bragin, Caiwen Ding, Shanglin Zhou, **Lynn Pepin**, Bingbing Li, and Fei Miao
-
-A neural network weight-pruning method that improved on the state of the art in both accuracy and compression, achieving 15% better accuracy and a 9.5x model compression ratio. I was responsible for AI experimental design, architecture, and training.
-
-</div>
-
-<div class="misc-item">
+<div class="pub">
 
 [Data-Driven Distributionally Robust Vehicle Balancing for Mobility on Demand Systems](https://dl.acm.org/doi/10.1145/3418287) *ACM Transactions on Cyber-Physical Systems (TCPS), 5(2): Article 17, Jan 2021*
 
@@ -373,21 +403,19 @@ Fei Miao, Sihong He, **Lynn Pepin**, Shuo Han, Abdeltawab M. Hendawi, Mohamed E.
 
 </div>
 
+</div>
+
 <div class="year-divider">2020</div>
 
 <div class="misc-item">
 
-[Data-Driven Distributionally Robust Electric Vehicle Balancing for Mobility-on-Demand Systems under Demand and Supply Uncertainties](https://ieeexplore.ieee.org/document/9341481) *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 2165–2172, Oct 2020*
-
-Sihong He, **Lynn Pepin**, Guang Wang, Desheng Zhang, and Fei Miao
-
-</div>
-
-<div class="misc-item">
+<div class="pub">
 
 [A game-theoretic security framework for quantum cryptography: Performance analysis and application](https://link.springer.com/article/10.1007/s11128-020-02861-9) *Quantum Information Processing, 19(10): Article 349, Sept 2020; reviewer (not a co-author)*
 
 Songyang Han, Walter O. Krawec, and Fei Miao
+
+</div>
 
 I participated closely in reviewing and revising this work prior to publication, but I was not a co-author.
 
@@ -397,9 +425,13 @@ I participated closely in reviewing and revising this work prior to publication,
 
 <div class="misc-item">
 
+<div class="pub">
+
 [Securing Power Distribution Grid Against Power Botnet Attacks](https://par.nsf.gov/servlets/purl/10181657) *IEEE Power & Energy Society General Meeting (PESGM), pp. 1–5, Aug 2019, for NSF*
 
 Lizhi Wang, **Lynn Pepin**, Yan Li, Fei Miao, Amir Herzberg, Peng Zhang, and Christopher Leigh
+
+</div>
 
 Design and OpenDSS simulation of power botnet attacks against the distribution grid, as well as a proposed AI (deep learning neural network) design for detecting these attacks.
 

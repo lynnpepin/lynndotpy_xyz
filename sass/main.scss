@@ -400,12 +400,23 @@ hr {
     color: var(--color);
   }
 
-  // publications: engraved cut between the author list and the description
-  p + p + p {
+  // publications: each version of a work is a .pub (title, venue, authors)
+  .pub + .pub {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed var(--border-color);
+  }
+
+  // engraved cut between the publication(s) and the description
+  .pub + p {
     margin-top: 10px;
     padding-top: 10px;
     border-top: 1px solid var(--emboss-lo);
     box-shadow: inset 0 1px 0 var(--emboss-hi);
+  }
+
+  .pub ~ p {
+    color: var(--color-soft);
   }
 }
 
