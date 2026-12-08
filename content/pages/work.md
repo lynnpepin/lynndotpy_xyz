@@ -334,7 +334,7 @@ For use in [Reso v1](#resolang-v1).
 
 <div class="academia">
 
-# Academic work in artificial intelligence
+# Academic work in artificial intelligence {#academic-research}
 
 <!-- Each bubble: one <div class="pub"> per publication (title line with *venue, pages, date*, then authors with my name in bold), then the description. Related versions of one work share a bubble. Keep the blank lines. -->
 <div class="misc-grid">
