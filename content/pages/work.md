@@ -421,7 +421,7 @@ Songyang Han, Walter O. Krawec, and Fei Miao
 
 </div>
 
-I participated closely in reviewing and revising this work prior to publication, but I was not a co-author.
+I helped in reviewing and revising this work prior to publication.
 
 </div>
 
