@@ -348,11 +348,29 @@ Solventum (formerly 3M Health Care). I was a member of Team Foundation Services.
 
 </div>
 
+<div class="milestone">
+
+**2024**: M.S. in Computer Science & Engineering from the University of Connecticut School of Engineering.
+
+</div>
+
+<div class="milestone">
+
+**2022**: Took a leave of absence from the PhD program and artificial intelligence research.
+
+</div>
+
 <div class="misc-item">
 
 **PhD student researcher and graduate assistant, University of Connecticut** *2018-2022*
 
 Under Prof. Fei Miao. See [academic publications below](#academic-research). I was also a TA for graduate-level machine learning courses as well as a freshman-level course following the [SICP textbook](https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs).
+
+</div>
+
+<div class="milestone">
+
+**2018**: Graduated *summa cum laude* from the University of Connecticut School of Engineering: B.S.E. in Computer Science & Engineering, minor in Math, GPA 3.98.
 
 </div>
 
@@ -369,6 +387,12 @@ I worked on Virginia Ship Control, and successfully completed numerous projects 
 **Tutor, University of Connecticut** *2015-2018*
 
 I worked professionally as a tutor for the University of Connecticut, focusing on math, chemistry, and physics.
+
+</div>
+
+<div class="milestone">
+
+**2014**: Graduated valedictorian from Grasso Technical High School, Computer-Aided Drafting and Design.
 
 </div>
 

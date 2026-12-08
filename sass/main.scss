@@ -420,6 +420,36 @@ hr {
     opacity: .45;
   }
 
+  // small milestone lines between bubbles (graduations etc.), with a hollow dot
+  > .milestone {
+    position: relative;
+    padding: 0 4px;
+    font-size: .9em;
+    line-height: 1.5;
+    color: var(--color-soft);
+
+    p {
+      margin: 0;
+    }
+
+    strong {
+      color: var(--color);
+    }
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: -25px;
+      top: .45em;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--background);
+      border: 2px solid var(--link);
+      box-shadow: 0 0 0 3px var(--background);
+    }
+  }
+
   > .misc-item {
     position: relative;
 
