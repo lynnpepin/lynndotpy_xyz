@@ -342,6 +342,22 @@ For use in [Reso v1](#resolang-v1).
 
 <div class="misc-item">
 
+**JoeysBoard** *2026-2027*
+
+Development and release of [JoeysBoard](https://joeysboard.app/) for iOS.
+
+</div>
+
+<div class="misc-item">
+
+**Sabbatical** *2025-2026*
+
+Sabbatical to build [Demake86](https://carrion.0xpossum.dev/demake86/), travel, and hike new peaks.
+
+</div>
+
+<div class="misc-item">
+
 **Full-stack software engineer, Solventum** *2022-2025*
 
 Solventum (formerly 3M Health Care). I was a member of Team Foundation Services. I was responsible for full-stack software lifecycle and deployments for internal services used throughout the company. I was also responsible for data analysis, monitoring, and reconciliation for inconsistencies between on-prem databases as we brought customers onto our cloud offerings.
