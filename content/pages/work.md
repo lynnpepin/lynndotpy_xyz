@@ -519,6 +519,18 @@ Widely used data-preprocessing library for the NYC taxi traffic dataset, for use
 
 </div>
 
+<div class="misc-item">
+
+[Natural Language Processing of Software Test Cases](https://github.com/lynnpepin/sdp-cgi) *2017-2018*
+
+Senior design project; I was the chief architect, lead, engineer, and documentation author. In addition to this work, I hosted educational workshops to upskill my team and impart Python lessons and catch us up on the state of neural network design and training.
+
+I helped invent "hacks" which would go on to be mainstays of the AI boom of the 2020s: Dataset synthesis and augmentation via permutation, and reinforcement learning with human-feedback to train the models live and eke out improvement on performance.
+
+As students, we only had weak laptops to train and run inference on. We utilized SpaCy for NLP preprocessing of test cases, allowing for extremely efficient representations suitable for training tiny neural networks. Work done in relation with CGI, Inc. Read more [here](@/pages/sdp-cgi.md).
+
+</div>
+
 </div>
 
 <!--## Language Experience

@@ -395,6 +395,11 @@ hr {
     color: var(--color-soft);
   }
 
+  // gap between paragraphs of a multi-paragraph description (not after the title line)
+  > p + p:not(:nth-child(2)) {
+    margin-top: .6em;
+  }
+
   // author lists: keep the emphasized name (mine) in full ink color
   p + p strong {
     color: var(--color);
