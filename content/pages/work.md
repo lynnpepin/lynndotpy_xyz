@@ -495,7 +495,17 @@ Latent-space experiments with neural ODEs. We created a small dataset of unique 
 
 <div class="misc-item">
 
+<div class="pub">
+
 [STDN](https://github.com/lynnpepin/STDN) *2018, unpublished*
+
+</div>
+
+<div class="pub">
+
+[3D Spatio-Temporal Capsule Networks for Traffic Demand Prediction](https://github.com/lynnpepin/tdpcapsnet) *2018, unpublished*
+
+</div>
 
 Extending spatial-temporal dynamics network with 3D capsulenets. Included bespoke 3D Capsule Networks implementation. While novel work which provided useful new technology, I failed to beat SotA and so we did not pursue further work.
 
