@@ -1,5 +1,5 @@
 +++
-title = "lynns projects"
+title = "lynn's projects"
 path = "projects"
 aliases = ["/projects.html/"]
 +++
@@ -7,8 +7,17 @@ aliases = ["/projects.html/"]
 
 <!-- TODO: Photos, goal of <100KB each, 1MB max, or optional load-photos -->
 
-> This is a dynamic list and may never be able to satisfy particular standards for completeness. You can help by adding [missing items](https://gitlab.com/users/lynnpepin/starred) with [reliable sources](https://github.com/lynnpepin).
+> This is a dynamic list and may never be able to satisfy particular standards for completeness. You can help by adding [missing items](https://github.com/lynnpepin?tab=stars) with [reliable sources](https://github.com/lynnpepin).
 
+# Featured
+
+<div class="project-grid">
+<a class="project-card" href="https://carrion.0xpossum.dev/demake86/"><img class="pixelated" src="/img/projects/demake86.webp" alt="DEMAKE86 title screen: pixel-art lettering reading 'Legally distinct action adventure platforming game set on a Meteoroid', over a cavernous alien level." loading="lazy" decoding="async"/><span class="project-card__body"><span class="project-card__title">Demake86</span><span class="project-card__text">An homage for Metroid's 40th anniversary made with absolutely no AI. A tiny Metroidvania, free, open source, playable in browser.</span></span></a>
+<a class="project-card" href="https://joeysboard.app/"><img src="/img/projects/joeysboard.webp" alt="The JoeysBoard app icon, an opossum above a keyboard, next to two iPhone screenshots of the keyboard." loading="lazy" decoding="async"/><span class="project-card__body"><span class="project-card__title">JoeysBoard</span><span class="project-card__text">The iOS keyboard I've always wanted. No algorithmic nonsense, a number row, and long press punctuation.</span></span></a>
+<a class="project-card" href="https://cara.app/opossumcarrion"><img src="/img/projects/art.webp" alt="A ring of dark triangular shards over a golden desert lake, lit from behind by a glowing triangle." loading="lazy" decoding="async"/><span class="project-card__body"><span class="project-card__title">Art on Cara</span><span class="project-card__text">I've been a digital artist since I was 5; here's a small portfolio of recent works.</span></span></a>
+<a class="project-card" href="https://github.com/lynnpepin/reso"><img class="pixelated contain" src="/posts/images/reso_logo.gif" alt="An image of a logo that looks almost like a circuit, blinking with the letters R E S O." loading="lazy" decoding="async"/><span class="project-card__body"><span class="project-card__title">Reso</span><span class="project-card__text">A visual logic circuit design language, compiler, and editor, with in-browser tooling.</span></span></a>
+<a class="project-card project-card--wide" href="#academic-research"><span class="project-card__body"><span class="project-card__title">Academic research in artificial intelligence</span><span class="project-card__text">From 2018-2022, I was a PhD student researcher under Prof. Fei Miao at the University of Connecticut. I was primarily a researcher in deep learning artificial intelligence, with an interest in cybersecurity and cyber-physical systems.</span></span></a>
+</div>
 
 <hr>
 <!-- TODO Blog photo -->
@@ -16,51 +25,60 @@ aliases = ["/projects.html/"]
 
 <!-- Demale86, Data analysis and scraping in New Haven, rayhunter -->
 
-# ResoLang
+<!-- Each project: a <div class="project-section"> bubble. Keep the blank lines inside so the Markdown renders. -->
+
+<div class="project-section">
+
+# Demake86
 
 {{ <image
-  src="/../posts/images/reso_logo.gif"
+  src="/img/projects/demake86_screenshot.webp"
+  alt="A Demake86 gameplay screenshot: the player in a dark pixel-art cavern, with green text reading 'VIAL INJECTED'."
+  position="center"
+  style="width: 384px; image-rendering: pixelated;"
+/> }}
+
+[Demake86](https://carrion.0xpossum.dev/demake86/), 2024-2026. An homage for Metroid's 40th anniversary made with absolutely no AI. A tiny Metroidvania, free, open source, playable in browser.
+
+- Watch [**the trailer on Vimeo**](https://vimeo.com/1215988276),
+- Read more [on **the homepage**](https://carrion.0xpossum.dev/demake86/),
+- or [**play it for free on Itch.io now**](https://opossumcarrion.itch.io/demake86)!
+
+[Check out the source code here.](https://github.com/lynnpepin/demake86)
+
+</div>
+
+<div class="project-section">
+
+# Resolang v1
+
+{{ <image
+  src="/posts/images/reso_logo.gif"
   alt="An image of a logo that looks almost like a circuit, blinking with the letters R E S O."
   position="center"
   style=""
 /> }}
 
-[⛏️ Reso⛏️ ](https://gitlab.com/lynnpepin/reso), 2018, Python. is a graph-automata circuit-programming language inspired by redstone and wireworld. It is Turing complete, but not very pretty to use. I might revisit this later, it'd be better if it was interactive, web-based, and would interact with GPIO pins (say, on a Raspberry Pi)!
+[Resolang](https://github.com/lynnpepin/reso) (Python, 2018-2026) is a graph-automata circuit-programming language inspired by redstone and wireworld. It is Turing complete, but not very pretty to use.
+
+[I updated and presented Reso for !!Con 2021](https://bangbangcon.com/2021/speakers.html#:~:text=off%20her%20skateboard.-,Lynn%20Pepin,-Making%20a%20pixel)
+
+In 2024, I ported Reso to Rust (see [GitHub](https://github.com/resolang/reso), [website](https://resolang.dev/), [crates.io](https://crates.io/crates/reso)), with implementation and algorithmic improvements [yielding a 20,000x speedup](https://lynndotpy.dev/posts/reso-2023/).
 
 See an explanatory blogpost here: [https://lynndotpy.dev/posts/reso_intro.html](/posts/reso_intro.html)
 
----
+</div>
 
-# Apocalypse Sirens: FOSS Trading Card Game
-
-{{ <image
-  src="/../posts/images/sirens_proj.png"
-  alt=""
-  position=""
-  style=""
-/> }}
-
-**Apocalypse Sirens**, 2020 is a small GIMP Python (PythonFu) script to automate editing for a trading card game. The rules are forgotten and bad.
-
-Modifying images by hand is a chore, especially when you have 60+ cards that follow the same structure. Scripting GIMP lets us automate most of this work.
-
-[Check out the source code here.](https://github.com/lynnpepin/apocalypsesirens_full)
-
----
+<div class="project-section">
 
 # DIY static-site-generator
 
-[📝This blog📝](https://gitlab.com/lynnpepin/diy-static-site-generator), 2020-2023, Python, HTML, CSS. Using Pandoc for the real work, this was a quick-and-dirty static site generator! I started this in 2020 to learn basic web design. I like to think I made a minimal, lightweight, and nice looking static site. :) I started using Zola instead.
+[My old blog engine](https://github.com/lynnpepin/diy-static-site-generator), 2020-2023, Python, HTML, CSS. Using Pandoc for the real work, this was a quick-and-dirty static site generator! I started this in 2020 to learn basic web design. I like to think I made a minimal, lightweight, and nice looking static site. :) I've since moved this blog to Zola.
+
+</div>
 
 <!-- TODO: Photo, diy-ssg history -->
 
----
-
-# Python Snippets
-
-<!-- TODO Snippets photo -->
-
-[🐍Python Snippets🐍](https://gitlab.com/lynnpepin/some_snippets), 2019-ongoing, Python (mostly). A small collection of mostly-Python snippets, tricks, or writeups. Sometimes for others benefit, sometimes my own. Nothing too fancy here!
 
 <!-- ## Research Publications -->
 
@@ -97,47 +115,287 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 
 <!--  I contributed a major change to Bython, a Python preprocessor that translates curly brakcets into indentatioin. -->
 
----
+<div class="project-section">
 
-# Finished Proof-of-Concepts
-
-These are a collection of proof-of-concept projects that I did to teach myself a new skill or out of curiosity! Source code is provided, so feel free to poke around.
-
-## Godot Animal Crossing "rolling log" shader
+# 5095: Particle Swarm Network Simulator
 
 {{ <image
-  src="/../posts/images/displacement_video_smol_optimized.gif"
+  src="/img/projects/5095.webp"
+  alt="A swarm of cyan particle drones circling with motion trails, with matrix visualizations in the corners."
+  position="center"
+  style="width: 450px;"
+/> }}
+
+[5095](https://github.com/lynnpepin/5095), 2022, course project. This is a toy simulator of networked particle drones communicating on a simulated wireless physical layer, measuring raw broadcast throughput.
+
+</div>
+
+<div class="project-section">
+
+# Apocalypse Sirens: FOSS Trading Card Game
+
+{{ <image
+  src="/posts/images/sirens_proj.png"
+  alt="A spread of Apocalypse Sirens trading cards with titles like 'Test Print', 'Cease and…' and 'Good Coffee'."
+  position=""
+  style=""
+/> }}
+
+**Apocalypse Sirens**, 2020, is a small GIMP Python (PythonFu) script to automate editing for a trading card game. The rules are forgotten and bad.
+
+Modifying images by hand is a chore, especially when you have 60+ cards that follow the same structure. Scripting GIMP lets us automate most of this work.
+
+[Check out the source code here.](https://github.com/lynnpepin/apocalypsesirens_full)
+
+</div>
+
+<div class="project-section">
+
+# Godot Animal Crossing "rolling log" shader
+
+{{ <image
+  src="/posts/images/displacement_video_smol_optimized.gif"
   alt="A two-second clip showing a white figure navigating a green landscape, which is distorted so it appears to roll 'away' from the viewer."
   position="center"
   style=""
 /> }}
 
-[🪵Rolling Log "Animal Crossing" shader🪵](https://gitlab.com/lynnpepin/rollinglogshader), 2020, Godot 3. This is a vertex shader that recreates the "rolling log" effect that is popular in the Animal Crossing series. Watch as your planar world wraps itself over an invisible cylinder, and hangs as if cloth!
+[Rolling Log "Animal Crossing" shader](https://github.com/lynnpepin/rollinglogshader), 2020, Godot 3. This is a vertex shader that recreates the "rolling log" effect that is popular in the Animal Crossing series. Watch as your planar world wraps itself over an invisible cylinder, and hangs as if cloth!
 
+</div>
 
-<hr>
+<div class="project-section">
 
-## Cellular Automata
+# Cellular Automata
 
-<div>
+<div class="figure-row">
 {{ <figure
-  src="/../posts/images/rgblife_med.gif"
+  src="/posts/images/rgblife_med.gif"
   alt="A conways-game-of-life esque simulation, with three parties intermingling."
   position="center"
-  style="display: flex; justify-content: center;"
+  style=""
   caption="RGBLife"
 /> }} {{ <figure
-  src="/../posts/images/brainbow_med.gif"
+  src="/posts/images/brainbow_med.gif"
   alt="A brians-brain esque automata with three colored states, bouncing around."
   position="center"
-  style="display: flex; justify-content: center;"
+  style=""
   caption="Brainbow"
 /> }}
 </div>
 
 
-[🐛RGBLife🐛](https://gitlab.com/lynnpepin/RGBLife) and [🧠Brainbow🧠](https://gitlab.com/lynnpepin/brainbow-ca), 2017-2018, Python. These are both cellular automata with four states (red, green, blue, and dead) with some neat behavior. By the way, I learned ["test-driven development"](https://en.wikipedia.org/wiki/Test-driven_development) (TDD) when working on these these projects. I highly TDD to anyone who hasn't tried it, it really improved the way I code. :)
+[RGBLife](https://github.com/lynnpepin/RGBLife) and [Brainbow](https://github.com/lynnpepin/brainbow), 2017-2018, Python. These are both cellular automata with four states (red, green, blue, and dead) with some neat behavior. By the way, I learned ["test-driven development"](https://en.wikipedia.org/wiki/Test-driven_development) (TDD) when working on these projects. I highly recommend TDD to anyone who hasn't tried it, it really improved the way I code. :)
 
+</div>
+
+---
+
+# Miscellaneous
+
+<!-- Each item: a <div class="misc-item"> with a title line (links, *dates/tech*) and a text line. Keep the blank lines so the Markdown inside is rendered. -->
+<div class="misc-grid">
+
+<div class="misc-item">
+
+[Atkinson Hyperlegible Next Rounded](https://github.com/lynnpepin/lynndotpy_xyz/tree/main/static/fonts/atkinson-round) *2026*
+
+A modification of the Atkinson Hyperlegible Next ([wikipedia](https://en.wikipedia.org/wiki/Atkinson_Hyperlegible#Atkinson_Hyperlegible_Next), [font](https://www.brailleinstitute.org/freefont/)) font, with round endings, made just for this site.
+
+</div>
+
+<div class="misc-item">
+
+[Arbitration opt out templates](https://github.com/lynnpepin/arbitration-opt-out-templates) *2023-2025*
+
+I maintained a small repository of templates to help people find and follow the opt-out procedures for arbitration clauses in Terms of Service.
+
+</div>
+
+<div class="misc-item">
+
+[genuary2025](https://github.com/lynnpepin/genuary2025) and [genuary](https://github.com/lynnpepin/genuary) *2024-2025, Rust, Nannou, and Bevy*
+
+Procedural art challenges for [Genuary](https://genuary.art/).
+
+</div>
+
+<div class="misc-item">
+
+[reed-solomon-cli](https://github.com/lynnpepin/reed-solomon-cli) *2024*
+
+A small CLI around the [reed-solomon crate](https://crates.io/crates/reed-solomon).
+
+</div>
+
+<div class="misc-item">
+
+[rust_bin_lib_plus](https://github.com/lynnpepin/rust_bin_lib_plus) *2024, Rust*
+
+"bin lib plus", a "starter template" for binary+library Rust projects.
+
+</div>
+
+<div class="misc-item">
+
+[cli-tui-py](https://github.com/lynnpepin/cli-tui-py)
+
+A Python "starter template" for CLI+TUI projects.
+
+</div>
+
+<div class="misc-item">
+
+[Python Snippets](https://github.com/lynnpepin/some_snippets) *2019-ongoing, Python (mostly)*
+
+A small collection of mostly-Python snippets, tricks, or writeups. Sometimes for others' benefit, sometimes my own. Nothing too fancy here!
+
+</div>
+
+<div class="misc-item">
+
+[CARLA spawnmap](https://github.com/lynnpepin/carla_spawnmap) *2022*
+
+A utility for plotting maps and vehicle starting positions from the [CARLA autonomous vehicle simulator](https://carla.org/).
+
+</div>
+
+<div class="misc-item">
+
+[Yodalist](https://github.com/lynnpepin/yodalist) *2021-2022*
+
+A "Star Wars indexed" list, implemented in Python.
+
+</div>
+
+<div class="misc-item">
+
+[CSE5520 data-visualization project](https://github.com/lynnpepin/cse5520) · [report](https://github.com/lynnpepin/cse5520/blob/main/report.pdf) *2021*
+
+A small hosted data-vis project.
+
+</div>
+
+<div class="misc-item">
+
+[Numpy circlespacing](https://github.com/lynnpepin/numpy-circlespace) *2020*
+
+Like `numpy.linspace`, but with values spaced according to a circle.
+
+</div>
+
+<div class="misc-item">
+
+[RegionMapper](https://github.com/lynnpepin/Region-Mapper) *2018-2020*
+
+For use in [Reso v1](#resolang-v1).
+
+</div>
+
+</div>
+
+---
+
+# Academic Research
+
+<!-- Each paper: title line (link, *venue, pages, date*), author line (my name in bold), then description. -->
+<div class="misc-grid">
+
+<div class="misc-item">
+
+[A Multi-Agent Reinforcement Learning Approach for Safe and Efficient Behavior Planning of Connected Autonomous Vehicles](https://arxiv.org/pdf/2003.04371) *IEEE Transactions on Intelligent Transportation Systems, 25(5): 3654–3670, Dec 2023*
+
+Songyang Han, Shanglin Zhou, **Lynn Pepin**, Jiangwei Wang, Caiwen Ding, Jie Fu, and Fei Miao
+
+I was responsible for the design of CARLA simulator experiments, the Linux GPU AI server system administration, and much of the AI experimental design (neural network reinforcement learning architecture and training).
+
+</div>
+
+<div class="misc-item">
+
+[Surrogate Lagrangian Relaxation: A Path to Retrain-free Deep Neural Network Pruning](https://dl.acm.org/doi/10.1145/3624476) *ACM Transactions on Design Automation of Electronic Systems (TODAES), Sept 2023*
+
+Shanglin Zhou, Mikhail Bragin, Deniz Gurevin, **Lynn Pepin**, Fei Miao, and Caiwen Ding
+
+</div>
+
+<div class="misc-item">
+
+[Data-Driven Distributionally Robust Electric Vehicle Balancing for Autonomous Mobility-on-Demand Systems under Demand and Supply Uncertainties](https://arxiv.org/pdf/2211.13797) *IEEE Transactions on Intelligent Transportation Systems, 24(5): 5199–5215, May 2023*
+
+Sihong He, Zhili Zhang, Shuo Han, **Lynn Pepin**, Guang Wang, Desheng Zhang, John Stankovic, and Fei Miao
+
+Responsible for AI experimental design (neural network based prediction model and training setup).
+
+</div>
+
+<div class="misc-item">
+
+[Shared Information-Based Safe and Efficient Behavior Planning for Connected Autonomous Vehicles](https://arxiv.org/abs/2302.04321) *DCAA Workshop at the 37th AAAI Conference on Artificial Intelligence (Best Paper Award), 2023*
+
+Songyang Han, Shanglin Zhou, Jiangwei Wang, **Lynn Pepin**, Jie Fu, Caiwen Ding, and Fei Miao
+
+Reinforcement learning for autonomous vehicle behavior planning using information shared vehicle-to-vehicle (V2V). Responsible for CARLA experimental design, technical design, and AI experimental design (data collection and normalization, neural network training and architecture).
+
+</div>
+
+<div class="misc-item">
+
+[Botnets Breaking Transformers: Localization of Power Botnet Attacks Against the Distribution Grid](https://arxiv.org/pdf/2203.10158) *IEEE PESGM, 2022*
+
+**Lynn Pepin**, Lizhi Wang, Jiangwei Wang, Songyang Han, Pranav Pishawikar, Amir Herzberg, Peng Zhang, and Fei Miao
+
+The design and implementation of a stealthy "power botnet" attack allowing overseas hackers to silently and expensively degrade power infrastructure by compromising consumer devices, simulated with RTDS. This paper also presents a deep-learning, AI-based solution enabling power grid operators to detect and locate compromised devices even with only aggregate-level reporting.
+
+</div>
+
+<div class="misc-item">
+
+[Enabling Retrain-free Deep Neural Network Pruning using Surrogate Lagrangian Relaxation](https://www.ijcai.org/proceedings/2021/344) *International Joint Conference on Artificial Intelligence (IJCAI), pp. 2497–2504, Aug 2021*
+
+Deniz Gurevin, Mikhail Bragin, Caiwen Ding, Shanglin Zhou, **Lynn Pepin**, Bingbing Li, and Fei Miao
+
+A neural network weight-pruning method that improved on the state of the art in both accuracy and compression, achieving 15% better accuracy and a 9.5x model compression ratio. I was responsible for AI experimental design, architecture, and training.
+
+</div>
+
+<div class="misc-item">
+
+[Data-Driven Distributionally Robust Vehicle Balancing for Mobility on Demand Systems](https://dl.acm.org/doi/10.1145/3418287) *ACM Transactions on Cyber-Physical Systems (TCPS), 5(2): Article 17, Jan 2021*
+
+Fei Miao, Sihong He, **Lynn Pepin**, Shuo Han, Abdeltawab M. Hendawi, Mohamed E. Khalefa, John A. Stankovic, and George J. Pappas
+
+</div>
+
+<div class="misc-item">
+
+[Data-Driven Distributionally Robust Electric Vehicle Balancing for Mobility-on-Demand Systems under Demand and Supply Uncertainties](https://ieeexplore.ieee.org/document/9341481) *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 2165–2172, Oct 2020*
+
+Sihong He, **Lynn Pepin**, Guang Wang, Desheng Zhang, and Fei Miao
+
+</div>
+
+<div class="misc-item">
+
+[A game-theoretic security framework for quantum cryptography: Performance analysis and application](https://link.springer.com/article/10.1007/s11128-020-02861-9) *Quantum Information Processing, 19(10): Article 349, Sept 2020; reviewer (not a co-author)*
+
+Songyang Han, Walter O. Krawec, and Fei Miao
+
+I participated closely in reviewing and revising this work prior to publication, but I was not a co-author.
+
+</div>
+
+<div class="misc-item">
+
+[Securing Power Distribution Grid Against Power Botnet Attacks](https://par.nsf.gov/servlets/purl/10181657) *IEEE Power & Energy Society General Meeting (PESGM), pp. 1–5, Aug 2019, for NSF*
+
+Lizhi Wang, **Lynn Pepin**, Yan Li, Fei Miao, Amir Herzberg, Peng Zhang, and Christopher Leigh
+
+Design and OpenDSS simulation of power botnet attacks against the distribution grid, as well as a proposed AI (deep learning neural network) design for detecting these attacks.
+
+</div>
+
+</div>
 
 <!--## Language Experience
 

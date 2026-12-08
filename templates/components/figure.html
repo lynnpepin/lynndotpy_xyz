@@ -1,10 +1,10 @@
 {% component figure(src="", alt="", position="", style="", caption="", caption_position="", caption_style="") %}
-{% if src %}
-  <figure class="{% if position %}{{ position }}{% else -%} center {%- endif %}" >
-    <img src="{{ src | safe }}"{% if alt %} alt="{{ alt }}"{% endif %}{% if style %} style="{{ style }}"{% endif %} decoding="async" loading="lazy"/>
-    {% if caption %}
-      <figcaption class="{% if caption_position %}{{ caption_position }}{% else -%} center {%- endif %}"{% if caption_style %} style="{{ caption_style | safe }}"{% endif %}>{{ caption | markdown | safe }}</figcaption>
-    {% endif %}
-  </figure>
-{% endif %}
+{#- Output is re-parsed as Markdown: keep it on unindented lines with no blank
+    lines, or the indented <figcaption> becomes a code block. -#}
+{%- if src -%}
+{%- if src is not starting_with(pat="http") %}{% set src = get_url(path=src) %}{% endif -%}
+<figure class="{% if position %}{{ position }}{% else %}center{% endif %}"><img src="{{ src | safe }}"{% if alt %} alt="{{ alt }}"{% endif %}{% if style %} style="{{ style | safe }}"{% endif %} decoding="async" loading="lazy"/>
+{%- if caption %}<figcaption class="{% if caption_position %}{{ caption_position }}{% else %}center{% endif %}"{% if caption_style %} style="{{ caption_style | safe }}"{% endif %}>{{ caption | markdown(inline=true) | safe }}</figcaption>{% endif -%}
+</figure>
+{%- endif -%}
 {% endcomponent %}
