@@ -126,7 +126,7 @@ See [an introduction to Reso here](@/posts/reso_intro.md), or [play with Reso v2
 # 5095: Particle Swarm Network Simulator
 
 {{ <image
-  src="/img/projects/5095.webp"
+  src="/img/projects/5095.gif"
   alt="A swarm of cyan particle drones circling with motion trails, with matrix visualizations in the corners."
   position="center"
   style="width: 450px;"
