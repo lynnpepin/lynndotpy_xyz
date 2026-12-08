@@ -250,6 +250,14 @@ A Python "starter template" for CLI+TUI projects.
 
 <div class="misc-item">
 
+[Phantasm](https://github.com/lynnpepin/phantasm) *2022-2023*
+
+A fantasy assembly language, written for education. v2 is on hold.
+
+</div>
+
+<div class="misc-item">
+
 [Python Snippets](https://github.com/lynnpepin/some_snippets) *2019, Python (mostly)*
 
 A small collection of mostly-Python snippets, tricks, or writeups. Sometimes for others' benefit, sometimes my own. Nothing too fancy here!
