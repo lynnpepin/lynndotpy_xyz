@@ -507,7 +507,15 @@ Latent-space experiments with neural ODEs. We created a small dataset of unique 
 
 </div>
 
-Extending spatial-temporal dynamics network with 3D capsulenets. Included bespoke 3D Capsule Networks implementation. While novel work which provided useful new technology, I failed to beat SotA and so we did not pursue further work.
+Extending spatial-temporal dynamics network with 3D capsulenets for traffic demand prediction. Included bespoke 3D Capsule Networks implementation. While novel work which provided useful new technology, I failed to beat SotA and so we did not pursue further work.
+
+</div>
+
+<div class="misc-item">
+
+[NYC Dataset Processing](https://github.com/lynnpepin/NYCDatasetProcessing) *May 2018*
+
+Widely used data-preprocessing library for the NYC taxi traffic dataset, for use in spatial-temporal traffic demand analysis and prediction work. Emphasis on code quality and documentation made this library a stand-out in otherwise dire academia.
 
 </div>
 
