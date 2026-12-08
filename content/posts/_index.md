@@ -4,7 +4,8 @@ description = "TODO: posts _index.md description"
 render = true
 template = "posts.html"
 #aliases = ["/posts/", "/posts/index.html", "/posts.html/"]
-aliases = ["posts/index.html", "/posts" ]
+# No aliases: this section page itself serves /posts/ and /posts/index.html,
+# and an alias to either would overwrite it with a redirect to itself.
 paginate_by = 5
 sort_by = "date"
 transparent = true
