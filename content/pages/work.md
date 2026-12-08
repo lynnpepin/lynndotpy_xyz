@@ -8,7 +8,9 @@ aliases = ["/projects/", "/projects.html/"]
 
 <!-- >  This is a dynamic list and may never be able to satisfy particular standards for completeness. You can help by adding [missing items](https://github.com/lynnpepin?tab=stars) with [reliable sources](https://github.com/lynnpepin). -->
 
+I've been a working professional in various capacities since 2015. I've been a STEM tutor, a PhD student researcher in artificial intelligence as applied to cybersecurity, a GPU server system administrator for my lab, a full-stack software engineer, and I've developed interactive virtual submarine training simulations in Godot.
 
+In my free time, I get up to variety of digital art and works. I enjoy 3D modeling with Blender, videogame development (GameMaker 2006-2014, Godot since 3016), Linux, and self-hosting and community system administration.
 
 # Featured
 
@@ -229,6 +231,12 @@ I maintained a small repository of templates to help people find and follow the 
 
 <div class="misc-item">
 
+[USB Mouse Wiggler](https://lynndotpy.dev/posts/mouse-wiggler-python/) *2024*
+
+Just what it says on the tin, I needed a mouse wiggler which I could trust with high certainty, and I had a Trinkey laying around.
+
+<div class="misc-item">
+
 [genuary2025](https://github.com/lynnpepin/genuary2025) and [genuary](https://github.com/lynnpepin/genuary) *2024-2025, Rust, Nannou, and Bevy*
 
 Procedural art challenges for [Genuary](https://genuary.art/).
@@ -259,19 +267,19 @@ A Python "starter template" for CLI+TUI projects.
 
 </div>
 
-<div class="misc-item">
+<!-- <div class="misc-item">
 
 [Phantasm](https://github.com/lynnpepin/phantasm) *2022-2023*
 
 A fantasy assembly language, written for education. v2 is on hold.
 
-</div>
+</div> -->
 
 <div class="misc-item">
 
-[VoxelNet](https://github.com/lynnpepin/voxelnet) *2021-2022*
+[VoxelNet](https://github.com/lynnpepin/voxelnet) implementation *2021-2022*
 
-VoxelNet reimplementation in TensorFlow 2.0, Keras. This reimplementation was a study and motivated by issues with other implementations. This reimplementation emphasized code-quality, minimal non-TensorFlow dependencies, functional-programming approaches, reasonable default arguments, modularity (flat library over a deep system) and parameter transparency (fewer dicts-as-arguments; `params` and `args` are an antipattern). It's well made and documented, albeit incomplete.
+VoxelNet reimplementation in TensorFlow 2.0, Keras. This reimplementation was a study and motivated by issues with other implementations. This reimplementation emphasized code-quality, minimal non-TensorFlow dependencies, functional-programming approaches, reasonable default arguments, modularity (flat library over a deep system) and parameter transparency (fewer dicts-as-arguments; `params` and `args` are an antipattern). It's well made and documented, albeit mostly complete per conflicting deadlines.
 
 </div>
 
@@ -307,13 +315,6 @@ A small hosted data-vis project.
 
 </div>
 
-<div class="misc-item">
-
-Numpy circlespacing *2020*
-
-Like `numpy.linspace`, but with values spaced according to a circle.
-
-</div>
 
 <div class="misc-item">
 
