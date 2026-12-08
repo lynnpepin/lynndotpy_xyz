@@ -781,3 +781,11 @@ a.project-card {
 .hidden {
   display: none;
 }
+
+// Headings are flex (from the theme), which splits a heading with inline formatting
+// (*em*, `code`, links) into side-by-side columns. Inside post/page bodies, use normal block layout.
+.post-content {
+  h1, h2, h3, h4, h5, h6 {
+    display: block;
+  }
+}
