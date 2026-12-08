@@ -5,9 +5,10 @@ aliases = ["/projects/", "/projects.html/"]
 +++
 
 
-<!-- TODO: Photos, goal of <100KB each, 1MB max, or optional load-photos -->
 
-> This is a dynamic list and may never be able to satisfy particular standards for completeness. You can help by adding [missing items](https://github.com/lynnpepin?tab=stars) with [reliable sources](https://github.com/lynnpepin).
+<!-- >  This is a dynamic list and may never be able to satisfy particular standards for completeness. You can help by adding [missing items](https://github.com/lynnpepin?tab=stars) with [reliable sources](https://github.com/lynnpepin). -->
+
+
 
 # Featured
 
