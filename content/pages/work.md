@@ -213,11 +213,22 @@ I have made minor documentation and reporting contributions to [Postmill](https:
 
 </div>
 
+<!--
 <div class="misc-item">
 
 [Atkinson Hyperlegible Next Rounded](https://github.com/lynnpepin/lynndotpy_xyz/tree/main/static/fonts/atkinson-round) *2026*
 
 A modification of the Atkinson Hyperlegible Next ([wikipedia](https://en.wikipedia.org/wiki/Atkinson_Hyperlegible#Atkinson_Hyperlegible_Next), [font](https://www.brailleinstitute.org/freefont/)) font, with round endings, made just for this site.
+
+</div>
+-->
+
+<div class="misc-item">
+Cybersecurity communications and workshops, *2025-ongoing, New Haven*
+
+I hosted a small series of educational workshops in New Haven, virtually and in-person at Never Ending books.
+
+<!-- see esp. 2025-Mar-6 workshop -->
 
 </div>
 
@@ -234,6 +245,7 @@ I maintained a small repository of templates to help people find and follow the 
 [USB Mouse Wiggler](https://lynndotpy.dev/posts/mouse-wiggler-python/) *2024*
 
 Just what it says on the tin, I needed a mouse wiggler which I could trust with high certainty, and I had a Trinkey laying around.
+</div>
 
 <div class="misc-item">
 
