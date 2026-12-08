@@ -10,7 +10,7 @@ aliases = ["/projects/", "/projects.html/"]
 
 I've been a working professional in various capacities since 2015. I've been a STEM tutor, a PhD student researcher in artificial intelligence as applied to cybersecurity, a GPU server system administrator for my lab, a full-stack software engineer, and I've developed interactive virtual submarine training simulations in Godot.
 
-In my free time, I get up to variety of digital art and works. I enjoy 3D modeling with Blender, videogame development (GameMaker 2006-2014, Godot since 3016), Linux, and self-hosting and community system administration.
+In my free time, I get up to variety of digital art and works. I enjoy 3D modeling with Blender, videogame development (GameMaker 2006-2014, Godot since 2016), Linux, and self-hosting and community system administration.
 
 # Featured
 
