@@ -224,7 +224,8 @@ A modification of the Atkinson Hyperlegible Next ([wikipedia](https://en.wikiped
 -->
 
 <div class="misc-item">
-Cybersecurity communications and workshops, *2025-ongoing, New Haven*
+
+**Cybersecurity communications and workshops**, *2025-ongoing, New Haven*
 
 I hosted a small series of educational workshops in New Haven, virtually and in-person at Never Ending books.
 
@@ -265,7 +266,7 @@ A small CLI around the [reed-solomon crate](https://crates.io/crates/reed-solomo
 
 <div class="misc-item">
 
-[rust_bin_lib_plus](https://github.com/lynnpepin/rust_bin_lib_plus) *2024, Rust*
+[rust_bin_lib_plus](https://github.com/lynnpepin/rust_bin_lib_plus) *2024*
 
 "bin lib plus", a "starter template" for binary+library Rust projects.
 
