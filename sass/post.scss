@@ -20,7 +20,7 @@
   }
 
   %meta {
-    font-size: 1rem;
+    font-size: .875em;
     margin-bottom: 10px;
     color: var(--accent-alpha-70);
   }
@@ -36,22 +36,25 @@
   }
 
   &-title {
-    --border: 2px dashed var(--accent);
     position: relative;
     color: var(--accent);
     margin: 0 0 15px;
-    padding-bottom: 15px;
-    border-bottom: var(--border);
-    font-weight: normal;
+    padding-bottom: 14px;
+    // engraved underline: dark groove + highlight
+    border-bottom: 1px solid var(--emboss-lo);
+    box-shadow: 0 1px 0 var(--emboss-hi);
+    font-weight: bold;
+    letter-spacing: -.005em;
 
     a {
       text-decoration: none;
+      color: inherit;
     }
   }
 
   %tags {
     margin-bottom: 20px;
-    font-size: 1rem;
+    font-size: .875em;
     opacity: .5;
   }
 
@@ -91,9 +94,10 @@
     list-style: none;
 
     li:before {
-      content: '►';
+      content: '•';
+      font-weight: bold;
       position: absolute;
-      left: -20px;
+      left: -16px;
       color: var(--accent);
     }
   }

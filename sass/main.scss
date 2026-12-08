@@ -42,17 +42,19 @@ body {
   margin: 0;
   padding: 0;
   font-family: $sans;
-  font-size: 1rem;
-  line-height: 1.54;
+  font-size: 1.0625rem; // 17px
+  line-height: 1.6;
   background-color: var(--background);
   color: var(--color);
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -webkit-overflow-scrolling: touch;
   -webkit-text-size-adjust: 100%;
+  overflow-wrap: break-word;
 
   @media (max-width: $phone-max-width) {
-    font-size: 1rem;
+    font-size: .9375rem; // 15px
+    line-height: 1.55;
   }
 }
 
@@ -60,23 +62,24 @@ h1, h2, h3, h4, h5, h6 {
   display: flex;
   align-items: center;
   font-weight: bold;
-  line-height: 1.3;
+  line-height: 1.25;
+  text-shadow: var(--text-emboss);
 }
 
 h1 {
-  font-size: 1.6rem;
+  font-size: 1.6em;
 }
 
 h2 {
-  font-size: 1.3rem;
+  font-size: 1.3em;
 }
 
 h3 {
-  font-size: 1.2rem;
+  font-size: 1.15em;
 }
 
 h4, h5, h6 {
-  font-size: 1.15rem;
+  font-size: 1.05em;
 }
 
 
@@ -124,20 +127,26 @@ figure {
     margin-left: auto;
   }
 
-  figcaption {
-    font-size: 14px;
-    padding: 5px 10px;
-    margin-top: 5px;
-    color: var(--accent);
-    //border-bottom: 1px solid var(--accent-alpha-20);
-    //border-left: 1px solid var(--accent-alpha-20);
-    //border-right: 1px solid var(--accent-alpha-20);
-    border-radius: 4px;
-    box-shadow: inset 0 1px 1px 1px var(--accent-alpha-20);
-    font-style: italic;
+  img {
+    border-radius: 6px;
+  }
 
-    background: var(--accent);
-    color: var(--background);
+  figcaption {
+    display: table;
+    font-size: .85em;
+    padding: 3px 12px;
+    margin: 8px auto 0;
+    border-radius: 999px;
+    font-style: italic;
+    color: var(--color-soft);
+    background: var(--surface) var(--gloss);
+    border: 1px solid var(--border-color);
+    box-shadow: inset 0 1px 0 var(--emboss-hi), var(--shadow-sm);
+    text-shadow: var(--text-emboss);
+
+    p {
+      margin: 0;
+    }
 
     &.left {
       text-align: left;
@@ -155,22 +164,27 @@ figure {
 
 code {
   font-family: $mono;
-  //font-feature-settings: normal;
-  background: var(--accent-alpha-20);
-  padding: 1px 6px;
-  margin: 0 2px;
-  //font-size: .95rem;
-  border-radius: 4px;
+  font-size: .85em;
+  background: var(--code-bg);
+  padding: 1px 5px;
+  margin: 0 1px;
+  border-radius: 5px;
 }
 
 pre {
   font-family: $mono;
-  padding: 20px;
-  font-size: .95rem;
+  padding: 18px 20px;
+  font-size: .85rem;
+  line-height: 1.5;
   overflow: auto;
-  border-top: 1px solid rgba(255, 255, 255, .1);
-  border-bottom: 1px solid rgba(255, 255, 255, .1);
-  border-radius: 4px;
+  border: 1px solid rgba(0, 0, 0, .35);
+  border-radius: 10px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08), var(--shadow-sm);
+
+  @media (max-width: $phone-max-width) {
+    font-size: .78rem;
+    padding: 14px;
+  }
 
   @media (max-width: $phone-max-width) {
     white-space: pre-wrap;
@@ -181,6 +195,7 @@ pre {
     padding: 0;
     margin: 0;
     background: none;
+    font-size: inherit;
   }
 }
 
@@ -274,12 +289,12 @@ ol ol {
   display: flex;
   flex-direction: column;
   padding: 40px;
-  max-width: 864px;
+  max-width: 780px;
   min-height: 100vh;
   margin: 0 auto;
 
   @media (max-width: $phone-max-width) {
-    padding: 20px;
+    padding: 16px;
   }
 }
 
@@ -287,11 +302,14 @@ ol ol {
   display: flex;
 }
 
+// Engraved rule: a dark groove with a highlight beneath it.
 hr {
   width: 100%;
   border: none;
-  background: var(--border-color);
-  height: 1px;
+  height: 0;
+  border-top: 1px solid var(--emboss-lo);
+  border-bottom: 1px solid var(--emboss-hi);
+  margin: 2.2em 0;
 }
 
 .hidden {
