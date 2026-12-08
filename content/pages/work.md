@@ -475,6 +475,14 @@ Depression classification using Neural ODEs. Course project.
 
 </div>
 
+<div class="misc-item">
+
+[torchdiffeq](https://github.com/lynnpepin/torchdiffeq) *2019*
+
+Latent-space experiments with neural ODEs. We created a small dataset of unique shapes with the task of interpolation and extrapolation. Neural ODEs were superior to RNNs, which were still one of the dominant sequential architecture classes of the era.
+
+</div>
+
 </div>
 
 <!--## Language Experience
