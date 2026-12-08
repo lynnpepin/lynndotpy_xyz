@@ -443,6 +443,14 @@ I helped in reviewing and revising this work prior to publication.
 
 </div>
 
+<div class="misc-item">
+
+**Conditional PassGANs** *2020, unpublished*
+
+Improvement on PassGAN for state-of-the-art password cracking by improving neural candidate suggestion by utilizing a conditional GAN architecture. GANs were the dominant model for generative AI at the time. The conditional architecture was near SOTA, but we did not publish for lack of resources and time.
+
+</div>
+
 <div class="year-divider">2019</div>
 
 <div class="misc-item">
