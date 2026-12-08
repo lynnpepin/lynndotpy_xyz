@@ -350,7 +350,7 @@ Solventum (formerly 3M Health Care). I was a member of Team Foundation Services.
 
 <div class="milestone">
 
-**2024**: M.S. in Computer Science & Engineering from the University of Connecticut School of Engineering.
+**2024**: Graduated from the University of Connecticut School of Engineering: M.S. in Computer Science & Engineering.
 
 </div>
 
