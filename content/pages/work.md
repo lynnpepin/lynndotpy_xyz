@@ -483,6 +483,16 @@ Latent-space experiments with neural ODEs. We created a small dataset of unique 
 
 </div>
 
+<div class="year-divider">2018</div>
+
+<div class="misc-item">
+
+[STDN](https://github.com/lynnpepin/STDN) *2018, unpublished*
+
+Extending spatial-temporal dynamics network with 3D capsulenets. Included bespoke 3D Capsule Networks implementation. While novel work which provided useful new technology, I failed to beat SotA and so we did not pursue further work.
+
+</div>
+
 </div>
 
 <!--## Language Experience
