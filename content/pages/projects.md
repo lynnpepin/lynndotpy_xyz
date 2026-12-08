@@ -301,6 +301,8 @@ For use in [Reso v1](#resolang-v1).
 <!-- Each paper: title line (link, *venue, pages, date*), author line (my name in bold), then description. -->
 <div class="misc-grid">
 
+<div class="year-divider">2023</div>
+
 <div class="misc-item">
 
 [A Multi-Agent Reinforcement Learning Approach for Safe and Efficient Behavior Planning of Connected Autonomous Vehicles](https://arxiv.org/pdf/2003.04371) *IEEE Transactions on Intelligent Transportation Systems, 25(5): 3654–3670, Dec 2023*
@@ -339,6 +341,8 @@ Reinforcement learning for autonomous vehicle behavior planning using informatio
 
 </div>
 
+<div class="year-divider">2022</div>
+
 <div class="misc-item">
 
 [Botnets Breaking Transformers: Localization of Power Botnet Attacks Against the Distribution Grid](https://arxiv.org/pdf/2203.10158) *IEEE PESGM, 2022*
@@ -348,6 +352,8 @@ Reinforcement learning for autonomous vehicle behavior planning using informatio
 The design and implementation of a stealthy "power botnet" attack allowing overseas hackers to silently and expensively degrade power infrastructure by compromising consumer devices, simulated with RTDS. This paper also presents a deep-learning, AI-based solution enabling power grid operators to detect and locate compromised devices even with only aggregate-level reporting.
 
 </div>
+
+<div class="year-divider">2021</div>
 
 <div class="misc-item">
 
@@ -367,6 +373,8 @@ Fei Miao, Sihong He, **Lynn Pepin**, Shuo Han, Abdeltawab M. Hendawi, Mohamed E.
 
 </div>
 
+<div class="year-divider">2020</div>
+
 <div class="misc-item">
 
 [Data-Driven Distributionally Robust Electric Vehicle Balancing for Mobility-on-Demand Systems under Demand and Supply Uncertainties](https://ieeexplore.ieee.org/document/9341481) *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 2165–2172, Oct 2020*
@@ -384,6 +392,8 @@ Songyang Han, Walter O. Krawec, and Fei Miao
 I participated closely in reviewing and revising this work prior to publication, but I was not a co-author.
 
 </div>
+
+<div class="year-divider">2019</div>
 
 <div class="misc-item">
 
