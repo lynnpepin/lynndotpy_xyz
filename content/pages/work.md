@@ -325,6 +325,7 @@ For use in [Reso v1](#resolang-v1).
 **Smaller open source contributions**
 
 * [Bython](https://github.com/lynnpepin/bython) *2017*: "python with braces" improvement which hooks into Python's tokenizer and AST
+* [irssi](https://github.com/lynnpepin/irssi) *2017*: Documentation contribution
 
 </div>
 
