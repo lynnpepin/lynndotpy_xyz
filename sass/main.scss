@@ -534,6 +534,13 @@ hr {
     color: var(--color-soft);
   }
 
+  // a related item nested inside a bubble (e.g. JoeysBoard under Sabbatical)
+  .sub-item {
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--border-color);
+  }
+
   // gap between paragraphs of a multi-paragraph description (not after the title line)
   > p + p:not(:nth-child(2)) {
     margin-top: .6em;
