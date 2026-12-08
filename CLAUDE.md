@@ -11,7 +11,7 @@ Personal blog/site for https://lynndotpy.dev, built with [Zola](https://www.getz
 - `zola serve` — local dev server with live reload
 - `zola build` — render the site into `public/`
 - `zola check` — build and validate internal/external links
-- `./update_and_push.sh` — the author's publish flow: `zola build`, `git add .`, commit (prompts for message), push to both remotes (`gh` = GitHub, `gl` = GitLab), then `ssh face 'bash ~/updatesite.sh'` to redeploy the server. **Never run it** — the author deploys manually.
+- `./update_and_push.sh` — the author's publish flow: `zola build`, `git add .`, commit (prompts for message), push to both remotes (`gh` = GitHub, `gl` = GitLab), then `rsync` `public/` to `face:caddyroot/lynndotpy_xyz/public/` (what Caddy serves). No `--delete`: that server directory also holds hand-uploaded files not in git. **Never run it** — the author deploys manually.
 
 **`public/` is committed.** The built output is tracked in git and deployed from there, so after changing content, templates, or Sass, run `zola build` so `public/` stays in sync with the sources.
 
