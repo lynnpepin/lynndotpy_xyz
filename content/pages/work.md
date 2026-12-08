@@ -14,7 +14,7 @@ aliases = ["/projects/", "/projects.html/"]
 <div class="project-grid">
 <a class="project-card" href="https://carrion.0xpossum.dev/demake86/"><img class="pixelated" src="/img/projects/demake86.webp" alt="DEMAKE86 title screen: pixel-art lettering reading 'Legally distinct action adventure platforming game set on a Meteoroid', over a cavernous alien level." loading="lazy" decoding="async"/><span class="project-card__body"><span class="project-card__title">Demake86</span><span class="project-card__text">An homage for Metroid's 40th anniversary made with absolutely no AI. A tiny Metroidvania, free, open source, playable in browser.</span></span></a>
 <a class="project-card" href="https://joeysboard.app/"><img src="/img/projects/joeysboard.webp" alt="The JoeysBoard app icon, an opossum above a keyboard, next to two iPhone screenshots of the keyboard." loading="lazy" decoding="async"/><span class="project-card__body"><span class="project-card__title">JoeysBoard</span><span class="project-card__text">The iOS keyboard I've always wanted. No algorithmic nonsense, a number row, and long press punctuation.</span></span></a>
-<a class="project-card" href="https://cara.app/opossumcarrion"><img src="/img/projects/art.webp" alt="A ring of dark triangular shards over a golden desert lake, lit from behind by a glowing triangle." loading="lazy" decoding="async"/><span class="project-card__body"><span class="project-card__title">Art on Cara</span><span class="project-card__text">I've been a digital artist since I was 5; here's a small portfolio of recent works.</span></span></a>
+<a class="project-card" href="https://cara.app/opossumcarrion"><span class="card-media"><img src="/img/projects/cara/1_tetra_art_2_7.webp" alt="A ring of dark triangular shards over a golden desert lake, lit from behind by a glowing triangle." loading="lazy" decoding="async"/><span class="card-slides" aria-hidden="true"><span class="eager" style="--src: url(/img/projects/cara/2_eclipse.webp)"></span><span class="eager" style="--src: url(/img/projects/cara/3_interrobang.webp)"></span><span style="--src: url(/img/projects/cara/4_suit_varia.webp)"></span><span style="--src: url(/img/projects/cara/5_even_in_death.webp)"></span></span></span><span class="project-card__body"><span class="project-card__title">Art on Cara</span><span class="project-card__text">I've been a digital artist since I was 5; here's a small portfolio of recent works.</span></span></a>
 <a class="project-card" href="https://github.com/lynnpepin/reso"><img class="pixelated contain" src="/posts/images/reso_logo.gif" alt="An image of a logo that looks almost like a circuit, blinking with the letters R E S O." loading="lazy" decoding="async"/><span class="project-card__body"><span class="project-card__title">Reso</span><span class="project-card__text">A visual logic circuit design language, compiler, and editor, with in-browser tooling.</span></span></a>
 <a class="project-card project-card--wide" href="#academic-research"><span class="project-card__body"><span class="project-card__title">Academic research in artificial intelligence</span><span class="project-card__text">From 2018-2022, I was a PhD student researcher under Prof. Fei Miao at the University of Connecticut. I was primarily a researcher in deep learning artificial intelligence, with an interest in cybersecurity and cyber-physical systems.</span></span></a>
 </div>
@@ -40,7 +40,9 @@ aliases = ["/projects/", "/projects.html/"]
   style="width: 384px; image-rendering: pixelated;"
 /> }}
 
-[Demake86](https://carrion.0xpossum.dev/demake86/), 2024-2026. An homage for Metroid's 40th anniversary made with absolutely no AI. A tiny Metroidvania, free, open source, playable in browser.
+[Demake86](https://carrion.0xpossum.dev/demake86/), 2024-2026. Demake86, or the Legally Distinct Action Adventure Platforming Game set on a Meteoroid, is a tiny Metroidvania which takes place in a 8^6 pixel meteoroid: 8×8 pixels per tile, 8×8 tiles per room, 8×8 rooms in the whole meteoroid. Can you beat it in 86 seconds?
+
+Demake86 is free and open-source, tiny Metroidvania, made in homage for Metroid's 40th anniversary. A passion project made with absolutely no AI :)
 
 - Watch [**the trailer on Vimeo**](https://vimeo.com/1215988276),
 - Read more [on **the homepage**](https://carrion.0xpossum.dev/demake86/),
@@ -63,11 +65,11 @@ aliases = ["/projects/", "/projects.html/"]
 
 [Resolang](https://github.com/lynnpepin/reso) (Python, 2018-2026) is a graph-automata circuit-programming language inspired by redstone and wireworld. It is Turing complete, but not very pretty to use.
 
-[I updated and presented Reso for !!Con 2021](https://bangbangcon.com/2021/speakers.html#:~:text=off%20her%20skateboard.-,Lynn%20Pepin,-Making%20a%20pixel)
+[I updated and presented Reso for !!Con 2021](https://bangbangcon.com/2021/speakers.html#:~:text=off%20her%20skateboard.-,Lynn%20Pepin,-Making%20a%20pixel).
 
 In 2024, I ported Reso to Rust (see [GitHub](https://github.com/resolang/reso), [website](https://resolang.dev/), [crates.io](https://crates.io/crates/reso)), with implementation and algorithmic improvements [yielding a 20,000x speedup](https://lynndotpy.dev/posts/reso-2023/).
 
-See an explanatory blogpost here: [https://lynndotpy.dev/posts/reso_intro.html](/posts/reso_intro.html)
+See [an introduction to Reso here](@/posts/reso_intro.md), or [play with Reso v2 in your browser](https://resolang.dev/).
 
 </div>
 
@@ -248,7 +250,7 @@ A Python "starter template" for CLI+TUI projects.
 
 <div class="misc-item">
 
-[Python Snippets](https://github.com/lynnpepin/some_snippets) *2019-ongoing, Python (mostly)*
+[Python Snippets](https://github.com/lynnpepin/some_snippets) *2019, Python (mostly)*
 
 A small collection of mostly-Python snippets, tricks, or writeups. Sometimes for others' benefit, sometimes my own. Nothing too fancy here!
 
@@ -309,7 +311,7 @@ For use in [Reso v1](#resolang-v1).
 
 <div class="pub">
 
-[A Multi-Agent Reinforcement Learning Approach for Safe and Efficient Behavior Planning of Connected Autonomous Vehicles](https://arxiv.org/pdf/2003.04371) *IEEE Transactions on Intelligent Transportation Systems, 25(5): 3654–3670, Dec 2023*
+[A Multi-Agent Reinforcement Learning Approach for Safe and Efficient Behavior Planning of Connected Autonomous Vehicles](https://arxiv.org/pdf/2003.04371) *IEEE Transactions on Intelligent Transportation Systems, 25(5): 3654–3670, December 2023*
 
 Songyang Han, Shanglin Zhou, **Lynn Pepin**, Jiangwei Wang, Caiwen Ding, Jie Fu, and Fei Miao
 
@@ -323,7 +325,7 @@ I was responsible for the design of CARLA simulator experiments, the Linux GPU A
 
 <div class="pub">
 
-[Surrogate Lagrangian Relaxation: A Path to Retrain-free Deep Neural Network Pruning](https://dl.acm.org/doi/10.1145/3624476) *ACM Transactions on Design Automation of Electronic Systems (TODAES), Sept 2023*
+[Surrogate Lagrangian Relaxation: A Path to Retrain-free Deep Neural Network Pruning](https://dl.acm.org/doi/10.1145/3624476) *ACM Transactions on Design Automation of Electronic Systems (TODAES), September 2023*
 
 Shanglin Zhou, Mikhail Bragin, Deniz Gurevin, **Lynn Pepin**, Fei Miao, and Caiwen Ding
 
@@ -331,7 +333,7 @@ Shanglin Zhou, Mikhail Bragin, Deniz Gurevin, **Lynn Pepin**, Fei Miao, and Caiw
 
 <div class="pub">
 
-[Enabling Retrain-free Deep Neural Network Pruning using Surrogate Lagrangian Relaxation](https://www.ijcai.org/proceedings/2021/344) *International Joint Conference on Artificial Intelligence (IJCAI), pp. 2497–2504, Aug 2021*
+[Enabling Retrain-free Deep Neural Network Pruning using Surrogate Lagrangian Relaxation](https://www.ijcai.org/proceedings/2021/344) *International Joint Conference on Artificial Intelligence (IJCAI), pp. 2497–2504, August 2021*
 
 Deniz Gurevin, Mikhail Bragin, Caiwen Ding, Shanglin Zhou, **Lynn Pepin**, Bingbing Li, and Fei Miao
 
@@ -353,7 +355,7 @@ Sihong He, Zhili Zhang, Shuo Han, **Lynn Pepin**, Guang Wang, Desheng Zhang, Joh
 
 <div class="pub">
 
-[Data-Driven Distributionally Robust Electric Vehicle Balancing for Mobility-on-Demand Systems under Demand and Supply Uncertainties](https://ieeexplore.ieee.org/document/9341481) *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 2165–2172, Oct 2020*
+[Data-Driven Distributionally Robust Electric Vehicle Balancing for Mobility-on-Demand Systems under Demand and Supply Uncertainties](https://ieeexplore.ieee.org/document/9341481) *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 2165–2172, October 2020*
 
 Sihong He, **Lynn Pepin**, Guang Wang, Desheng Zhang, and Fei Miao
 
@@ -383,7 +385,7 @@ Reinforcement learning for autonomous vehicle behavior planning using informatio
 
 <div class="pub">
 
-[Botnets Breaking Transformers: Localization of Power Botnet Attacks Against the Distribution Grid](https://arxiv.org/pdf/2203.10158) *IEEE PESGM, 2022*
+[Botnets Breaking Transformers: Localization of Power Botnet Attacks Against the Distribution Grid](https://arxiv.org/pdf/2203.10158) *2022 IEEE Power & Energy Society General Meeting (PESGM), July 17–21, 2022*
 
 **Lynn Pepin**, Lizhi Wang, Jiangwei Wang, Songyang Han, Pranav Pishawikar, Amir Herzberg, Peng Zhang, and Fei Miao
 
@@ -399,7 +401,7 @@ The design and implementation of a stealthy "power botnet" attack allowing overs
 
 <div class="pub">
 
-[Data-Driven Distributionally Robust Vehicle Balancing for Mobility on Demand Systems](https://dl.acm.org/doi/10.1145/3418287) *ACM Transactions on Cyber-Physical Systems (TCPS), 5(2): Article 17, Jan 2021*
+[Data-Driven Distributionally Robust Vehicle Balancing for Mobility on Demand Systems](https://dl.acm.org/doi/10.1145/3418287) *ACM Transactions on Cyber-Physical Systems (TCPS), 5(2): Article 17, January 2021*
 
 Fei Miao, Sihong He, **Lynn Pepin**, Shuo Han, Abdeltawab M. Hendawi, Mohamed E. Khalefa, John A. Stankovic, and George J. Pappas
 
@@ -415,7 +417,7 @@ Responsible for AI experimental design (neural network based prediction model an
 
 <div class="pub">
 
-[A game-theoretic security framework for quantum cryptography: Performance analysis and application](https://link.springer.com/article/10.1007/s11128-020-02861-9) *Quantum Information Processing, 19(10): Article 349, Sept 2020; reviewer (not a co-author)*
+[A game-theoretic security framework for quantum cryptography: Performance analysis and application](https://link.springer.com/article/10.1007/s11128-020-02861-9) *Quantum Information Processing, 19(10): Article 349, September 2020; reviewer (not a co-author)*
 
 Songyang Han, Walter O. Krawec, and Fei Miao
 
@@ -431,7 +433,7 @@ I helped in reviewing and revising this work prior to publication.
 
 <div class="pub">
 
-[Securing Power Distribution Grid Against Power Botnet Attacks](https://par.nsf.gov/servlets/purl/10181657) *IEEE Power & Energy Society General Meeting (PESGM), pp. 1–5, Aug 2019, for NSF*
+[Securing Power Distribution Grid Against Power Botnet Attacks](https://par.nsf.gov/servlets/purl/10181657) *IEEE Power & Energy Society General Meeting (PESGM), pp. 1–5, August 2019, for NSF*
 
 Lizhi Wang, **Lynn Pepin**, Yan Li, Fei Miao, Amir Herzberg, Peng Zhang, and Christopher Leigh
 

@@ -473,6 +473,15 @@ hr {
   }
 }
 
+// One frame of the 5-frame hover slideshow: 1s visible (with short fades) per 5s cycle.
+@keyframes card-slide {
+  0%   { opacity: 0; }
+  4%   { opacity: 1; }
+  20%  { opacity: 1; }
+  24%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+
 a.project-card {
   display: flex;
   flex-direction: column;
@@ -505,6 +514,48 @@ a.project-card {
       padding: 12px;
       background: var(--surface-2);
       box-shadow: inset 0 1px 3px var(--emboss-lo);
+    }
+  }
+
+  // Hover slideshow (the Cara card): the <img> is frame 1; each span in
+  // .card-slides is another frame, shown for 1s in turn while hovered.
+  // Images come from each span's --src. Spans marked .eager load with the
+  // page; the rest only get a background-image (and so only download) on hover.
+  .card-media {
+    display: block;
+    position: relative;
+  }
+
+  .card-slides span {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+
+    &.eager {
+      background-image: var(--src);
+    }
+  }
+
+  &:hover, &:focus-visible {
+    .card-slides span {
+      background-image: var(--src);
+      animation: card-slide 5s linear infinite;
+
+      @for $i from 1 through 4 {
+        &:nth-child(#{$i}) {
+          animation-delay: #{$i}s;
+        }
+      }
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &:hover, &:focus-visible {
+      .card-slides span {
+        animation: none;
+      }
     }
   }
 
