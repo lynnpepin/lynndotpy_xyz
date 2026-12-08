@@ -258,6 +258,14 @@ A fantasy assembly language, written for education. v2 is on hold.
 
 <div class="misc-item">
 
+[VoxelNet](https://github.com/lynnpepin/voxelnet) *2021-2022*
+
+VoxelNet reimplementation in TensorFlow 2.0, Keras. This reimplementation was a study and motivated by issues with other implementations. This reimplementation emphasized code-quality, minimal non-TensorFlow dependencies, functional-programming approaches, reasonable default arguments, modularity (flat library over a deep system) and parameter transparency (fewer dicts-as-arguments; `params` and `args` are an antipattern). It's well made and documented, albeit incomplete.
+
+</div>
+
+<div class="misc-item">
+
 [Python Snippets](https://github.com/lynnpepin/some_snippets) *2019, Python (mostly)*
 
 A small collection of mostly-Python snippets, tricks, or writeups. Sometimes for others' benefit, sometimes my own. Nothing too fancy here!
