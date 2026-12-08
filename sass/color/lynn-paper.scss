@@ -6,6 +6,7 @@
   --background: #f3ede2;
   --background-glow-1: rgba(236, 150, 120, .16);   // persimmon wash, top-left
   --background-glow-2: rgba(90, 170, 170, .14);    // teal wash, bottom-right
+  --background-glow-size: 60% 40%;
   --surface: #fbf8f2;
   --surface-2: #efe6d7;
   --color: #2a2f45;
@@ -39,8 +40,9 @@
 
 @mixin night {
   --background: #1b1f2d;
-  --background-glow-1: rgba(241, 154, 123, .08);
-  --background-glow-2: rgba(127, 207, 199, .07);
+  --background-glow-1: rgba(241, 154, 123, .04);
+  --background-glow-2: rgba(127, 207, 199, .035);
+  --background-glow-size: 120% 80%;                // subtler: half the opacity, twice the size
   --surface: #242a3c;
   --surface-2: #2c3347;
   --color: #e9e1d3;
@@ -80,8 +82,8 @@
 body {
   background-color: var(--background);
   background-image:
-    radial-gradient(ellipse 60% 40% at 0% 0%, var(--background-glow-1), transparent 70%),
-    radial-gradient(ellipse 60% 40% at 100% 100%, var(--background-glow-2), transparent 70%);
+    radial-gradient(ellipse var(--background-glow-size) at 0% 0%, var(--background-glow-1), transparent 70%),
+    radial-gradient(ellipse var(--background-glow-size) at 100% 100%, var(--background-glow-2), transparent 70%);
   background-attachment: fixed;
 }
 
