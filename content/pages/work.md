@@ -1,7 +1,7 @@
 +++
-title = "lynn's projects"
-path = "projects"
-aliases = ["/projects.html/"]
+title = "lynn's work"
+path = "work"
+aliases = ["/projects/", "/projects.html/"]
 +++
 
 
