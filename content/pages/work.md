@@ -467,6 +467,14 @@ Bridge design using reinforcement learning and finite element methods, utilizing
 
 </div>
 
+<div class="misc-item">
+
+[Depresjon](https://github.com/lynnpepin/depresjon-classification) *2019*
+
+Depression classification using Neural ODEs. Course project.
+
+</div>
+
 </div>
 
 <!--## Language Experience
