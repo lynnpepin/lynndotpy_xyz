@@ -676,6 +676,25 @@ a.project-card {
     }
   }
 
+  // short link-only cards under the wide card (jump links within the page)
+  &.project-card--jump {
+    .project-card__body {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 18px;
+    }
+
+    .project-card__title {
+      margin: 0;
+    }
+
+    .project-card__title::after {
+      content: " ↓";
+      color: var(--accent);
+    }
+  }
+
   .project-card__body {
     padding: 12px 16px 16px;
     background-image: var(--gloss);

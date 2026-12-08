@@ -17,6 +17,8 @@ aliases = ["/projects/", "/projects.html/"]
 <a class="project-card" href="https://cara.app/opossumcarrion"><span class="card-media"><img src="/img/projects/cara/1_tetra_art_2_7.webp" alt="A ring of dark triangular shards over a golden desert lake, lit from behind by a glowing triangle." loading="lazy" decoding="async"/><span class="card-slides" aria-hidden="true"><span class="eager" style="--src: url(/img/projects/cara/2_eclipse.webp)"></span><span class="eager" style="--src: url(/img/projects/cara/3_interrobang.webp)"></span><span style="--src: url(/img/projects/cara/4_suit_varia.webp)"></span><span style="--src: url(/img/projects/cara/5_even_in_death.webp)"></span></span></span><span class="project-card__body"><span class="project-card__title">Art on Cara</span><span class="project-card__text">I've been a digital artist since I was 5; here's a small portfolio of recent works.</span></span></a>
 <a class="project-card" href="https://resolang.dev/"><img class="pixelated contain" src="/posts/images/reso_logo.gif" alt="An image of a logo that looks almost like a circuit, blinking with the letters R E S O." loading="lazy" decoding="async"/><span class="project-card__body"><span class="project-card__title">Reso</span><span class="project-card__text">A visual logic circuit design language, compiler, and editor, with in-browser tooling.</span></span></a>
 <a class="project-card project-card--wide" href="#academic-research"><span class="project-card__body"><span class="project-card__title">Academic research in artificial intelligence</span><span class="project-card__text">From 2018-2022, I was a PhD student researcher under Prof. Fei Miao at the University of Connecticut. I was primarily a researcher in deep learning artificial intelligence, with an interest in cybersecurity and cyber-physical systems.</span></span></a>
+<a class="project-card project-card--jump" href="#miscellaneous-projects"><span class="project-card__body"><span class="project-card__title">Jump to misc projects</span></span></a>
+<a class="project-card project-card--jump" href="#professional-experience"><span class="project-card__body"><span class="project-card__title">Jump to professional timeline</span></span></a>
 </div>
 
 <hr>
@@ -195,7 +197,7 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 
 ---
 
-# Miscellaneous Projects
+# Miscellaneous Projects {#miscellaneous-projects}
 
 <!-- Each item: a <div class="misc-item"> with a title line (links, *dates/tech*) and a text line. Keep the blank lines so the Markdown inside is rendered. -->
 <div class="misc-grid">
@@ -333,7 +335,7 @@ For use in [Reso v1](#resolang-v1).
 
 ---
 
-# Professional Experience
+# Professional Experience {#professional-experience}
 
 <!-- Timeline, newest first. Each entry: a misc-item with a title line (**role, org** *dates*) and the description. Keep the blank lines. -->
 <div class="timeline">
@@ -356,7 +358,7 @@ Under Prof. Fei Miao. See [academic publications below](#academic-research). I w
 
 <div class="misc-item">
 
-**Software Engineer Intern, Electric Boat** *Summers 2016-2018*
+**Software Engineer Intern, Electric Boat** *Summers and winters, 2016-2018*
 
 I worked on Virginia Ship Control, and successfully completed numerous projects relating to the engineering and design of VR training sims for Virginia Ship Control System, using Blender and Godot. I integrated with 1990s backend sub firmware (C++, C, Ada, OpenGL). I also built companion GUI apps (Qt Creator/QML, C++, CSS, JavaScript) and custom RHEL kickstarts to deploy the sim on x86 SBCs.
 
