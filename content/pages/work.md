@@ -405,6 +405,8 @@ Fei Miao, Sihong He, **Lynn Pepin**, Shuo Han, Abdeltawab M. Hendawi, Mohamed E.
 
 </div>
 
+Responsible for AI experimental design (neural network based prediction model and training setup).
+
 </div>
 
 <div class="year-divider">2020</div>
