@@ -518,7 +518,8 @@ a.project-card {
   }
 
   // Hover slideshow (the Cara card): the <img> is frame 1; each span in
-  // .card-slides is another frame, shown for 1s in turn while hovered.
+  // .card-slides is another frame, shown for 1s in turn while hovered,
+  // starting with the first span the moment the hover begins.
   // Images come from each span's --src. Spans marked .eager load with the
   // page; the rest only get a background-image (and so only download) on hover.
   .card-media {
@@ -545,7 +546,7 @@ a.project-card {
 
       @for $i from 1 through 4 {
         &:nth-child(#{$i}) {
-          animation-delay: #{$i}s;
+          animation-delay: #{$i - 1}s;
         }
       }
     }
