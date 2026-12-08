@@ -316,7 +316,7 @@ For use in [Reso v1](#resolang-v1).
 
 ---
 
-# Academic Research
+# Academic work in artificial intelligence
 
 <!-- Each bubble: one <div class="pub"> per publication (title line with *venue, pages, date*, then authors with my name in bold), then the description. Related versions of one work share a bubble. Keep the blank lines. -->
 <div class="misc-grid">
@@ -456,6 +456,14 @@ Lizhi Wang, **Lynn Pepin**, Yan Li, Fei Miao, Amir Herzberg, Peng Zhang, and Chr
 </div>
 
 Design and OpenDSS simulation of power botnet attacks against the distribution grid, as well as a proposed AI (deep learning neural network) design for detecting these attacks.
+
+</div>
+
+<div class="misc-item">
+
+[Pepperoni](https://github.com/lynnpepin/pepperoni-reinforcement) *2019*
+
+Bridge design using reinforcement learning and finite element methods, utilizing OpenAI Gym (now Farama Gymnasium). Applied deep learning course project in collaboration with mechanical engineers.
 
 </div>
 
