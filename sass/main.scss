@@ -399,6 +399,44 @@ hr {
   }
 }
 
+// Professional Experience on /work/: a vertical line with a dot per entry
+.timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 20px 0;
+  padding-left: 30px;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 9px;
+    top: 10px;
+    bottom: 10px;
+    width: 3px;
+    border-radius: 2px;
+    background: linear-gradient(to bottom, var(--accent), var(--link));
+    opacity: .45;
+  }
+
+  > .misc-item {
+    position: relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: -27px;
+      top: 15px;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, var(--accent-hi), var(--accent) 70%);
+      box-shadow: 0 0 0 3px var(--background), var(--shadow-sm);
+    }
+  }
+}
+
 .misc-grid {
   display: grid;
   grid-template-columns: 1fr;

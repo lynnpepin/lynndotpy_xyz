@@ -195,7 +195,7 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 
 ---
 
-# Miscellaneous
+# Miscellaneous Projects
 
 <!-- Each item: a <div class="misc-item"> with a title line (links, *dates/tech*) and a text line. Keep the blank lines so the Markdown inside is rendered. -->
 <div class="misc-grid">
@@ -326,6 +326,47 @@ For use in [Reso v1](#resolang-v1).
 
 * [Bython](https://github.com/lynnpepin/bython) *2017*: "python with braces" improvement which hooks into Python's tokenizer and AST
 * [irssi](https://github.com/lynnpepin/irssi) *2017*: Documentation contribution
+
+</div>
+
+</div>
+
+---
+
+# Professional Experience
+
+<!-- Timeline, newest first. Each entry: a misc-item with a title line (**role, org** *dates*) and the description. Keep the blank lines. -->
+<div class="timeline">
+
+<div class="misc-item">
+
+**Full-stack software engineer, Solventum** *2022-2025*
+
+Solventum (formerly 3M Health Care). I was a member of Team Foundation Services. I was responsible for full-stack software lifecycle and deployments for internal services used throughout the company. I was also responsible for data analysis, monitoring, and reconciliation for inconsistencies between on-prem databases as we brought customers onto our cloud offerings.
+
+</div>
+
+<div class="misc-item">
+
+**PhD student researcher and graduate assistant, University of Connecticut** *2018-2022*
+
+Under Prof. Fei Miao. See [academic publications below](#academic-research). I was also a TA for graduate-level machine learning courses as well as a freshman-level course following the [SICP textbook](https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs).
+
+</div>
+
+<div class="misc-item">
+
+**Software Engineer Intern, Electric Boat** *Summers 2016-2018*
+
+I worked on Virginia Ship Control, and successfully completed numerous projects relating to the engineering and design of VR training sims for Virginia Ship Control System, using Blender and Godot. I integrated with 1990s backend sub firmware (C++, C, Ada, OpenGL). I also built companion GUI apps (Qt Creator/QML, C++, CSS, JavaScript) and custom RHEL kickstarts to deploy the sim on x86 SBCs.
+
+</div>
+
+<div class="misc-item">
+
+**Tutor, University of Connecticut** *2015-2018*
+
+I worked professionally as a tutor for the University of Connecticut, focusing on math, chemistry, and physics.
 
 </div>
 
