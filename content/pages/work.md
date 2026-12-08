@@ -358,7 +358,7 @@ Under Prof. Fei Miao. See [academic publications below](#academic-research). I w
 
 <div class="misc-item">
 
-**Software Engineer Intern, Electric Boat** *Summers and winters, 2016-2018*
+**Software Engineer Intern, Electric Boat** *Summer 2016, Summer 2017, Winter 2017-2018*
 
 I worked on Virginia Ship Control, and successfully completed numerous projects relating to the engineering and design of VR training sims for Virginia Ship Control System, using Blender and Godot. I integrated with 1990s backend sub firmware (C++, C, Ada, OpenGL). I also built companion GUI apps (Qt Creator/QML, C++, CSS, JavaScript) and custom RHEL kickstarts to deploy the sim on x86 SBCs.
 
