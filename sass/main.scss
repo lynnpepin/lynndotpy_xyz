@@ -403,6 +403,27 @@ hr {
       // fades in as the section scrolls up into view; it's the last thing on the page, so no fade-out
       animation-range: entry 0% entry 60%;
     }
+
+    // Same tint over the iOS status-bar strip (html::after), which sits above the page.
+    &::after {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: env(safe-area-inset-top, 0px);
+      z-index: 1001;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 0%, var(--academia-glow), transparent 70%),
+        var(--academia-bg);
+      background-size: 100vw 100vh;
+      background-repeat: no-repeat;
+      opacity: 0;
+      animation: academia-tint linear both;
+      animation-timeline: --academia;
+      animation-range: entry 0% entry 60%;
+    }
   }
 
   .academia {
