@@ -74,7 +74,7 @@ Demake86 is free and open-source, tiny Metroidvania, made in homage for Metroid'
 
 In 2024, I ported Reso to Rust (see [GitHub](https://github.com/resolang/reso), [website](https://resolang.dev/), [crates.io](https://crates.io/crates/reso)), with implementation and algorithmic improvements [yielding a 20,000x speedup](https://lynndotpy.dev/posts/reso-2023/).
 
-See [an introduction to Reso here](@/posts/reso_intro.md), or [play with Reso v2 in your browser](https://resolang.dev/).
+See [an introduction to Reso here](@/posts/reso_intro.md), or [play with Reso in your browser](https://resolang.dev/), now with a [web editor](https://resolang.dev/editor/).
 
 </div>
 
@@ -345,7 +345,7 @@ For use in [Reso v1](#resolang-v1).
 
 <div class="milestone">
 
-**2026-present**: Development of [JoeysBoard](https://joeysboard.app/) for iOS.
+**November 2026-present**: Development of [JoeysBoard](https://joeysboard.app/) for iOS.
 
 </div>
 
