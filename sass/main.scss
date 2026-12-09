@@ -56,6 +56,31 @@ body {
     font-size: .9375rem; // 15px
     line-height: 1.55;
   }
+
+  // viewport-fit=cover lets the page run under the notch / Dynamic Island; keep content clear of it
+  // sideways in landscape. env() is 0 on devices without a cutout, so this is a no-op elsewhere.
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+// Opaque strip behind the iOS status bar (notch / Dynamic Island) so content doesn't scroll
+// up underneath it. Zero height wherever there's no top safe-area inset (desktop, Android, older
+// iPhones). Same background as body, with the glow sized to the viewport so it lines up.
+html::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: env(safe-area-inset-top, 0px);
+  z-index: 1000;
+  pointer-events: none;
+  background-color: var(--background);
+  background-image:
+    radial-gradient(ellipse var(--background-glow-size) at 0% 0%, var(--background-glow-1), transparent 70%),
+    radial-gradient(ellipse var(--background-glow-size) at 100% 100%, var(--background-glow-2), transparent 70%);
+  background-size: 100vw 100vh;
+  background-repeat: no-repeat;
 }
 
 h1, h2, h3, h4, h5, h6 {
