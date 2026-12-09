@@ -28,11 +28,11 @@ In my free time, I get up to variety of digital art and works. I enjoy 3D modeli
 <!-- TODO Blog photo -->
 
 
-<!-- Demale86, Data analysis and scraping in New Haven, rayhunter -->
+<!-- Demake86, Data analysis and scraping in New Haven, rayhunter -->
 
 # Projects
 
-<!-- Each project: a <div class="project-section"> bubble. Keep the blank lines inside so the Markdown renders. -->
+<!-- Each project has a <div class="project-section"> bubble. Keep blank lines inside so Markdown renders! -->
 
 <div class="project-section">
 
@@ -40,7 +40,7 @@ In my free time, I get up to variety of digital art and works. I enjoy 3D modeli
 
 {{ <image
   src="/img/projects/demake86_screenshot.webp"
-  alt="A Demake86 gameplay screenshot: the player in a dark pixel-art cavern, with green text reading 'VIAL INJECTED'."
+  alt="A Demake86 gameplay screenshot: the orange-clad player in a dark pixel-art cavern, with green text reading 'E VIAL INJECTED'."
   position="center"
   style="width: 384px; image-rendering: pixelated;"
 /> }}
@@ -86,22 +86,10 @@ See [an introduction to Reso here](@/posts/reso_intro.md), or [play with Reso v2
 
 </div>
 
-<!-- TODO: Photo, diy-ssg history -->
-
-
-<!-- ## Research Publications -->
-
-<!-- TODO -->
-
-<!-- ## Finished Projects and Course Projects
-
-<!-- TODO PRAW cleanup, photo -->
 
 <!-- **Overwrite Reddit Comments**, 2019, Python. A script using [PRAW](https://praw.readthedocs.io/en/latest/) to facilitate mass-deleting Reddit comments.
 
-
 <!-- TODO NLP photo -->
-
 
 <!-- **NLP for automated testing**, 2017-2018, Python, Keras, spaCy. A senior design team project I completed UConn with other students. I worked as engineering team lead as we worked on a tool to process human-language testing instructions to automatable tests.
 
@@ -202,7 +190,7 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 
 # Miscellaneous Projects {#miscellaneous-projects}
 
-<!-- Each item: a <div class="misc-item"> with a title line (links, *dates/tech*) and a text line. Keep the blank lines so the Markdown inside is rendered. -->
+<!-- Each item is a <div class="misc-item"> with a title line (links, *dates/tech*) and a text line. Keep the blank lines so the Markdown inside is rendered!! -->
 <div class="misc-grid">
 
 <div class="misc-item">
@@ -352,7 +340,7 @@ For use in [Reso v1](#resolang-v1).
 
 # Professional Experience {#professional-experience}
 
-<!-- Timeline, newest first. Each entry: a misc-item with a title line (**role, org** *dates*) and the description. Keep the blank lines. -->
+<!-- Timeline ordered by most recent. Each entry is a misc-item with a title line (**role, org** *dates*) and the description. Again, keep blank lines!! -->
 <div class="timeline">
 
 <div class="milestone">
@@ -433,9 +421,9 @@ I worked professionally as a tutor for the University of Connecticut, focusing o
 
 <div class="academia">
 
-# Academic work in artificial intelligence {#academic-research}
+# Academic research {#academic-research}
 
-<!-- Each bubble: one <div class="pub"> per publication (title line with *venue, pages, date*, then authors with my name in bold), then the description. Related versions of one work share a bubble. Keep the blank lines. -->
+<!-- More bubbles. One <div class="pub"> per publication (title line with *venue, pages, date*, then authors with my name in bold), then the description. Related versions of one work share a bubble. Note to self, again, keep the blank lines or you'll mess up your Markdown rendering -->
 <div class="misc-grid">
 
 <div class="year-divider">2023</div>
