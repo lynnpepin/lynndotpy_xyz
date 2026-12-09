@@ -506,7 +506,7 @@ Reinforcement learning for autonomous vehicle behavior planning using informatio
 
 <div class="pub">
 
-[Botnets Breaking Transformers: Localization of Power Botnet Attacks Against the Distribution Grid](https://arxiv.org/pdf/2203.10158) *2022 IEEE Power & Energy Society General Meeting (PESGM), July 17–21, 2022*
+[Botnets Breaking Transformers: Localization of Power Botnet Attacks Against the Distribution Grid](https://arxiv.org/pdf/2203.10158) *Journal manuscript under revision, 2022 (preprint on arXiv)*
 
 **Lynn Pepin**, Lizhi Wang, Jiangwei Wang, Songyang Han, Pranav Pishawikar, Amir Herzberg, Peng Zhang, and Fei Miao
 
