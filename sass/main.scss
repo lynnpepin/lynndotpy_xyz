@@ -35,8 +35,24 @@ html {
   }
 }
 
+// "Atkinson Round Mono": the same rounding applied to Atkinson Hyperlegible Mono
+// (OFL, see static/fonts/atkinson-round-mono/OFL.txt; tools/roundfont.py).
+@each $file, $weight, $italic in
+  ("Regular", 400, normal),
+  ("Bold", 700, normal),
+  ("Italic", 400, italic),
+  ("BoldItalic", 700, italic) {
+  @font-face {
+    font-family: 'Atkinson Round Mono';
+    src: url('fonts/atkinson-round-mono/AtkinsonRoundMono-#{$file}.woff2') format('woff2');
+    font-weight: $weight;
+    font-style: $italic;
+    font-display: swap;
+  }
+}
+
 $sans: 'Atkinson Round', system-ui, -apple-system, 'Segoe UI', sans-serif;
-$mono: Hack, DejaVu Sans Mono, Monaco, Consolas, Ubuntu Mono, monospace;
+$mono: 'Atkinson Round Mono', Hack, DejaVu Sans Mono, Monaco, Consolas, Ubuntu Mono, monospace;
 
 body {
   margin: 0;

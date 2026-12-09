@@ -1,13 +1,17 @@
-"""Make "Atkinson Round": Atkinson Hyperlegible Next with rounded corners and terminals.
+"""Make "Atkinson Round" (and "Atkinson Round Mono"): Atkinson Hyperlegible Next / Mono
+with rounded corners and terminals.
 
 Rounds outlines by morphological opening (erode by r, dilate by r with round joins).
 Per glyph, r shrinks until the glyph keeps its original piece/hole count.
-Source: https://github.com/google/fonts/tree/main/ofl/atkinsonhyperlegiblenext (OFL 1.1).
+Sources (OFL 1.1): https://github.com/google/fonts/tree/main/ofl/atkinsonhyperlegiblenext
+                  https://github.com/google/fonts/tree/main/ofl/atkinsonhyperlegiblemono
 Needs: pip install fonttools brotli pyclipper
 
-usage: python roundfont.py SRC_VARIABLE_TTF WEIGHT RADIUS STYLE_NAME OUT_STEM
+usage: python roundfont.py SRC_VARIABLE_TTF WEIGHT RADIUS STYLE_NAME OUT_STEM [FAMILY]
   e.g. python roundfont.py "AtkinsonHyperlegibleNext[wght].ttf" 400 24 Regular AtkinsonRound-Regular
-       (site uses r=24 for 400 / Italic, r=30 for 700 / Bold Italic)
+       python roundfont.py "AtkinsonHyperlegibleMono[wght].ttf" 400 24 Regular \
+           AtkinsonRoundMono-Regular "Atkinson Round Mono"
+       (site uses r=24 for 400 / Italic, r=30 for 700 / Bold Italic, for both families)
 """
 import sys
 import pyclipper
@@ -101,7 +105,8 @@ def _open(paths, r):
     return cleaned, out
 
 
-def main(src, weight, radius, style, out_stem):
+def main(src, weight, radius, style, out_stem, family=FAMILY):
+    source = TTFont(src)["name"].getDebugName(1)
     font = TTFont(src)
     font = instancer.instantiateVariableFont(font, {"wght": float(weight)}, updateFontNames=False)
     gs = font.getGlyphSet()
@@ -139,12 +144,11 @@ def main(src, weight, radius, style, out_stem):
     for rec in list(nt.names):
         if rec.nameID in (16, 17, 21, 22, 25) or rec.nameID >= 256:
             nt.removeNames(nameID=rec.nameID)
-    full = f"{FAMILY} {style}".replace(" Regular", "") if style != "Regular" else FAMILY
-    ps = f"{FAMILY.replace(' ', '')}-{style.replace(' ', '')}"
+    ps = f"{family.replace(' ', '')}-{style.replace(' ', '')}"
     rib = style if style in ("Regular", "Bold", "Italic", "Bold Italic") else "Regular"
-    for nid, val in {1: FAMILY, 2: rib, 3: f"{ps};lynndotpy-rounded", 4: f"{FAMILY} {style}",
+    for nid, val in {1: family, 2: rib, 3: f"{ps};lynndotpy-rounded", 4: f"{family} {style}",
                      6: ps,
-                     5: "Version 1.0; rounded derivative of Atkinson Hyperlegible Next"}.items():
+                     5: f"Version 1.0; rounded derivative of {source}"}.items():
         nt.setName(val, nid, 3, 1, 0x409)
         nt.setName(val, nid, 1, 0, 0)
     font["OS/2"].usWeightClass = int(weight)
@@ -169,4 +173,4 @@ def main(src, weight, radius, style, out_stem):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2], float(sys.argv[3]), sys.argv[4], sys.argv[5])
+    main(sys.argv[1], sys.argv[2], float(sys.argv[3]), *sys.argv[4:7])
