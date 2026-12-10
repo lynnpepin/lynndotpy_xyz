@@ -385,6 +385,9 @@ Some projects I worked on were porting our core administration service from a Wi
 
 Under Prof. Fei Miao. See [academic publications below](#academic-research). I was also a TA for graduate-level machine learning courses as well as a freshman-level course following the [SICP textbook](https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs).
 
+- TA for CSE 5819: Graduate level Introduction to Machine Learning, covering traditional methods through modern deep learning artificial intelligence.
+- TA for CSE1729, a freshman-level course following the [SICP textbook](https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs)
+
 </div>
 
 <div class="milestone">
@@ -422,9 +425,6 @@ I worked professionally as a tutor for the University of Connecticut, focusing o
 <div class="academia">
 
 # Academic Career {#academic-research}
-
-- TA for CSE5819 / CSE4820
-- TA for CSE1729, a freshman-level course following the [SICP textbook](https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs)
 
 <!-- More bubbles. One <div class="pub"> per publication (title line with *venue, pages, date*, then authors with my name in bold), then the description. Related versions of one work share a bubble. Note to self, again, keep the blank lines or you'll mess up your Markdown rendering -->
 <div class="misc-grid">
