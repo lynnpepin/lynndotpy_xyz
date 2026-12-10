@@ -798,6 +798,28 @@ a.project-card {
     line-height: 1.45;
     color: var(--color-soft);
   }
+
+  // bullet list inside a card (spans, since a card is a link and can't hold a <ul>)
+  .project-card__list {
+    display: block;
+    margin-top: 6px;
+    font-size: .9em;
+    line-height: 1.45;
+    color: var(--color-soft);
+
+    > span {
+      display: block;
+      position: relative;
+      padding-left: 1.1em;
+    }
+
+    > span::before {
+      content: "•";
+      position: absolute;
+      left: .2em;
+      color: var(--accent);
+    }
+  }
 }
 
 .hidden {
