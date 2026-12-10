@@ -240,58 +240,32 @@ pre {
   }
 }
 
+// Quotes: a thin accent line on the left and a faint translucent tint, so
+// nested quotes stack both tints. The line alternates accent / link colour
+// with depth.
 blockquote {
-  //border-top: 1px solid var(--accent);
-  //border-bottom: 1px solid var(--accent);
-  //border-left: 1px solid var(--accent);
-  margin: 0px 0px 0px 10px; //40px 0;
-  padding: 0px 0px 0px 10px; //25px;
+  margin: 1em 0;
+  padding: .6em .9em;
+  border-left: 3px solid var(--accent);
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--color) 5%, transparent);
 
-  @media (max-width: $phone-max-width) {
-    padding-right: 0;
-  }
-
-  &:before {
-    content: '”';
-    font-family: Georgia, serif;
-    font-size: 3.875rem;
-    position: absolute;
-    left: -40px;
-    top: -20px;
-  }
-
-  p:first-of-type {
+  > :first-child {
     margin-top: 0;
   }
 
-  p:last-of-type {
+  > :last-child {
     margin-bottom: 0;
   }
-
-  p {
-    position: relative;
-  }
-
-  p:before {
-    content: '>';
-    display: block;
-    position: absolute;
-    left: -25px;
-    color: var(--accent);
-  }
 }
 
-/*
-blockquote blockquote {
-  p:before {
-    content: '>>';
-    display: block;
-    position: absolute;
-    left: -25px;
-    color: var(--accent);
+$_bq: blockquote;
+@for $depth from 2 through 8 {
+  $_bq: "#{$_bq} blockquote";
+  #{$_bq} {
+    border-left-color: if($depth % 2 == 0, var(--link), var(--accent));
   }
 }
-*/
 
 table {
   table-layout: fixed;
