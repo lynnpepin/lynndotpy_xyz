@@ -383,10 +383,10 @@ Some projects I worked on were porting our core administration service from a Wi
 
 **PhD student researcher and graduate assistant, University of Connecticut** *2018-2022*
 
-Under Prof. Fei Miao. See [academic publications below](#academic-research). I was also a TA for graduate-level machine learning courses as well as a freshman-level course following the [SICP textbook](https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs).
+Under Prof. Fei Miao. See [academic publications below](#academic-research).
 
 - TA for CSE 5819: Graduate level Introduction to Machine Learning, covering traditional methods through modern deep learning artificial intelligence.
-- TA for CSE 1729: Introduction to Principles of Programming, a freshman-level course following the [SICP textbook](https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs)
+- TA for CSE 1729: Introduction to Principles of Programming, a freshman-level course following the [SICP textbook](https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs).
 
 </div>
 
