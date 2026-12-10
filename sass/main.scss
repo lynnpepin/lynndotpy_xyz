@@ -397,7 +397,7 @@ hr {
       z-index: -1;
       pointer-events: none;
       background:
-        linear-gradient(to bottom, var(--academia-glow), transparent),
+        radial-gradient(ellipse 80% 60% at 50% 0%, var(--academia-glow), transparent 70%),
         var(--academia-bg);
       opacity: 0;
       animation: academia-tint linear both;
@@ -417,7 +417,7 @@ hr {
       z-index: 1001;
       pointer-events: none;
       background:
-        linear-gradient(to bottom, var(--academia-glow), transparent),
+        radial-gradient(ellipse 80% 60% at 50% 0%, var(--academia-glow), transparent 70%),
         var(--academia-bg);
       background-size: 100vw 100vh;
       background-repeat: no-repeat;
