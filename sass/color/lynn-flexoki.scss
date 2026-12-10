@@ -1,0 +1,234 @@
+// "lynn-flexoki": the lynn-paper scheme rebuilt from the Flexoki 2.0 palette
+// (https://stephango.com/flexoki). Every colour below is a Flexoki swatch,
+// sometimes at an alpha. Selected via `accent_color = "lynn-flexoki"` in config.toml.
+// The original scheme is kept as lynn-paper.scss (backup: lynn-paper-backup.scss).
+
+// Flexoki 2.0 palette
+$fx-black: #100F0F;
+$fx-paper: #FFFCF0;
+$fx-50: #F2F0E5;
+$fx-100: #E6E4D9;
+$fx-150: #DAD8CE;
+$fx-200: #CECDC3;
+$fx-300: #B7B5AC;
+$fx-400: #9F9D96;
+$fx-500: #878580;
+$fx-600: #6F6E69;
+$fx-700: #575653;
+$fx-800: #403E3C;
+$fx-850: #343331;
+$fx-900: #282726;
+$fx-950: #1C1B1A;
+$fx-red-50: #FFE1D5;
+$fx-red-100: #FFCABB;
+$fx-red-150: #FDB2A2;
+$fx-red-200: #F89A8A;
+$fx-red-300: #E8705F;
+$fx-red-400: #D14D41;
+$fx-red-500: #C03E35;
+$fx-red-600: #AF3029;
+$fx-red-700: #942822;
+$fx-red-800: #6C201C;
+$fx-red-850: #551B18;
+$fx-red-900: #3E1715;
+$fx-red-950: #261312;
+$fx-orange-50: #FFE7CE;
+$fx-orange-100: #FED3AF;
+$fx-orange-150: #FCC192;
+$fx-orange-200: #F9AE77;
+$fx-orange-300: #EC8B49;
+$fx-orange-400: #DA702C;
+$fx-orange-500: #CB6120;
+$fx-orange-600: #BC5215;
+$fx-orange-700: #9D4310;
+$fx-orange-800: #71320D;
+$fx-orange-850: #59290D;
+$fx-orange-900: #40200D;
+$fx-orange-950: #27180E;
+$fx-yellow-50: #FAEEC6;
+$fx-yellow-100: #F6E2A0;
+$fx-yellow-150: #F1D67E;
+$fx-yellow-200: #ECCB60;
+$fx-yellow-300: #DFB431;
+$fx-yellow-400: #D0A215;
+$fx-yellow-500: #BE9207;
+$fx-yellow-600: #AD8301;
+$fx-yellow-700: #8E6B01;
+$fx-yellow-800: #664D01;
+$fx-yellow-850: #503D02;
+$fx-yellow-900: #3A2D04;
+$fx-yellow-950: #241E08;
+$fx-green-50: #EDEECF;
+$fx-green-100: #DDE2B2;
+$fx-green-150: #CDD597;
+$fx-green-200: #BEC97E;
+$fx-green-300: #A0AF54;
+$fx-green-400: #879A39;
+$fx-green-500: #768D21;
+$fx-green-600: #66800B;
+$fx-green-700: #536907;
+$fx-green-800: #3D4C07;
+$fx-green-850: #313D07;
+$fx-green-900: #252D09;
+$fx-green-950: #1A1E0C;
+$fx-cyan-50: #DDF1E4;
+$fx-cyan-100: #BFE8D9;
+$fx-cyan-150: #A2DECE;
+$fx-cyan-200: #87D3C3;
+$fx-cyan-300: #5ABDAC;
+$fx-cyan-400: #3AA99F;
+$fx-cyan-500: #2F968D;
+$fx-cyan-600: #24837B;
+$fx-cyan-700: #1C6C66;
+$fx-cyan-800: #164F4A;
+$fx-cyan-850: #143F3C;
+$fx-cyan-900: #122F2C;
+$fx-cyan-950: #101F1D;
+$fx-blue-50: #E1ECEB;
+$fx-blue-100: #C6DDE8;
+$fx-blue-150: #ABCFE2;
+$fx-blue-200: #92BFDB;
+$fx-blue-300: #66A0C8;
+$fx-blue-400: #4385BE;
+$fx-blue-500: #3171B2;
+$fx-blue-600: #205EA6;
+$fx-blue-700: #1A4F8C;
+$fx-blue-800: #163B66;
+$fx-blue-850: #133051;
+$fx-blue-900: #12253B;
+$fx-blue-950: #101A24;
+$fx-purple-50: #F0EAEC;
+$fx-purple-100: #E2D9E9;
+$fx-purple-150: #D3CAE6;
+$fx-purple-200: #C4B9E0;
+$fx-purple-300: #A699D0;
+$fx-purple-400: #8B7EC8;
+$fx-purple-500: #735EB5;
+$fx-purple-600: #5E409D;
+$fx-purple-700: #4F3685;
+$fx-purple-800: #3C2A62;
+$fx-purple-850: #31234E;
+$fx-purple-900: #261C39;
+$fx-purple-950: #1A1623;
+$fx-magenta-50: #FEE4E5;
+$fx-magenta-100: #FCCFDA;
+$fx-magenta-150: #F9B9CF;
+$fx-magenta-200: #F4A4C2;
+$fx-magenta-300: #E47DA8;
+$fx-magenta-400: #CE5D97;
+$fx-magenta-500: #B74583;
+$fx-magenta-600: #A02F6F;
+$fx-magenta-700: #87285E;
+$fx-magenta-800: #641F46;
+$fx-magenta-850: #4F1B39;
+$fx-magenta-900: #39172B;
+$fx-magenta-950: #24131D;
+
+:root {
+  // Light: paper
+  --background: #{$fx-50};
+  --background-glow-1: #{rgba($fx-orange-400, .16)};
+  --background-glow-2: #{rgba($fx-cyan-400, .14)};
+  --background-glow-size: 60% 40%;
+  --surface: #{$fx-paper};
+  --surface-2: #{$fx-100};
+  --color: #{$fx-black};
+  --color-soft: #{$fx-600};
+  --border-color: #{rgba($fx-950, .16)};
+
+  --accent: #{$fx-red-600};
+  --accent-hi: #{$fx-red-400};
+  --accent-alpha-70: #{rgba($fx-red-600, .75)};
+  --accent-alpha-50: #{rgba($fx-red-600, .5)};
+  --accent-alpha-20: #{rgba($fx-red-600, .14)};
+  --link: #{$fx-cyan-600};
+  --link-hover: #{$fx-red-600};
+  --on-accent: #{$fx-paper};
+  --on-accent-shadow: #{rgba($fx-red-950, .45)};
+
+  --code-bg: #{rgba($fx-black, .07)};
+
+  // Emboss / "web 2.0" helpers
+  --emboss-hi: #{rgba($fx-paper, .9)};
+  --emboss-lo: #{rgba($fx-950, .22)};
+  --text-emboss: 0 1px 0 #{rgba($fx-paper, .85)};
+  --shadow-sm: 0 1px 2px #{rgba($fx-950, .12)}, 0 1px 1px #{rgba($fx-950, .06)};
+  --shadow-md: 0 2px 4px #{rgba($fx-950, .08)}, 0 10px 24px -8px #{rgba($fx-950, .25)};
+  --gloss: linear-gradient(to bottom, #{rgba($fx-paper, .55)}, #{rgba($fx-paper, 0)} 55%);
+
+  // Academia section on /work/: the page background shifts to these while it's in view
+  --academia-bg: #{$fx-orange-50};
+  --academia-glow: #{rgba($fx-orange-400, .22)};
+}
+
+@mixin night {
+  --background: #{$fx-950};
+  --background-glow-1: #{rgba($fx-orange-400, .04)};
+  --background-glow-2: #{rgba($fx-cyan-400, .035)};
+  --background-glow-size: 120% 80%;
+  --surface: #{$fx-900};
+  --surface-2: #{$fx-850};
+  --color: #{$fx-200};
+  --color-soft: #{$fx-500};
+  --border-color: #{rgba($fx-paper, .12)};
+
+  --accent: #{$fx-red-400};
+  --accent-hi: #{$fx-red-300};
+  --accent-alpha-70: #{rgba($fx-red-400, .75)};
+  --accent-alpha-50: #{rgba($fx-red-400, .5)};
+  --accent-alpha-20: #{rgba($fx-red-400, .16)};
+  --link: #{$fx-cyan-400};
+  --link-hover: #{$fx-red-400};
+  --on-accent: #{$fx-paper};
+  --on-accent-shadow: #{rgba($fx-red-950, .45)};
+
+  --code-bg: #{rgba($fx-paper, .07)};
+
+  --emboss-hi: #{rgba($fx-paper, .07)};
+  --emboss-lo: #{rgba($fx-black, .5)};
+  --text-emboss: 0 1px 0 #{rgba($fx-black, .55)};
+  --shadow-sm: 0 1px 2px #{rgba($fx-black, .35)};
+  --shadow-md: 0 2px 4px #{rgba($fx-black, .25)}, 0 12px 28px -8px #{rgba($fx-black, .55)};
+  --gloss: linear-gradient(to bottom, #{rgba($fx-paper, .1)}, #{rgba($fx-paper, 0)} 55%);
+
+  --academia-bg: #{$fx-black};                    // darkest Flexoki tone
+  --academia-glow: #{rgba($fx-200, .04)};
+}
+
+// Logo pill colours (defaults live in logo.scss)
+.logo {
+  --logo-a: #{$fx-orange-400};
+  --logo-b: #{$fx-orange-200};
+  --logo-c: #{$fx-orange-600};
+  --logo-d: #{$fx-orange-300};
+  --logo-t: #{$fx-cyan-400};
+  color: #{$fx-paper};
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    @include night;
+    color-scheme: dark;
+  }
+}
+
+body {
+  background-color: var(--background);
+  background-image:
+    radial-gradient(ellipse var(--background-glow-size) at 0% 0%, var(--background-glow-1), transparent 70%),
+    radial-gradient(ellipse var(--background-glow-size) at 100% 100%, var(--background-glow-2), transparent 70%);
+  background-attachment: fixed;
+}
+
+a {
+  color: var(--link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  transition: color .12s, text-decoration-color .12s;
+}
+
+a:hover {
+  color: var(--link-hover);
+  text-decoration-color: currentColor;
+}
