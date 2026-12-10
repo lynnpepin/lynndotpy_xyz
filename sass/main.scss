@@ -642,22 +642,6 @@ hr {
   }
 }
 
-// Swirl angle for the wide featured card; animates on hover like the logo.
-@property --card-swirl {
-  syntax: '<angle>';
-  initial-value: 210deg;
-  inherits: false;
-}
-
-@keyframes card-swirl {
-  from {
-    --card-swirl: 210deg;
-  }
-  to {
-    --card-swirl: 570deg;
-  }
-}
-
 // Project cards: glossy, lightly raised tiles.
 .project-grid {
   display: grid;
@@ -757,26 +741,11 @@ a.project-card {
     }
   }
 
-  // full-width, image-less card on a faint swirl of the accent colors
+  // full-width, image-less card with a faint top-down accent wash
   &.project-card--wide {
     grid-column: 1 / -1;
     background-color: var(--surface);
-    background-image:
-      radial-gradient(60% 140% at 0% 0%, var(--accent-alpha-20), transparent 70%),
-      radial-gradient(50% 160% at 100% 100%, color-mix(in srgb, var(--link) 18%, transparent), transparent 70%),
-      conic-gradient(from var(--card-swirl) at 70% 40%,
-        transparent, var(--accent-alpha-20) 15%, transparent 35%,
-        color-mix(in srgb, var(--link) 12%, transparent) 60%, transparent 80%);
-
-    &:hover {
-      animation: card-swirl 16s linear infinite;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      &:hover {
-        animation: none;
-      }
-    }
+    background-image: linear-gradient(to bottom, color-mix(in srgb, var(--accent) 8%, transparent), transparent);
 
     .project-card__body {
       padding: 18px 22px 20px;
