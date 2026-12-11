@@ -327,8 +327,16 @@ For use in [Reso v1](#resolang-v1).
 **Smaller open source contributions**
 
 * [Bevy website](https://github.com/bevyengine/bevy-website/pull/1603) *2024*: Light mode for the documentation (draft PR, [later finished by `doup`](https://github.com/bevyengine/bevy-website/pull/1771))
-* [Bython](https://github.com/lynnpepin/bython) *2017*: "python with braces" improvement which hooks into Python's tokenizer and AST
-* [irssi](https://github.com/lynnpepin/irssi) *2017*: Documentation contribution
+* [Helix](https://github.com/helix-editor/helix/pull/11356) *2024*: Documented a ulimit fix for integration test errors
+* [oranda](https://github.com/axodotdev/oranda/pull/685) *2024*: Documentation fix
+* [zola-theme-terminimal](https://github.com/pawroman/zola-theme-terminimal/pull/45) *2023*: Light and automatic light/dark color schemes
+* [RetroHub](https://github.com/retrohub-org/retrohub/pull/43) *2022*: Designed the logo, [still in use](https://retrohub-org.github.io/)
+* [weywot](https://github.com/spxak1/weywot/pull/6) *2022*: Typo fixes in the Pop!_OS dual-boot guide
+* [OpenPCDet](https://github.com/open-mmlab/OpenPCDet/pull/436) *2021*: Fixed commands in the getting-started docs broken by trailing spaces
+* [bibtex-python-package-citations](https://github.com/leonoverweel/bibtex-python-package-citations/pull/3) *2019*: Updated and added citations
+* [CubicNoise](https://github.com/jobtalle/CubicNoise/pull/2) *2018*: Python 3 implementation
+* [Bython](https://github.com/mathialo/bython/pull/9) *2017*: "python with braces" improvement which hooks into Python's tokenizer and AST ([plus docs](https://github.com/mathialo/bython/pull/10))
+* [irssi](https://github.com/irssi/irssi/pull/731) *2017*: Documentation contribution
 
 </div>
 
