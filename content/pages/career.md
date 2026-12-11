@@ -3,11 +3,16 @@ title = "lynn's career"
 path = "career"
 +++
 
-I've been a working professional in various capacities since 2015. I've been a STEM tutor, a PhD student researcher in artificial intelligence as applied to cybersecurity, a GPU server system administrator for my lab, a full-stack software engineer, and I've developed interactive virtual submarine training simulations in Godot.
 
-In my free time, I get up to variety of [digital art and works](@/pages/projects.md). I enjoy 3D modeling with Blender, videogame development (GameMaker 2006-2014, Godot since 2016), Linux, and self-hosting and community system administration.
 
-# Professional Experience {#professional-experience}
+
+I've been working in a professional capacity since 2015, as a STEM tutor, a PhD student researcher in artificial intelligence and cybersecurity, a GPU server system administrator for my lab, and a full-stack software engineer.
+
+You might be interested in [the works and projects I've produced in my non-professional capacity](@/pages/projects.md) as well.
+
+
+# Professional Timeline {#professional-experience}
+
 
 <!-- Timeline ordered by most recent. Each entry is a misc-item with a title line (**role, org** *dates*) and the description. Again, keep blank lines!! -->
 <div class="timeline">

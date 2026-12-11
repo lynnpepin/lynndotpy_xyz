@@ -8,14 +8,18 @@ aliases = ["/work/", "/projects.html/"]
 
 <!-- >  This is a dynamic list and may never be able to satisfy particular standards for completeness. You can help by adding [missing items](https://github.com/lynnpepin?tab=stars) with [reliable sources](https://github.com/lynnpepin). -->
 
-# Featured
+This is a page largely chronicling my hobby-craft, extra-professional output, particularly interesting course projects, and so forth. My [professional career and academic publications are chronicled on my career page](@/pages/career.md).
+
+# Featured projects
+
+
 
 <div class="project-grid">
 <a class="project-card" href="https://carrion.0xpossum.dev/demake86/"><img class="pixelated" src="/img/projects/demake86.webp" alt="DEMAKE86 title screen: pixel-art lettering reading 'Legally distinct action adventure platforming game set on a Meteoroid', over a cavernous alien level." loading="lazy" decoding="async"/><span class="project-card__body"><span class="project-card__title">Demake86</span><span class="project-card__text">An homage for Metroid's 40th anniversary made with absolutely no AI. A tiny Metroidvania, free, open source, playable in browser.</span></span></a>
 <a class="project-card" href="https://joeysboard.app/"><img src="/img/projects/joeysboard.webp" alt="The JoeysBoard app icon, an opossum above a keyboard, next to two iPhone screenshots of the keyboard." loading="lazy" decoding="async"/><span class="project-card__body"><span class="project-card__title">JoeysBoard</span><span class="project-card__text">The iOS keyboard I've always wanted. No algorithmic nonsense, a number row, and long press punctuation.</span></span></a>
 <a class="project-card" href="https://cara.app/opossumcarrion"><span class="card-media"><img src="/img/projects/cara/1_tetra_art_2_7.webp" alt="A ring of dark triangular shards over a golden desert lake, lit from behind by a glowing triangle." loading="lazy" decoding="async"/><span class="card-slides" aria-hidden="true"><span class="eager" style="--src: url(/img/projects/cara/2_eclipse.webp)"></span><span class="eager" style="--src: url(/img/projects/cara/3_interrobang.webp)"></span><span style="--src: url(/img/projects/cara/4_suit_varia.webp)"></span><span style="--src: url(/img/projects/cara/5_even_in_death.webp)"></span></span></span><span class="project-card__body"><span class="project-card__title">Art on Cara</span><span class="project-card__text">I've been a digital artist since I was 5; here's a small portfolio of recent works.</span></span></a>
 <a class="project-card" href="https://resolang.dev/"><img class="pixelated contain" src="/posts/images/reso_logo.gif" alt="An image of a logo that looks almost like a circuit, blinking with the letters R E S O." loading="lazy" decoding="async"/><span class="project-card__body"><span class="project-card__title">Reso</span><span class="project-card__text">A visual logic circuit design language, compiler, and editor, with in-browser tooling.</span></span></a>
-<a class="project-card project-card--wide" href="/career/#academic-research"><span class="project-card__body"><span class="project-card__title">Artificial intelligence academic career, publications, and research</span><span class="project-card__text">From 2018-2022, I was a PhD student researcher under Prof. Fei Miao at the University of Connecticut. I was primarily a researcher in deep learning artificial intelligence, with an interest in cybersecurity and cyber-physical systems.</span></span></a>
+<a class="project-card project-card--wide" href="/career/#academic-research"><span class="project-card__body"><span class="project-card__title">Academic career, publications, and research</span><span class="project-card__text">From 2018-2022, I was a PhD student researcher under Prof. Fei Miao at the University of Connecticut. I was primarily a researcher in deep learning artificial intelligence, with an interest in cybersecurity and cyber-physical systems. <strong>Check out my publications and research!</strong></span></span></a>
 </div>
 
 <hr>
@@ -24,7 +28,7 @@ aliases = ["/work/", "/projects.html/"]
 
 <!-- Demake86, Data analysis and scraping in New Haven, rayhunter -->
 
-# Projects
+# More projects
 
 <!-- Each project has a <div class="project-section"> bubble. Keep blank lines inside so Markdown renders! -->
 
@@ -64,11 +68,11 @@ Demake86 is free and open-source, tiny Metroidvania, made in homage for Metroid'
 
 [Resolang](https://github.com/lynnpepin/reso) (Python, 2018-2026) is a graph-automata circuit-programming language inspired by redstone and wireworld. It is Turing complete, but not very pretty to use.
 
-[I updated and presented Reso for !!Con 2021](https://bangbangcon.com/2021/speakers.html#:~:text=off%20her%20skateboard.-,Lynn%20Pepin,-Making%20a%20pixel).
+[I updated and presented Reso for !!Con 2021](https://bangbangcon.com/2021/speakers.html#:~:text=off%20her%20skateboard.-,Lynn%20Pepin,-Making%20a%20pixel). See [an introduction to Reso from this era here](@/posts/reso_intro.md).
 
 In 2024, I ported Reso to Rust (see [GitHub](https://github.com/resolang/reso), [website](https://resolang.dev/), [crates.io](https://crates.io/crates/reso)), with implementation and algorithmic improvements [yielding a 20,000x speedup](https://lynndotpy.dev/posts/reso-2023/).
 
-See [an introduction to Reso here](@/posts/reso_intro.md), or [play with Reso in your browser](https://resolang.dev/), now with a [web editor](https://resolang.dev/editor/).
+In 2026, Reso hit v0.1.0, with a small improvement to algorithmic ergonomics, and a huge improvement to accessibility and utility: You can now run [Reso in your browser](https://resolang.dev/), with a [web editor](https://resolang.dev/editor/) and everything!!
 
 </div>
 
@@ -280,14 +284,6 @@ VoxelNet reimplementation in TensorFlow 2.0, Keras. This reimplementation was a 
 
 <div class="misc-item">
 
-[Python Snippets](https://github.com/lynnpepin/some_snippets) *2019, Python (mostly)*
-
-A small collection of mostly-Python snippets, tricks, or writeups. Sometimes for others' benefit, sometimes my own. Nothing too fancy here!
-
-</div>
-
-<div class="misc-item">
-
 [CARLA spawnmap](https://github.com/lynnpepin/carla_spawnmap) *2022*
 
 A utility for plotting maps and vehicle starting positions from the [CARLA autonomous vehicle simulator](https://carla.org/).
@@ -310,6 +306,13 @@ A small hosted data-vis project.
 
 </div>
 
+<div class="misc-item">
+
+[Python Snippets](https://github.com/lynnpepin/some_snippets) *2019, Python (mostly)*
+
+A small collection of mostly-Python snippets, tricks, or writeups. Sometimes for others' benefit, sometimes my own. Nothing too fancy here!
+
+</div>
 
 <div class="misc-item">
 
@@ -323,6 +326,7 @@ For use in [Reso v1](#resolang-v1).
 
 **Smaller open source contributions**
 
+* [Bevy website](https://github.com/bevyengine/bevy-website/pull/1603) *2024*: Light mode for the documentation (draft PR, [later finished by `doup`](https://github.com/bevyengine/bevy-website/pull/1771))
 * [Bython](https://github.com/lynnpepin/bython) *2017*: "python with braces" improvement which hooks into Python's tokenizer and AST
 * [irssi](https://github.com/lynnpepin/irssi) *2017*: Documentation contribution
 
