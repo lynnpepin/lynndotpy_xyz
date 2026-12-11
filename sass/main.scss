@@ -340,7 +340,7 @@ hr {
   margin: 2.2em 0;
 }
 
-// Side-by-side figures (e.g. the cellular automata on /work).
+// Side-by-side figures (e.g. the cellular automata on /projects/).
 .figure-row {
   display: flex;
   flex-wrap: wrap;
@@ -383,7 +383,7 @@ hr {
 }
 
 // Miscellaneous projects: small bubbles, title line then text.
-// Academia section on /work/: the whole page background shifts while the section is in view.
+// Academia section on /career/: the whole page background shifts while the section is in view.
 // Scroll-driven (no JS): a fixed layer behind everything fades in on the section's view timeline.
 // Colors come from --academia-bg / --academia-glow in the color scheme.
 @supports (animation-timeline: view()) and (timeline-scope: none) {
@@ -447,7 +447,7 @@ hr {
   }
 }
 
-// Professional Experience on /work/: a vertical line with a dot per entry
+// Professional Experience on /career/: a vertical line with a dot per entry
 .timeline {
   position: relative;
   display: flex;

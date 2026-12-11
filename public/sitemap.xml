@@ -13,6 +13,9 @@
         <loc>https://lynndotpy.dev/art/</loc>
     </url>
     <url>
+        <loc>https://lynndotpy.dev/career/</loc>
+    </url>
+    <url>
         <loc>https://lynndotpy.dev/page/1/</loc>
     </url>
     <url>
@@ -206,6 +209,9 @@
         <lastmod>2026-01-09</lastmod>
     </url>
     <url>
+        <loc>https://lynndotpy.dev/projects/</loc>
+    </url>
+    <url>
         <loc>https://lynndotpy.dev/tags/</loc>
     </url>
     <url>
@@ -300,9 +306,6 @@
     </url>
     <url>
         <loc>https://lynndotpy.dev/tags/web/</loc>
-    </url>
-    <url>
-        <loc>https://lynndotpy.dev/work/</loc>
     </url>
     <url>
         <loc>https://lynndotpy.dev/work/sdp-cgi/</loc>
