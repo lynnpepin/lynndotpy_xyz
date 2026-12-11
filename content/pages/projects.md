@@ -329,6 +329,7 @@ For use in [Reso v1](#resolang-v1).
 * [Bevy website](https://github.com/bevyengine/bevy-website/pull/1603) *2024*: Light mode for the documentation (draft PR, [later finished by `doup`](https://github.com/bevyengine/bevy-website/pull/1771))
 * [Helix](https://github.com/helix-editor/helix/pull/11356) *2024*: Documented a ulimit fix for integration test errors
 * [oranda](https://github.com/axodotdev/oranda/pull/685) *2024*: Documentation fix
+* [Postmill wiki](https://codeberg.org/Postmill/Postmill/wiki/Serving-Postmill-using-Docker-and-Caddy) *2024*: Wrote the guide to serving Postmill with Docker and Caddy
 * [zola-theme-terminimal](https://github.com/pawroman/zola-theme-terminimal/pull/45) *2023*: Light and automatic light/dark color schemes
 * [RetroHub](https://github.com/retrohub-org/retrohub/pull/43) *2022*: Designed the logo, [still in use](https://retrohub-org.github.io/)
 * [weywot](https://github.com/spxak1/weywot/pull/6) *2022*: Typo fixes in the Pop!_OS dual-boot guide
