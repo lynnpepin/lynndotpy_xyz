@@ -16,6 +16,9 @@
         <loc>https://lynndotpy.dev/career/</loc>
     </url>
     <url>
+        <loc>https://lynndotpy.dev/career/sdp-cgi/</loc>
+    </url>
+    <url>
         <loc>https://lynndotpy.dev/page/1/</loc>
     </url>
     <url>
@@ -306,8 +309,5 @@
     </url>
     <url>
         <loc>https://lynndotpy.dev/tags/web/</loc>
-    </url>
-    <url>
-        <loc>https://lynndotpy.dev/work/sdp-cgi/</loc>
     </url>
 </urlset>

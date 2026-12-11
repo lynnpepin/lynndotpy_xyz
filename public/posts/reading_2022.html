@@ -2,8 +2,12 @@
 <meta charset="utf-8">
 <title>Redirect</title>
 <script>
-  const target = "https://lynndotpy.dev/posts/reading-2022/";
+  let target = "https://lynndotpy.dev/posts/reading-2022/";
   const hash = window.location.hash || "";
+  // /work/ was split into /projects/ and /career/: send old career anchors to /career/.
+  if (target.endsWith("/projects/") && ["#professional-experience", "#academic-research"].includes(hash)) {
+    target = "https://lynndotpy.dev/career/";
+  }
   window.location.replace(target + hash);
 </script>
 <noscript>

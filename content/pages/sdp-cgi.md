@@ -1,6 +1,7 @@
 +++
 title = "Start Here"
-path = "work/sdp-cgi"
+path = "career/sdp-cgi"
+aliases = ["/work/sdp-cgi/"]
 +++
 
 > **Update from 2026:** Document was exported from Google Docs to Markdown. Document was modified to update with author's professional name and new email, and other people's email addresses were removed. The Google Drive folders it refers to are not public.
