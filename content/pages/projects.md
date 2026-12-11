@@ -337,7 +337,7 @@ For use in [Reso v1](#resolang-v1).
 * [bibtex-python-package-citations](https://github.com/leonoverweel/bibtex-python-package-citations/pull/3) *2019*: Updated and added citations
 * [CubicNoise](https://github.com/jobtalle/CubicNoise/pull/2) *2018*: Python 3 implementation
 * [Bython](https://github.com/mathialo/bython/pull/9) *2017*: "python with braces" improvement which hooks into Python's tokenizer and AST ([plus docs](https://github.com/mathialo/bython/pull/10))
-* [irssi](https://github.com/irssi/irssi/pull/731) *2017*: Documentation contribution
+* [irssi](https://github.com/irssi/irssi/pull/731) *2017*: Clarified the autogen.sh error for a missing dependency
 
 </div>
 
