@@ -4,8 +4,24 @@
     <link rel="self" type="application/atom+xml" href="https://lynndotpy.dev/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://lynndotpy.dev/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-12-02T00:00:00+00:00</updated>
+    <updated>2026-12-11T00:00:00+00:00</updated>
     <id>https://lynndotpy.dev/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Introducing a new font: Atkinson Hyperlegible Next Rounded</title>
+        <published>2026-12-11T00:00:00+00:00</published>
+        <updated>2026-12-11T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://lynndotpy.dev/posts/rounded-atkinson-hyperlegible-next/"/>
+        <id>https://lynndotpy.dev/posts/rounded-atkinson-hyperlegible-next/</id>
+        
+        <summary type="html">&lt;p&gt;I took the excellent &lt;a rel=&quot;external&quot; href=&quot;https://en.wikipedia.org/wiki/Atkinson_Hyperlegible&quot;&gt;Atkinson Hyperlegible&lt;/a&gt; font from &lt;a rel=&quot;external&quot; href=&quot;https://www.brailleinstitute.org/freefont/&quot;&gt;the Braille Institute&lt;/a&gt; and used a script to round its corners to make it more like &lt;a rel=&quot;external&quot; href=&quot;https://fonts.adobe.com/fonts/nunito&quot;&gt;Nunito&lt;/a&gt;. As of this post, I use this new typeface everywhere on this site.&lt;/p&gt;
+&lt;p&gt;You can &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lynnpepin/lynndotpy_xyz/tree/main/static/fonts/atkinson-round&quot;&gt;download the rounded variant of Atkinson Hyperlegible Next&lt;/a&gt; here.&lt;/p&gt;</summary>
+        
+    </entry>
     <entry xml:lang="en">
         <title>It might be December, but October 2026 will never end, huh</title>
         <published>2026-12-02T00:00:00+00:00</published>
