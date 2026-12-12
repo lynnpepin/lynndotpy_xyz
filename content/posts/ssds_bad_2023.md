@@ -1,6 +1,7 @@
 +++
 title = "2023: The year of high SSD failure rates"
 date = 2023-12-08
+description = "I had a bad experience in 2023 with SSDs. A brand-new SanDisk died and then an enclosure did too. Backblaze agrees that SSDs are getting worse"
 
 [taxonomies]
 tags = ["post"]
