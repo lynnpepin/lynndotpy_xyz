@@ -190,7 +190,7 @@ $fx-magenta-950: #24131D;
 
   --code-bg: #{rgba($fx-paper, .07)};
 
-  --emboss-hi: #{rgba($fx-paper, .07)};
+  --emboss-hi: #{rgba($fx-paper, .045)};
   --emboss-lo: #{rgba($fx-black, .5)};
   --text-emboss-soft: 0 1px 0 #{rgba($fx-black, .32)}, 0 -1px 0 #{rgba($fx-black, .18)};
   --emboss-link-c: #{rgba($fx-black, .44)};
@@ -199,7 +199,8 @@ $fx-magenta-950: #24131D;
   --text-emboss: 0 1px 0 #{rgba($fx-black, .55)}, 0 -1px 0 #{rgba($fx-black, .32)};
   --shadow-sm: 0 1px 2px #{rgba($fx-black, .35)};
   --shadow-md: 0 2px 4px #{rgba($fx-black, .25)}, 0 12px 28px -8px #{rgba($fx-black, .55)};
-  --gloss: linear-gradient(to bottom, #{rgba($fx-paper, .1)}, #{rgba($fx-paper, 0)} 55%);
+  // kept faint: on dark surfaces a stronger sheen reads as a visible light band
+  --gloss: linear-gradient(to bottom, #{rgba($fx-paper, .028)}, #{rgba($fx-paper, 0)} 55%);
 
   --academia-bg: #{$fx-black};                    // darkest Flexoki tone
   --academia-glow: #{rgba($fx-200, .04)};
