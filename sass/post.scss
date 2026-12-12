@@ -119,10 +119,30 @@
   }
 }
 
+// Archive / tag page list: no bullets (the dates already lead each line)
+.post .post-list-items,
+.post-list-items {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+
+  li::before {
+    content: none;
+  }
+}
+
+// date | :: | title + tags, so wrapped titles line up after the ::
 .post-list {
+  display: grid;
+  grid-template-columns: max-content max-content 1fr;
+  column-gap: .45em;
+  align-items: baseline;
+
   .post-date {
     color: var(--accent-alpha-70);
     text-decoration: none;
+    // fixed-width digits so every YYYY-MM-DD, and the :: after it, lines up
+    font-variant-numeric: tabular-nums;
   }
 
   a {

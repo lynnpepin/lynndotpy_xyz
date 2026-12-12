@@ -1,14 +1,17 @@
 {#- Expects: pages -#}
-    <ul>
+    <ul class="post-list-items">
     {%- for page in pages %}
         {%- if page.draft %}
             {% continue %}
         {% endif -%}
+        {#- three columns: date | :: | title and tags, so wrapped titles stay aligned -#}
         <li class="post-list">
-            <a href="{{ page.permalink | safe }}">
-                <span class="post-date">{{ page.date }}</span>
-                :: <span class="post-list-title">{{ page.title }}</span></a>
-            {% set short = true %}{% include "partials/post_tags.html" %}
+            <a class="post-list-date" href="{{ page.permalink | safe }}" tabindex="-1" aria-hidden="true"><span class="post-date">{{ page.date }}</span></a>
+            <span class="post-list-sep" aria-hidden="true">::</span>
+            <span class="post-list-main">
+                <a href="{{ page.permalink | safe }}"><span class="post-list-title">{{ page.title }}</span></a>
+                {% set short = true %}{% include "partials/post_tags.html" %}
+            </span>
         </li>
     {% endfor -%}
     </ul>
