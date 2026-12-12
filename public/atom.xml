@@ -771,7 +771,7 @@ Since September of 2025, Apple has been changing longstanding norms about how th
 &lt;li&gt;Counting sort is not a randomized algorithm, it always outputs the correct solution.&lt;/li&gt;
 &lt;li&gt;Counting sort is not a parallelized algorithm. (And you can&#39;t use parallelism to speed past a worst-case big-O run time anyway!)&lt;/li&gt;
 &lt;li&gt;Counting sort is not an amortized algorithm. It is truly $O(n)$, not &#39;expected&#39; or &#39;amortized&#39; $O(n)$.&lt;/li&gt;
-&lt;li&gt;Counting sort is technically $Θ(n)$, that is, the worst and best case running time is linear.&lt;/li&gt;
+&lt;li&gt;Counting sort is $Θ(n)$, technically $Θ(n+k)$, that is, the worst and best case running time is linear.&lt;/li&gt;
 &lt;li&gt;This can be used in the real world.&lt;/li&gt;
 &lt;li&gt;However, it is not an in-place sorting algorithm.&lt;/li&gt;
 &lt;/ul&gt;</summary>
