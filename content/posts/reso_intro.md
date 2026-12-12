@@ -116,7 +116,7 @@ Note that the blue and orange wires here cross over one another diagonally: A ne
 
 # Example: A digital clock
 
-![Three Reso clocks forming an 8 bit counter.](/posts/images/reso_clock.png "Three Reso clocks forming an 8 bit counter.")
+![Three Reso clocks forming a 3-bit counter.](/posts/images/reso_clock.png "Three Reso clocks forming a 3-bit counter.")
 
 
 Clocks are rather easy to build for small periods. This is a small, 3-bit (8 value) counter, formed from three digital clocks. An edge-triggered flip-flop can be used to double the period of a clock, but I didn't do that here, because these are small and simple enough.

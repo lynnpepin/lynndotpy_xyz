@@ -193,7 +193,7 @@
 <p>Here is an example of a one-bit half adder in Reso. It is implemented in two ways: A "verbose" adder that labels inputs and outputs, and a "mini" adder that is better suited for more tightly-knit circuits.</p>
 <p>Note that the blue and orange wires here cross over one another diagonally: A neat trick in Reso is that wires are the only elements for which contiguity is defined on the diagonals.</p>
 <h1 id="example-a-digital-clock">Example: A digital clock</h1>
-<p><img src="/posts/images/reso_clock.png" alt="Three Reso clocks forming an 8 bit counter." title="Three Reso clocks forming an 8 bit counter." /></p>
+<p><img src="/posts/images/reso_clock.png" alt="Three Reso clocks forming a 3-bit counter." title="Three Reso clocks forming a 3-bit counter." /></p>
 <p>Clocks are rather easy to build for small periods. This is a small, 3-bit (8 value) counter, formed from three digital clocks. An edge-triggered flip-flop can be used to double the period of a clock, but I didn't do that here, because these are small and simple enough.</p>
 <p>Note the timing of these things. We add an input/output pair at the edge to prevent someone from accidentally messing with the clock by setting the output wire "on". This causes a delay of one timestep, which is accounted for in the design of the clock. The minimum period for a clock is 2 timesteps (i.e. on for one timestep, off for one timestep.)</p>
 <h1 id="the-rest">The rest?</h1>
