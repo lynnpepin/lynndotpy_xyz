@@ -133,7 +133,7 @@ def get_parser():
     )
     parser.add_argument(
         "--num","-n",
-        help="Number of integers to leftpad with",
+        help="Width to pad the string to",
         type=int
     )
     parser.add_argument(
