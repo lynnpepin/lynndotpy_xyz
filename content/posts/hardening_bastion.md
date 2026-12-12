@@ -74,7 +74,6 @@ sudo service sshd restart
     - `rm /etc/ssh/ssh_host_*; ssh-keygen -t rsa -b 4096 -f /etc/ssh/ssh_host_rsa_key -N "";ssh-keygen -t ed25519 -f /etc/ssh/ssh_host_ed25519_key -N ""`
     - This improved my score to a 49/100! I now fail no Host Key checks, 4 of 10 Key Exchange tests, and 7 of 10 MAC checks.
     - This changes the host keys, so I had to hand-modify my entries in `~/.ssh/known_hosts` on all my clients.
-- ...
     - `awk '$5 >= 3071' /etc/ssh/moduli > /etc/ssh/moduli.safe`
     - `mv /etc/ssh/moduli.safe /etc/ssh/moduli`
 4. **Restricting algorithms:** As root,

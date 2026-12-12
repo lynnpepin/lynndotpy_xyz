@@ -180,18 +180,10 @@
 <li><code>rm /etc/ssh/ssh_host_*; ssh-keygen -t rsa -b 4096 -f /etc/ssh/ssh_host_rsa_key -N "";ssh-keygen -t ed25519 -f /etc/ssh/ssh_host_ed25519_key -N ""</code></li>
 <li>This improved my score to a 49/100! I now fail no Host Key checks, 4 of 10 Key Exchange tests, and 7 of 10 MAC checks.</li>
 <li>This changes the host keys, so I had to hand-modify my entries in <code>~/.ssh/known_hosts</code> on all my clients.</li>
-</ul>
-</li>
-</ol>
-<ul>
-<li>...
-<ul>
 <li><code>awk '$5 &gt;= 3071' /etc/ssh/moduli &gt; /etc/ssh/moduli.safe</code></li>
 <li><code>mv /etc/ssh/moduli.safe /etc/ssh/moduli</code></li>
 </ul>
 </li>
-</ul>
-<ol start="4">
 <li><strong>Restricting algorithms:</strong> As root,
 <ul>
 <li>OpenSSH on Alpine does not have <code>sshd_config.d</code> by default. So, <code>mkdir /etc/ssh/sshd_config.d/; sudo sed -i.bak '1i Include /etc/ssh/sshd_config.d/*' /etc/ssh/sshd_config</code></li>
