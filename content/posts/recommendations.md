@@ -53,7 +53,7 @@ Knowing Python gives you even more power inside Blender, but it's not necessary 
 
 The interface is demanding and daunting, but this is because manipulating objects in 3D space is a complicated task, and because Blender has built-in support for the litany of different workflows needed for 3D animation.
 
-For anyone who tried Blender before and dropped it, reconsider. In 2019 with its 2.8 release, it got a UI/UX overhaul and a hefty feature refresh. Every few months, [Blender adds several new features](https://en.wikipedia.org/wiki/Blender_(software)#Release_history). It's kind of mind-boggling.
+For anyone who tried Blender before and dropped it, reconsider. In 2019 with its 2.8 release, it got a UI/UX overhaul and a hefty feature refresh. Every few months, [Blender adds several new features](https://www.blender.org/download/releases/). It's kind of mind-boggling.
 
 If you're considering Blender, you already know what you need it for. Have faith in the interface, it had a lot of thought and care put into it. It'll all click eventually, and when it does, it'll feel good.
 
