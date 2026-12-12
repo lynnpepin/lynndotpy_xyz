@@ -1,22 +1,22 @@
 +++
-title = "If BlueSky takes off, Bitcoin will too. (edit - i was wrong)"
+title = "If Bluesky takes off, Bitcoin will too. (edit - i was wrong)"
 date = 2023-07-09
 
 [taxonomies]
 tags = ["post", "internet"]
 +++
 
-> **Updated 2024-Dec-20:** What a year. I've followed BlueSky since 2019, and it always seemed like Dorsey's baby, even as it took on longtime players in the decentralized space (especially from Secure Scuttlebutt!) But, in May this year, Dorsey gave up on BlueSky and was bullied off the site in favor of X. While I still prefer the Mastodons of the world and have no Twitter nostalgia, I have *far* fewer reservations about BlueSky than I did when I wrote this post.
+> **Updated 2024-Dec-20:** What a year. I've followed Bluesky since 2019, and it always seemed like Dorsey's baby, even as it took on longtime players in the decentralized space (especially from Secure Scuttlebutt!) But, in May this year, Dorsey gave up on Bluesky and was bullied off the site in favor of X. While I still prefer the Mastodons of the world and have no Twitter nostalgia, I have *far* fewer reservations about Bluesky than I did when I wrote this post.
 
 ---
 
 
-> **TLDR:** BlueSky is intended to eventually integrate with Bitcoin. If BlueSky becomes widely adopted, Bitcoin will too. I don't like Bitcoin, so I don't want BlueSky to become popular.
+> **TLDR:** Bluesky is intended to eventually integrate with Bitcoin. If Bluesky becomes widely adopted, Bitcoin will too. I don't like Bitcoin, so I don't want Bluesky to become popular.
 >
-> Here's why I believe this: In 2019, Jack Dorsey was an early adopter of the Bitcoin Lightning network. After helping kickstart the Lightning network, Jack announced BlueSky, emphasized the importance of blockchain protocols, and later promised to integrate BlueSky into the Bitcoin Lightning network.
+> Here's why I believe this: In 2019, Jack Dorsey was an early adopter of the Bitcoin Lightning network. After helping kickstart the Lightning network, Jack announced Bluesky, emphasized the importance of blockchain protocols, and later promised to integrate Bluesky into the Bitcoin Lightning network.
 
 
-Jack Dorsey's "BlueSky" platform is taking off. Unfortunately, not only is Jack Dorsey a bonkers man who [endorses the belief that Jimmy Carter cried when he learned that aliens made up all the religions](https://twitter.com/BrianJo78940026/status/1674770881955115009)[^1] and is on a *big* pro-RFK Jr[^2] streak, but he also is a longtime Bitcoin believer.
+Jack Dorsey's "Bluesky" platform is taking off. Unfortunately, not only is Jack Dorsey a bonkers man who [endorses the belief that Jimmy Carter cried when he learned that aliens made up all the religions](https://twitter.com/BrianJo78940026/status/1674770881955115009)[^1] and is on a *big* pro-RFK Jr[^2] streak, but he also is a longtime Bitcoin believer.
 
 <!-- more -->
 
@@ -26,13 +26,13 @@ A solution was proposed in 2015, called the "Lightning network". The solution wa
 
 The Lightning network started being used in earnest January 19th 2019 when a few notable people kicked off the Lightning Network, including Jack Dorsey.
 
-Later in that same year, [Jack Dorsey announced what would ultimately become BlueSky](https://www.theverge.com/2019/12/11/21010856/twitter-jack-dorsey-bluesky-decentralized-social-network-research-moderation):
+Later in that same year, [Jack Dorsey announced what would ultimately become Bluesky](https://www.theverge.com/2019/12/11/21010856/twitter-jack-dorsey-bluesky-decentralized-social-network-research-moderation):
 
 > > Twitter is funding a small independent team of up to five open source architects, engineers, and designers to develop an open and decentralized standard for social media. The goal is for Twitter to ultimately be a client of this standard. 🧵
 >
 > [(`@jack` on Twitter, 2019 December 11th)](https://twitter.com/jack/status/1204766078468911106)
 
-During the many-tweet thread announcing BlueSky, Jack emphasized the importance of developing blockchain technologies (think: the Lightning network).
+During the many-tweet thread announcing Bluesky, Jack emphasized the importance of developing blockchain technologies (think: the Lightning network).
 
 > > Finally, new technologies have emerged to make a decentralized approach more viable. Blockchain points to a series of decentralized solutions for open and durable hosting, governance, and even monetization. Much work to be done, but the fundamentals are there.
 >
@@ -48,11 +48,11 @@ During the many-tweet thread announcing BlueSky, Jack emphasized the importance 
 
 Some context: These tweets came out when Jack was the CEO of Twitter. The `@ParagA` is Parag Agrawal, then-CTO and later CEO of Twitter, [who is also a fan of Bitcoin](https://twitter.com/paraga/status/1193248318249414656).
 
-Over the years, Jack has continued to promote Bitcoin and its Lightning network. On June 10th 2021, [he said it's "only a matter of time"](https://twitter.com/jack/status/1403174877444587523) until the Bitcoin Lightning Network is integrated into BlueSky or Twitter. Later in 2021, BlueSky started the "Satellite" contest to reward BlueSky users with Bitcoin and NFTs.[^4]
+Over the years, Jack has continued to promote Bitcoin and its Lightning network. On June 10th 2021, [he said it's "only a matter of time"](https://twitter.com/jack/status/1403174877444587523) until the Bitcoin Lightning Network is integrated into Bluesky or Twitter. Later in 2021, Bluesky started the "Satellite" contest to reward Bluesky users with Bitcoin and NFTs.[^4]
 
-You probably already know the more recent history: In 2022, they held Elon Musk to his promise to buy Twitter for $44 billion. That [caused immediate issues](https://twitterisgoinggreat.com/), prompting a mass exodus to other platforms[^5], and prompting Jack and BlueSky to speed up their launch.
+You probably already know the more recent history: In 2022, they held Elon Musk to his promise to buy Twitter for $44 billion. That [caused immediate issues](https://twitterisgoinggreat.com/), prompting a mass exodus to other platforms[^5], and prompting Jack and Bluesky to speed up their launch.
 
-And now, July 1st 2023, [Twitter started rate-limiting Tweets](https://news.ycombinator.com/item?id=36552324), prompting another mass exodus. BlueSky is being so widely adopted they had to temporarily close down new signups through the invite system.
+And now, July 1st 2023, [Twitter started rate-limiting Tweets](https://news.ycombinator.com/item?id=36552324), prompting another mass exodus. Bluesky is being so widely adopted they had to temporarily close down new signups through the invite system.
 
 ---
 
