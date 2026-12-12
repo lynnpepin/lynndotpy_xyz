@@ -1,5 +1,5 @@
 +++
-title = "How to Opt out of Chrome Topics API on Caddy servers"
+title = "How to Opt Out of Chrome Topics API on Caddy servers"
 date = 2023-07-13
 
 [taxonomies]
