@@ -3,7 +3,7 @@ title = "ssh-audit.com gave my Bastion an F, now it's an A+"
 date = 2023-11-22
 
 [taxonomies]
-tags = ["post"]
+tags = ["post", "security", "linux"]
 +++
 
 I maintain an SSH bastion server for all my beloved VPSes. The server I host this blog on only accepts SSH connections from the IP of that bastion, and I keep that bastion hardened. It's a minimal Alpine install with nothing but an SSH server.
