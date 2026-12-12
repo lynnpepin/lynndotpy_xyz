@@ -25,8 +25,8 @@ This paranoid commitment to data integrity finally held up in 2023, the year of 
 
 I've had the following SSDs and enclosures fail on me in the past year:
 
-- Either the Plugable USB C M.2 NVMe enclosure (B07N48N5GR) or a WD_Black 850 drive.
-  - After use, the 850 drive wouldn't respond in any other enclosure, and I wasn't willing to test any drive in the Plugable.
+- Either the Plugable USB C M.2 NVMe enclosure (B07N48N5GR) or a WD_Black SN850 drive.
+  - After use, the SN850 drive wouldn't respond in any other enclosure, and I wasn't willing to test any drive in the Plugable.
   - There had been reports that the Plugable enclosure fried drives, so I'm inclined to blame the enclosure.
 - The Sabrent Ultra Slim USB 3.0 to 2.5 inch SATA aluminum enclosure (B00LS31KQG), which simply stopped reading disks after one use. The disk is still fine.
 - The SanDisk 2TB Extreme PRO Portable SSD (B08GV4YYV7), due to problems impacting *every single one of these*
