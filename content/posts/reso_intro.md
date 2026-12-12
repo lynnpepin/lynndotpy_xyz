@@ -1,6 +1,7 @@
 +++
 title = "Reso, a colorful pixel-art circuit simulator"
 date  = 2021-05-15
+description = "Reso is my graphic logic circuit simulator language! Circuits are executable bitmaps."
 
 aliases = ["posts/reso_intro.html"]
 
