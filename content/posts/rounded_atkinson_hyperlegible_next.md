@@ -1,5 +1,5 @@
 +++
-title = "Introducing a new font: Atkinson Hyperlegible Next Rounded"
+title = "Introducing a variation on a typeface: Atkinson Hyperlegible Next Rounded"
 date = 2026-12-11
 
 [taxonomies]
