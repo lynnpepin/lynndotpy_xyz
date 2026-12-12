@@ -17,7 +17,7 @@ tags = ["post"]
 
 My first piece of external storage was a 512MB USB 2.0 flash drive, which I made good use of in elementary school.
 
-I made sure to keep backups of everything, everywhere, all the time, until one stressful day in junior year that I lost a 16GB flash drive. I had hours of homework completed on it, fighting for a competitive GPA-based scholarship where every point mattered. I sobbed having lost it. My fault for not keeping a copy.
+I made sure to keep backups of everything, everywhere, all the time, after one stressful day in junior year that I lost a 16GB flash drive. I had hours of homework completed on it, fighting for a competitive GPA-based scholarship where every point mattered. I sobbed having lost it. My fault for not keeping a copy.
 
 I've fastidiously maintained backups of my backups, ensuring to have no single point of failure (short of a house fire) since then. For these purposes I recommend [Syncthing](https://syncthing.net/), a FOSS tool to sync files between your devices in a peer-to-peer manner.
 
