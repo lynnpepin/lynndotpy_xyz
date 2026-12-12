@@ -57,13 +57,12 @@ print("Functions `help(...)` and `quit()` available as `H(...)` and `Q()`.")
 
 ---
 
-Here is a real-time video of the script in action, used for writing a Monte Carlo simulation to estimate the value of Pi. 
+Here is a real-time video of the script in action, used for writing a Monte Carlo simulation to estimate the value of Pi.
 
 
-<!-- ![A screenrecording ](/posts/images/ooopy.webm){ width=240px } -->
 <!-- centered video -->
-<video controls width="360px" style="margin: 0 auto; display: block;" preload="metadata">
-  <source src="/posts/images/ooopy.webm" type="video/webm" > </source>
+<video controls width="360" style="margin: 0 auto; display: block;" preload="metadata">
+  <source src="/posts/images/ooopy.webm" type="video/webm">
   <p> Your browser doesn't support HTML5 video. <a href="/posts/images/ooopy.webm">Here is a direct link instead.</a></p>
 </video>
 
@@ -71,9 +70,9 @@ Here is a real-time video of the script in action, used for writing a Monte Carl
 
 Python in the terminal has effectively replaced my graphing calculator for quick calculations. Its REPL allows for interactive coding, so there is no compile-run-debug loop. The great thing is, I can also use this on my phone! (I used Termux on Android, but this might work on iOS through iSH.)
 
-But coding on a phone sucks. But Python lets you bind almost anything to almost anything, so you can make it suck a bit less. I use a little script to set up a Python environment that is much more comfortable on the phone.
+Coding on a phone sucks. But Python lets you bind almost anything to almost anything, so you can make it suck a bit less. I use a little script to set up a Python environment that is much more comfortable on the phone.
 
-I call it `ooo.py` because `ooo.py` is fast to type. The script imports a bunch of useful tools, and with short names (e.g. `np` instead of `numpy`, `it` instead of `itertools`). The script also binds common functions and constants to shorter names. e.g. `A(...)` instead of `np.array(...)`, `PI` instead of `math.pi`. The script also prints all these shortcuts out, so you don't need to remember them all.
+I call it `ooo.py` because `ooo.py` is fast to type. The script imports a bunch of useful tools with short names (e.g. `np` instead of `numpy`, `it` instead of `itertools`). The script also binds common functions and constants to shorter names, e.g. `A(...)` instead of `np.array(...)`, `PI` instead of `math.pi`. The script also prints all these shortcuts out, so you don't need to remember them all.
 
-The real value comes from the `-i` flag. Running the script as `python -i ooo.py` will run all of `ooo.py`, but instead of exiting to shell, it'll throw you into a REPL! 
+The real value comes from the `-i` flag. Running the script as `python -i ooo.py` will run all of `ooo.py`, but instead of exiting to the shell, it'll throw you into a REPL!
 
