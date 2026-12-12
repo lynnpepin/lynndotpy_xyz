@@ -169,7 +169,7 @@ $fx-magenta-950: #24131D;
 }
 
 @mixin night {
-  --background: #{$fx-950};
+  --background: #{$fx-blue-950};
   --background-glow-1: #{rgba($fx-orange-400, .04)};
   --background-glow-2: #{rgba($fx-cyan-400, .035)};
   --background-glow-size: 120% 80%;
