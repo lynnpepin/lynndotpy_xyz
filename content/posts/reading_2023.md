@@ -66,7 +66,7 @@ I also listened to several podcasts. I recommend [the "Before Me" podcast series
 
 # Other good papers I read or skimmed
 
-When I read papers as a PhD student, I was actively interested in considering how I would improve or involve this paper. Without the motivation of imminent implementation, I've found myself absorbing little from most papers.
+When I read papers as a PhD student, I was actively interested in considering how I would improve or evolve this paper. Without the motivation of imminent implementation, I've found myself absorbing little from most papers.
 
 These were ones that I read with enough interest to take something away.
 
