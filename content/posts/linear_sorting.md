@@ -16,11 +16,11 @@ tags = ["post", "rust", "python", "project"]
   caption="A log-scale graph showing the linear runtime of count-sort"
 /> }}
 
-> **TLDR:** Yes-- you can sort numbers in linear time. Yes, including floats! The proof that you can sort in $O(n \log n)$ time is still true, but that assumes you're sorting on the infinite set of real numbers (or integers.) We can sort in linear time because we work with finite sets: Floats and ints.  The algorithm is very simple, and is called counting sort (or bin sort or radix sort.)
+> **TLDR:** Yes-- you can sort numbers in linear time. Yes, including floats! The proof that you can sort in $O(n \log n)$ time is still true, but that assumes you're sorting on the infinite set of real numbers (or integers.) We can sort in linear time because we work with finite sets: Floats and ints. The algorithm is very simple, and is called counting sort (or bin sort or radix sort.)
 > 
 > See the Python notebook wrapping an unoptimized Rust countsort implementation: 
 
---
+---
 
 Is this truly $O(n)$? Yes!
 
@@ -41,7 +41,7 @@ The idea of the algorithm is that you count how many times a number appears in a
 1. Get input a list `L` of numbers from some finite set `K`.
 2. Instantiate a dictionary `S` with zeros, with one element for each item in `K`.
 3. For each item in `L`, increment the corresponding element in `S` by one.
-4. Then, for each item `k in K`, output `k` a total of `L[k]` times each.
+4. Then, for each item `k in K`, output `k` a total of `S[k]` times each.
 
 Here's a simple implementation in Python.
 
@@ -71,7 +71,7 @@ For this example, let's say you wanted to see the frequency of letters in a 1-bi
 
 1. Get an input `L` which is the 1-billion-character text, where `K = {A, B, C, ..., X, Y, Z}`.
 2. Instantiate the dict `S = {A : 0, B : 0, C : 0, ..., Z : 0}`.
-3. For each character in in `L`, increase the corresponding element in `S` by one.
+3. For each character in `L`, increase the corresponding element in `S` by one.
 
     - E.g. For 'C', we get `S = {A : 0, B : 0, C : 1, ..., Z : 0}`.
 
@@ -103,7 +103,7 @@ Remember to like, comment, and subscribe\* for more fun blog-posts, such as:
 
 1. "Sorry Amdahl, but parallel computing DOES give you superlinear speedup"
 2. "P and NP don't matter if you're not in aerospace because randomized algorithms are magic"
-3. "Moore's Law isn't exponential, and it's not sigmoidal either. It's a distribution, I'm afraid we're nearing it's peak, and I'm frightened about the world beyond it: A Short Treatise on Why 640KB ought to be enough for anyone because you won't have a choice in 200 years"
+3. "Moore's Law isn't exponential, and it's not sigmoidal either. It's a distribution, I'm afraid we're nearing its peak, and I'm frightened about the world beyond it: A Short Treatise on Why 640KB ought to be enough for anyone because you won't have a choice in 200 years"
 
 ---
 

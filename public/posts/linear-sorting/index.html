@@ -122,10 +122,10 @@
         <div class="post-content">
             <figure class="center"><img src="https://lynndotpy.dev/posts/images/countsort_graph.jpeg" alt="A log-scale graph showing the runtime (ns) of sorting N elements for different integer depths. They all show a trend towards linear runtime for large N." style="width:70%" decoding="async" loading="lazy"/><figcaption class="center">A log-scale graph showing the linear runtime of count-sort</figcaption></figure>
 <blockquote>
-<p><strong>TLDR:</strong> Yes-- you can sort numbers in linear time. Yes, including floats! The proof that you can sort in $O(n \log n)$ time is still true, but that assumes you're sorting on the infinite set of real numbers (or integers.) We can sort in linear time because we work with finite sets: Floats and ints.  The algorithm is very simple, and is called counting sort (or bin sort or radix sort.)</p>
+<p><strong>TLDR:</strong> Yes-- you can sort numbers in linear time. Yes, including floats! The proof that you can sort in $O(n \log n)$ time is still true, but that assumes you're sorting on the infinite set of real numbers (or integers.) We can sort in linear time because we work with finite sets: Floats and ints. The algorithm is very simple, and is called counting sort (or bin sort or radix sort.)</p>
 <p>See the Python notebook wrapping an unoptimized Rust countsort implementation:</p>
 </blockquote>
-<p>--</p>
+<hr />
 <p>Is this truly $O(n)$? Yes!</p>
 <ul>
 <li>Counting sort is not a randomized algorithm, it always outputs the correct solution.</li>
@@ -141,7 +141,7 @@
 <li>Get input a list <code>L</code> of numbers from some finite set <code>K</code>.</li>
 <li>Instantiate a dictionary <code>S</code> with zeros, with one element for each item in <code>K</code>.</li>
 <li>For each item in <code>L</code>, increment the corresponding element in <code>S</code> by one.</li>
-<li>Then, for each item <code>k in K</code>, output <code>k</code> a total of <code>L[k]</code> times each.</li>
+<li>Then, for each item <code>k in K</code>, output <code>k</code> a total of <code>S[k]</code> times each.</li>
 </ol>
 <p>Here's a simple implementation in Python.</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span>set_of_numbers_to_sort</span><span style="color: #F97583;"> =</span><span style="color: #79B8FF;"> list</span><span>(</span><span style="color: #79B8FF;">range</span><span>(</span><span style="color: #79B8FF;">0</span><span>,</span><span style="color: #79B8FF;"> 256</span><span>)) </span></span>
@@ -172,7 +172,7 @@
 <p>Instantiate the dict <code>S = {A : 0, B : 0, C : 0, ..., Z : 0}</code>.</p>
 </li>
 <li>
-<p>For each character in in <code>L</code>, increase the corresponding element in <code>S</code> by one.</p>
+<p>For each character in <code>L</code>, increase the corresponding element in <code>S</code> by one.</p>
 <ul>
 <li>
 <p>E.g. For 'C', we get <code>S = {A : 0, B : 0, C : 1, ..., Z : 0}</code>.</p>
@@ -203,7 +203,7 @@
 <ol>
 <li>"Sorry Amdahl, but parallel computing DOES give you superlinear speedup"</li>
 <li>"P and NP don't matter if you're not in aerospace because randomized algorithms are magic"</li>
-<li>"Moore's Law isn't exponential, and it's not sigmoidal either. It's a distribution, I'm afraid we're nearing it's peak, and I'm frightened about the world beyond it: A Short Treatise on Why 640KB ought to be enough for anyone because you won't have a choice in 200 years"</li>
+<li>"Moore's Law isn't exponential, and it's not sigmoidal either. It's a distribution, I'm afraid we're nearing its peak, and I'm frightened about the world beyond it: A Short Treatise on Why 640KB ought to be enough for anyone because you won't have a choice in 200 years"</li>
 </ol>
 <hr />
 <p>*This is a joke, I'm not actually writing these blogposts, and you can't like, comment, or subscribe.</p>
