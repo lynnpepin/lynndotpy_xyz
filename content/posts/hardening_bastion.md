@@ -1,6 +1,7 @@
 +++
 title = "ssh-audit.com gave my Bastion an F, now it's an A+"
 date = 2023-11-22
+description = "My SSH bastion got an F on ssh-audit.com. This post describes the steps that brought me to an A+"
 
 [taxonomies]
 tags = ["post", "security", "linux"]
