@@ -151,6 +151,10 @@ $fx-magenta-950: #24131D;
   // Emboss / "web 2.0" helpers
   --emboss-hi: #{rgba($fx-paper, .9)};
   --emboss-lo: #{rgba($fx-950, .22)};
+  // Text emboss, three weights: body text < links < headings/strong (--text-emboss)
+  --text-emboss-soft: 0 1px 0 #{rgba($fx-paper, .5)};
+  --emboss-link-c: #{rgba($fx-paper, .68)};   // also used by icon drop-shadows
+  --text-emboss-link: 0 1px 0 var(--emboss-link-c);
   --text-emboss: 0 1px 0 #{rgba($fx-paper, .85)};
   --shadow-sm: 0 1px 2px #{rgba($fx-950, .12)}, 0 1px 1px #{rgba($fx-950, .06)};
   --shadow-md: 0 2px 4px #{rgba($fx-950, .08)}, 0 10px 24px -8px #{rgba($fx-950, .25)};
@@ -186,6 +190,9 @@ $fx-magenta-950: #24131D;
 
   --emboss-hi: #{rgba($fx-paper, .07)};
   --emboss-lo: #{rgba($fx-black, .5)};
+  --text-emboss-soft: 0 1px 0 #{rgba($fx-black, .32)};
+  --emboss-link-c: #{rgba($fx-black, .44)};
+  --text-emboss-link: 0 1px 0 var(--emboss-link-c);
   --text-emboss: 0 1px 0 #{rgba($fx-black, .55)};
   --shadow-sm: 0 1px 2px #{rgba($fx-black, .35)};
   --shadow-md: 0 2px 4px #{rgba($fx-black, .25)}, 0 12px 28px -8px #{rgba($fx-black, .55)};

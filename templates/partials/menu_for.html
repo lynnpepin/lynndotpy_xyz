@@ -5,12 +5,16 @@
         <nav class="menu">
             <ul class="menu__inner">
             {%- for item in menu_items %}
-                <li {%- if current_item and current_item == item %} class="active" {%- endif %}>
-                    {%- if item.newtab -%}
-                        <a href="{{ item.url | replace(from="$BASE_URL", to=config.base_url) | safe }}" target="_blank" rel="noopener noreferrer">{{ item.name | safe }}</a>
-                    {%- else -%}
-                        <a href="{{ item.url | replace(from="$BASE_URL", to=config.base_url) | safe }}">{{ item.name | safe }}</a>
-                    {%- endif -%}
+                {#- `button = true` renders the item as a right-aligned button; `icon` names an inline SVG (only "github" so far) -#}
+                {%- set is_active = current_item and current_item == item -%}
+                <li {%- if is_active and item.button %} class="active menu__button-item"
+                    {%- elif is_active %} class="active"
+                    {%- elif item.button %} class="menu__button-item" {%- endif %}>
+                    <a href="{{ item.url | replace(from="$BASE_URL", to=config.base_url) | safe }}"
+                       {%- if item.button %} class="menu__button"{% endif -%}
+                       {%- if item.newtab %} target="_blank" rel="noopener noreferrer"{% endif -%}>
+                        {%- if item.icon == "github" %}{% include "partials/icons/github.html" %}{% endif -%}
+                        {{ item.name | safe }}</a>
                 </li>
             {% endfor -%}
             </ul>

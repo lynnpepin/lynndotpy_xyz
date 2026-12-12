@@ -67,6 +67,8 @@ body {
   -webkit-overflow-scrolling: touch;
   -webkit-text-size-adjust: 100%;
   overflow-wrap: break-word;
+  // very subtle letterpress emboss on all text (heavier on links and headings/strong)
+  text-shadow: var(--text-emboss-soft, none);
 
   @media (max-width: $phone-max-width) {
     font-size: .9375rem; // 15px
@@ -126,6 +128,11 @@ h4, h5, h6 {
 
 a {
   color: inherit;
+  text-shadow: var(--text-emboss-link, none);
+}
+
+strong, b {
+  text-shadow: var(--text-emboss, none);
 }
 
 img {
@@ -214,6 +221,7 @@ code {
 
 pre {
   font-family: $mono;
+  text-shadow: none; // code blocks are dark in both modes; a highlight would blur them
   padding: 18px 20px;
   font-size: .85rem;
   line-height: 1.5;
