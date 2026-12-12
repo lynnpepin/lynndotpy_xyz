@@ -1,7 +1,7 @@
 +++
 title = "Oh no, dating spam sites are abusing improperly-configured internal search engines"
 date = 2021-04-30
-description = "Spammers are using universities' site search pages to get their URLs into Google results, and how to stop it with `noindex` or `robots.txt`."
+description = "Spammers are using universities' site search pages to get their URLs into Google results, and how to stop it with noindex or robots.txt."
 
 aliases = [ "/posts/seo_dating_spam.html" ]
 
