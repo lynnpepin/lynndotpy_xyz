@@ -1,5 +1,5 @@
 +++
-title = "sshaudit.com gave my Bastion an F, now it's an A"
+title = "sshaudit.com gave my Bastion an F, now it's an A+"
 date = 2023-11-22
 
 [taxonomies]
