@@ -1,6 +1,7 @@
 +++
 title = "If Bluesky takes off, Bitcoin will too. (edit - i was wrong)"
 date = 2023-07-09
+description = "Dorsey started Bluesky in a fit of excitement about Bitcoin's Lightning network, and intended Bluesky to complement Lightning. (I thought Bluesky would make Bitcoin take off, but update, I was wrong)"
 
 [taxonomies]
 tags = ["post", "internet"]
