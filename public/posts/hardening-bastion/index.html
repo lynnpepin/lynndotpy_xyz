@@ -119,8 +119,8 @@
         <div class="post-content">
             <p>I maintain an SSH bastion server for all my beloved VPSes. The server I host this blog on only accepts SSH connections from the IP of that bastion, and I keep that bastion hardened. It's a minimal Alpine install with nothing but an SSH server.</p>
 <p>So I felt some dismay when I found the server got a score of F on <a rel="external" href="https://www.sshaudit.com/">sshaudit.com</a>. I got an F! My bastion failed 2 of 5 host key tests, 4 of 9 key-exchange tests, and 7 of 10 MAC tests.</p>
-<p>These are the steps I took. Although I'm on Alpine, I was able to cherry pick commands from <a rel="external" href="https://www.ssh-audit.com/hardening_guides.html">the Debian-focused server guides hardening guides on sshaudit.com.</a></p>
-<p><strong>TLDR</strong> provided below the cut, with some script script to do the work for you.</p>
+<p>These are the steps I took. Although I'm on Alpine, I was able to cherry pick commands from <a rel="external" href="https://www.ssh-audit.com/hardening_guides.html">the Debian-focused server hardening guides on sshaudit.com.</a></p>
+<p><strong>TLDR</strong> provided below the cut, with a script to do the work for you.</p>
 <span id="continue-reading"></span><pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="shellscript"><span class="giallo-l"><span style="color: #6A737D;"># You can&#39;t just copy and paste this! You need to edit some parts, run some parts as su and some parts as user, etc.</span></span>
 <span class="giallo-l"><span style="color: #6A737D;"># Read and understand this before running it okay?</span></span>
 <span class="giallo-l"><span style="color: #6A737D;"># Replace 3\.12 below with whatever `cat /etc/os-release` tells you</span></span>
@@ -136,12 +136,12 @@
 <span class="giallo-l"><span style="color: #B392F0;">ssh-keygen</span><span style="color: #79B8FF;"> -t</span><span style="color: #9ECBFF;"> ed25519</span><span style="color: #79B8FF;"> -f</span><span style="color: #9ECBFF;"> /etc/ssh/ssh_host_ed25519_key</span><span style="color: #79B8FF;"> -N</span><span style="color: #9ECBFF;"> &quot;&quot;</span></span>
 <span class="giallo-l"><span style="color: #6A737D;"># As user:</span></span>
 <span class="giallo-l"><span style="color: #B392F0;">sudo</span><span style="color: #9ECBFF;"> service sshd restart</span></span>
-<span class="giallo-l"><span style="color: #6A737D;"># You&#39;ll probably need to remove lines in ~/.ssh/known-hosts on your client machines</span></span>
+<span class="giallo-l"><span style="color: #6A737D;"># You&#39;ll probably need to remove lines in ~/.ssh/known_hosts on your client machines</span></span>
 <span class="giallo-l"></span>
 <span class="giallo-l"><span style="color: #6A737D;"># Custom config to remove insecure ciphers, kex, and mac</span></span>
-<span class="giallo-l"><span style="color: #6A737D;"># OpenSSH on Alpine doesn&#39;t use and Include an sshd config folder by default, so make one</span></span>
+<span class="giallo-l"><span style="color: #6A737D;"># OpenSSH on Alpine doesn&#39;t Include an sshd config folder by default, so make one</span></span>
 <span class="giallo-l"><span style="color: #B392F0;">mkdir</span><span style="color: #9ECBFF;"> /etc/ssh/sshd_config.d/</span></span>
-<span class="giallo-l"><span style="color: #B392F0;">sudo</span><span style="color: #9ECBFF;"> sed</span><span style="color: #79B8FF;"> -i.bak</span><span style="color: #9ECBFF;"> &#39;1i Include /etc/ssh/sshd_config.d/*&#39;</span></span>
+<span class="giallo-l"><span style="color: #B392F0;">sudo</span><span style="color: #9ECBFF;"> sed</span><span style="color: #79B8FF;"> -i.bak</span><span style="color: #9ECBFF;"> &#39;1i Include /etc/ssh/sshd_config.d/*&#39; /etc/ssh/sshd_config</span></span>
 <span class="giallo-l"></span>
 <span class="giallo-l"></span>
 <span class="giallo-l"><span style="color: #6A737D;"># Set up restricted algorithms</span></span>
@@ -152,7 +152,7 @@
 <span class="giallo-l"><span style="color: #9ECBFF;">curve25519-sha256@libssh.org,gss-curve25519-sha256-,</span><span style="color: #79B8FF;">\</span></span>
 <span class="giallo-l"><span style="color: #9ECBFF;">diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,</span><span style="color: #79B8FF;">\</span></span>
 <span class="giallo-l"><span style="color: #9ECBFF;">diffie-hellman-group-exchange-sha256\n</span><span style="color: #79B8FF;">\</span></span>
-<span class="giallo-l"><span style="color: #9ECBFF;">Ciphers chacha20-poly1305@openssh.com,\aes256-gcm@openssh.com,</span><span style="color: #79B8FF;">\</span></span>
+<span class="giallo-l"><span style="color: #9ECBFF;">Ciphers chacha20-poly1305@openssh.com,aes256-gcm@openssh.com,</span><span style="color: #79B8FF;">\</span></span>
 <span class="giallo-l"><span style="color: #9ECBFF;">aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr\n</span><span style="color: #79B8FF;">\</span></span>
 <span class="giallo-l"><span style="color: #9ECBFF;">MACs hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,</span><span style="color: #79B8FF;">\</span></span>
 <span class="giallo-l"><span style="color: #9ECBFF;">umac-128-etm@openssh.com\n</span><span style="color: #79B8FF;">\</span></span>
@@ -170,7 +170,7 @@
 <li><strong>Updating</strong> to the latest major Alpine release improved my score a bit.
 <ul>
 <li>According to <code>cat /etc/os-release</code>, I'm on Alpine 3.12.12, whereas the latest major version is 3.18.4.</li>
-<li>According <a rel="external" href="https://wiki.alpinelinux.org/wiki/Include:Upgrading_to_latest_release">to this Wiki page</a>: I run <code>sudo sed -i -e 's/v3\.12/latest-stable/g' /etc/apk/repositories</code> to keep me on the latest stable release. I verify with a quick <code>cat</code>.</li>
+<li>According to <a rel="external" href="https://wiki.alpinelinux.org/wiki/Include:Upgrading_to_latest_release">this Wiki page</a>, I run <code>sudo sed -i -e 's/v3\.12/latest-stable/g' /etc/apk/repositories</code> to keep me on the latest stable release. I verify with a quick <code>cat</code>.</li>
 <li>Then, <code>sudo apk upgrade -U</code>, <code>sync</code>, <code>sudo reboot</code>.</li>
 <li>After updating, I'm failing 1 of 4 Host Key checks, 4 of 10 Key Exchange checks, and 7 of 10 MAC checks.</li>
 </ul>

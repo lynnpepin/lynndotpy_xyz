@@ -487,8 +487,8 @@ Since September of 2025, Apple has been changing longstanding norms about how th
         
         <summary type="html">&lt;p&gt;I maintain an SSH bastion server for all my beloved VPSes. The server I host this blog on only accepts SSH connections from the IP of that bastion, and I keep that bastion hardened. It&#39;s a minimal Alpine install with nothing but an SSH server.&lt;/p&gt;
 &lt;p&gt;So I felt some dismay when I found the server got a score of F on &lt;a rel=&quot;external&quot; href=&quot;https://www.sshaudit.com/&quot;&gt;sshaudit.com&lt;/a&gt;. I got an F! My bastion failed 2 of 5 host key tests, 4 of 9 key-exchange tests, and 7 of 10 MAC tests.&lt;/p&gt;
-&lt;p&gt;These are the steps I took. Although I&#39;m on Alpine, I was able to cherry pick commands from &lt;a rel=&quot;external&quot; href=&quot;https://www.ssh-audit.com/hardening_guides.html&quot;&gt;the Debian-focused server guides hardening guides on sshaudit.com.&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;TLDR&lt;/strong&gt; provided below the cut, with some script script to do the work for you.&lt;/p&gt;</summary>
+&lt;p&gt;These are the steps I took. Although I&#39;m on Alpine, I was able to cherry pick commands from &lt;a rel=&quot;external&quot; href=&quot;https://www.ssh-audit.com/hardening_guides.html&quot;&gt;the Debian-focused server hardening guides on sshaudit.com.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;TLDR&lt;/strong&gt; provided below the cut, with a script to do the work for you.&lt;/p&gt;</summary>
         
     </entry>
     <entry xml:lang="en">

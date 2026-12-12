@@ -214,8 +214,8 @@
         <div class="post-content">
             <p>I maintain an SSH bastion server for all my beloved VPSes. The server I host this blog on only accepts SSH connections from the IP of that bastion, and I keep that bastion hardened. It's a minimal Alpine install with nothing but an SSH server.</p>
 <p>So I felt some dismay when I found the server got a score of F on <a rel="external" href="https://www.sshaudit.com/">sshaudit.com</a>. I got an F! My bastion failed 2 of 5 host key tests, 4 of 9 key-exchange tests, and 7 of 10 MAC tests.</p>
-<p>These are the steps I took. Although I'm on Alpine, I was able to cherry pick commands from <a rel="external" href="https://www.ssh-audit.com/hardening_guides.html">the Debian-focused server guides hardening guides on sshaudit.com.</a></p>
-<p><strong>TLDR</strong> provided below the cut, with some script script to do the work for you.</p>
+<p>These are the steps I took. Although I'm on Alpine, I was able to cherry pick commands from <a rel="external" href="https://www.ssh-audit.com/hardening_guides.html">the Debian-focused server hardening guides on sshaudit.com.</a></p>
+<p><strong>TLDR</strong> provided below the cut, with a script to do the work for you.</p>
         </div>
         <div>
             <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
