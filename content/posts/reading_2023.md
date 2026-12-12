@@ -9,7 +9,7 @@ tags = ["post"]
 
 I read and Consumed™️ a number of things the first half of 2023. Let me detail some of them:
 
-- *Braiding Sweetgrass* by Robin Wall Kimmerer helped me reconcile disillusionment and frustration I had with academic science, and to help me appreciate different philosophies of thought.
+- *Braiding Sweetgrass* by Robin Wall Kimmerer helped me reconcile disillusionment and frustration I had with academic science, and helped me appreciate different philosophies of thought.
 - *The Magicians* by Lev Grossman is a grounded examination of the fantasy genre within a well-fleshed fantasy world. If "Holden Caulfield seeks Narnia but goes to Hogwarts" sounds interesting, then check this out.
 - *This is How You Lose the Time War* by Amal El-Mohtar and Max Gladstone is a novella about star-crossed lovers from two advanced, warring, timeline-hopping scifi empires. I didn't like it that much, but it was 200 pages and fun to read.
 - The *Before Me* podcast series is a well-constructed narrative built around interviews with the narrator's mother, who arrived in America fleeing the Khmer Rouge in Cambodia. It's worth a listen.
