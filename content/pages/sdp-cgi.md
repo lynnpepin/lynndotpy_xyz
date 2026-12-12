@@ -85,7 +85,7 @@ Kristian Karanxha worked primarily on the file IO module.
 Dylan Muller worked primarily on the preprocessing module alongside Ian.
 
 **Lynn Pepin** \- Group leader, Neural Network side  
-[lynn@lynndotpy.dev](mailto:lynn@lynndotpy.dev)  
+<a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#108;&#121;&#110;&#110;&#64;&#108;&#121;&#110;&#110;&#100;&#111;&#116;&#112;&#121;&#46;&#100;&#101;&#118;">lynn<!---->&#64;<!---->lynndotpy<!---->&#46;<!---->dev</a>  
 Lynn Pepin was the group leader for this project, and was primarily responsible for software engineering decisions and creating the neural network (Keras) architecture for this project.
 
 **Ian Sajkowicz** \- Preprocessing  
