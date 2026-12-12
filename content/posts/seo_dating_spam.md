@@ -145,6 +145,8 @@ Now, because of DuckDuckGo's `robots.txt` file, an indexer won't even see this. 
 
 One can also, alternatively, add `X-Robots-Tag: noindex` to the HTTP response header. Google has more information on their page ["Block Search indexing with 'noindex'" at developers.google.com/search/docs/advanced/crawling/block-indexing](https://developers.google.com/search/docs/advanced/crawling/block-indexing)
 
+Note that `robots.txt` and `noindex` don't stack exactly. A bot following `robots.txt` never sees `noindex`, and Googlebot will still list a blocked URL if it follows another link (which is why Google recommends `noindex` over `robots.txt`).
+
 
 # Neat! So, Did you disclose this disaster?
 
