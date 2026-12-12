@@ -7,7 +7,7 @@ tags = ["post", "blog"]
 +++
 
 
-2023 has been my year of Rust. I've gotten 50% of the way on my fantasy assembly language [Phantasm](https://github.com/lynnpepin/phantasm), and the [Rust implementation of Reso](https://github.com/lynnpepin/reso-rust) is nearing the `0.1.0` release. I'm also preparing a Commodore 64 emulator Christmas gift for my mother-in-law.
+2023 has been my year of Rust. I've gotten 50% of the way on my fantasy assembly language [Phantasm](https://github.com/lynnpepin/phantasm), and the [Rust implementation of Reso](https://github.com/resolang/reso) is nearing the `0.1.0` release. I'm also preparing a Commodore 64 emulator Christmas gift for my mother-in-law.
 
 I've also started publishing [arbitration opt-out templates](https://github.com/lynnpepin/arbitration-opt-out-templates) to make it easier for people to opt out of arbitration.
 
@@ -23,9 +23,9 @@ For me, my biggest side project right now is definitely Reso. I'm super proud of
 
 ---
 
-[**My Rust implementation of Reso**](https://github.com/lynnpepin/reso-rust) is going very nicely. I reworked the compilation and iteration algorithm to be more performant, avoiding the use of hash maps (as I made heavy use of `dicts` in the [Python original implementation](https://github.com/lynnpepin/reso).) It will be running by Christmas, and future goals are to have a nice example processor, parallelization, and a WASM "IDE". I'd love to be able to compile a Reso circuit to an executable that could be run directly on embedded hardware, but that's a ways away.
+[**My Rust implementation of Reso**](https://github.com/resolang/reso) is going very nicely. I reworked the compilation and iteration algorithm to be more performant, avoiding the use of hash maps (as I made heavy use of `dicts` in the [Python original implementation](https://github.com/lynnpepin/reso).) It will be running by Christmas, and future goals are to have a nice example processor, parallelization, and a WASM "IDE". I'd love to be able to compile a Reso circuit to an executable that could be run directly on embedded hardware, but that's a ways away.
 
-[As part of the new compiler in Rust Reso, the "region_map_from_reselboard" implements a version of the Connected Component Labeling algorithm.](https://github.com/lynnpepin/reso-rust/blob/main/src/regionmap.rs) As far as I know, this isn't generically implemented in Rust. This was the gnarliest bit of code. I don't have the skills to make this a generic method that's available on `crates.io`, but... Once it is, I'll post about it?
+[As part of the new compiler in Rust Reso, the "region_map_from_reselboard" implements a version of the Connected Component Labeling algorithm.](https://github.com/resolang/reso/blob/main/crates/reso/src/regionmap.rs) As far as I know, this isn't generically implemented in Rust. This was the gnarliest bit of code. I don't have the skills to make this a generic method that's available on `crates.io`, but... Once it is, I'll post about it?
 
 I've also been working on **an untitled 5-space 2-time dimension puzzler.** There are many issues with multiple time dimensions, [explored in this paper "Physics with Two Time Dimensions"](https://arxiv.org/pdf/1001.2485.pdf). Specifically, with time dimensions $t,s$, a naive implementation of classical rules results in a world where dynamics depend on the path taken from $(0,0)$ to $(t,s)$. If a player does not interact with the world, then the path they take to a given $(t,s)$ should not matter.
 
