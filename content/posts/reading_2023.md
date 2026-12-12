@@ -46,7 +46,7 @@ The job of figuring out how to usefully model the world *is also the job of scie
 
 There are some good meta-papers analyzing the field of machine learning through the selfsame lens of machine learning. One interesting problem is [that of overfitting due to test-set re-use (see "A Meta-Analysis of Overfitting in Machine Learning" by Roelofs, Fridovich-Keil et al., 2019).](https://proceedings.neurips.cc/paper/2019/file/ee39e503b6bedf0c98c388b7e8589aca-Paper.pdf) Thinking of science *as* machine learning lets us frame our field as *overfitting*, and so lets us better identify and articulate problems in our field.
 
-More generally, I think machine learning should be thought of as a *humanities*. After all, there's *no way* to be a machine learning researcher without constantly taking deep epistemological shrugs. No free lunch? Solomonoff complexity? ¯\\\_(ツ)\_/¯
+More generally, I think machine learning should be thought of as a *humanities*. After all, there's *no way* to be a machine learning researcher without constantly taking deep epistemological shrugs. No free lunch? Kolmogorov complexity? ¯\\\_(ツ)\_/¯
 
 
 # Other books, short books, and podcasts
