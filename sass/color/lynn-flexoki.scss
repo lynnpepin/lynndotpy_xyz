@@ -174,7 +174,6 @@ $fx-magenta-950: #24131D;
   --background-glow-2: #{rgba($fx-cyan-400, .035)};
   --background-glow-size: 120% 80%;
   // cards/bubbles: the blue-950 page lifted by Flexoki paper at 5% (9% for nested panels)
-  // cards/bubbles: the blue-950 page lifted by Flexoki paper at 5% (9% for nested panels)
   --surface: color-mix(in srgb, #{$fx-blue-950}, #{$fx-paper} 5%);
   --surface-2: color-mix(in srgb, #{$fx-blue-950}, #{$fx-paper} 9%);
   --color: #{$fx-200};
