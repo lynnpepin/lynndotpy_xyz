@@ -1,6 +1,7 @@
 +++
 title = "protip.py: the main-main pattern"
 date = 2023-06-24
+description = "Keep your Python logic out of the `if __name__ == '__main__'` block so it can be imported and tested, and have `main()` return an exit code."
 
 [taxonomies]
 tags = ["how-to", "python"]
