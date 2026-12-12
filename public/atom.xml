@@ -807,7 +807,7 @@ Since September of 2025, Apple has been changing longstanding norms about how th
         <id>https://lynndotpy.dev/posts/seo-dating-spam/</id>
         
         <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;tldr:&lt;/strong&gt;  Malicious entities are abusing sites internal search engines to promote their own URLs. This effectively allows them to advertise using the target site&#39;s domain in the search results of major search engines. If you own such a site, fix this by putting a &lt;code&gt;disallow&lt;/code&gt; entry in your &lt;code&gt;robots.txt&lt;/code&gt;, or adding the &lt;code&gt;noindex&lt;/code&gt; meta tag.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;tldr:&lt;/strong&gt; Malicious entities are abusing sites&#39; internal search engines to promote their own URLs. This effectively allows them to advertise using the target site&#39;s domain in the search results of major search engines. If you own such a site, fix this by putting a &lt;code&gt;disallow&lt;/code&gt; entry in your &lt;code&gt;robots.txt&lt;/code&gt;, or adding the &lt;code&gt;noindex&lt;/code&gt; meta tag.&lt;/p&gt;
 &lt;/blockquote&gt;</summary>
         
     </entry>

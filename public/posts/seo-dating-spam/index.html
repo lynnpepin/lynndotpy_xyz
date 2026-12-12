@@ -119,7 +119,7 @@
 
         <div class="post-content">
             <blockquote>
-<p><strong>tldr:</strong>  Malicious entities are abusing sites internal search engines to promote their own URLs. This effectively allows them to advertise using the target site's domain in the search results of major search engines. If you own such a site, fix this by putting a <code>disallow</code> entry in your <code>robots.txt</code>, or adding the <code>noindex</code> meta tag.</p>
+<p><strong>tldr:</strong> Malicious entities are abusing sites' internal search engines to promote their own URLs. This effectively allows them to advertise using the target site's domain in the search results of major search engines. If you own such a site, fix this by putting a <code>disallow</code> entry in your <code>robots.txt</code>, or adding the <code>noindex</code> meta tag.</p>
 </blockquote>
 <span id="continue-reading"></span><h1 id="a-mystery-of-malware-in-my-school-s-search-results">A Mystery of Malware in My School's Search Results</h1>
 <p>Recently, a colleague of mine was trying to see if our university had any carbon dating expertise. A search on Google for <code>uconn carbon dating</code> yielded some results she considered sus:</p>
@@ -146,29 +146,29 @@
 <span class="giallo-l"><span>carbon+dating+past+50000+years+year+carbon+dating+past+50000+years+year+</span></span>
 <span class="giallo-l"><span>🪀❤️️www.datego.xyz</span></span>
 <span class="giallo-l"><span>🪀❤️️+BEST+DATING+SITE</span></span></code></pre>
-<p>where '🪀' and '❤️️', if you can't see it, are Yo-Yo and Heart emojis, respectively. Upon inspection, it seems that these are just searches abusing the sites internal search engine. They become emoji in the URL.</p>
-<p>It's pretty standard, you can make searches for arbitrary text. For example, <code>chemistry.uconn.edu/?s=some+arbitrary+text</code> yields such a URL: <a href="https://lynndotpy.dev/posts/seo-dating-spam/chemistry.uconn.edu/?s=some+arbitrary+text">https://chemistry.uconn.edu/?s=some+arbitrary+text</a></p>
+<p>where '🪀' and '❤️️', if you can't see it, are Yo-Yo and Heart emojis, respectively. Upon inspection, it seems that these are just searches abusing the site's internal search engine. They become emoji in the URL.</p>
+<p>It's pretty standard, you can make searches for arbitrary text. For example, <code>chemistry.uconn.edu/?s=some+arbitrary+text</code> yields such a URL: <a rel="external" href="https://chemistry.uconn.edu/?s=some+arbitrary+text">https://chemistry.uconn.edu/?s=some+arbitrary+text</a></p>
 <p>It seems UConn isn't the only one impacted. While not exclusive to .edu domains, it looks like they're the primary targets. Here, we see the same thing for other .edu domains:</p>
 <p><img src="/posts/images/datego-edu-spam.png" alt="A screenshot of a Google Search for &#39;datego.xyz site:edu&#39;, showing some malicious looking results promoting some malicious dating sites." title="A screenshot of a Google Search for &#39;datego.xyz site:edu&#39;, showing some malicious looking results promoting some malicious dating sites." /></p>
 <p>So, what's going on here? I think I have an idea.</p>
 <h1 id="an-explanation-for-these-egregious-search-results">An Explanation for these Egregious Search Results</h1>
 <p>So, my guess here is that the attack works like this:</p>
 <ol>
-<li>Find websites with 'search' boxes following the convention of <code>{url}/s={search text}</code>.</li>
+<li>Find websites with 'search' boxes following the convention of <code>{url}/?s={search text}</code>.</li>
 <li>Enter a search pointing to your very cool and totally legit dating site.</li>
 <li>Abuse search engine optimization so this malicious search result hits the top!</li>
 <li>???</li>
 <li>... Profit?</li>
 </ol>
 <p>There's surely a name for this kind of attack, but this is my first time seeing it! Please let me know if you've seen this before.</p>
-<p>And now, a curious mind might wonder, does this work for big search engines? Can one abuse this to do <code>google.com/search?q=some+arbitrary+text</code> or <code>duckduckgo.com/q=some+arbitrary+text</code>? No! Why? Let's see.</p>
-<h1 id="how-to-stop-for-this-salacious-shady-search-meta-seo">How to Stop for this Salacious Shady Search Meta-SEO</h1>
+<p>And now, a curious mind might wonder, does this work for big search engines? Can one abuse this to do <code>google.com/search?q=some+arbitrary+text</code> or <code>duckduckgo.com/?q=some+arbitrary+text</code>? No! Why? Let's see.</p>
+<h1 id="how-to-stop-this-salacious-shady-search-meta-seo">How to Stop this Salacious Shady Search Meta-SEO</h1>
 <p>I'm not a web developer, but one usually doesn't want their search results to be indexed on other search engines. They clutter up results for the end-user, and, as we see here, it opens you up for a rather ugly attack. As far as I can tell, there are two main ways to fix this. Luckily, they're both easy!</p>
 <ol>
-<li><strong>Fix the <code>robots.txt</code></strong></li>
+<li><strong>Fix the <code>robots.txt</code>.</strong></li>
 <li><strong>Add the <code>noindex</code> metatag.</strong></li>
 </ol>
-<p>We can see both of these in action by observing Google (which uses <code>robots.txt</code>) and DuckDuckGo (which uses both <code>robots.txt</code> and the <code>noindex</code>.) While not strictly required, major search engines will respect these tags.</p>
+<p>We can see both of these in action by observing Google (which uses <code>robots.txt</code>) and DuckDuckGo (which uses both <code>robots.txt</code> and the <code>noindex</code> tag). While not strictly required, major search engines will respect these tags.</p>
 <h2 id="fix-this-using-robots-txt">Fix this using robots.txt</h2>
 <p>First, let's look at <a rel="external" href="https://google.com/robots.txt">google.com/robots.txt</a>. The first few lines are copied below:</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>User-agent: *</span></span>
@@ -196,15 +196,15 @@
 <span class="giallo-l"><span>Disallow: /</span></span>
 <span class="giallo-l"></span>
 <span class="giallo-l"><span>Sitemap: https://duckduckgo.com/sitemap.xml</span></span></code></pre>
-<p>The syntax is pretty clear! Observing other sites impacted by this show that <code>robots.txt</code> does <em>not</em> disallow search. For example, <a rel="external" href="https://upike.edu/robots.txt">upike.edu/robots.txt</a> is listed verbatim below:</p>
+<p>The syntax is pretty clear! Observing other sites impacted by this shows that <code>robots.txt</code> does <em>not</em> disallow search. For example, <a rel="external" href="https://upike.edu/robots.txt">upike.edu/robots.txt</a> is listed verbatim below:</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>User-agent: * </span></span>
 <span class="giallo-l"><span>Crawl-Delay: 20</span></span></code></pre>
 <p>Here, they don't block crawlers from any part of the site, but will ask crawlers to slow down a little and crawl a page only once every 20 seconds.</p>
-<p><strong>A heads up!</strong> You need to set up your <code>robots.txt</code> properly <strong>for every subdomain</strong>. For example, I noticed at least 25 UConn subdomains that had this problem. But the robots.txt at <code>uconn.edu/robots.txt</code> had the correct entry, <code>Disallow: /*?s=</code>/</p>
+<p><strong>A heads up!</strong> You need to set up your <code>robots.txt</code> properly <strong>for every subdomain</strong>. For example, I noticed at least 25 UConn subdomains that had this problem. But the robots.txt at <code>uconn.edu/robots.txt</code> had the correct entry, <code>Disallow: /*?s=</code>.</p>
 <h2 id="alternatively-fix-this-using-noindex">Alternatively, fix this using 'noindex'.</h2>
-<p>If one searches on DuckDuckGo and were to inspect the page, would see this in the <code>&lt;head&gt;</code> section of the page:</p>
+<p>If one were to search on DuckDuckGo and inspect the page, one would see this in the <code>&lt;head&gt;</code> section of the page:</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="html"><span class="giallo-l"><span>&lt;</span><span style="color: #85E89D;">meta</span><span style="color: #B392F0;"> name</span><span>=</span><span style="color: #9ECBFF;">&quot;robots&quot;</span><span style="color: #B392F0;"> content</span><span>=</span><span style="color: #9ECBFF;">&quot;noindex,nofollow&quot;</span><span>&gt;</span></span></code></pre>
-<p>Now, because of DuckDuckGo's <code>robots.txt</code> file, an indexer won't even see this. But if it did, it would know not to index it (per <code>noindex</code>) and not to index any links on the page (per <code>nofollow</code>).</p>
+<p>Now, because of DuckDuckGo's <code>robots.txt</code> file, an indexer won't even see this. But if it did, it would know not to index it (per <code>noindex</code>) and not to follow any links on the page (per <code>nofollow</code>).</p>
 <p>One can also, alternatively, add <code>X-Robots-Tag: noindex</code> to the HTTP response header. Google has more information on their page <a rel="external" href="https://developers.google.com/search/docs/advanced/crawling/block-indexing">"Block Search indexing with 'noindex'" at developers.google.com/search/docs/advanced/crawling/block-indexing</a></p>
 <h1 id="neat-so-did-you-disclose-this-disaster">Neat! So, Did you disclose this disaster?</h1>
 <p>Regarding responsible disclosure, I did give a heads up to UConn's IT department, since I am a UConn student and employee. But given the low impact of this attack and how widespread it is, I figured a blogpost would be more than appropriate.</p>
