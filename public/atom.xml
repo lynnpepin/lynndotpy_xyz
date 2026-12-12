@@ -467,9 +467,9 @@ Since September of 2025, Apple has been changing longstanding norms about how th
         <id>https://lynndotpy.dev/posts/ssds-bad-2023/</id>
         
         <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; In 2014, SSDs were unreliable but cool and new. They&#39;ve become more reliable over the years, but going into 2024, they&#39;re showing a streak of unreliability again. I&#39;ve had had an SSD fail, an enclosure fail, and an SSD+enclosure which seemed to break eachother.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; In 2014, SSDs were unreliable but cool and new. They&#39;ve become more reliable over the years, but going into 2024, they&#39;re showing a streak of unreliability again. I&#39;ve had an SSD fail, an enclosure fail, and an SSD+enclosure which seemed to break each other.&lt;/p&gt;
 &lt;p&gt;The worst offenders are SanDisk, Western Digital, Samsung. &lt;a rel=&quot;external&quot; href=&quot;https://www.backblaze.com/blog/ssd-edition-2023-mid-year-drive-stats-review/&quot;&gt;Backblaze reports&lt;/a&gt; roughly confirm this. See &lt;a rel=&quot;external&quot; href=&quot;https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data&quot;&gt;their full stats page&lt;/a&gt; here.&lt;/p&gt;
-&lt;p&gt;I didn&#39;t even know Dell made SSDs, but BackBlaze reports Dell as the lowest failure rate.&lt;/p&gt;
+&lt;p&gt;I didn&#39;t even know Dell made SSDs, but Backblaze reports Dell as having the lowest failure rate.&lt;/p&gt;
 &lt;/blockquote&gt;</summary>
         
     </entry>
