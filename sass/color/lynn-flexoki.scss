@@ -133,7 +133,7 @@ $fx-magenta-950: #24131D;
   --surface: #{$fx-paper};
   --surface-2: #{$fx-100};
   --color: #{$fx-black};
-  --color-soft: #{$fx-600};
+  --color-soft: #{$fx-700};
   --border-color: #{rgba($fx-950, .16)};
 
   --accent: #{$fx-red-600};
@@ -141,7 +141,8 @@ $fx-magenta-950: #24131D;
   --accent-alpha-70: #{rgba($fx-red-600, .75)};
   --accent-alpha-50: #{rgba($fx-red-600, .5)};
   --accent-alpha-20: #{rgba($fx-red-600, .14)};
-  --link: #{$fx-cyan-600};
+  --accent-muted: #{$fx-red-700};  // solid, for dates/meta/tags (alpha fades failed WCAG contrast)
+  --link: #{$fx-cyan-700};
   --link-hover: #{$fx-red-600};
   --on-accent: #{$fx-paper};
   --on-accent-shadow: #{rgba($fx-red-950, .45)};
@@ -177,16 +178,17 @@ $fx-magenta-950: #24131D;
   --surface: color-mix(in srgb, #{$fx-blue-950}, #{$fx-paper} 5%);
   --surface-2: color-mix(in srgb, #{$fx-blue-950}, #{$fx-paper} 9%);
   --color: #{$fx-200};
-  --color-soft: #{$fx-500};
+  --color-soft: #{$fx-400};
   --border-color: #{rgba($fx-paper, .12)};
 
-  --accent: #{$fx-red-400};
-  --accent-hi: #{$fx-red-300};
+  --accent: #{$fx-red-300};
+  --accent-hi: #{$fx-red-200};
   --accent-alpha-70: #{rgba($fx-red-400, .75)};
   --accent-alpha-50: #{rgba($fx-red-400, .5)};
   --accent-alpha-20: #{rgba($fx-red-400, .16)};
+  --accent-muted: #{$fx-red-300};
   --link: #{$fx-cyan-400};
-  --link-hover: #{$fx-red-400};
+  --link-hover: #{$fx-red-300};
   --on-accent: #{$fx-paper};
   --on-accent-shadow: #{rgba($fx-red-950, .45)};
 
