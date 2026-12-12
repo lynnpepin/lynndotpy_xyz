@@ -1,5 +1,5 @@
 +++
-title = "sshaudit.com gave my Bastion an F, now it's an A+"
+title = "ssh-audit.com gave my Bastion an F, now it's an A+"
 date = 2023-11-22
 
 [taxonomies]
@@ -8,9 +8,9 @@ tags = ["post"]
 
 I maintain an SSH bastion server for all my beloved VPSes. The server I host this blog on only accepts SSH connections from the IP of that bastion, and I keep that bastion hardened. It's a minimal Alpine install with nothing but an SSH server.
 
-So I felt some dismay when I found the server got a score of F on [sshaudit.com](https://www.sshaudit.com/). I got an F! My bastion failed 2 of 5 host key tests, 4 of 9 key-exchange tests, and 7 of 10 MAC tests.
+So I felt some dismay when I found the server got a score of F on [ssh-audit.com](https://www.ssh-audit.com/). I got an F! My bastion failed 2 of 5 host key tests, 4 of 9 key-exchange tests, and 7 of 10 MAC tests.
 
-These are the steps I took. Although I'm on Alpine, I was able to cherry pick commands from [the Debian-focused server hardening guides on sshaudit.com.](https://www.ssh-audit.com/hardening_guides.html)
+These are the steps I took. Although I'm on Alpine, I was able to cherry pick commands from [the Debian-focused server hardening guides on ssh-audit.com.](https://www.ssh-audit.com/hardening_guides.html)
 
 **TLDR** provided below the cut, with a script to do the work for you.
 
@@ -43,7 +43,7 @@ sudo sed -i.bak '1i Include /etc/ssh/sshd_config.d/*' /etc/ssh/sshd_config
 # Set up restricted algorithms
 # As root:
 echo -e "# Restrict key exchange, cipher, and MAC algorithms, as per \
-sshaudit.com hardening guide.\n\
+ssh-audit.com hardening guide.\n\
 KexAlgorithms sntrup761x25519-sha512@openssh.com,curve25519-sha256,\
 curve25519-sha256@libssh.org,gss-curve25519-sha256-,\
 diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,\
@@ -78,5 +78,5 @@ sudo service sshd restart
     - `mv /etc/ssh/moduli.safe /etc/ssh/moduli`
 4. **Restricting algorithms:** As root,
     - OpenSSH on Alpine does not have `sshd_config.d` by default. So, `mkdir /etc/ssh/sshd_config.d/; sudo sed -i.bak '1i Include /etc/ssh/sshd_config.d/*' /etc/ssh/sshd_config`
-    - The OpenSSH shipped with Alpine doesn't support all the algorithms from the OG hardening guide. Add the following: ```echo -e "\n# Restrict key exchange, cipher, and MAC algorithms, as per sshaudit.com hardening guide.\nKexAlgorithms sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,gss-curve25519-sha256-,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group-exchange-sha256\nCiphers chacha20-poly1305@openssh.com,aes256-gcm@openssh.com,aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr\nMACs hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,umac-128-etm@openssh.com\nHostKeyAlgorithms ssh-ed25519,ssh-ed25519-cert-v01@openssh.com,sk-ssh-ed25519@openssh.com,sk-ssh-ed25519-cert-v01@openssh.com,rsa-sha2-512,rsa-sha2-512-cert-v01@openssh.com,rsa-sha2-256,rsa-sha2-256-cert-v01@openssh.com" > /etc/ssh/sshd_config.d/ssh-audit_hardening.conf```
+    - The OpenSSH shipped with Alpine doesn't support all the algorithms from the OG hardening guide. Add the following: ```echo -e "\n# Restrict key exchange, cipher, and MAC algorithms, as per ssh-audit.com hardening guide.\nKexAlgorithms sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,gss-curve25519-sha256-,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group-exchange-sha256\nCiphers chacha20-poly1305@openssh.com,aes256-gcm@openssh.com,aes128-gcm@openssh.com,aes256-ctr,aes192-ctr,aes128-ctr\nMACs hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,umac-128-etm@openssh.com\nHostKeyAlgorithms ssh-ed25519,ssh-ed25519-cert-v01@openssh.com,sk-ssh-ed25519@openssh.com,sk-ssh-ed25519-cert-v01@openssh.com,rsa-sha2-512,rsa-sha2-512-cert-v01@openssh.com,rsa-sha2-256,rsa-sha2-256-cert-v01@openssh.com" > /etc/ssh/sshd_config.d/ssh-audit_hardening.conf```
     - After a reboot, this brought me to an A+ score! :)
