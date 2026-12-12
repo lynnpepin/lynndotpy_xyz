@@ -13,6 +13,8 @@
       - [ ] zed_is_easy_to_build: Zed macOS docs `#troubleshooting` anchor gone
       - [ ] recommendations: Wikipedia Blender `#Release_history` anchor gone
 
+- [ ] Homepage / post-list link previews: `templates/posts.html` (used by `/`, `/page/N/`, `/posts/`) has its own `<head>` without `partials/open_graph.html` or `partials/katex.html`, so those pages have no description/OpenGraph tags and math in summaries isn't rendered. Fix: include both partials, and give `content/_index.md` a `description` (needs wording).
+
 # OLD TODOS
 
 - [ ] Smaller font; ET-Book

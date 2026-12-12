@@ -50,6 +50,9 @@ menu_items = [
     #{name = "mastodon", url = "https://mastodon.social/@lynndotpy", newtab = true},
 ]
 
+# Menu icon look: "badge" (default: glyph cut out of a rounded square) or "plain" (bare glyph)
+#menu_icon_style = "plain"
+
 # Whether to show links to earlier and later (aka. higher/lower) posts
 # on each post page (defaults to true).
 enable_post_view_navigation = true

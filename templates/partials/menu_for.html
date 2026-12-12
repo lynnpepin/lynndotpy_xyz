@@ -13,7 +13,11 @@
                     <a href="{{ item.url | replace(from="$BASE_URL", to=config.base_url) | safe }}"
                        {%- if item.icon %} class="menu__icon" aria-label="{{ item.name }}" title="{{ item.name }}"{% endif -%}
                        {%- if item.newtab %} target="_blank" rel="noopener noreferrer"{% endif -%}>
-                        {%- if item.icon == "github" %}{% include "partials/icons/github.html" %}
+                        {#- extra.menu_icon_style = "plain" uses the bare glyphs (icons/*-plain.html) instead of the rounded-square badges -#}
+                        {%- set plain = config.extra.menu_icon_style and config.extra.menu_icon_style == "plain" -%}
+                        {%- if item.icon == "github" and plain %}{% include "partials/icons/github-plain.html" %}
+                        {%- elif item.icon == "github" %}{% include "partials/icons/github.html" %}
+                        {%- elif item.icon == "rss" and plain %}{% include "partials/icons/rss-plain.html" %}
                         {%- elif item.icon == "rss" %}{% include "partials/icons/rss.html" %}
                         {%- else %}{{ item.name | safe }}{% endif -%}
                     </a>
