@@ -12,9 +12,9 @@ tags = ["post"]
 
 > **TLDR:** Leaving a PhD gives someone a lot of time to read new things. Here are some of my takeaways:
 >
-> - ChatGPT and StableDiffusion are scary and new and cool.
+> - ChatGPT and Stable Diffusion are scary and new and cool.
 > - Phillip Rogaway's work presents some important ethical considerations for cryptographers.
-> - ThreeBlueOneBrown is one of many educational YouTubers that I'm enjoying.
+> - 3Blue1Brown is one of many educational YouTubers that I'm enjoying.
 > - Anyone writing Rust would benefit from reading the cursed words in the Rustonomicon.
 > - As usual, 538 podcasts are worth listening to around elections.
 > - Audiobooks are good actually.
@@ -38,19 +38,19 @@ But there were a glorious two months of 2022 where I was able to happily indulge
 # I'm still browsing Arxiv-Sanity for Machine Learning stuff, but I still can't keep up
 
 
-> TLDR: I'm surprised by ChatGPT and StableDiffusion. I'm keeping up with deep learning less and less, but Arxiv Sanity is still good.
+> TLDR: I'm surprised by ChatGPT and Stable Diffusion. I'm keeping up with deep learning less and less, but Arxiv Sanity is still good.
 
 [Arxiv-Sanity](https://arxiv-sanity.com/) is this great service spearheaded by Andrej Karpathy. It helps one keep up with the deluge of learning papers, in the same way that an aerator might help someone drinking from a firehose. It's a great digest of preprints.
 
-But as I left my internship, things got *crazy*. OpenAI came out with [DallE-2](https://openai.com/dall-e-2/), followed by [Google's Imagen](https://imagen.research.google/), and then things blew up with the open-source release of [Stable Diffusion](https://stability.ai/blog/stable-diffusion-v2-release).
+But as I left my internship, things got *crazy*. OpenAI came out with [DALL·E 2](https://openai.com/dall-e-2/), followed by [Google's Imagen](https://imagen.research.google/), and then things blew up with the open-source release of [Stable Diffusion](https://stability.ai/blog/stable-diffusion-v2-release).
 
 Stable Diffusion is a big *big* deal because the models are openly available and run performantly on consumer hardware. We've seen huge models running on supercomputers provide impressive results for years, but I'm surprised to see these running *on laptops and smartphones*.
 
 Then ChatGPT came out. I have a lot of thoughts and concerns, mainly:
 
  - I think "ChatGPT is like Google Search" is a useful insight. Most people know nothing about how deep learning neural networks work other than "magic." ChatGPT and Google Search are intended to solve problems in ways that overlap significantly.
- - Using ChatGPT for factual information is like asking StableDiffusion to generate a map, and then using that map. (That is, probably not a good idea.)
- - ChatGPT (like StableDiffusion) is more surprisingly capable than I'd expect a language model to be in 2022. I think this represents [a dirac delta](https://en.wikipedia.org/wiki/Dirac_delta_function) in terms of AI progress, rather than a sustained fast rate of growth. But this is certainly no winter, and I don't know how fast things will change.
+ - Using ChatGPT for factual information is like asking Stable Diffusion to generate a map, and then using that map. (That is, probably not a good idea.)
+ - ChatGPT (like Stable Diffusion) is more surprisingly capable than I'd expect a language model to be in 2022. I think this represents [a dirac delta](https://en.wikipedia.org/wiki/Dirac_delta_function) in terms of AI progress, rather than a sustained fast rate of growth. But this is certainly no winter, and I don't know how fast things will change.
     - I have a few more thoughts on this note, but as I revise this, [Tom Scott released a video which basically said it all](https://www.youtube.com/watch?v=jPhJbKBuNnA).
  - I'm concerned for the future of the internet, and I think "Are you a robot?" challenges will become useless. Here are four ways, not mutually incompatible, I can see the internet going:
      - Every internet request costs a specific amount of money, to make it so bots are not necessarily economical to run. Sites can specify a charge. The poorest people are unable to access the internet, and wealthy nation-states and corporations can afford to continue using bots for their ends.
@@ -104,9 +104,9 @@ While writing this post, I found myself re-reading old papers, and came across t
 
 # Educational YouTube is still great.
 
-> **tldr:** ThreeBlueOneBrown's *excellent* videos highlighted my increasing unease over my fading knowledge. Deciding to refresh it, I dug back into KhanAcademy's venerable backlog, starting both the AP Art History and Linear Algebra courses.
+> **tldr:** 3Blue1Brown's *excellent* videos highlighted my increasing unease over my fading knowledge. Deciding to refresh it, I dug back into KhanAcademy's venerable backlog, starting both the AP Art History and Linear Algebra courses.
 
-While watching ThreeBlueOneBrown's video on [Borwein integrals](https://www.youtube.com/watch?v=851U557j6HE), I realized I had forgotten much of the later math I had learned. Specifically, [Fourier transforms](https://en.wikipedia.org/wiki/Fourier_transform) and convolutions ([mathematical](https://en.wikipedia.org/wiki/Convolution)). I recalled *what* they could do and their general ideas well enough, but I couldn't recall any of the specific transformations I could make use of.
+While watching 3Blue1Brown's video on [Borwein integrals](https://www.youtube.com/watch?v=851U557j6HE), I realized I had forgotten much of the later math I had learned. Specifically, [Fourier transforms](https://en.wikipedia.org/wiki/Fourier_transform) and convolutions ([mathematical](https://en.wikipedia.org/wiki/Convolution)). I recalled *what* they could do and their general ideas well enough, but I couldn't recall any of the specific transformations I could make use of.
 
 With [Obsidian](https://obsidian.md/), I've finally found a notetaking solution that works well and hits all my checkboxes.
 So I've been longing to build a personal wiki/reference of sorts, and it seemed sensible to do some self-study. I found myself on Khan Academy, thinking it might be a good use of time. During my undergraduate and graduate studies, I found great value in the few humanities courses I had taken in my undergrad. Thinking there might be value to broadening my horizons, I started the [KhanAcademy AP Art History course](https://www.khanacademy.org/humanities/ap-art-history/). I don't expect the same level of rigor one would get from an actual course (I still believe KhanAcademy is best as a study *aid*), but I'm still getting value from it.
