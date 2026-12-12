@@ -24,7 +24,7 @@ katex=false
 
 # You can opt out of Discord's arbitration clause by sending them an email
 
-Send an email to [arbitration-opt-out@discord.com](mailto:arbitration-opt-out@discord.com), from the **email address you use for your account**, stating you wish to opt out of the arbitration clause. For good measure, I recommend adding your account ID!
+Send an email to [arbitration-opt-out@discord.com](mailto:arbitration-opt-out@discord.com), from the **email address you use for your account**, stating you wish to opt out of the arbitration clause. For good measure, I recommend adding your username!
 
 <!-- more -->
 
