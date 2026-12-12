@@ -1,6 +1,7 @@
 +++
 title = "You can sort in linear time!"
 date = 2022-01-07
+description = "You can sort in linear time! This isn't a secret or an advancement, it's called countsort"
 
 aliases = ["posts/linear_sorting.html"]
 
