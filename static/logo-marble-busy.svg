@@ -1,0 +1,31 @@
+<!-- Busier marbled fill for the header logo pill (sass/logo.scss, $logo-fill: "marble-busy").
+     Flexoki orange/cyan bands, folded by two turbulence displacement passes. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bands" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="10" y2="26" spreadMethod="repeat">
+      <stop offset="0" stop-color="#DA702C"/>
+      <stop offset=".18" stop-color="#EC8B49"/>
+      <stop offset=".30" stop-color="#F9AE77"/>
+      <stop offset=".335" stop-color="#FFE7CE"/>
+      <stop offset=".36" stop-color="#F9AE77"/>
+      <stop offset=".48" stop-color="#DA702C"/>
+      <stop offset=".60" stop-color="#BC5215"/>
+      <stop offset=".68" stop-color="#9D4310"/>
+      <stop offset=".71" stop-color="#CB6120"/>
+      <stop offset=".79" stop-color="#DA702C"/>
+      <stop offset=".805" stop-color="#3AA99F"/>
+      <stop offset=".835" stop-color="#87D3C3"/>
+      <stop offset=".865" stop-color="#24837B"/>
+      <stop offset=".89" stop-color="#CB6120"/>
+      <stop offset="1" stop-color="#DA702C"/>
+    </linearGradient>
+    <filter id="marble" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".008 .02" numOctaves="2" seed="2" result="coarse"/>
+      <feDisplacementMap in="SourceGraphic" in2="coarse" scale="140" xChannelSelector="R" yChannelSelector="G" result="folded"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".05 .1" numOctaves="2" seed="4" result="fine"/>
+      <feDisplacementMap in="folded" in2="fine" scale="3" xChannelSelector="G" yChannelSelector="B" result="veined"/>
+      <feGaussianBlur in="veined" stdDeviation=".35"/>
+    </filter>
+  </defs>
+  <rect x="-120" y="-120" width="480" height="300" fill="url(#bands)" filter="url(#marble)"/>
+</svg>

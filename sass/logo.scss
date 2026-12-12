@@ -3,7 +3,8 @@
 // The conic layer's angle is an @property so it can animate.
 //
 // $logo-fill picks the pill's fill:
-//   'marble' : marbled bands from static/logo-marble.svg
+//   'marble'      : calm marbled bands from static/logo-marble.svg
+//   'marble-busy' : intricate marbling from static/logo-marble-busy.svg
 //   'swirl'  : the original CSS mesh/conic swirl
 $logo-fill: 'marble';
 
@@ -34,15 +35,15 @@ $logo-fill: 'marble';
   border-radius: 12px;
   border: 1px solid rgba(120, 40, 0, .35);
   background-color: var(--logo-a);
-  @if $logo-fill == 'marble' {
-    // Marbled bands from static/logo-marble.svg (colours are baked into the SVG),
+  @if $logo-fill == 'marble' or $logo-fill == 'marble-busy' {
+    // Marbled bands from static/logo-<fill>.svg (colours are baked into the SVG),
     // with a soft shade at the bottom so the pill keeps its rounded volume.
     background-image:
       linear-gradient(to bottom, transparent 55%, rgba(120, 30, 0, .18)),
-      url('logo-marble.svg');
+      url('logo-#{$logo-fill}.svg');
     background-size: auto, cover;
     background-position: center;
-    // the busier fill needs a firmer halo behind the text
+    // the marbled fill needs a firmer halo behind the text
     text-shadow: 0 1px 1px rgba(90, 30, 0, .6), 0 0 4px rgba(90, 30, 0, .55), 0 0 10px rgba(90, 30, 0, .25);
   } @else {
     background-image:
