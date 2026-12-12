@@ -227,7 +227,7 @@ Well, *Nope* reveals the malevolent entity in a peculiar, interesting, nearly un
 
 But, *Nope* is also a movie that tells a generational story. By making the protagonists brother and sister, and setting the film around their family ranch, *Nope* makes plenty of room to subtly tell that generational story. You learn about the characters and their ancestors through worldbuilding techniques that you don't normally see in a film already grounded in our real-life world.
 
-This film makes some significant symbolism and themes surrounding Black history and colonial history. With the story taking place on a ranch the main duo had inherited, we see these histories merge in ways that are atypical and uplifting.
+This film has significant symbolism and themes surrounding Black history and colonial history. With the story taking place on a ranch the main duo had inherited, we see these histories merge in ways that are atypical and uplifting.
 
 For one specific example, the film weaves ["Animal Locomotion, Plate 626"](https://en.wikipedia.org/wiki/Animal_Locomotion), a significant early film recording of a Black farmhand riding a horse, into the plot. Despite the historical importance, the Black farmhand is uncredited and not known by name to history. This injustice leaves a gap in knowledge for the film to integrate into its own plot. The fourth wall is broken, subtly, just enough to highlight this injustice.
 
