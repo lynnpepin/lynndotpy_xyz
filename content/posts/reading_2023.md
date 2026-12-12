@@ -1,6 +1,7 @@
 +++
 title = "Things I read, first half of 2023"
 date = 2023-08-26
+description = "A short summary of what I read in the first half of 2023."
 
 [taxonomies]
 tags = ["post"]
