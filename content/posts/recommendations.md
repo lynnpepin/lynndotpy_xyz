@@ -1,6 +1,7 @@
 +++
 title = "Software I recommend"
 date = 2023-09-30
+description = "Sometimes people ask what software I use, or recommend. This is a short list with few surprises :)"
 
 [taxonomies]
 tags = ["post"]
