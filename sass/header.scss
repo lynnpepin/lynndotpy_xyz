@@ -60,7 +60,7 @@
         }
 
         // pushed to the right end of the menu row
-        &.menu__button-item {
+        &.menu__right {
           margin-left: auto;
           margin-bottom: 10px;
         }
@@ -98,36 +98,22 @@
   }
 }
 
-// Menu item rendered as a small embossed button with an icon (e.g. GitHub)
-.menu__button {
+// Icon-only menu link (e.g. GitHub): the icon in the link colour with the link letterpress
+.menu__icon {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 3px 13px 3px 11px;
-  line-height: 1.5;
   color: var(--link);
-  border-radius: 8px;
-  border: 1px solid var(--border-color);
-  background: var(--surface) var(--gloss);
-  box-shadow: inset 0 1px 0 var(--emboss-hi), var(--shadow-sm);
-  transition: color .12s, filter .12s;
+  transition: color .12s;
 
   .icon {
-    flex: none;
-    width: 1em;
-    height: 1em;
-    // same emboss as link text (text-shadow does not apply to SVG)
-    filter: drop-shadow(0 1px 0 var(--emboss-link-c, transparent));
+    width: 1.35em;
+    height: 1.35em;
+    // text-shadow does not apply to SVG, so mirror --text-emboss-link with drop-shadows
+    filter: drop-shadow(0 1px 0 var(--emboss-link-c, transparent))
+            drop-shadow(0 -1px 0 var(--emboss-link-top-c, transparent));
   }
 
   &:hover {
     color: var(--link-hover, var(--link));
-    filter: brightness(1.03);
-  }
-
-  &:active {
-    transform: translateY(1px);
-    box-shadow: inset 0 1px 2px var(--emboss-lo);
   }
 }
-
