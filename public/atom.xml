@@ -790,7 +790,7 @@ Since September of 2025, Apple has been changing longstanding norms about how th
         <id>https://lynndotpy.dev/posts/reso-intro/</id>
         
         <summary type="html">&lt;p&gt;Reso is a circuit design language and simulator where the inputs and outputs are bitmap images!&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;/posts/images/reso_logo.gif&quot; alt=&quot;Reso logo, incrementing over a truth table in an artistically-crafted circuit. Outputting AND, OR, and XOR to the diamonds.&quot; title=&quot;Reso logo, incrementing over a truth table in an artistically-crafted circuit. Outputting AND, OR, and XOR to the diamonds. &quot; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/posts/images/reso_logo.gif&quot; alt=&quot;Reso logo, incrementing over a truth table in an artistically-crafted circuit. Outputting AND, OR, and XOR to the diamonds.&quot; title=&quot;Reso logo, incrementing over a truth table in an artistically-crafted circuit. Outputting AND, OR, and XOR to the diamonds.&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;Reso is a pet project of mine that I&#39;ve been working on in my free time for a little while. This logo is actually an animation of the execution of a Reso circuit.&lt;/p&gt;</summary>
         
     </entry>

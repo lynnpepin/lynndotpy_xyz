@@ -10,7 +10,7 @@ tags  = ["project", "python", "reso"]
 
 Reso is a circuit design language and simulator where the inputs and outputs are bitmap images!
 
-![Reso logo, incrementing over a truth table in an artistically-crafted circuit. Outputting AND, OR, and XOR to the diamonds.](/posts/images/reso_logo.gif "Reso logo, incrementing over a truth table in an artistically-crafted circuit. Outputting AND, OR, and XOR to the diamonds. ")
+![Reso logo, incrementing over a truth table in an artistically-crafted circuit. Outputting AND, OR, and XOR to the diamonds.](/posts/images/reso_logo.gif "Reso logo, incrementing over a truth table in an artistically-crafted circuit. Outputting AND, OR, and XOR to the diamonds.")
 
 
 Reso is a pet project of mine that I've been working on in my free time for a little while. This logo is actually an animation of the execution of a Reso circuit.
@@ -20,7 +20,7 @@ Reso is a pet project of mine that I've been working on in my free time for a li
 
 * For the math nerds: Reso is a circuit design language and simulator that allows you to define an undirected boolean computational graph by connecting contiguous regions of colored elements in a 2D map.
 
-* For the engineering nerds: Reso is a useless, slow, minimal-feature digital logic simulator where you build wires and gates out of pixels! Its only redeeming qualities are that it's fun, pretty, and maybe a fun project to reimpliment in Rust.
+* For the engineering nerds: Reso is a useless, slow, minimal-feature digital logic simulator where you build wires and gates out of pixels! Its only redeeming qualities are that it's fun, pretty, and maybe a fun project to reimplement in Rust.
 
 Reso is inspired by:
 
@@ -29,7 +29,7 @@ Reso is inspired by:
  * The many hours I spent debugging my awful Redstone circuit.
  * Python and C.
  
-Reso is inspired by Python in the sense that, just as Python is akin to "executable pseudocode", Reso was inspired by wishing I could execute bitmap-images that made my Redstone circuit.
+Reso is inspired by Python in the sense that, just as Python is akin to "executable pseudocode", Reso was inspired by wishing I could execute bitmap images that made my Redstone circuit.
 
 Reso was inspired by C in the sense that C is simple enough that one can understand it *entirely*. It's a small enough language to hold every feature and the standard libraries in your head. I wanted Reso to be the same in that regard.
 
@@ -40,7 +40,7 @@ Now, before I write more of this blog post, don't let me fool you! Reso isn't go
  * It's inaccessible to those who have full color vision, because I foolishly chose colors for elements that are way too similar on most monitors. (Lime and teal).
  * It's very slow, because I prioritized code quality and readability over speed
  * It's very slow, because I used Python
- * The code quality and readability is poor
+ * The code quality and readability are poor
  * It is not interactive, unlike actually useful digital logic design software.
  
 Ew, right?! This means that Reso is software made *entirely for fun!* And it isn't even a video game!
@@ -49,9 +49,9 @@ With that out of the way, I'm happy you're still reading this blog post! Now tha
 
 # Reso circuits 101
 
-I'll assume you -- the reader -- is already familiar with digital logic circuits. That is, you should be comfortable with:
+I'll assume you -- the reader -- are already familiar with digital logic circuits. That is, you should be comfortable with:
 
-1. What 'True' and 'False' means.
+1. What 'True' and 'False' mean.
 2. What `AND`, `XOR`, `OR`, and `NOT` gates are.
 3. The fact that you can build a computer from these if you put your mind to it!!
 
@@ -89,7 +89,7 @@ Two colors (dark and bright teal) are dedicated to logical-AND and logical-XOR.
 
 It'd be nice if we could just connect a wire blob to, say, a logical-XOR blob, but then we'd lack directionality! How would we tell input from output wires? Reso circuits are defined by adjacencies of pixel blobs, and that is inherently undirected.
 
-So, to cheat,  we use purple to add input and output nodes for logic. This adds directionality as-needed. With that out of the way...
+So, to cheat, we use purple to add input and output nodes for logic. This adds directionality as-needed. With that out of the way...
 
 
 # Logic gates in Reso
@@ -119,9 +119,9 @@ Note that the blue and orange wires here cross over one another diagonally: A ne
 ![Three Reso clocks forming an 8 bit counter.](/posts/images/reso_clock.png "Three Reso clocks forming an 8 bit counter.")
 
 
-Clocks are rather easy to build for small periods. This is a small, 3-bit (8 value) counter, formed from three digital clocks. An edge-triggered flip-flop can be used to double the period of a clock , but I didn't do that here, because these are small and simple enough.
+Clocks are rather easy to build for small periods. This is a small, 3-bit (8 value) counter, formed from three digital clocks. An edge-triggered flip-flop can be used to double the period of a clock, but I didn't do that here, because these are small and simple enough.
 
-Note the timing of these things. We add an input/output pair at the edge to prevent someone from accidentally messing with the clock from setting the output wire "on". This causes a delay of one timestep, which is accounted for in the design of the clock. The minimum period for a clock is 2 timesteps (i.e. on for one timestep, off for one timestep.)
+Note the timing of these things. We add an input/output pair at the edge to prevent someone from accidentally messing with the clock by setting the output wire "on". This causes a delay of one timestep, which is accounted for in the design of the clock. The minimum period for a clock is 2 timesteps (i.e. on for one timestep, off for one timestep.)
 
 # The rest?
 
