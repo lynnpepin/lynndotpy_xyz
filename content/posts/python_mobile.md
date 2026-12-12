@@ -1,6 +1,7 @@
 +++
 title = "Python on your phone sucks less with ooo.py and the -i flag"
 date = 2022-05-22
+description = "A tiny startup script with short-named imports makes the Python REPL bearable on a phone keyboard."
 
 aliases = ["posts/python_mobile.html"]
 
