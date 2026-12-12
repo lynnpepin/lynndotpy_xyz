@@ -43,7 +43,7 @@ What am I up to nowadays?
 
 I took a sabbatical over 2026, spending the first half of the year working on personal projects including the videogame [Demake86](https://carrion.0xpossum.dev/demake86/) and the iOS keyboard [JoeysBoard](https://joeysboard.app/). I travelled through August to visit family and old friends, and I spent the ember months hiking peaks along the Appalachian Trail.
 
-Before that, I spent three and a half years as a full-stack engineer at Solventum (formerly 3M Health Care). And for four years before that, I was a PhD student at UConn researching AI for cybersecurity and connected autonomous vehicles, leaving early with a master's. You can reed more about my professional timeline and academic publications on my [career page](/career/). 
+Before that, I spent three and a half years as a full-stack engineer at Solventum (formerly 3M Health Care). And for four years before that, I was a PhD student at UConn researching AI for cybersecurity and connected autonomous vehicles, leaving early with a master's. You can read more about my professional timeline and academic publications on my [career page](/career/). 
 
 ---
 
@@ -54,7 +54,7 @@ Please feel free to reach out and say hi :)
 
 - I've been called a "computer clown", a "delicate linux flower", and a "phd dropout".
 - I'm a generalist, but my favorite languages are Rust, Python, TypeScript, and Go.
-- Languages I am comfortable-and-experienced in, but would not be my first choice with other factors eing equal, are C#, Java, Racket, and Swift.
+- Languages I am comfortable-and-experienced in, but would not be my first choice with other factors being equal, are C#, Java, Racket, and Swift.
 - I have been using Godot since 2017. I am quite fond of Godot.
 - I very much like to hike.
 - I am a fan of the ocarina musical instrument.
