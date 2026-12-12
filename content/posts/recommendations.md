@@ -206,7 +206,7 @@ I use [Porkbun](https://porkbun.com/) for domains and [Fastmail](https://app.fas
 
 I chose Fastmail after using ProtonMail and Tutanota for some time. The latter two make a lot of inconvenience as part of their "encrypted email" offering, but I only wanted to move from Gmail because I wanted a service that doesn't scan my emails for marketing. My threat model doesn't need my emails to be resistant to espionage or subpoenas.
 
-The setup for using custom domains on Fastmail is a bit involved, but that's because I purchased them through IWantMyName rather than through Fastmail.
+The setup for using custom domains on Fastmail is a bit involved, because I bought my domains through a separate registrar rather than through Fastmail.
 
 I also chose Fastmail because it was able to replace a lot of what I used NextCloud for. Fastmail supports CalDAV and CardDAV, which lets me sync my contacts, calendars, and reminders easily across all the major desktop and mobile operating systems. (Yes, even iOS and MacOS!)
 
