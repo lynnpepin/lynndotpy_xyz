@@ -1,6 +1,7 @@
 +++
 title = "Opt out of Discord's arbitration clause by sending a quick email. (Template included)"
 date = 2023-03-08
+description = "Discord's terms make you settle disputes by arbitration instead of in court, but you can opt out by email. Here's a template."
 
 aliases = ["posts/discord_optout_2023.html"]
 
