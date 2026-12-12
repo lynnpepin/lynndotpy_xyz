@@ -193,12 +193,14 @@ $fx-magenta-950: #24131D;
 
   --emboss-hi: #{rgba($fx-paper, .045)};
   --emboss-lo: #{rgba($fx-black, .5)};
-  --text-emboss-soft: 0 1px 0 #{rgba($fx-black, .32)}, 0 -1px 0 #{rgba($fx-black, .18)};
-  --emboss-link-c: #{rgba($fx-black, .49)};
-  --emboss-link-top-c: #{rgba($fx-black, .3)};
+  // Engraved, as in light mode: a faint light catch along the bottom edge and a
+  // darker shadow along the top, so text reads as cut into the surface.
+  --text-emboss-soft: 0 1px 0 #{rgba($fx-paper, .035)}, 0 -1px 0 #{rgba($fx-black, .28)};
+  --emboss-link-c: #{rgba($fx-paper, .05)};
+  --emboss-link-top-c: #{rgba($fx-black, .36)};
   --text-emboss-link: 0 1px 0 var(--emboss-link-c), 0 -1px 0 var(--emboss-link-top-c);
-  --text-emboss: 0 1px 0 #{rgba($fx-black, .55)}, 0 -1px 0 #{rgba($fx-black, .32)};
-  --text-emboss-heading: 0 1px 0 #{rgba($fx-black, .7)}, 0 -1px 0 #{rgba($fx-black, .45)};
+  --text-emboss: 0 1px 0 #{rgba($fx-paper, .06)}, 0 -1px 0 #{rgba($fx-black, .42)};
+  --text-emboss-heading: 0 1px 0 #{rgba($fx-paper, .08)}, 0 -1px 0 #{rgba($fx-black, .55)};
   --shadow-sm: 0 1px 2px #{rgba($fx-black, .35)};
   --shadow-md: 0 2px 4px #{rgba($fx-black, .25)}, 0 12px 28px -8px #{rgba($fx-black, .55)};
   // kept faint: on dark surfaces a stronger sheen reads as a visible light band
