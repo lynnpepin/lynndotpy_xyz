@@ -1,6 +1,7 @@
 +++
 title = "Things I read, 2022"
 date = 2023-02-13
+description = "What I read, watched, played and listened to after leaving my PhD in 2022."
 
 aliases = ["posts/reading_2022.html"]
 
