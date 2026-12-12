@@ -29,7 +29,7 @@ Reso is inspired by:
  * The many hours I spent debugging my awful Redstone circuit.
  * Python and C.
  
-Reso is inspired by Python in the sense that, just as Python is akin to "executable pseudocode", Reso was inspired by wishing I could execute bitmap images that made my Redstone circuit.
+Reso is inspired by Python in the sense that Python is "executable pseudocode", and I wished I could execute the bitmap images I drew of my Redstone circuits.
 
 Reso was inspired by C in the sense that C is simple enough that one can understand it *entirely*. It's a small enough language to hold every feature and the standard libraries in your head. I wanted Reso to be the same in that regard.
 
