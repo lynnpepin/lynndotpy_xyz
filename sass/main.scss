@@ -819,3 +819,19 @@ a.project-card {
     display: block;
   }
 }
+
+// Front-page intro blurb (body of content/_index.md), above the post list
+.home-intro {
+  margin: 0 0 40px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 1px 0 var(--emboss-hi);
+
+  p:first-child {
+    margin-top: 0;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}

@@ -18,46 +18,47 @@ aliases = ["/about.html/"]
 lynn pepin ❖ 1996 ❖ based in Connecticut 
 </div>
 
-| | |
-|-|-|
-| email  |[&#108;&#121;&#110;&#110;&#064;&#108;&#121;&#110;&#110;&#100;&#111;&#116;&#112;&#121;&#046;&#100;&#101;&#118;](mailto:&#108;&#121;&#110;&#110;&#064;&#108;&#121;&#110;&#110;&#100;&#111;&#116;&#112;&#121;&#046;&#100;&#101;&#118;)|
-| mastodon | [lynndotpy@mastodon.social](https://mastodon.social/@lynndotpy) |
-| git origin |  [github.com/lynnpepin](https://github.com/lynnpepin/)  |
-| Most recent release | [Demake86](https://carrion.0xpossum.dev/demake86/), a tiny Metroidvania |
+
+|              |                                                                                                                                                                                                                                     |
+| ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| email        | [&#108;&#121;&#110;&#110;&#064;&#108;&#121;&#110;&#110;&#100;&#111;&#116;&#112;&#121;&#046;&#100;&#101;&#118;](mailto:&#108;&#121;&#110;&#110;&#064;&#108;&#121;&#110;&#110;&#100;&#111;&#116;&#112;&#121;&#046;&#100;&#101;&#118;) |
+| mastodon     | [lynndotpy@mastodon.social](https://mastodon.social/@lynndotpy)                                                                                                                                                                     |
+| git origin   | [github.com/lynnpepin](https://github.com/lynnpepin/)                                                                                                                                                                               |
+| last updated | *2026, December 11th*.                                                                                                                                                                                                              |
+
+
+Researcher in artificial intelligence with an interest in cyber-security, with a research interest in connected autonomous vehicles. Software engineer with an emphasis on the "engineer" part, data-scientist with an emphasis on the "science" part. 
+
+I grew up on the "old internet" of the 00s; I've been tinkering with code since I was nine and using Linux since I was twelve. I like to write posts with **lists** and **formatting** and **summaries** at the top which unfortunately look like "slop". 
+
+I spend a lot of time creating on the computer; you can see more on my [projects](/projects/) page, and a small sampling of my digital art on my [Cara gallery](https://cara.app/opossumcarrion).
+
+I believe computing for data science and visualization has a social role [not unlike cryptography](https://web.cs.ucdavis.edu/~rogaway/papers/moral-fn.pdf). Outside of my employ, I sysadmin for a few online communities, run small security workshops, and do data analysis for local housing activism.
+
+This page is mostly a blog to host my posts. You can see a list of writings and ramblings in [the archive](/archive/).
 
 ---
 
-Software engineer with an emphasis on the "engineer" part, data-scientist with an emphasis on the "science" part. I do my best work while hiking. I like to use Python and Rust especially. Feel free to reach out and say hi :)
+What am I up to nowadays?
+
+I took a sabbatical over 2026, spending the first half of the year working on personal projects including the videogame [Demake86](https://carrion.0xpossum.dev/demake86/) and the iOS keyboard [JoeysBoard](https://joeysboard.app/). I travelled through August to visit family and old friends, and I spent the ember months hiking peaks along the Appalachian Trail.
+
+Before that, I spent three and a half years as a full-stack engineer at Solventum (formerly 3M Health Care). And for four years before that, I was a PhD student at UConn researching AI for cybersecurity and connected autonomous vehicles, leaving early with a master's. You can reed more about my professional timeline and academic publications on my [career page](/career/). 
+
+---
+
+Please feel free to reach out and say hi :)
 
 <details>
-<summary>Some more things about me:</summary>
+<summary>Some more fun details:</summary>
 
-- i've been called a "computer clown", a "delicate linux flower", and a "phd dropout"
-- big fan of opossums and crows
-- uconn alum
-- things i currently do:
-  - full-stack with Angular, C#/.NET, and postgres
-  - datascience with python, for work and for activism
-  - rust and godot during side projects
-  - art and gamedev
-- things i used to do:
-  - research in cybersecurity and machine learning
-  - tutor
-  - consulting, especially for linux sysadmin and python
-  - cryptography
-- art tools i love to work with:
-  - procreate and GIMP
-  - blender and godot
-- languages:
-  - rust fan
-  - python enjoyer
-  - javascript tolerator
-  - reformed java dev, now in C#/.NET
-  - bash, of course. what else are you going to do, haha. fish?
+- I've been called a "computer clown", a "delicate linux flower", and a "phd dropout".
+- I'm a generalist, but my favorite languages are Rust, Python, TypeScript, and Go.
+- Languages I am comfortable-and-experienced in, but would not be my first choice with other factors eing equal, are C#, Java, Racket, and Swift.
+- I have been using Godot since 2017. I am quite fond of Godot.
+- I very much like to hike.
+- I am a fan of the ocarina musical instrument.
 
 
-Between 2020 and 2023, this site ran on my [diy-static-site-generator](https://github.com/lynnpepin/diy-static-site-generator) from 2020 to 2023 until I switched to [Zola](https://getzola.org).
+Between 2020 and 2023, this site ran on my [diy-static-site-generator](https://github.com/lynnpepin/diy-static-site-generator), until I switched to [Zola](https://getzola.org). My theme has seen several redesigns, most notably in 2020, 2023 in my swap to Zola, and 2024 before I settled on new colors. I revamped this theme to its most recent iteration in the end of 2026.
 </details>
-
-
----

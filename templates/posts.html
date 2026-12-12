@@ -52,6 +52,12 @@
     <div class="content">
         {% block content %}
         <div class="posts">
+            {#- Intro blurb: the body of the rendered section's _index.md, on its first page only -#}
+            {%- if section.content and (not paginator or paginator.current_index == 1) %}
+            <div class="home-intro">
+                {{ section.content | safe }}
+            </div>
+            {%- endif %}
             <!-- This points `index.html` to `posts` -->
             {% set section = get_section(path="posts/_index.md") %}
             {%- if paginator %}
