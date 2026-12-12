@@ -1,5 +1,5 @@
 // Logo: a web-2.0 glossy pill filled with a 2020s mesh/swirl gradient,
-// mostly orange with a streak of teal. Static; it swirls only on hover.
+// mostly orange with a streak of teal. Static; it brightens on hover.
 // The conic layer's angle is an @property so it can animate.
 @property --logo-swirl {
   syntax: '<angle>';
@@ -53,27 +53,33 @@
     pointer-events: none;
   }
 
+  // Simple light-up on hover.
   &:hover {
-    filter: saturate(1.1) brightness(1.04);
-    animation: logo-swirl 6s linear infinite;
+    filter: saturate(1.15) brightness(1.15);
   }
+
+  // Old swirl-on-hover animation, disabled:
+  // &:hover {
+  //   filter: saturate(1.1) brightness(1.04);
+  //   animation: logo-swirl 6s linear infinite;
+  // }
 
   &:active {
     transform: translateY(1px);
   }
 
-  @media (prefers-reduced-motion: reduce) {
-    &:hover {
-      animation: none;
-    }
-  }
+  // @media (prefers-reduced-motion: reduce) {
+  //   &:hover {
+  //     animation: none;
+  //   }
+  // }
 }
 
-@keyframes logo-swirl {
-  from {
-    --logo-swirl: 30deg;
-  }
-  to {
-    --logo-swirl: 390deg;
-  }
-}
+// @keyframes logo-swirl {
+//   from {
+//     --logo-swirl: 30deg;
+//   }
+//   to {
+//     --logo-swirl: 390deg;
+//   }
+// }
