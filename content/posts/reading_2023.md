@@ -32,7 +32,7 @@ I think of science as the best-effort cultural practice of knowledgemaking. I'd 
 
 This is why doing research, writing journal articles, public outreach, and teaching classes are all jobs of A Scientist.
 
-I understood that the Academic Science to which I belonged follows a single (flawed) tradition of knowledge ("the scientific method") which can be traced back only a few thousand years. But I also knew that humanity worldwide had developed other ways of gaining and communicating knowledge, in the form of songs and stories, and much later, writing. That is to say, Academic Science was not the only science.
+I understood that the Academic Science to which I belonged follows a single (flawed) tradition of knowledge ("the scientific method") which can be traced back only a few hundred years. But I also knew that humanity worldwide had developed other ways of gaining and communicating knowledge, in the form of songs and stories, and much later, writing. That is to say, Academic Science was not the only science.
 
 The only other major lineages of Science that I knew of (and took seriously) were Indigenous practices. I vaguely knew that a huge amount of our medicinal and agricultural knowledge could be traced to Indigenous people. More recently, Indigenous knowledge was able to supersede common scientific understanding, such as the practice of controlled burns.
 
