@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img">
+<style>
+.bg{fill:#FFFCF0} .edge{fill:none;stroke:#DAD8CE;stroke-width:1.5}
+.ink{fill:#100F0F} .soft{fill:#6F6E69} .accent{fill:#AF3029}
+.ghost{fill:#100F0F;fill-opacity:.11} .ghost-o{fill:#100F0F;fill-opacity:.11;stroke:#AF3029;stroke-width:1.5;stroke-dasharray:4 3}
+.outline{fill:none;stroke:#AF3029;stroke-width:2.5;stroke-dasharray:8 5;vector-effect:non-scaling-stroke}
+.lens{fill:#F2F0E5} .ring{fill:none;stroke:#AF3029;stroke-width:2}
+.ring-soft{fill:none;stroke:#AF3029;stroke-width:1.5;stroke-opacity:.55}
+.rule{stroke:#DAD8CE;stroke-width:1.5}
+.grid{stroke:#100F0F;stroke-opacity:.06;stroke-width:1}
+@media (prefers-color-scheme: dark){
+.bg{fill:#18222B} .edge{stroke:#2A333B}
+.ink{fill:#CECDC3} .soft{fill:#9F9D96} .accent{fill:#E8705F}
+.ghost,.ghost-o{fill:#CECDC3;fill-opacity:.13} .ghost-o{stroke:#E8705F}
+.outline,.ring,.ring-soft{stroke:#E8705F}
+.lens{fill:#1E2830} .rule{stroke:#2A333B} .grid{stroke:#FFFCF0;stroke-opacity:.05}
+}
+</style>
+<defs>
+<path id="ao" d="M10 0 261 -668H366L616 0H516L464 -146H162L110 0ZM190 -227H436L313 -573Z"/>
+<path id="ar" d="M93 0H41L36 -2L31 -4L27 -8L24 -12L22 -17L21 -22V-27L22 -32L255 -652L259 -659L263 -663L267 -666L272 -667L278 -668H349L357 -667L362 -665L366 -661L369 -657L372 -652L605 -29V-24V-19L603 -14L600 -9L596 -5L592 -2L587 -1L581 0H533L525 -1L520 -4L516 -7L513 -11L510 -16L464 -146H164H162L116 -16L112 -9L108 -5L103 -2L98 -1ZM313 -573 190 -227H436Z"/>
+<clipPath id="zc"><rect x="405.5" y="101.5" width="369.0" height="297.0" rx="16"/></clipPath>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="500" rx="22"/>
+<rect class="edge" x=".75" y=".75" width="1198.5" height="498.5" rx="21.25"/>
+<line class="ring-soft" x1="769.8" y1="106.2" x2="838.5" y2="276.3"/><line class="ring-soft" x1="769.8" y1="393.8" x2="838.5" y2="430.1"/>
+<!-- big letters -->
+<g transform="translate(68 418) scale(0.48)"><use href="#ao" class="ink"/></g>
+<g transform="translate(841 418) scale(0.48)"><use href="#ar" class="ink"/></g>
+<rect class="ring-soft" x="836.2" y="274.0" width="196.8" height="158.4" rx="8"/>
+<!-- zoom -->
+<g clip-path="url(#zc)">
+<rect class="lens" x="405.5" y="101.5" width="369.0" height="297.0"/>
+<line class="grid" x1="405.5" y1="101.5" x2="774.5" y2="101.5"/><line class="grid" x1="405.5" y1="146.5" x2="774.5" y2="146.5"/><line class="grid" x1="405.5" y1="191.5" x2="774.5" y2="191.5"/><line class="grid" x1="405.5" y1="236.5" x2="774.5" y2="236.5"/><line class="grid" x1="405.5" y1="281.5" x2="774.5" y2="281.5"/><line class="grid" x1="405.5" y1="326.5" x2="774.5" y2="326.5"/><line class="grid" x1="405.5" y1="371.5" x2="774.5" y2="371.5"/>
+<line class="grid" x1="414.5" y1="101.5" x2="414.5" y2="398.5"/><line class="grid" x1="459.5" y1="101.5" x2="459.5" y2="398.5"/><line class="grid" x1="504.5" y1="101.5" x2="504.5" y2="398.5"/><line class="grid" x1="549.5" y1="101.5" x2="549.5" y2="398.5"/><line class="grid" x1="594.5" y1="101.5" x2="594.5" y2="398.5"/><line class="grid" x1="639.5" y1="101.5" x2="639.5" y2="398.5"/><line class="grid" x1="684.5" y1="101.5" x2="684.5" y2="398.5"/><line class="grid" x1="729.5" y1="101.5" x2="729.5" y2="398.5"/><line class="grid" x1="774.5" y1="101.5" x2="774.5" y2="398.5"/>
+<g transform="translate(414.50 371.50) scale(0.9)">
+<use href="#ao" class="ghost"/>
+<use href="#ar" class="ink"/>
+<use href="#ao" class="outline"/>
+</g>
+</g>
+<rect class="ring" x="405.5" y="101.5" width="369.0" height="297.0" rx="16"/>
+
+</svg>

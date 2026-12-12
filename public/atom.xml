@@ -19,6 +19,7 @@
         <id>https://lynndotpy.dev/posts/rounded-atkinson-hyperlegible-next/</id>
         
         <summary type="html">&lt;p&gt;I took the excellent &lt;a rel=&quot;external&quot; href=&quot;https://en.wikipedia.org/wiki/Atkinson_Hyperlegible&quot;&gt;Atkinson Hyperlegible&lt;/a&gt; font from &lt;a rel=&quot;external&quot; href=&quot;https://www.brailleinstitute.org/freefont/&quot;&gt;the Braille Institute&lt;/a&gt; and used a script to round its corners to make it more like &lt;a rel=&quot;external&quot; href=&quot;https://fonts.adobe.com/fonts/nunito&quot;&gt;Nunito&lt;/a&gt;. As of this post, I use this new typeface everywhere on this site.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;/posts/images/atkinson_round_comparison.svg&quot; alt=&quot;The letter A in Atkinson Hyperlegible Next and in Atkinson Round, with a close-up of the bottom-left of the A and its crossbar, showing the original outline over the rounded shape.&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;You can &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lynnpepin/lynndotpy_xyz/tree/main/static/fonts/atkinson-round&quot;&gt;download the rounded variant of Atkinson Hyperlegible Next&lt;/a&gt; here.&lt;/p&gt;</summary>
         
     </entry>
