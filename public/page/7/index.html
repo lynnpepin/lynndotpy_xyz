@@ -68,10 +68,10 @@
             <!-- This points `index.html` to `posts` -->
             
                 <div class="post on-list">
-                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/python-mobile/">Python on your phone sucks less with `ooo.py` and the `-i` flag.</a></h1>
+                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/reso-2023/">Reso: Rewritten in Rust and now 20000x faster!!</a></h1>
     <div class="post-meta-inline">
         <span class="post-date">
-            2022-05-22
+            2024-01-13
         </span>
 
     </div>
@@ -79,109 +79,22 @@
     
         <span class="post-tags-inline">
                 :: tags:&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/how-to/">#how-to</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/python/">#python</a></span>
-    
-
-                    
-        <div class="post-content">
-            <blockquote>
-<p><strong>TLDR:</strong> Copy the script below, and run it as <code>python -i ooo.py</code>. This will give you a bunch of useful imports with short aliases, and throw you into an interactive shell.</p>
-</blockquote>
-<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span style="color: #9ECBFF;">&#39;&#39;&#39;Run as `python3 -i ooo.py`</span></span>
-<span class="giallo-l"></span>
-<span class="giallo-l"><span style="color: #9ECBFF;">I use this when writing Python scripts on my phone (through Termux). The point is to minimize the keypresses needed when writing Python on a phone.</span></span>
-<span class="giallo-l"></span>
-<span class="giallo-l"><span style="color: #9ECBFF;">This will start Python, import a bunch of modules with short names, and then throw you into an interpreter.</span></span>
-<span class="giallo-l"><span style="color: #9ECBFF;">&#39;&#39;&#39;</span></span>
-<span class="giallo-l"></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> numpy</span><span style="color: #F97583;"> as</span><span> np</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> pandas</span><span style="color: #F97583;"> as</span><span> pd</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> math</span><span style="color: #F97583;"> as</span><span> mt</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> random</span><span style="color: #F97583;"> as</span><span> rd</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> time</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> itertools</span><span style="color: #F97583;"> as</span><span> it</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> functools</span><span style="color: #F97583;"> as</span><span> ft</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> re</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> os</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> sys</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> glob</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> pickle</span><span style="color: #F97583;"> as</span><span> pl</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> hashlib</span><span style="color: #F97583;"> as</span><span> hl</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> secrets</span><span style="color: #F97583;"> as</span><span> ss</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> socket</span><span style="color: #F97583;"> as</span><span> sk</span></span>
-<span class="giallo-l"></span>
-<span class="giallo-l"><span style="color: #79B8FF;">print</span><span>(</span><span style="color: #9ECBFF;">&quot;imported numpy as np, pandas as pd, math as mt, random as rd, time, itertools as it, functools as ft, re, os, sys, glob, pickle as pl, hashlib as hl, secrets as ss, and socket as sk!&quot;</span><span>)</span></span>
-<span class="giallo-l"></span>
-<span class="giallo-l"><span>A</span><span style="color: #F97583;"> =</span><span> np.array</span></span>
-<span class="giallo-l"></span>
-<span class="giallo-l"><span style="color: #79B8FF;">PI</span><span style="color: #F97583;"> =</span><span> mt.pi</span></span>
-<span class="giallo-l"><span style="color: #79B8FF;">TAU</span><span style="color: #F97583;"> =</span><span> mt.tau</span></span>
-<span class="giallo-l"><span>E</span><span style="color: #F97583;"> =</span><span> mt.e</span></span>
-<span class="giallo-l"></span>
-<span class="giallo-l"><span style="color: #79B8FF;">print</span><span>(</span><span style="color: #9ECBFF;">&quot;Constants available: PI, TAU, E .&quot;</span><span>)</span></span>
-<span class="giallo-l"></span>
-<span class="giallo-l"><span>H</span><span style="color: #F97583;"> =</span><span style="color: #79B8FF;"> help</span></span>
-<span class="giallo-l"><span>Q</span><span style="color: #F97583;"> =</span><span style="color: #79B8FF;"> quit</span></span>
-<span class="giallo-l"></span>
-<span class="giallo-l"><span style="color: #79B8FF;">print</span><span>(</span><span style="color: #9ECBFF;">&quot;Functions `help(...)` and `quit()` available as `H(...)` and `Q()`.&quot;</span><span>)</span></span></code></pre>
-        </div>
-        <div>
-            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
-            <a class="read-more button" href="https://lynndotpy.dev/posts/python-mobile/">
-                <span class="button__text">Read more</span>&nbsp;
-                <span class="button__icon">&#8617;&#xFE0E;</span>
-            </a>
-        </div>
-    
-
-                </div>
-                <!--
-                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
-                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
-                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
-                -->
-            
-                <div class="post on-list">
-                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/linear-sorting/">You can sort in linear time!</a></h1>
-    <div class="post-meta-inline">
-        <span class="post-date">
-            2022-01-07
-        </span>
-
-    </div>
-
-    
-        <span class="post-tags-inline">
-                :: tags:&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a>&nbsp;
                 <a class="post-tag" href="https://lynndotpy.dev/tags/project/">#project</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/python/">#python</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/reso/">#reso</a>&nbsp;
                 <a class="post-tag" href="https://lynndotpy.dev/tags/rust/">#rust</a></span>
     
 
                     
         <div class="post-content">
-            <figure class="center"><img src="https://lynndotpy.dev/posts/images/countsort_graph.jpeg" alt="A log-scale graph showing the runtime (ns) of sorting N elements for different integer depths. They all show a trend towards linear runtime for large N." style="width:70%" decoding="async" loading="lazy"/><figcaption class="center">A log-scale graph showing the linear runtime of count-sort</figcaption></figure>
-<blockquote>
-<p><strong>TLDR:</strong> Yes-- you can sort numbers in linear time. Yes, including floats! The proof that you can sort in $O(n \log n)$ time is still true, but that assumes you're sorting on the infinite set of real numbers (or integers.) We can sort in linear time because we work with finite sets: Floats and ints.  The algorithm is very simple, and is called counting sort (or bin sort or radix sort.)</p>
-<p>See the Python notebook wrapping an unoptimized Rust countsort implementation:</p>
+            <blockquote>
+<p><strong>tldr:</strong> Reso has been re-implemented in Rust, deprecating the Python original. The underlying datastructure is new, with an incidence-map based algorithm. This makes Reso very fast, at about 20000x faster than the original in some cases.</p>
 </blockquote>
-<p>--</p>
-<p>Is this truly $O(n)$? Yes!</p>
-<ul>
-<li>Counting sort is not a randomized algorithm, it always outputs the correct solution.</li>
-<li>Counting sort is not a parallelized algorithm. (And you can't use parallelism to speed past a worst-case big-O run time anyway!)</li>
-<li>Counting sort is not an amortized algorithm. It is truly $O(n)$, not 'expected' or 'amortized' $O(n)$.</li>
-<li>Counting sort is technically $Θ(n)$, that is, the worst and best case running time is linear.</li>
-<li>This can be used in the real world.</li>
-<li>However, it is not an in-place sorting algorithm.</li>
-</ul>
+<p>Reso is a logic circuit language and simulator, <a rel="external" href="https://lynndotpy.dev/posts/reso-intro/">first written in Python</a> and now revived in Rust. It's a visual language, where inputs and outputs are both <code>.png</code> images, making MS Paint a totally appropriate IDE. :)</p>
+<p>This post assumes you already know the idea behind Reso. You can <a rel="external" href="https://github.com/resolang/reso">check Reso out on GitHub</a> and <a rel="external" href="https://crates.io/crates/reso">crates.io</a>. You can install it with <code>cargo install reso</code>.</p>
         </div>
         <div>
             <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
-            <a class="read-more button" href="https://lynndotpy.dev/posts/linear-sorting/">
+            <a class="read-more button" href="https://lynndotpy.dev/posts/reso-2023/">
                 <span class="button__text">Read more</span>&nbsp;
                 <span class="button__icon">&#8617;&#xFE0E;</span>
             </a>
@@ -196,49 +109,10 @@
                 -->
             
                 <div class="post on-list">
-                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/reso-intro/">`reso`, a colorful pixel-art circuit simulator</a></h1>
+                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/written-in-rust/">Yes, I want to know if your project is written in Rust</a></h1>
     <div class="post-meta-inline">
         <span class="post-date">
-            2021-05-15
-        </span>
-
-    </div>
-
-    
-        <span class="post-tags-inline">
-                :: tags:&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/project/">#project</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/python/">#python</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/reso/">#reso</a></span>
-    
-
-                    
-        <div class="post-content">
-            <p>Reso is a circuit design language and simulator where the inputs and outputs are bitmap images!</p>
-<p><img src="/posts/images/reso_logo.gif" alt="Reso logo, incrementing over a truth table in an artistically-crafted circuit. Outputting AND, OR, and XOR to the diamonds." title="Reso logo, incrementing over a truth table in an artistically-crafted circuit. Outputting AND, OR, and XOR to the diamonds. " /></p>
-<p>Reso is a pet project of mine that I've been working on in my free time for a little while. This logo is actually an animation of the execution of a Reso circuit.</p>
-        </div>
-        <div>
-            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
-            <a class="read-more button" href="https://lynndotpy.dev/posts/reso-intro/">
-                <span class="button__text">Read more</span>&nbsp;
-                <span class="button__icon">&#8617;&#xFE0E;</span>
-            </a>
-        </div>
-    
-
-                </div>
-                <!--
-                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
-                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
-                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
-                -->
-            
-                <div class="post on-list">
-                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/seo-dating-spam/">Oh no, dating spam sites are abusing improperly-configured internal search engines</a></h1>
-    <div class="post-meta-inline">
-        <span class="post-date">
-            2021-04-30
+            2024-01-06
         </span>
 
     </div>
@@ -247,18 +121,28 @@
         <span class="post-tags-inline">
                 :: tags:&nbsp;
                 <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/security/">#security</a></span>
+                <a class="post-tag" href="https://lynndotpy.dev/tags/rust/">#rust</a></span>
     
 
                     
         <div class="post-content">
             <blockquote>
-<p><strong>tldr:</strong>  Malicious entities are abusing sites internal search engines to promote their own URLs. This effectively allows them to advertise using the target site's domain in the search results of major search engines. If you own such a site, fix this by putting a <code>disallow</code> entry in your <code>robots.txt</code>, or adding the <code>noindex</code> meta tag.</p>
+<p><strong>tldr-tldr:</strong> If your project is written in Rust, it's probably <strong>easy to install</strong>, <strong>fast</strong>, and because <strong>Rust is here to stay,</strong> it's unlikely to die a premature death.</p>
 </blockquote>
+<hr />
+<blockquote>
+<p><strong>tldr:</strong> A post is titled "My cool new thing, written in Rust." The top comment asks, "Why should I care that it's written in Rust?"</p>
+<p>Well, I care! I love knowing when something is written in Rust. The main thing is that it's probably easy to <code>cargo install your_cool_new_thing</code>. I can't say the same for anything asking me to interact with <code>npm</code>, <code>pip</code>, <code>make</code>, <code>apt</code>, flatpaks or appimages, etc.</p>
+<p>This post starts with a diatribe about <code>pip</code> and <code>npm</code>, evangelizing the virtues of <code>cargo</code>. The other benefits listed are the performance benefits from Rust's memory safety, and reassurances that Rust won't die anything soon (meaning it won't drag other projects down with it.)</p>
+<p>So, yes, I want to know your thing is written in Rust!</p>
+</blockquote>
+<p>Over the past few years, line after line, project after project, I've become one of those annoying Rust evangelists. It's hard to go back to the old way of doing things, and a big reason is <code>cargo</code>.</p>
+<p>On occasion, a new Rust project will be posted to a site like <a rel="external" href="https://lobste.rs/s/hheh5v/cli_email_client_written_rust">lobste.rs</a>, with a title like "A <code>$THING</code>, written in Rust". Somone will invariable reply "Why should I care it's written in Rust?"</p>
+<p>Well, I care, and this is why.</p>
         </div>
         <div>
             <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
-            <a class="read-more button" href="https://lynndotpy.dev/posts/seo-dating-spam/">
+            <a class="read-more button" href="https://lynndotpy.dev/posts/written-in-rust/">
                 <span class="button__text">Read more</span>&nbsp;
                 <span class="button__icon">&#8617;&#xFE0E;</span>
             </a>
@@ -273,10 +157,10 @@
                 -->
             
                 <div class="post on-list">
-                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/gimp-and-python/">GIMP &lt;3 Python! Let&#39;s make a YuGiOh rip off</a></h1>
+                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/2023-eoy-wiwo/">What I&#39;m working on, December 2023</a></h1>
     <div class="post-meta-inline">
         <span class="post-date">
-            2020-12-31
+            2023-12-14
         </span>
 
     </div>
@@ -284,25 +168,20 @@
     
         <span class="post-tags-inline">
                 :: tags:&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/gimp/">#gimp</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/how-to/">#how-to</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/project/">#project</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/python/">#python</a></span>
+                <a class="post-tag" href="https://lynndotpy.dev/tags/blog/">#blog</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a></span>
     
 
                     
         <div class="post-content">
-            <blockquote>
-<p><strong>tldr:</strong>  Open the Python-Fu console (Filters &gt; Python-Fu &gt; Console) and reference GIMP's built-in <code>pdb</code> documentation (Help &gt; Procedure browser).  A simple 'hello world' is presented:</p>
-<blockquote>
-<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span>img</span><span style="color: #F97583;"> =</span><span> gimp.image_list()[</span><span style="color: #79B8FF;">0</span><span>]</span></span>
-<span class="giallo-l"><span>title_layer</span><span style="color: #F97583;"> =</span><span> pdb.gimp_image_get_layer_by_name(img,</span><span style="color: #9ECBFF;"> &#39;Title&#39;</span><span>)</span></span>
-<span class="giallo-l"><span>pdb.gimp_text_layer_set_text(title_layer,</span><span style="color: #9ECBFF;"> &quot;Hello world!&quot;</span><span>)</span></span></code></pre></blockquote>
-</blockquote>
+            <p>2023 has been my year of Rust. I've gotten 50% of the way on my fantasy assembly language <a rel="external" href="https://github.com/lynnpepin/phantasm">Phantasm</a>, the <a rel="external" href="https://github.com/lynnpepin/reso-rust">Rust implementation of Reso</a> is nearing the <code>0.1.0</code> release. I'm also preparing a Commodore64 emulator Christmas gift for my mother in law.</p>
+<p>I've also started publishing <a rel="external" href="https://github.com/lynnpepin/arbitration-opt-out-templates">arbitration opt-out templates</a> to make it easier for people to opt out of arbitration.</p>
+<p>In projects not-even-near completion, I've been drafting up a puzzler with 5 space and 2 time dimensions, and I'm resurrecting drafts for a cryptographic hash primitive with a variable hamming weight digest.</p>
+<p>For me, my biggest side project right now is definitely Reso. I'm super proud of it. The language implementation work is done, and I'm excited to build tooling to make it easy and fun to use.</p>
         </div>
         <div>
             <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
-            <a class="read-more button" href="https://lynndotpy.dev/posts/gimp-and-python/">
+            <a class="read-more button" href="https://lynndotpy.dev/posts/2023-eoy-wiwo/">
                 <span class="button__text">Read more</span>&nbsp;
                 <span class="button__icon">&#8617;&#xFE0E;</span>
             </a>
@@ -321,6 +200,13 @@
                         <a href="https://lynndotpy.dev/page/6/">
                             <span class="button__icon">←</span>&nbsp;
                             <span class="button__text">Newer posts</span>
+                        </a>
+                    </span>
+                
+                    <span class="button next">
+                        <a href="https://lynndotpy.dev/page/8/">
+                            <span class="button__text">Older posts</span>&nbsp;
+                            <span class="button__icon">→</span>
                         </a>
                     </span>
                 </div>

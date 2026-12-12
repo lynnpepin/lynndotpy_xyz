@@ -68,10 +68,56 @@
             <!-- This points `index.html` to `posts` -->
             
                 <div class="post on-list">
-                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/2025-retrospective/">Looking back on a differently productive 2025</a></h1>
+                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/suboptimal-password-schemes/">(Pt 1) Schemes for the Passwords you Don&#39;t Put in the Password Manager</a></h1>
     <div class="post-meta-inline">
         <span class="post-date">
-            2025-12-31
+            2026-02-24
+        </span>
+
+    </div>
+
+    
+        <span class="post-tags-inline">
+                :: tags:&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/passwords/">#passwords</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/security/">#security</a></span>
+    
+
+                    
+        <div class="post-content">
+            <p>The correct answers regarding passwords are the following:</p>
+<ol>
+<li>Prefer key authentication, such as with SSH, when possible.</li>
+<li>Use TOTP 2FA when possible.</li>
+<li>Use a password manager, with strong (highly entropic) and unique passwords.</li>
+</ol>
+<p>This is all fine and dandy, but what about your computer? Your phone? Your password manager itself? These are passwords you do <em>not</em> store in your password manager, and you should memorize strong and unique passwords for these.</p>
+<p>Keeping in mind that choosing a good password is not necessarily about having high entropy. A highly-entropic source could generate "password!123" as a random, twelve-character password. The actual goal is to choose a password that your attacker is very unlikely to guess.</p>
+<p>In practice, the attacker wants to construct a distribution $P$ of passwords <em>you</em> are most likely to have, and you want to anticipate this to choose a password from the complementary distribution $P'$. It's just the case that a dedicated attacker is usually much smarter than you, and by trying to anticipate what $P'$ is, you are more likely to choose a password higher up in the ranking implied by $P$ than if you just went with a long, random one to begin with.</p>
+<p>With all that said... <em>You still need to memorize some passwords</em>. Deriving passwords has worked well for me and many others before adopting a password manager.</p>
+        </div>
+        <div>
+            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
+            <a class="read-more button" href="https://lynndotpy.dev/posts/suboptimal-password-schemes/">
+                <span class="button__text">Read more</span>&nbsp;
+                <span class="button__icon">&#8617;&#xFE0E;</span>
+            </a>
+        </div>
+    
+
+                </div>
+                <!--
+                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
+                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
+                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
+                -->
+            
+                <div class="post on-list">
+                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/digital-minimalism-two-smartphones/">Digital minimalism through two smartphones works for me</a></h1>
+    <div class="post-meta-inline">
+        <span class="post-date">
+            2026-02-14
         </span>
 
     </div>
@@ -80,168 +126,73 @@
         <span class="post-tags-inline">
                 :: tags:&nbsp;
                 <a class="post-tag" href="https://lynndotpy.dev/tags/blog/">#blog</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a></span>
-    
-
-                    
-        <div class="post-content">
-            <p>In my <a href="https://lynndotpy.dev/posts/2025-retrospective/2024_retrospective">post for 2024</a>, I took sum of a number of accomplishments and things I created. But this 2025, I produced less software. What gives?</p>
-        </div>
-        <div>
-            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
-            <a class="read-more button" href="https://lynndotpy.dev/posts/2025-retrospective/">
-                <span class="button__text">Read more</span>&nbsp;
-                <span class="button__icon">&#8617;&#xFE0E;</span>
-            </a>
-        </div>
-    
-
-                </div>
-                <!--
-                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
-                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
-                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
-                -->
-            
-                <div class="post on-list">
-                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/2024-retrospective/">Looking back on a productive 2024</a></h1>
-    <div class="post-meta-inline">
-        <span class="post-date">
-            2024-12-31
-        </span>
-
-    </div>
-
-    
-        <span class="post-tags-inline">
-                :: tags:&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/blog/">#blog</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a></span>
-    
-
-                    
-        <div class="post-content">
-            <p>Whew, 2024 was quite a year. This was a year where I had a surplus of free time. I twiddled away on Blender projects, I picked up photography and guitar, I made a new friend, and <em>Sonic the Hedgehog 3</em> released, which was maybe the highlight of my year.</p>
-<p>But this is a <em>devblog</em>, so, much as I'd love to, this won't be a <em>Sonic the Hedgehog 3</em> blogpost.</p>
-<p>In my day job, I'm still just doing fullstack dev: Docker, Postgres, C#/.NET, TypeScript, Angular, some Python, and a teensy bit of Go and Rust. It's all proprietary, so I can't tell you more here. Womp womp.</p>
-<p>But I got <em>a lot</em> done in 2024.</p>
-        </div>
-        <div>
-            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
-            <a class="read-more button" href="https://lynndotpy.dev/posts/2024-retrospective/">
-                <span class="button__text">Read more</span>&nbsp;
-                <span class="button__icon">&#8617;&#xFE0E;</span>
-            </a>
-        </div>
-    
-
-                </div>
-                <!--
-                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
-                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
-                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
-                -->
-            
-                <div class="post on-list">
-                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/helix-flashcards/">The flashcards I used to memorize Helix commands</a></h1>
-    <div class="post-meta-inline">
-        <span class="post-date">
-            2024-07-30
-        </span>
-
-    </div>
-
-    
-        <span class="post-tags-inline">
-                :: tags:&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/helix-editor/">#helix-editor</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/regex/">#regex</a></span>
-    
-
-                    
-        <div class="post-content">
-            <p>I compiled these flashcards when going through the <code>hx --tutor</code>. I then put them into my <a rel="external" href="https://obsidian.md/">Obsidian</a>, using the <a rel="external" href="https://forum.obsidian.md/t/plugin-for-flashcards-note-level-spaced-repetition-all-inside-obsidian/16498">spaced repetition</a> plugin. By the time I finished the tutor, I knew enough to mass-edit my notes to the specific format spaced repetition expects.</p>
-<p>Flashcards really help with my on-the-fly recollection, which helped me actually <em>use</em> the more advanced Helix actions in practice. I recommend making your own flashcards, if that's a thing you do.</p>
-        </div>
-        <div>
-            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
-            <a class="read-more button" href="https://lynndotpy.dev/posts/helix-flashcards/">
-                <span class="button__text">Read more</span>&nbsp;
-                <span class="button__icon">&#8617;&#xFE0E;</span>
-            </a>
-        </div>
-    
-
-                </div>
-                <!--
-                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
-                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
-                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
-                -->
-            
-                <div class="post on-list">
-                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/i-love-helix-editor/">Goodbye, Vim. I&#39;m in love with Helix.</a></h1>
-    <div class="post-meta-inline">
-        <span class="post-date">
-            2024-07-28
-        </span>
-
-    </div>
-
-    
-        <span class="post-tags-inline">
-                :: tags:&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/helix-editor/">#helix-editor</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/rust/">#rust</a></span>
-    
-
-                    
-        <div class="post-content">
-            <p>Oh Vim, you have been a constant in my life, but try as I might, I cannot love you the way others have. You demand incantations, arcane and obtuse, and I'll have no more of it. I'm in love with another editor. Its name is Helix. We're getting married. Goodbye, vim.</p>
-        </div>
-        <div>
-            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
-            <a class="read-more button" href="https://lynndotpy.dev/posts/i-love-helix-editor/">
-                <span class="button__text">Read more</span>&nbsp;
-                <span class="button__icon">&#8617;&#xFE0E;</span>
-            </a>
-        </div>
-    
-
-                </div>
-                <!--
-                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
-                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
-                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
-                -->
-            
-                <div class="post on-list">
-                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/xyz-now-dev/">lynndotpy.xyz is now lynndotpy.dev</a></h1>
-    <div class="post-meta-inline">
-        <span class="post-date">
-            2024-07-18
-        </span>
-
-    </div>
-
-    
-        <span class="post-tags-inline">
-                :: tags:&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/meta/">#meta</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/how-to/">#how-to</a>&nbsp;
                 <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a></span>
     
 
                     
         <div class="post-content">
             <blockquote>
-<p><strong>tldr:</strong> This site <a rel="external" href="https://lynndotpy.xyz"><code>lynndotpy.xyz</code></a> is now hosted at <a rel="external" href="https://lynndotpy.dev"><code>lynndotpy.dev</code></a>, because (1) <code>.xyz</code> domains are associated with spam, and (2) <code>.dev</code> domains are trendy!!</p>
+<p><strong>tldr</strong>: Your phone is online and going online is distracting. Instead of replacing your smartphone with many bulky purpose-built devices, consider using an old smartphone that you keep offline.</p>
+<p>I do this and it works very very well for me, using an old iPhone 13 Mini running iOS 18. The battery lasts a long time in Airplane mode.</p>
 </blockquote>
+<p>My relationship to technology as a consumer is atypical.</p>
         </div>
         <div>
             <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
-            <a class="read-more button" href="https://lynndotpy.dev/posts/xyz-now-dev/">
+            <a class="read-more button" href="https://lynndotpy.dev/posts/digital-minimalism-two-smartphones/">
+                <span class="button__text">Read more</span>&nbsp;
+                <span class="button__icon">&#8617;&#xFE0E;</span>
+            </a>
+        </div>
+    
+
+                </div>
+                <!--
+                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
+                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
+                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
+                -->
+            
+                <div class="post on-list">
+                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/stoat-chat/">Discord is dying, Stoat looks like the replacement we need</a></h1>
+    <div class="post-meta-inline">
+        <span class="post-date">
+            2026-02-11
+        </span>
+
+    </div>
+
+    
+        <span class="post-tags-inline">
+                :: tags:&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/discord/">#discord</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/internet/">#internet</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a></span>
+    
+
+                    
+        <div class="post-content">
+            <hr />
+<blockquote>
+<p><strong>TLDR</strong>:</p>
+<ul>
+<li><strong>Discord is already bad</strong>, but now it's going to require IDs and video selfies.</li>
+<li><strong>Stoat looks like the best</strong>. I think it is the ship to jump to.
+<ul>
+<li>Of the alternatives, all of them are either proprietary or use LLM-generated code, and a lot of the proprietary ones seem Evil.</li>
+<li>If you are concerned about Stoat having had a few small LLM commits, know that <strong>Stoat is the most anti-AI alternative</strong>.</li>
+</ul>
+</li>
+<li>The Stoat LLM controversy is blown out of the water, since (1) Stoat has a very rare anti-AI policy, and (2) almost everything else has AI in it now anyways. You are definitely using software with LLM-generated code in it, directly and indirectly.</li>
+</ul>
+<p>This article goes over the criteria for an alternative, why TeamSpeak, Mumble, etc. aren't up to par, and why the "LLM controversy" about Stoat is ill-informed.</p>
+</blockquote>
+<p>In a few weeks, it will be March, and Discord will require every user to upload their ID or a video-selfie (<a rel="external" href="https://www.theverge.com/tech/875309/discord-age-verification-global-roll-out">The Verge</a>), the latter of which will be analyzed using AI, and both of which will be sent to a third party vendor, only months after one of those vendors suffered a data breach.</p>
+        </div>
+        <div>
+            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
+            <a class="read-more button" href="https://lynndotpy.dev/posts/stoat-chat/">
                 <span class="button__text">Read more</span>&nbsp;
                 <span class="button__icon">&#8617;&#xFE0E;</span>
             </a>
