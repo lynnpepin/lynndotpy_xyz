@@ -106,7 +106,12 @@ h1, h2, h3, h4, h5, h6 {
   align-items: center;
   font-weight: bold;
   line-height: 1.25;
-  text-shadow: var(--text-emboss);
+  text-shadow: var(--text-emboss-heading, var(--text-emboss));
+
+  // linked headings (e.g. post titles) keep the heading weight, not the link one
+  a {
+    text-shadow: inherit;
+  }
 }
 
 h1 {
