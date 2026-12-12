@@ -150,7 +150,7 @@ But we use discrete words, and without discrete terms to describe continuous or 
 
 So I really do appreciate FiveThirtyEight, which takes a fuzzy, probabilistic and statistical approach to a very binary task of "election predictions". I also appreciate 538 for being a rounded and fun podcast. It is the only piece of media that I could recommend to someone that uses Bayesian thinking as a matter of course. Terms like "priors" and "probability" are common on their podcast.
 
-FiveThirtyEight publishes the results from their model with percent chances on each outcome, but [it also allows you to play with a model given any other kind of win.](https://projects.fivethirtyeight.com/2022-flip-senate-house/) This is a Bayesian toy! As the election results came in for each state, I found myself playing with their model, seeing how the model predictions updated with each called race.
+FiveThirtyEight publishes the results from their model with percent chances on each outcome, but [it also allows you to play with a model given any other kind of win.](https://web.archive.org/web/20221112230651/https://projects.fivethirtyeight.com/2022-flip-senate-house/) This is a Bayesian toy! (FiveThirtyEight has since been shut down.) As the election results came in for each state, I found myself playing with their model, seeing how the model predictions updated with each called race.
 
 
 # Audiobooks are good actually
