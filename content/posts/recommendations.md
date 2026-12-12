@@ -11,7 +11,7 @@ tags = ["post"]
 > - Pop! OS for a Linux distribution.
 > - Blender for 3D graphics.
 > - Python or Javascript (when my friends ask for a programming language they should learn).
-> - 1password for password managers.
+> - 1Password for password managers.
 > - Signal for messaging.
 > - Obsidian for notetaking.
 > - Wirecutter and Rtings for product reviews (to replace Reddit.)
@@ -87,15 +87,15 @@ Python is fantastic combined with [Jupyter Lab](https://jupyter.org/), which let
 
 Whatever you choose, the skills are highly transferable between languages.
 
-# Best password manager: 1password
+# Best password manager: 1Password
 
 Everyone should use 2FA and a password manager with long unique passwords for each login. This is an old security prescription that I stand by.
 
-I was studying cryptography when I was considering password managers. After much research, 1password stood out for their use of [the zero-knowledge "secure remote password"](https://support.1password.com/secure-remote-password/) protocol. This makes it very hard to attack and capture passwords in-transit because it gets around the need to send a password through an encrypted channel. Rather than encrypting and sending a message with your password to authenticate to their servers, your client app provides a "proof of knowledge" that you do, indeed, know your password. 1password also wins on basic features: It's cross-platform and has autofill.
+I was studying cryptography when I was considering password managers. After much research, 1Password stood out for their use of [the zero-knowledge "secure remote password"](https://support.1Password.com/secure-remote-password/) protocol. This makes it very hard to attack and capture passwords in-transit because it gets around the need to send a password through an encrypted channel. Rather than encrypting and sending a message with your password to authenticate to their servers, your client app provides a "proof of knowledge" that you do, indeed, know your password. 1Password also wins on basic features: It's cross-platform and has autofill.
 
-1password is priced at $36/year, but you're paying for sync. If your payment lapses, you can still access your passwords on every device you had 1password on. They just won't sync anymore. (This is good-- it means you won't be locked out of your passwords.)
+1Password is priced at $36/year, but you're paying for sync. If your payment lapses, you can still access your passwords on every device you had 1Password on. They just won't sync anymore. (This is good-- it means you won't be locked out of your passwords.)
 
-I know there are alternatives out there, like Bitwarden or Keepass. I haven't used either. If 1password goes down the drain, I feel comfortable I can switch.
+I know there are alternatives out there, like Bitwarden or Keepass. I haven't used either. If 1Password goes down the drain, I feel comfortable I can switch.
 
 I vehemently recommend against LastPass, since it had several severe breaches which led to compromised accounts.
 
