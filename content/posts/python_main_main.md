@@ -43,9 +43,10 @@ import sys
 
 def main():
     try:
-        return 1
-    except:
+        # your code here
         return 0
+    except:
+        return 1
 
 if __name__ == '__main__':
     sys.exit(main())
@@ -70,18 +71,18 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument("--string", "-s", type=str, nargs=1)
     parser.add_argument("--num","-n", type=int)
-    
+
     args = parser.parse_args()
     string = args.string[0]
     num_chars = args.num
-    
+
     # the leftpad functionality is also trapped in __main__
     if len(string) >= num_chars:
         print(string)
     else:
         pad = ' ' * (num_chars - len(string))
         print(pad + string)
-        
+
 ```
 
 [The Python docs consider this pattern idiomatic](https://docs.python.org/3/library/__main__.html). Here is a more complete version, which extends the functionality, wraps `leftpad.leftpad` in a `main` function which returns exit codes, and provides a function to generate `parser` (rather than instantiating it as a singleton).
@@ -151,8 +152,7 @@ if __name__ == '__main__':
 One can improve the above further with type hints, docstrings, and raising errors.
 
 
-For more reading,
+For more reading:
  - [tldp.org/LDP/abs/html/exitcodes.html](https://tldp.org/LDP/abs/html/exitcodes.html) for standard exit codes to exit on with `sys.exit()`
  - Read more about `__main__`, the top-level code environment, and the main-main pattern: [docs.python.org/3/library/\_\_main\_\_.html](https://docs.python.org/3/library/__main__.html)
- - The `__main__` block is not the only special "dunder". Read more about all the other special names here: [docs.python.org/3/reference/datamodel.html#special-method-names](https://docs.python.org/3/reference/datamodel.html#special-method-names
- )
+ - The `__main__` block is not the only special "dunder". Read more about all the other special names here: [docs.python.org/3/reference/datamodel.html#special-method-names](https://docs.python.org/3/reference/datamodel.html#special-method-names)
