@@ -120,10 +120,10 @@
           <name>Unknown</name>
         </author>
         
-        <link rel="alternate" type="text/html" href="https://lynndotpy.dev/posts/apples-worst-deceipt-ios-26/"/>
-        <id>https://lynndotpy.dev/posts/apples-worst-deceipt-ios-26/</id>
+        <link rel="alternate" type="text/html" href="https://lynndotpy.dev/posts/apples-worst-deceit-ios-26/"/>
+        <id>https://lynndotpy.dev/posts/apples-worst-deceit-ios-26/</id>
         
-        <content type="html" xml:base="https://lynndotpy.dev/posts/apples-worst-deceipt-ios-26/">&lt;p&gt;I can&#39;t believe what I&#39;m about to type, simply because it&#39;s such an insane and egregious bit of deceipt. It&#39;s just what I wrote in the title.&lt;/p&gt;
+        <content type="html" xml:base="https://lynndotpy.dev/posts/apples-worst-deceit-ios-26/">&lt;p&gt;I can&#39;t believe what I&#39;m about to type, simply because it&#39;s such an insane and egregious bit of deceit. It&#39;s just what I wrote in the title.&lt;/p&gt;
 &lt;p&gt;I know a lot of Apple users, myself included, have strong opinions about Apple&#39;s very sudden change in human interface standards, and would prefer not to be on Liquid Glass.
 Since September of 2025, Apple has been changing longstanding norms about how they push updates to our devices, to try and raise adoption rates for Liquid Glass. A lot of us, myself included, believe Apple has been acting deceptively there.&lt;/p&gt;
 &lt;p&gt;If you, like me, have been trying to stay off Liquid Glass on any of your devices, you should know that Apple recently pushed a new update for iOS 18 users. The update has the iOS 18 icon, but an &quot;Update to iOS 26&quot; label, and then a fuller page which explains that the update will &lt;strong&gt;install iOS 18.7.8&lt;/strong&gt;, not 26.5.&lt;/p&gt;
@@ -301,21 +301,6 @@ Since September of 2025, Apple has been changing longstanding norms about how th
         <id>https://lynndotpy.dev/posts/i-love-helix-editor/</id>
         
         <summary type="html">&lt;p&gt;Oh Vim, you have been a constant in my life, but try as I might, I cannot love you the way others have. You demand incantations, arcane and obtuse, and I&#39;ll have no more of it. I&#39;m in love with another editor. Its name is Helix. We&#39;re getting married. Goodbye, vim.&lt;/p&gt;</summary>
-        
-    </entry>
-    <entry xml:lang="en">
-        <title>Blog Title Here!</title>
-        <published>2024-07-20T00:00:00+00:00</published>
-        <updated>2024-07-20T00:00:00+00:00</updated>
-        
-        <author>
-          <name>Unknown</name>
-        </author>
-        
-        <link rel="alternate" type="text/html" href="https://lynndotpy.dev/posts/unlisted/template/"/>
-        <id>https://lynndotpy.dev/posts/unlisted/template/</id>
-        
-        <content type="html" xml:base="https://lynndotpy.dev/posts/unlisted/template/"></content>
         
     </entry>
     <entry xml:lang="en">
@@ -536,31 +521,6 @@ Since September of 2025, Apple has been changing longstanding norms about how th
 &lt;/blockquote&gt;
 &lt;p&gt;I&#39;ve had friends ask me for recommendations for software. They ask me this because I am a hollow person who has spent too much of my life on the computer. I love when people ask me these questions, because my strong opinions on software are usually otherwise &quot;offputting&quot; and considered a &quot;personality flaw&quot;.&lt;/p&gt;
 &lt;p&gt;All jokes aside, I wanted one place to chronicle recommendations I tend to make. In no particular order, here are some of my favorites.&lt;/p&gt;</summary>
-        
-    </entry>
-    <entry xml:lang="en">
-        <title>What am I even up to?</title>
-        <published>2023-08-26T00:00:00+00:00</published>
-        <updated>2023-08-26T00:00:00+00:00</updated>
-        
-        <author>
-          <name>Unknown</name>
-        </author>
-        
-        <link rel="alternate" type="text/html" href="https://lynndotpy.dev/pages/now/"/>
-        <id>https://lynndotpy.dev/pages/now/</id>
-        
-        <content type="html" xml:base="https://lynndotpy.dev/pages/now/">&lt;p&gt;Right now, I&#39;m:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Working a day job software engineering&lt;/li&gt;
-&lt;li&gt;Creating art and collaborating for version 2 of Apocalypse Sirens, an open-source trading card game&lt;/li&gt;
-&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://github.com/lynnpepin/arbitration-opt-out-templates/&quot;&gt;Making it easier to opt out of arbitration clauses&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Learning music theory and composition &lt;code&gt;:)&lt;/code&gt;&lt;/li&gt;
-&lt;li&gt;Getting back into my favorite hobby, gamedev&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr /&gt;
-&lt;p&gt;P.S. The &quot;now&quot; page is a cool new fad and I like it. Check out the reasoning behind the now page: &lt;a rel=&quot;external&quot; href=&quot;https://nownownow.com/about&quot;&gt;https://nownownow.com/about&lt;/a&gt;&lt;/p&gt;
-</content>
         
     </entry>
     <entry xml:lang="en">

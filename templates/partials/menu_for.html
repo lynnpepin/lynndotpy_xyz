@@ -5,7 +5,7 @@
         <nav class="menu">
             <ul class="menu__inner">
             {%- for item in menu_items %}
-                {#- `right = true` pushes the item to the right end; `icon` shows only an inline SVG (only "github" so far), with the name as its label -#}
+                {#- `right = true` pushes the item to the right end; `icon` shows only an inline SVG ("github" or "rss"), with the name as its label -#}
                 {%- set is_active = current_item and current_item == item -%}
                 <li {%- if is_active and item.right %} class="active menu__right"
                     {%- elif is_active %} class="active"
@@ -14,6 +14,7 @@
                        {%- if item.icon %} class="menu__icon" aria-label="{{ item.name }}" title="{{ item.name }}"{% endif -%}
                        {%- if item.newtab %} target="_blank" rel="noopener noreferrer"{% endif -%}>
                         {%- if item.icon == "github" %}{% include "partials/icons/github.html" %}
+                        {%- elif item.icon == "rss" %}{% include "partials/icons/rss.html" %}
                         {%- else %}{{ item.name | safe }}{% endif -%}
                     </a>
                 </li>

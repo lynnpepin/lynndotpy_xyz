@@ -3,12 +3,13 @@
 +++
 title = "Holy shit: Apple's iOS 18.7.8 update installs iOS 26 instead"
 date  = 2026-08-04
+aliases = ["/posts/apples-worst-deceipt-ios-26/"]
 
 [taxonomies]
 tags  = ["post", "apple", "PSA"]
 +++
 
-I can't believe what I'm about to type, simply because it's such an insane and egregious bit of deceipt. It's just what I wrote in the title. 
+I can't believe what I'm about to type, simply because it's such an insane and egregious bit of deceit. It's just what I wrote in the title. 
 
 I know a lot of Apple users, myself included, have strong opinions about Apple's very sudden change in human interface standards, and would prefer not to be on Liquid Glass.
 Since September of 2025, Apple has been changing longstanding norms about how they push updates to our devices, to try and raise adoption rates for Liquid Glass. A lot of us, myself included, believe Apple has been acting deceptively there.

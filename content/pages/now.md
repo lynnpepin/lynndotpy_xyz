@@ -1,4 +1,5 @@
 +++
+draft = true
 title = "What am I even up to?"
 date = 2023-08-26
 aliases = ["/now.html/"]

@@ -1,4 +1,20 @@
 
+# NEW TODOS
+
+- [ ] Revise every post
+   - [ ] Add description
+   - [ ] Mark posts with math (`katex = true` in `[extra]`?) and load KaTeX only on those, not site-wide
+   - [ ] Fix dead links (`zola check`, 2026-12-12; ignore 403/429s and strudel.cc `#` anchors, those are bot-blocking/false alarms):
+      - [ ] career: github.com/lynnpepin/tdpcapsnet and github.com/lynnpepin/sdp-cgi (404, renamed or private?)
+      - [ ] 2023_eoy_wiwo: github.com/lynnpepin/reso-rust/.../src/regionmap.rs (404)
+      - [ ] mouse_wiggler_python: CircuitPython 9.0.x `neopixel_write` docs (404)
+      - [ ] i_love_helix_editor: lunarvim.org (site down)
+      - [ ] 2024_retrospective: opensource.axo.dev oranda and cargo-dist (site down)
+      - [ ] zed_is_easy_to_build: Zed macOS docs `#troubleshooting` anchor gone
+      - [ ] recommendations: Wikipedia Blender `#Release_history` anchor gone
+
+# OLD TODOS
+
 - [ ] Smaller font; ET-Book
 
 - [ ] Monospace font

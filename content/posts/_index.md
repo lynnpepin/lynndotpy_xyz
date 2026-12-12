@@ -1,6 +1,4 @@
 +++
-title = "TODO: posts _index.md title"
-description = "TODO: posts _index.md description"
 render = true
 template = "posts.html"
 #aliases = ["/posts/", "/posts/index.html", "/posts.html/"]

@@ -11,6 +11,6 @@
 {% block content %}
 <div class="post">
   <h1 class="post-title">{% block heading %}404 - Not found{% endblock heading %}</h1>
-  <p>{% block message %}This page does not exist.{% endblock message %}</p>
+  <p>{% block message %}This page does not exist. Try the <a href="{{ get_url(path="archive") }}">archive</a>.{% endblock message %}</p>
 </div>
 {% endblock content %}

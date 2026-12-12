@@ -64,6 +64,11 @@
           margin-left: auto;
           margin-bottom: 10px;
         }
+
+        // later right-hand items sit beside the first instead of splitting the free space
+        &.menu__right ~ .menu__right {
+          margin-left: 0;
+        }
       }
     }
 
