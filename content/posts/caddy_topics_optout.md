@@ -1,6 +1,7 @@
 +++
 title = "How to Opt Out of Chrome Topics API on Caddy servers"
 date = 2023-07-13
+description = "Short post describing how to opt-out of Chrome's new Topic API with Caddy by updating your Caddyfile"
 
 [taxonomies]
 tags = ["how-to", "caddy", "privacy"]
