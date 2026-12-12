@@ -182,15 +182,15 @@
                     
         <div class="post-content">
             <blockquote>
-<p><strong>TLDR:</strong> Set the following in your caddyfile for each site: <code>header Permissions-Policy "interest-cohort=(),browsing-topics=()"</code>. This disable both the old FLoC and the new Topics.</p>
+<p><strong>TLDR:</strong> Set the following in your Caddyfile for each site: <code>header Permissions-Policy "interest-cohort=(),browsing-topics=()"</code>. This disables both the old FLoC and the new Topics.</p>
 </blockquote>
 <p>Here is an abbreviated version of my Caddyfile, showing how I set the <code>header</code> directive in my Caddyfile for <code>lynndotpy.dev</code>:</p>
-<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>lynndotpy.xyz {</span></span>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>lynndotpy.dev {</span></span>
 <span class="giallo-l"><span>  header {</span></span>
 <span class="giallo-l"><span>    Permissions-Policy &quot;interest-cohort=(),browsing-topics=()&quot;</span></span>
 <span class="giallo-l"><span>  }</span></span>
 <span class="giallo-l"><span>}</span></span></code></pre>
-<p>To confirm the header is set, you can use a Firefox or Chrome's devtools, open the networking tab, and look for the Permissions-Policy response header. More context below the cut.</p>
+<p>To confirm the header is set, you can use Firefox or Chrome's devtools, open the Network tab, and look for the Permissions-Policy response header. More context below the cut.</p>
         </div>
         <div>
             <!-- &#xFE0E; -- force text style - some devices render this as emoji -->

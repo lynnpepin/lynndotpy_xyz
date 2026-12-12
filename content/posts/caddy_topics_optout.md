@@ -6,24 +6,24 @@ date = 2023-07-13
 tags = ["how-to", "caddy", "privacy"]
 +++
 
-> **TLDR:** Set the following in your caddyfile for each site: `header Permissions-Policy "interest-cohort=(),browsing-topics=()"`. This disable both the old FLoC and the new Topics.
+> **TLDR:** Set the following in your Caddyfile for each site: `header Permissions-Policy "interest-cohort=(),browsing-topics=()"`. This disables both the old FLoC and the new Topics.
 
 
 Here is an abbreviated version of my Caddyfile, showing how I set the `header` directive in my Caddyfile for `lynndotpy.dev`:
 
 ```caddyfile
-lynndotpy.xyz {
+lynndotpy.dev {
   header {
     Permissions-Policy "interest-cohort=(),browsing-topics=()"
   }
 }
 ```
 
-To confirm the header is set, you can use a Firefox or Chrome's devtools, open the networking tab, and look for the Permissions-Policy response header. More context below the cut.
+To confirm the header is set, you can use Firefox or Chrome's devtools, open the Network tab, and look for the Permissions-Policy response header. More context below the cut.
 
 <!-- more -->
 
-**More context:** Google has renamed and tweaked its controversial 2021 ["Federated Learning of Cohorts"](https://en.wikipedia.org/wiki/Federated_Learning_of_Cohorts) tracking project and replaced it with the [Topics API](https://www.theverge.com/2022/1/25/22900567/google-floc-abandon-topics-api-cookies-tracking). These are surveillance capitalism tools built into Chromium-based browsers.  Unless you explicitly set the `Permissions-Policy "browsing-topics=()"` header, **every website will participate in Google's Topics API** when a Chrome user visits it.
+**More context:** Google has renamed and tweaked its controversial 2021 ["Federated Learning of Cohorts"](https://en.wikipedia.org/wiki/Federated_Learning_of_Cohorts) tracking project and replaced it with the [Topics API](https://www.theverge.com/2022/1/25/22900567/google-floc-abandon-topics-api-cookies-tracking). These are surveillance capitalism tools built into Chromium-based browsers. Unless you explicitly set the `Permissions-Policy "browsing-topics=()"` header, **every website will participate in Google's Topics API** when a Chrome user visits it.
 
 Here is the full "Opt out your site" section from Google's "Topics API developer guide" (see `https://developer.chrome.com/docs/privacy-sandbox/topics/#site-opt-out`), accessed 2023-Jul-13:
 

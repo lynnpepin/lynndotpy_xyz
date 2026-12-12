@@ -557,15 +557,15 @@ Since September of 2025, Apple has been changing longstanding norms about how th
         <id>https://lynndotpy.dev/posts/caddy-topics-optout/</id>
         
         <summary type="html">&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; Set the following in your caddyfile for each site: &lt;code&gt;header Permissions-Policy &quot;interest-cohort=(),browsing-topics=()&quot;&lt;/code&gt;. This disable both the old FLoC and the new Topics.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; Set the following in your Caddyfile for each site: &lt;code&gt;header Permissions-Policy &quot;interest-cohort=(),browsing-topics=()&quot;&lt;/code&gt;. This disables both the old FLoC and the new Topics.&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;Here is an abbreviated version of my Caddyfile, showing how I set the &lt;code&gt;header&lt;/code&gt; directive in my Caddyfile for &lt;code&gt;lynndotpy.dev&lt;/code&gt;:&lt;/p&gt;
-&lt;pre class=&quot;giallo&quot; style=&quot;color: #E1E4E8; background-color: #24292E;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;lynndotpy.xyz {&lt;/span&gt;&lt;/span&gt;
+&lt;pre class=&quot;giallo&quot; style=&quot;color: #E1E4E8; background-color: #24292E;&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;lynndotpy.dev {&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;  header {&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;    Permissions-Policy &amp;quot;interest-cohort=(),browsing-topics=()&amp;quot;&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;  }&lt;/span&gt;&lt;/span&gt;
 &lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;To confirm the header is set, you can use a Firefox or Chrome&#39;s devtools, open the networking tab, and look for the Permissions-Policy response header. More context below the cut.&lt;/p&gt;</summary>
+&lt;p&gt;To confirm the header is set, you can use Firefox or Chrome&#39;s devtools, open the Network tab, and look for the Permissions-Policy response header. More context below the cut.&lt;/p&gt;</summary>
         
     </entry>
     <entry xml:lang="en">

@@ -120,17 +120,17 @@
 
         <div class="post-content">
             <blockquote>
-<p><strong>TLDR:</strong> Set the following in your caddyfile for each site: <code>header Permissions-Policy "interest-cohort=(),browsing-topics=()"</code>. This disable both the old FLoC and the new Topics.</p>
+<p><strong>TLDR:</strong> Set the following in your Caddyfile for each site: <code>header Permissions-Policy "interest-cohort=(),browsing-topics=()"</code>. This disables both the old FLoC and the new Topics.</p>
 </blockquote>
 <p>Here is an abbreviated version of my Caddyfile, showing how I set the <code>header</code> directive in my Caddyfile for <code>lynndotpy.dev</code>:</p>
-<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>lynndotpy.xyz {</span></span>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>lynndotpy.dev {</span></span>
 <span class="giallo-l"><span>  header {</span></span>
 <span class="giallo-l"><span>    Permissions-Policy &quot;interest-cohort=(),browsing-topics=()&quot;</span></span>
 <span class="giallo-l"><span>  }</span></span>
 <span class="giallo-l"><span>}</span></span></code></pre>
-<p>To confirm the header is set, you can use a Firefox or Chrome's devtools, open the networking tab, and look for the Permissions-Policy response header. More context below the cut.</p>
+<p>To confirm the header is set, you can use Firefox or Chrome's devtools, open the Network tab, and look for the Permissions-Policy response header. More context below the cut.</p>
 <span id="continue-reading"></span>
-<p><strong>More context:</strong> Google has renamed and tweaked its controversial 2021 <a rel="external" href="https://en.wikipedia.org/wiki/Federated_Learning_of_Cohorts">"Federated Learning of Cohorts"</a> tracking project and replaced it with the <a rel="external" href="https://www.theverge.com/2022/1/25/22900567/google-floc-abandon-topics-api-cookies-tracking">Topics API</a>. These are surveillance capitalism tools built into Chromium-based browsers.  Unless you explicitly set the <code>Permissions-Policy "browsing-topics=()"</code> header, <strong>every website will participate in Google's Topics API</strong> when a Chrome user visits it.</p>
+<p><strong>More context:</strong> Google has renamed and tweaked its controversial 2021 <a rel="external" href="https://en.wikipedia.org/wiki/Federated_Learning_of_Cohorts">"Federated Learning of Cohorts"</a> tracking project and replaced it with the <a rel="external" href="https://www.theverge.com/2022/1/25/22900567/google-floc-abandon-topics-api-cookies-tracking">Topics API</a>. These are surveillance capitalism tools built into Chromium-based browsers. Unless you explicitly set the <code>Permissions-Policy "browsing-topics=()"</code> header, <strong>every website will participate in Google's Topics API</strong> when a Chrome user visits it.</p>
 <p>Here is the full "Opt out your site" section from Google's "Topics API developer guide" (see <code>https://developer.chrome.com/docs/privacy-sandbox/topics/#site-opt-out</code>), accessed 2023-Jul-13:</p>
 <blockquote>
 <p>You can opt out of topic calculation for specific pages on your site by including the <code>Permissions-Policy: browsing-topics=()</code> <a rel="external" href="https://developer.mozilla.org/docs/Web/HTTP/Headers/Feature-Policy">Permissions-Policy</a> header on a page to prevent topics calculation for all users on that page only. Subsequent visits to other pages on your site will not be affected: if you set a policy to block the Topics API on one page, this won't affect other pages.</p>
