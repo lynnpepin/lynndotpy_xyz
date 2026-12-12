@@ -35,7 +35,7 @@ Of these, the greatest betrayal was the SanDisk 2TB Extreme Pro. I had my failur
 
 Everything lost. And Amazon is still selling them.
 
-Now, looking for a new SSD feels like walking a field of landmines. I can't trust SanDisk, I can't trust Western Digital, I can't trust Samsung (who has reported problems with the 870 Evo and 970 Evo and [the 990 especially, per The Verge](https://www.theverge.com/2023/2/7/23589116/samsung-ssd-990-980-pro-m2-health-failing-defective)), and you can't trust Amazon, which is notoriously full of counterfeits.
+Now, looking for a new SSD feels like walking a field of landmines. I can't trust SanDisk, I can't trust Western Digital, I can't trust Samsung (which has had reported problems with the 870 Evo and 970 Evo and [the 990 especially, per The Verge](https://www.theverge.com/2023/2/7/23589116/samsung-ssd-990-980-pro-m2-health-failing-defective)), and you can't trust Amazon, which is notoriously full of counterfeits.
 
 SSDs were notoriously unreliable a decade ago, and that was a price people accepted for the performance benefits they offered over HDDs. (It was amazing to watch Windows 7 boot in seconds rather than minutes. In 2014, I was proud of my one-minute Ubuntu boot time!).
 
