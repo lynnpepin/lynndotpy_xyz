@@ -158,7 +158,7 @@ Stoat *already has a no-AI policy* and has removed AI generated code, but I stil
 
 ---
 
-Onto BlueSky, things are worse, since it's a platform where people are not necessarily platforms, and they can only express thoughts that fit inside the limits of 300 characters.
+On Bluesky, things are worse, since people can only express thoughts that fit inside 300 characters.
 
 There are a number of replies expressing this sentiment. I pick just one user here who appears relatively anonymous, and whose account is not full of cartoon porn:
 
