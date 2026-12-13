@@ -64,13 +64,13 @@
 {%- if not description -%}
     {%- set description = config.description -%}
 {%- endif -%}{# #}
-    <meta name="description" content="{{ description | safe }}">
+    <meta name="description" content="{{ description }}">
 
-    <meta property="og:description" content="{{ description | safe }}">
-    <meta property="og:title" content="{{ title | safe }}">
+    <meta property="og:description" content="{{ description }}">
+    <meta property="og:title" content="{{ title }}">
     <meta property="og:type" content="{{ type }}">
 {%- if config.extra.og_site_name %}
-    <meta property="og:site_name" content="{{ config.extra.og_site_name | safe }}">
+    <meta property="og:site_name" content="{{ config.extra.og_site_name }}">
 {%- endif %}
     <meta property="og:url" content="{{ permalink | safe }}">
 {% if og_image %}
@@ -80,7 +80,7 @@
 {% else %}
     <meta name="twitter:card" content="summary">
 {% endif %}
-    <meta name="twitter:description" content="{{ description | safe }}">
-    <meta name="twitter:title" content="{{ title | safe }}">
+    <meta name="twitter:description" content="{{ description }}">
+    <meta name="twitter:title" content="{{ title }}">
     <meta property="twitter:domain" content="{{ config.base_url | replace(from="https://", to="") }}">
     <meta property="twitter:url" content="{{ permalink | safe }}">
