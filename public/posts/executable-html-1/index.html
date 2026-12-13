@@ -152,7 +152,7 @@
 <p>Before I create any new tooling for myself, I have to address numerous ideas that have been eating at my mind for years and years and years.</p>
 <p>First is <strong>portability and accessibility</strong>. The single most portable and accessible way to distribute tooling is as a single <code>.html</code> file. It's how this <a rel="external" href="https://bbbradsmith.github.io/ipstool/">IPS ROM patcher works</a>, it's how the <a rel="external" href="https://grapheneos.org/install/web">GrapheneOS web installer works</a>, etc. It works on iPhones, Android phones, feature phones which run neither, Windows, Linux, BSD, etc. It runs on everything with a browser.</p>
 <p>The only problem here is that this excludes terminal users. There is no standard for exposing JavaScript functionality in a .html file in the CLI. So, I'll need a tool for that too which <em>does</em> run in the terminal. Luckily, the <strong>second most portable and accessible way</strong> to distribute tooling is with Rust. As I've noted before, <a href="https://lynndotpy.dev/posts/written-in-rust/"><code>cargo</code> is better than <code>npm</code> et al, and statically-compiled executables are the best thing since sliced bread</a>.</p>
-<p>I think this "execute HTML in your terminal" will require:</p>
+<p>I think this "execute HTML in your terminal" idea will require:</p>
 <ol>
 <li>A specification for how to write the HTML. Tags, IDs, etc? How to define two different functions for the same command (considering how "echo" would operate differently in the browser)? Etc.</li>
 <li>A CLI tool (written in Rust) to invoke a webdriver to execute the .html.</li>

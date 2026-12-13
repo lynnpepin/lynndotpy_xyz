@@ -52,7 +52,7 @@ First is **portability and accessibility**. The single most portable and accessi
 
 The only problem here is that this excludes terminal users. There is no standard for exposing JavaScript functionality in a .html file in the CLI. So, I'll need a tool for that too which _does_ run in the terminal. Luckily, the **second most portable and accessible way** to distribute tooling is with Rust. As I've noted before, [`cargo` is better than `npm` et al, and statically-compiled executables are the best thing since sliced bread](@/posts/written_in_rust.md).
 
-I think this "execute HTML in your terminal" will require:
+I think this "execute HTML in your terminal" idea will require:
 
 1. A specification for how to write the HTML. Tags, IDs, etc? How to define two different functions for the same command (considering how "echo" would operate differently in the browser)? Etc.
 2. A CLI tool (written in Rust) to invoke a webdriver to execute the .html.
