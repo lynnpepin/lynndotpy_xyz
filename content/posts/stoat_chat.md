@@ -165,7 +165,7 @@ There are a number of replies expressing this sentiment. I pick just one user he
 > > [samsonsilvo.bsky.social](https://bsky.app/profile/did:plc:3xhb5zfwic3kws6lbfjz4gu3):
 > I still don't trust them since they had the audacity to use AI in the first place. Absolutely zero tolerance.
 
-This is something which *feels* inauthentic. Again, Stoat has no-LLM generated code and a no-AI policy. Users are on a platform that has LLM generated code.
+This is something which *feels* inauthentic. Again, Stoat has no LLM-generated code and a no-AI policy. Users are on a platform that has LLM generated code.
 
 Stoat seems like the best alternative, but is disproportionately seeing a lot of criticism. Even zero lines of LLM generated code is too much.
 
