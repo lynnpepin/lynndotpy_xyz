@@ -72,7 +72,7 @@ I don't really know the best way to do this. I think the best way to climb a mou
 
 I don't have much free time any more, so I work on these projects in sprints of a few hours every month. I recently spent a lot of time on [my tiny free Metroidvania Demake86](https://opossumcarrion.itch.io/demake86), a passion-project for which I used absolutely no AI.
 
-I much of the productivity gain from the LLM era comes from eschewing reliability standards and coding practices. But I simply must get more comfortable with using LLMs if I wish to be employed.
+I think much of the productivity gain from the LLM era comes from eschewing reliability standards and coding practices. But I simply must get more comfortable with using LLMs if I wish to be employed.
 
 > Note that I will never use LLMs to write any prose for you to read. It's an insult and a disgrace to the audience and the author. I write in lists and have for a while. If you check the web archive, you'll even see that ugly left-border that Claude-generated sites have was just a part of my site. I did it first, etc etc.
 
