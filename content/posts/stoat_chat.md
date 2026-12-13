@@ -31,7 +31,7 @@ Having looked at the alternatives, I believe **Stoat is the ship to jump to**. B
 
 A good alternative should be:
 
-0. **User friendly**. It should be easy for someone to start using this software on MacOS, Linux, Windows, Android, iOS, or in the web app. This is a minimum.
+0. **User friendly**. It should be easy for someone to start using this software on macOS, Linux, Windows, Android, iOS, or in the web app. This is a minimum.
 
 1. **Open source**, both so we can jump ship if things turn to shit, but also so we can *look at the code*. This is increasingly important in an era of vibe coding. You can **assume anything proprietary is vibe coded**.
 
@@ -102,14 +102,14 @@ There are a few others that exist, but I did not go into here. **Sharkord** I di
 > **tldr**: If you're someone who wants to avoid using anything with LLM generated code, I am sorry to be the one to tell you that you have probably failed:
 >
 > - LLM generated code is in every Android, every iPhone, every Chromebook and MacBook and Windows laptop, and even Linux. It is in Google Chrome and Firefox and Safari and their derivatives.
-> - For those from BlueSky, both BlueSky and Blacksky have LLM generated code.
+> - For those from Bluesky, both Bluesky and Blacksky have LLM generated code.
 > - Algorithmic feeds are AI, and that includes YouTube, TikTok, Instagram, Snapchat, Facebook. People on these sites are AI users.
 >
 > If you are daily-driving an OS and browser you believe is free from LLM generated code, please email me, I want to hear about it.
 
 There are some people who want to use absolutely zero LLM generated code. This is an untenable position. So, if that is you, I am addressing you here:
 
-If you're here from BlueSky: The BlueSky app has [commits created with Claude](https://github.com/bluesky-social/social-app/commits/main/). The BlackSky fork [contains these commits](https://github.com/blacksky-algorithms/blacksky.community).
+If you're here from Bluesky: The Bluesky app has [commits created with Claude](https://github.com/bluesky-social/social-app/commits/main/). The Blacksky fork [contains these commits](https://github.com/blacksky-algorithms/blacksky.community).
 
 Google, Windows, and Apple are proudly using LLM-generated code. [Linux has guidelines for contributions by AI coding assistants](https://github.com/torvalds/linux/blob/master/Documentation/process/coding-assistants.rst) that are even more permissive than the [Forgejo ones](https://codeberg.org/forgejo/governance/src/branch/main/AIAgreement.md). You can't even turn off the language model on the iOS keyboard which invisibly resizes the keys as you type- *every text written on an iPhone is partially AI assisted*.
 
