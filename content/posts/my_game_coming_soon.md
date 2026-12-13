@@ -39,7 +39,7 @@ Meanwhile, I followed AM2R, Prime2D, and the myriad other fangames which never s
 Nowadays, I actually don't find the missile-wielding cyborg exploring ancient alien ruins and exploding them to be so enthralling. The unexamined male gaze of Samus, particularly from 2001 through 2009, rubs me the wrong way. The self-contradicting and under-explored characterization of Samus is disappointing, and the villains' motivations are very rarely fleshed out or even coherent. The world is very clearly *Alien*-inspired, but it undermines the key message by saying, "Actually, the one galactic government *is* benevolent, and it *could* contain this lifeform for research purposes, if it weren't for the *Space Pirates*, and the Space Pirates are both an evil profession and a race btw".
 
 
-And as far as Metroidvanias go, the Metroid series is not even that good. The best Metroid is the fangame AM2R, the best games in the genre are Silksong, Outer Wilds, and Environmental Station Alpha. Much of the Metroid series involves a lot of tedious design around farming energy, bombing blocks, etc.
+And as far as Metroidvanias go, the Metroid series is not even that good. The best Metroid is the fangame AM2R; the best games in the genre are Silksong, Outer Wilds, and Environmental Station Alpha. Much of the Metroid series involves a lot of tedious design around farming energy, bombing blocks, etc.
 
 It's hard to play Metroid with a critical eye. But it doesn't need to have the best worldbuilding, the deepest narrative, or even be the best Metroidvania. It was *cool to me when I was four, dammit*. It's never not going to be important to me.
 
