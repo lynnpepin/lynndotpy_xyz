@@ -1,6 +1,7 @@
 +++
 title = "Zed is easy to build which makes me happy"
 date = 2026-01-09
+description = "I was seeking a VSCode alternative and I found Zed refreshingly easy to build on Linux (but not on macOS). Details inside"
 
 [taxonomies]
 tags = ["post", "rust"]
