@@ -19,7 +19,7 @@ For me, my biggest side project right now is definitely Reso. I'm super proud of
 
 ---
 
-**[Phantasm](https://github.com/lynnpepin/phantasm)** is a fantasy assembly language and interpreter, written in Rust. It's incomplete and rough, and I'm abandoning it for now. It features a custom [dynamic Number type](https://github.com/lynnpepin/phantasm/blob/main/src/number.rs). The small remaining tasks to the core interpreter are to create a CLI, preprocess jump labels, and rework how arrays are indexed. In the larger scope, I'd like to add strings and pointers/references, create an in-browser IDE, add graphical output, and rework `Number` to type between [arbitrary precision values.](https://en.wikipedia.org/wiki/Arbitrary-precision_arithmetic)
+**[Phantasm](https://github.com/lynnpepin/phantasm)** is a fantasy assembly language and interpreter, written in Rust. It's incomplete and rough, and I'm abandoning it for now. It features a custom [dynamic Number type](https://github.com/lynnpepin/phantasm/blob/main/src/number.rs). The small remaining tasks to the core interpreter are to create a CLI, preprocess jump labels, and rework how arrays are indexed. In the larger scope, I'd like to add strings and pointers/references, create an in-browser IDE, add graphical output, and rework `Number` to switch to [arbitrary precision values](https://en.wikipedia.org/wiki/Arbitrary-precision_arithmetic) when needed.
 
 ---
 
