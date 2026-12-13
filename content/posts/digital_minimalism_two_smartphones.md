@@ -46,7 +46,7 @@ In my day-to-day life, this has already been useful. I often read a book as I ti
 
 While not for the goal of digital minimalism, I have difficulty getting up in the morning, and a second physical alarm is useful for getting me out of bed.
 
-I think I would like to periodically connect this second smartphone to the internet. If I were to connect this to the internet a few times a year, I think I would like to also use this phone for:
+I would like to periodically connect this second smartphone to the internet. If I did so a few times a year, I would also use it for:
 
 - Obsidian, which I use frequently. I would set up a second vault, so as to avoid sync issues.
 - Maps, which can be used offline.
