@@ -153,7 +153,7 @@ Sorry, "learning but never remembering regex", I've fallen in love with "learnin
 `*`:::Zero or more quantifier
 `+`:::One or more quantifier
 `{n}`:::Match exactly `n` times
-`{min,max}`:::Match `min` to `max` times, exclusive
+`{min,max}`:::Match `min` to `max` times, inclusive
 
 
 `\d+`:::Match a digit `[0-9]` one or more times
