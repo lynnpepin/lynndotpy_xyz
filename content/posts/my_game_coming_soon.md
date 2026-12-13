@@ -79,7 +79,7 @@ From [the site for the game](https://carrion.0xpossum.dev/demake86/) (which incl
 
 ---
 
-For legal reasons, **this is not a Metroid fangame**. The character is original, the setting is original, the
+For legal reasons, **this is not a Metroid fangame**. The character is original, the setting is original, the protagonist is original.
 
 Being an entirely original area with Original the Characters, I'm not beholden to anything in the original Metroid. The protagonist, Relan Gras, retains much of the same backstory, but lives a very different life. FTL travel being impossible, she is equipped with the only lightspeed engine in existence, quelling intergalactic threats as they arise.
 
