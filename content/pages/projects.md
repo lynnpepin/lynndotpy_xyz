@@ -161,6 +161,14 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 
 <div class="project-section">
 
+# Natural Language Processing of Software Test Cases
+
+2017-2018. I was the lead for this senior design project. Very constrained by resources and time, I helped invent hacks which are now mainstays of the AI boom, especially data synthesis, augmentation via permutation, and reinforcement learning with human feedback. [Read the 2018 delivered document here.](@/pages/sdp-cgi.md)
+
+</div>
+
+<div class="project-section">
+
 # Cellular Automata
 
 <div class="figure-row">
