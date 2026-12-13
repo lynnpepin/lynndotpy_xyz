@@ -29,7 +29,7 @@ But throughout a day, I might time my stretches, set a cooking timer, change my 
 
 Some advocates for minimalism wish to replace their phone with purpose-built devices. This conjures up the image of someone heaving an overflowing pack. There is no minimalism in replacing one tiny device with the heft of a camera, a flashlight, a noise generator, a watch, a wallet, a level, a notepad, a world atlas, an emergency radio, a walkie talkie, a music player, a magnifying glass, etc. Need I go on? To me, this is clearly maximalist. We can achieve minimalism through technology with a bit of intentionality.
 
-See, the iPhone 16 Pro is not my first smartphone! I have sadly broken every viable Android I've used (one by losing its password, another by trying to replace the battery, and a third by leaving it on the hood of my car during a camping trip.)
+See, the iPhone 16 Pro is not my first smartphone! I have sadly broken every viable Android I've used (one by losing its password, another by trying to replace the battery, and a third by leaving it on the hood of my car during a camping trip).
 
 But I still own an iPhone 13 Mini which, save for its lack of a telephoto lens and dedicated camera button, I find to be a far more reasonably sized phone than anything on the market. Plus, it still runs iOS 18, which is a far superior experience compared to iOS 26. I have not connected it to the internet since 2024.
 
