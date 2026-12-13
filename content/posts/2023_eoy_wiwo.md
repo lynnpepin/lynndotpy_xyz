@@ -31,7 +31,7 @@ I've also been working on **an untitled 5-space 2-time dimension puzzler.** Ther
 
 This can be solved by modeling the entire world as a dynamic system (i.e. rules written using ordinary differential equations over integer $(t,s)$ and $(x,y,z,u,v)$ coordinates), but I *haven't found a way to do this that can feasibly be fun.* So instead, I'm writing it as a world where the state at $(t,s)$ *does* depend on the player's observed path from $(0,0)$ to $(t,s)$.
 
-There's not any difficulty from the space dimension, btw. Any arbitrary integer amount of spatial dimensions is dead-easy to work with if you're playing with discrete tiles (i.e. on a grid). Look at 3D or 4D tic-tac-toe, which uses 4x4x4 and 5x5x5x5 grids, respectively. The only question is how to render it.
+There's not any difficulty from the space dimension, btw. Any arbitrary integer amount of spatial dimensions is dead-easy to work with if you're playing with discrete tiles (i.e. on a grid). Look at 3D or 4D tic-tac-toe, which use 4x4x4 and 5x5x5x5 grids, respectively. The only question is how to render it.
 
 ---
 
