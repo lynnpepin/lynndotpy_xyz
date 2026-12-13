@@ -44,7 +44,7 @@ But before I start work on this project, I have another.
 > **tldr**:
 > - Single .html files are the most portable way to distribute software. So, I want to create new tooling in .html files when possible.
 > - But .html files are not accessible to CLI users such as myself. So, I want to create new tooling to expose CLI functionality in .html files.
-> - But CLIs are not accessible. So, I want to create tooling that falls back to an interactive TUI when flags are not presented. So, I want to create a combined way to represent the web GUI, the CLI, and the TUI all at once.
+> - But CLIs are not accessible. So, I want to create tooling that falls back to an interactive TUI when flags are not provided, which means a combined way to represent the web GUI, the CLI, and the TUI all at once.
 
 Before I create any new tooling for myself, I have to address numerous ideas that have been eating at my mind for years and years and years.
 
