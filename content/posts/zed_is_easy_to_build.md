@@ -82,9 +82,7 @@ cd zed
 cargo run --release
 ```
 
-But I end up failing on a Metal error and the [troubleshooting steps](https://github.com/zed-industries/zed/blob/main/docs/src/development/macos.md#troubleshooting) lead me to run:
-
-So, I also run this:
+But I end up failing on a Metal error and the [troubleshooting steps](https://github.com/zed-industries/zed/blob/main/docs/src/development/macos.md#troubleshooting) lead me to also run:
 
 ```sh
 sudo xcode-select --switch /Applications/Xcode.app/Contents/Developer

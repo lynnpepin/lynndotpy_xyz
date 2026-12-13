@@ -166,8 +166,7 @@
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="shellscript"><span class="giallo-l"><span style="color: #B392F0;">git</span><span style="color: #9ECBFF;"> clone git@github.com:zed-industries/zed.git</span></span>
 <span class="giallo-l"><span style="color: #79B8FF;">cd</span><span style="color: #9ECBFF;"> zed</span></span>
 <span class="giallo-l"><span style="color: #B392F0;">cargo</span><span style="color: #9ECBFF;"> run</span><span style="color: #79B8FF;"> --release</span></span></code></pre>
-<p>But I end up failing on a Metal error and the <a rel="external" href="https://github.com/zed-industries/zed/blob/main/docs/src/development/macos.md#troubleshooting">troubleshooting steps</a> lead me to run:</p>
-<p>So, I also run this:</p>
+<p>But I end up failing on a Metal error and the <a rel="external" href="https://github.com/zed-industries/zed/blob/main/docs/src/development/macos.md#troubleshooting">troubleshooting steps</a> lead me to also run:</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="shellscript"><span class="giallo-l"><span style="color: #B392F0;">sudo</span><span style="color: #9ECBFF;"> xcode-select</span><span style="color: #79B8FF;"> --switch</span><span style="color: #9ECBFF;"> /Applications/Xcode.app/Contents/Developer</span></span>
 <span class="giallo-l"><span style="color: #B392F0;">xcodebuild</span><span style="color: #79B8FF;"> -downloadComponent</span><span style="color: #9ECBFF;"> MetalToolchain</span></span></code></pre>
 <p>But this also fails, since it's a universal truth that Xcode is an unwieldy mess which hates you. I also needed to run <code>xcodebuild -runFirstLaunch</code> before downloading <code>MetalToolchain</code>.</p>
