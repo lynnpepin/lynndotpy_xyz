@@ -1,6 +1,7 @@
 +++
 title = "Looking back on a productive 2024"
 date = 2024-12-31
+description = "Another yearly review, this one for 2024."
 
 [taxonomies]
 tags = ["post", "blog"]
