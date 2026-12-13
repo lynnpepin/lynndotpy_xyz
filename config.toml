@@ -84,6 +84,7 @@ page_titles = "combined"
 #           If the page doesnt set og_image, use this one as fallback. Usefull
 #           for indexes and taxonomies' pages.
 default_og_image = "img/og/default.jpg"
+default_og_image_alt = "lynndotpy.dev logo above the site menu (archive, about, projects, career) and the subtitle \"Lynn Pepin's personal webpage\""
 # Link-preview title for the homepage and other non-page views (pages and posts use their own title),
 # and the og:site_name shown above it.
 og_title = "Lynn Pepin's personal page"

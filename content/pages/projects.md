@@ -6,6 +6,7 @@ aliases = ["/work/", "/projects.html/"]
 
 [extra]
 og_image = "img/og/projects.jpg"
+og_image_alt = "Lynn's projects: a dense list of project names and descriptions, starting with Demake86, JoeysBoard, and Reso"
 +++
 
 

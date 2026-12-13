@@ -6,6 +6,7 @@ aliases = ["/about.html/"]
 
 [extra]
 og_image = "img/og/about.jpg"
+og_image_alt = "About Lynn: the opening lines of Lynn Pepin's short biography"
 +++
 
 

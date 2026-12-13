@@ -29,10 +29,17 @@
         {%- else %}
             {%- set og_image = page.extra.og_image %}
         {% endif %}
+        {%- set og_image_alt = page.extra.og_image_alt | default(value="") %}
     {%- elif post_card %}
         {%- set og_image = post_card %}
+        {%- set og_image_alt = page.title ~ ", posted " ~ page.date | date(format="%Y-%m-%d") %}
+        {%- if page.taxonomies.tags %}
+            {%- set og_image_alt = og_image_alt ~ ", tagged " ~ page.taxonomies.tags | join(sep=", ") %}
+        {%- endif %}
+        {%- set og_image_alt = og_image_alt ~ ", with the post's opening lines" %}
     {%- elif config.extra.default_og_image %}
         {%- set og_image = config.extra.default_og_image %}
+        {%- set og_image_alt = config.extra.default_og_image_alt | default(value="") %}
     {%- endif %}
 {%- elif section %}
     {%- set permalink = section.permalink %}
@@ -41,8 +48,10 @@
     {%- set type = "website" %}
     {%- if section.extra and section.extra.og_image %}
         {%- set og_image = section.extra.og_image %}
+        {%- set og_image_alt = section.extra.og_image_alt | default(value="") %}
     {%- elif config.extra.default_og_image %}
         {%- set og_image = config.extra.default_og_image %}
+        {%- set og_image_alt = config.extra.default_og_image_alt | default(value="") %}
     {%- endif %}
 {%- else %}
     {# For 404 and taxonomy pages #}
@@ -64,6 +73,7 @@
     {%- set type = "website" %}
     {%- if config.extra.default_og_image %}
         {%- set og_image = config.extra.default_og_image %}
+        {%- set og_image_alt = config.extra.default_og_image_alt | default(value="") %}
     {%- endif %}
 {%- endif -%}
 {#- Link-preview title: a page's own title, else config.extra.og_title -#}
@@ -87,6 +97,10 @@
 {% if og_image %}
     <meta property="og:image" content="{{ get_url(path=og_image, cachebust=true) }}">
     <meta name="twitter:image" content="{{ get_url(path=og_image, cachebust=true) }}">
+{%- if og_image_alt %}
+    <meta property="og:image:alt" content="{{ og_image_alt }}">
+    <meta name="twitter:image:alt" content="{{ og_image_alt }}">
+{%- endif %}
     <meta name="twitter:card" content="summary_large_image">
 {% else %}
     <meta name="twitter:card" content="summary">

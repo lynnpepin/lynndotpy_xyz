@@ -9,4 +9,5 @@ template = "archive.html"
 
 [extra]
 og_image = "img/og/archive.jpg"
+og_image_alt = "Archive: Lynn Pepin's newest blog posts with their dates"
 +++

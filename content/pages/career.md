@@ -5,6 +5,7 @@ path = "career"
 
 [extra]
 og_image = "img/og/career.jpg"
+og_image_alt = "Lynn's career: an introduction to Lynn Pepin's professional timeline and academic research"
 +++
 
 I've been working in a professional capacity since 2015, as a STEM tutor, a PhD student researcher in artificial intelligence and cybersecurity, a GPU server system administrator for my lab, and a full-stack software engineer.

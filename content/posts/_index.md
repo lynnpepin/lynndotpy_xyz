@@ -12,4 +12,5 @@ transparent = true
 
 [extra]
 og_image = "img/og/posts.jpg"
+og_image_alt = "Posts: Lynn Pepin's newest blog posts with their dates"
 +++
