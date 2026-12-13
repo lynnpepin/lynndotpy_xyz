@@ -164,7 +164,7 @@ Sorry, "learning but never remembering regex", I've fallen in love with "learnin
 `[^b]at`:::Match any `.at` string other than `bat`
 `^[hc]at`:::Match any string `hat` or `cat` starting a line.
 `\[.\]`:::Match any single character surrounded by brackets
-`s.*`:::Match any string starting with `"s"` and at least one other character. (Equivalent to `s+`?)
+`s.*`:::Match `s` followed by anything (including nothing)
 
 `[a-z]`:::Lowercase characters
 `[^abc]`:::Match any character OTHER than `abc`
