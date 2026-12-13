@@ -22,13 +22,27 @@ text { font-family: "Atkinson Round", sans-serif; }
 <rect width="1200" height="630" fill="#F2F0E5"/>
 <rect width="1200" height="630" fill="url(#glow1)"/>
 <rect width="1200" height="630" fill="url(#glow2)"/>
-<text x="80" font-size="112" font-weight="700"  y="177" fill="#1C1B1A" fill-opacity="0.32">lynndotpy.dev</text>
-<text x="80" font-size="112" font-weight="700"  y="183" fill="#FFFCF0" fill-opacity="0.95">lynndotpy.dev</text>
-<text x="80" font-size="112" font-weight="700"  y="180" fill="#CB6120">lynndotpy.dev</text>
-<text x="80" font-size="46" font-weight="700" word-spacing="38" y="268" fill="#1C1B1A" fill-opacity="0.11"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
-<text x="80" font-size="46" font-weight="700" word-spacing="38" y="272" fill="#FFFCF0" fill-opacity="0.74"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
-<text x="80" font-size="46" font-weight="700" word-spacing="38" y="270" fill="#1C6C66"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan fill="#AF3029">career</tspan></text>
-<text x="80" font-size="42" font-weight="400"  y="348" fill="#1C1B1A" fill-opacity="0.05">Software and AI research and all that jazz</text>
-<text x="80" font-size="42" font-weight="400"  y="352" fill="#FFFCF0" fill-opacity="0.5">Software and AI research and all that jazz</text>
-<text x="80" font-size="42" font-weight="400"  y="350" fill="#100F0F">Software and AI research and all that jazz</text>
+<text x="80" font-size="80" font-weight="700"  y="133" fill="#1C1B1A" fill-opacity="0.32">lynndotpy.dev</text>
+<text x="80" font-size="80" font-weight="700"  y="139" fill="#FFFCF0" fill-opacity="0.95">lynndotpy.dev</text>
+<text x="80" font-size="80" font-weight="700"  y="136" fill="#CB6120">lynndotpy.dev</text>
+<text x="80" font-size="54" font-weight="700"  y="226" fill="#1C1B1A" fill-opacity="0.2">lynn’s career</text>
+<text x="80" font-size="54" font-weight="700"  y="230" fill="#FFFCF0" fill-opacity="0.95">lynn’s career</text>
+<text x="80" font-size="54" font-weight="700"  y="228" fill="#AF3029">lynn’s career</text>
+<rect x="80" y="258" width="1040" height="2" fill="#1C1B1A" fill-opacity=".22"/>
+<rect x="80" y="260" width="1040" height="2" fill="#FFFCF0" fill-opacity=".9"/>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="318" fill="#1C1B1A" fill-opacity="0.05"><tspan font-weight="400">A brief accounting of Lynn Pepin’s professional career. Click for my</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="322" fill="#FFFCF0" fill-opacity="0.5"><tspan font-weight="400">A brief accounting of Lynn Pepin’s professional career. Click for my</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="320" fill="#100F0F"><tspan font-weight="400" fill="#100F0F">A brief accounting of Lynn Pepin’s professional career. Click for my</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="368" fill="#1C1B1A" fill-opacity="0.05"><tspan font-weight="700">professional timeline</tspan><tspan font-weight="400">, as well as my</tspan><tspan font-weight="700"> academic research and</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="372" fill="#FFFCF0" fill-opacity="0.5"><tspan font-weight="700">professional timeline</tspan><tspan font-weight="400">, as well as my</tspan><tspan font-weight="700"> academic research and</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="370" fill="#100F0F"><tspan font-weight="700" fill="#100F0F">professional timeline</tspan><tspan font-weight="400" fill="#100F0F">, as well as my</tspan><tspan font-weight="700" fill="#100F0F"> academic research and</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="418" fill="#1C1B1A" fill-opacity="0.05"><tspan font-weight="700">publications</tspan><tspan font-weight="400"> in artificial intelligence with applications in</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="422" fill="#FFFCF0" fill-opacity="0.5"><tspan font-weight="700">publications</tspan><tspan font-weight="400"> in artificial intelligence with applications in</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="420" fill="#100F0F"><tspan font-weight="700" fill="#100F0F">publications</tspan><tspan font-weight="400" fill="#100F0F"> in artificial intelligence with applications in</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="468" fill="#1C1B1A" fill-opacity="0.05"><tspan font-weight="400">cybersecurity, cyber-physical systems, and connected autonomous</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="472" fill="#FFFCF0" fill-opacity="0.5"><tspan font-weight="400">cybersecurity, cyber-physical systems, and connected autonomous</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="470" fill="#100F0F"><tspan font-weight="400" fill="#100F0F">cybersecurity, cyber-physical systems, and connected autonomous</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="518" fill="#1C1B1A" fill-opacity="0.05"><tspan font-weight="400">vehicles</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="522" fill="#FFFCF0" fill-opacity="0.5"><tspan font-weight="400">vehicles</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="520" fill="#100F0F"><tspan font-weight="400" fill="#100F0F">vehicles</tspan></text>
 </svg>

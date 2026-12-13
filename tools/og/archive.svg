@@ -22,13 +22,74 @@ text { font-family: "Atkinson Round", sans-serif; }
 <rect width="1200" height="630" fill="#F2F0E5"/>
 <rect width="1200" height="630" fill="url(#glow1)"/>
 <rect width="1200" height="630" fill="url(#glow2)"/>
-<text x="80" font-size="112" font-weight="700"  y="177" fill="#1C1B1A" fill-opacity="0.32">lynndotpy.dev</text>
-<text x="80" font-size="112" font-weight="700"  y="183" fill="#FFFCF0" fill-opacity="0.95">lynndotpy.dev</text>
-<text x="80" font-size="112" font-weight="700"  y="180" fill="#CB6120">lynndotpy.dev</text>
-<text x="80" font-size="46" font-weight="700" word-spacing="38" y="268" fill="#1C1B1A" fill-opacity="0.11"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
-<text x="80" font-size="46" font-weight="700" word-spacing="38" y="272" fill="#FFFCF0" fill-opacity="0.74"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
-<text x="80" font-size="46" font-weight="700" word-spacing="38" y="270" fill="#1C6C66"><tspan fill="#AF3029">archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
-<text x="80" font-size="42" font-weight="400"  y="348" fill="#1C1B1A" fill-opacity="0.05">All my posts</text>
-<text x="80" font-size="42" font-weight="400"  y="352" fill="#FFFCF0" fill-opacity="0.5">All my posts</text>
-<text x="80" font-size="42" font-weight="400"  y="350" fill="#100F0F">All my posts</text>
+<text x="80" font-size="80" font-weight="700"  y="133" fill="#1C1B1A" fill-opacity="0.32">lynndotpy.dev</text>
+<text x="80" font-size="80" font-weight="700"  y="139" fill="#FFFCF0" fill-opacity="0.95">lynndotpy.dev</text>
+<text x="80" font-size="80" font-weight="700"  y="136" fill="#CB6120">lynndotpy.dev</text>
+<text x="80" font-size="54" font-weight="700"  y="226" fill="#1C1B1A" fill-opacity="0.2">Archive</text>
+<text x="80" font-size="54" font-weight="700"  y="230" fill="#FFFCF0" fill-opacity="0.95">Archive</text>
+<text x="80" font-size="54" font-weight="700"  y="228" fill="#AF3029">Archive</text>
+<rect x="80" y="258" width="1040" height="2" fill="#1C1B1A" fill-opacity=".22"/>
+<rect x="80" y="260" width="1040" height="2" fill="#FFFCF0" fill-opacity=".9"/>
+<linearGradient id="fade-g" gradientUnits="userSpaceOnUse" x1="0" y1="288" x2="0" y2="606">
+  <stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
+</linearGradient>
+<mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="630">
+  <rect width="1200" height="630" fill="url(#fade-g)"/>
+</mask>
+<g mask="url(#fade)">
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="318" fill="#1C1B1A" fill-opacity="0.05">2026-12-11</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="322" fill="#FFFCF0" fill-opacity="0.5">2026-12-11</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="320" fill="#942822">2026-12-11</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="318" fill="#1C1B1A" fill-opacity="0.05">::</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="322" fill="#FFFCF0" fill-opacity="0.5">::</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="320" fill="#575653">::</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="318" fill="#1C1B1A" fill-opacity="0.11">Introducing a variation on a typeface: Atkinson…</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="322" fill="#FFFCF0" fill-opacity="0.74">Introducing a variation on a typeface: Atkinson…</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="320" fill="#1C6C66">Introducing a variation on a typeface: Atkinson…</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="368" fill="#1C1B1A" fill-opacity="0.05">2026-12-02</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="372" fill="#FFFCF0" fill-opacity="0.5">2026-12-02</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="370" fill="#942822">2026-12-02</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="368" fill="#1C1B1A" fill-opacity="0.05">::</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="372" fill="#FFFCF0" fill-opacity="0.5">::</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="370" fill="#575653">::</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="368" fill="#1C1B1A" fill-opacity="0.11">It might be December, but October 2026 will never end…</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="372" fill="#FFFCF0" fill-opacity="0.74">It might be December, but October 2026 will never end…</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="370" fill="#1C6C66">It might be December, but October 2026 will never end…</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="418" fill="#1C1B1A" fill-opacity="0.05">2026-11-21</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="422" fill="#FFFCF0" fill-opacity="0.5">2026-11-21</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="420" fill="#942822">2026-11-21</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="418" fill="#1C1B1A" fill-opacity="0.05">::</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="422" fill="#FFFCF0" fill-opacity="0.5">::</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="420" fill="#575653">::</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="418" fill="#1C1B1A" fill-opacity="0.11">These words aren&#x27;t intensifiers</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="422" fill="#FFFCF0" fill-opacity="0.74">These words aren&#x27;t intensifiers</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="420" fill="#1C6C66">These words aren&#x27;t intensifiers</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="468" fill="#1C1B1A" fill-opacity="0.05">2026-09-25</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="472" fill="#FFFCF0" fill-opacity="0.5">2026-09-25</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="470" fill="#942822">2026-09-25</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="468" fill="#1C1B1A" fill-opacity="0.05">::</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="472" fill="#FFFCF0" fill-opacity="0.5">::</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="470" fill="#575653">::</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="468" fill="#1C1B1A" fill-opacity="0.11">Before I write my markdown-tag preprocessor, I want to…</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="472" fill="#FFFCF0" fill-opacity="0.74">Before I write my markdown-tag preprocessor, I want to…</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="470" fill="#1C6C66">Before I write my markdown-tag preprocessor, I want to…</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="518" fill="#1C1B1A" fill-opacity="0.05">2026-08-06</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="522" fill="#FFFCF0" fill-opacity="0.5">2026-08-06</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="520" fill="#942822">2026-08-06</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="518" fill="#1C1B1A" fill-opacity="0.05">::</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="522" fill="#FFFCF0" fill-opacity="0.5">::</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="520" fill="#575653">::</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="518" fill="#1C1B1A" fill-opacity="0.11">Demake86, the Legally Distinct Action Adventure…</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="522" fill="#FFFCF0" fill-opacity="0.74">Demake86, the Legally Distinct Action Adventure…</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="520" fill="#1C6C66">Demake86, the Legally Distinct Action Adventure…</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="568" fill="#1C1B1A" fill-opacity="0.05">2026-08-04</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="572" fill="#FFFCF0" fill-opacity="0.5">2026-08-04</text>
+<text x="80" font-size="32" font-weight="400" style="font-variant-numeric: tabular-nums" y="570" fill="#942822">2026-08-04</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="568" fill="#1C1B1A" fill-opacity="0.05">::</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="572" fill="#FFFCF0" fill-opacity="0.5">::</text>
+<text x="272.91200000000003" font-size="32" font-weight="400"  y="570" fill="#575653">::</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="568" fill="#1C1B1A" fill-opacity="0.11">Holy shit: Apple&#x27;s iOS 18.7.8 update installs iOS 26…</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="572" fill="#FFFCF0" fill-opacity="0.74">Holy shit: Apple&#x27;s iOS 18.7.8 update installs iOS 26…</text>
+<text x="300.35200000000003" font-size="32" font-weight="400"  y="570" fill="#1C6C66">Holy shit: Apple&#x27;s iOS 18.7.8 update installs iOS 26…</text>
+</g>
 </svg>

@@ -22,13 +22,30 @@ text { font-family: "Atkinson Round", sans-serif; }
 <rect width="1200" height="630" fill="#F2F0E5"/>
 <rect width="1200" height="630" fill="url(#glow1)"/>
 <rect width="1200" height="630" fill="url(#glow2)"/>
-<text x="80" font-size="112" font-weight="700"  y="177" fill="#1C1B1A" fill-opacity="0.32">lynndotpy.dev</text>
-<text x="80" font-size="112" font-weight="700"  y="183" fill="#FFFCF0" fill-opacity="0.95">lynndotpy.dev</text>
-<text x="80" font-size="112" font-weight="700"  y="180" fill="#CB6120">lynndotpy.dev</text>
-<text x="80" font-size="46" font-weight="700" word-spacing="38" y="268" fill="#1C1B1A" fill-opacity="0.11"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
-<text x="80" font-size="46" font-weight="700" word-spacing="38" y="272" fill="#FFFCF0" fill-opacity="0.74"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
-<text x="80" font-size="46" font-weight="700" word-spacing="38" y="270" fill="#1C6C66"><tspan>archive</tspan> <tspan fill="#AF3029">about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
-<text x="80" font-size="42" font-weight="400"  y="348" fill="#1C1B1A" fill-opacity="0.05">About Lynn</text>
-<text x="80" font-size="42" font-weight="400"  y="352" fill="#FFFCF0" fill-opacity="0.5">About Lynn</text>
-<text x="80" font-size="42" font-weight="400"  y="350" fill="#100F0F">About Lynn</text>
+<text x="80" font-size="80" font-weight="700"  y="133" fill="#1C1B1A" fill-opacity="0.32">lynndotpy.dev</text>
+<text x="80" font-size="80" font-weight="700"  y="139" fill="#FFFCF0" fill-opacity="0.95">lynndotpy.dev</text>
+<text x="80" font-size="80" font-weight="700"  y="136" fill="#CB6120">lynndotpy.dev</text>
+<text x="80" font-size="54" font-weight="700"  y="226" fill="#1C1B1A" fill-opacity="0.2">about lynn</text>
+<text x="80" font-size="54" font-weight="700"  y="230" fill="#FFFCF0" fill-opacity="0.95">about lynn</text>
+<text x="80" font-size="54" font-weight="700"  y="228" fill="#AF3029">about lynn</text>
+<rect x="80" y="258" width="1040" height="2" fill="#1C1B1A" fill-opacity=".22"/>
+<rect x="80" y="260" width="1040" height="2" fill="#FFFCF0" fill-opacity=".9"/>
+<text x="80" font-size="32" font-weight="400"  y="318" fill="#1C1B1A" fill-opacity="0.05">Researcher in artificial intelligence, with interests in cybersecurity and</text>
+<text x="80" font-size="32" font-weight="400"  y="322" fill="#FFFCF0" fill-opacity="0.5">Researcher in artificial intelligence, with interests in cybersecurity and</text>
+<text x="80" font-size="32" font-weight="400"  y="320" fill="#100F0F">Researcher in artificial intelligence, with interests in cybersecurity and</text>
+<text x="80" font-size="32" font-weight="400"  y="364" fill="#1C1B1A" fill-opacity="0.05">connected autonomous vehicles. Software engineer with an emphasis on</text>
+<text x="80" font-size="32" font-weight="400"  y="368" fill="#FFFCF0" fill-opacity="0.5">connected autonomous vehicles. Software engineer with an emphasis on</text>
+<text x="80" font-size="32" font-weight="400"  y="366" fill="#100F0F">connected autonomous vehicles. Software engineer with an emphasis on</text>
+<text x="80" font-size="32" font-weight="400"  y="410" fill="#1C1B1A" fill-opacity="0.05">the &quot;engineer&quot; part, data scientist with an emphasis on the &quot;science&quot; part.</text>
+<text x="80" font-size="32" font-weight="400"  y="414" fill="#FFFCF0" fill-opacity="0.5">the &quot;engineer&quot; part, data scientist with an emphasis on the &quot;science&quot; part.</text>
+<text x="80" font-size="32" font-weight="400"  y="412" fill="#100F0F">the &quot;engineer&quot; part, data scientist with an emphasis on the &quot;science&quot; part.</text>
+<text x="80" font-size="32" font-weight="400"  y="456" fill="#1C1B1A" fill-opacity="0.05">I grew up on the &quot;old internet&quot; of the 00s; I&#x27;ve been tinkering with code</text>
+<text x="80" font-size="32" font-weight="400"  y="460" fill="#FFFCF0" fill-opacity="0.5">I grew up on the &quot;old internet&quot; of the 00s; I&#x27;ve been tinkering with code</text>
+<text x="80" font-size="32" font-weight="400"  y="458" fill="#100F0F">I grew up on the &quot;old internet&quot; of the 00s; I&#x27;ve been tinkering with code</text>
+<text x="80" font-size="32" font-weight="400"  y="502" fill="#1C1B1A" fill-opacity="0.05">since I was nine and using Linux since I was twelve. I like to write posts</text>
+<text x="80" font-size="32" font-weight="400"  y="506" fill="#FFFCF0" fill-opacity="0.5">since I was nine and using Linux since I was twelve. I like to write posts</text>
+<text x="80" font-size="32" font-weight="400"  y="504" fill="#100F0F">since I was nine and using Linux since I was twelve. I like to write posts</text>
+<text x="80" font-size="32" font-weight="400"  y="548" fill="#1C1B1A" fill-opacity="0.05">with lists and formatting and summaries at the top which unfortunately…</text>
+<text x="80" font-size="32" font-weight="400"  y="552" fill="#FFFCF0" fill-opacity="0.5">with lists and formatting and summaries at the top which unfortunately…</text>
+<text x="80" font-size="32" font-weight="400"  y="550" fill="#100F0F">with lists and formatting and summaries at the top which unfortunately…</text>
 </svg>

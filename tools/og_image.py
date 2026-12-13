@@ -1,16 +1,24 @@
 #!/usr/bin/env python3
 """Build the link-preview (Open Graph) images.
 
-- Site cards: each entry in CARDS becomes tools/og/<name>.svg -> static/img/og/<name>.jpg.
-- Post cards: every published post becomes tools/og/posts/<slug>.svg ->
-  static/img/og/posts/<slug>.jpg, showing its title, date, tags and the start of
-  its body. Post data comes from a throwaway `zola build` into a temp dir, so
-  slugs, drafts, dates and tags match the site exactly. templates/partials/
-  open_graph.html picks up a post's card automatically when the file exists.
+- Site cards (static/img/og/<name>.jpg):
+  default   logo, menu row, and the DEFAULT_SUBTITLE
+  archive   "Archive" headline, then the newest posts (date :: title), fading out
+  posts     the same, headlined "posts" (for /posts/)
+  about     "about lynn" headline, then the start of the about page's text
+  projects  "lynn's projects" headline, then a dense PROJECTS list, fading out
+  career    "lynn's career" headline, then CAREER_TEXT
+- Post cards: every published post becomes static/img/og/posts/<slug>.jpg,
+  showing its title, date, tags and the start of its body.
 
-SVGs embed the site's fonts and are rendered at 1200x630 with headless Firefox
-(headless Chromium hangs here), then saved as JPEG by ImageMagick. A card is only
-re-rendered when its SVG changed or its JPEG is missing.
+Page and post data comes from a throwaway `zola build` into a temp dir, so slugs,
+drafts, dates and tags match the site exactly. templates/partials/open_graph.html
+picks up a post's card automatically when the file exists.
+
+Each card is an SVG in tools/og/ with the site's fonts embedded, rendered at
+1200x630 with headless Firefox (headless Chromium hangs here), then saved as JPEG
+by ImageMagick. A card is only re-rendered when its SVG changed or its JPEG is
+missing.
 
 Run it before `zola build` (update_and_push.sh does). Needs: zola, Firefox, ImageMagick, fontTools.
 Usage: python3 tools/og_image.py [path-to-firefox-binary]
@@ -32,15 +40,33 @@ SVG_DIR = ROOT / "tools/og"
 JPG_DIR = ROOT / "static/img/og"
 BROWSER = sys.argv[1] if len(sys.argv) > 1 else "/Applications/Firefox.app/Contents/MacOS/firefox"
 
-# name -> (highlighted menu item or None, subtitle)
-CARDS = {
-    "default": (None, "Lynn Pepin’s personal webpage"),
-    "archive": ("archive", "All my posts"),
-    "about": ("about", "About Lynn"),
-    "projects": ("projects", "Videogames, iOS keyboards, art, and more, oh my"),
-    "career": ("career", "Software and AI research and all that jazz"),
-}
 MENU = ["archive", "about", "projects", "career"]
+
+DEFAULT_SUBTITLE = ("Lynn Pepin’s personal webpage: Posts, projects, professional experience, "
+                    "publication history, and post.")
+
+# Rich text is a list of (text, style) runs; see STYLES.
+SEP = (" ◆ ", "sep")
+PROJECTS = [
+    ("Demake86", "title"), (", Godot, free homage Metroidvania", "text"), SEP,
+    ("JoeysBoard", "title"), (", simple and powerful iOS keyboard", "text"), SEP,
+    ("Reso", "title"), (", graphical logic-circuit language and simulator", "text"), SEP,
+    ("Cara", "title"), (" digital art gallery", "text"), SEP,
+    ("diy-ssg", "title"), (", static-site generator script", "text"), SEP,
+    ("Apocalypse Sirens", "title"), (" FOSS trading card game", "text"), SEP,
+    ("Arbitration opt-out templates", "title"), SEP,
+    ("Cellular automata experiments", "title"), SEP,
+    ("5095", "title"), (": networked particle swarm and visualization", "text"), SEP,
+    ("…", "text"),
+]
+CAREER_TEXT = [
+    ("A brief accounting of Lynn Pepin’s professional career. Click for my ", "text"),
+    ("professional timeline", "strong"),
+    (", as well as my ", "text"),
+    ("academic research and publications", "strong"),
+    (" in artificial intelligence with applications in cybersecurity, cyber-physical systems, "
+     "and connected autonomous vehicles", "text"),
+]
 
 W, H = 1200, 630
 X = 80              # left margin; everything is top-left aligned
@@ -84,20 +110,28 @@ class Metrics:
         units = 0
         for ch in text:
             glyph = self.cmap.get(ord(ch))
-            # Characters the font lacks (emoji etc.) fall back to another font; guess.
-            units += self.hmtx[glyph][0] if glyph else self.upm * .6
+            # Characters the font lacks (emoji, the diamond) fall back to another font; guess.
+            units += self.hmtx[glyph][0] if glyph else self.upm * .7
         return units * size / self.upm
 
 
 REGULAR = Metrics(FONTS / "AtkinsonRound-Regular.ttf")
 BOLD = Metrics(FONTS / "AtkinsonRound-Bold.ttf")
 
+# style -> (metrics, font-weight, fill)
+STYLES = {
+    "text": (REGULAR, 400, BLACK),
+    "strong": (BOLD, 700, BLACK),
+    "title": (BOLD, 700, LINK),
+    "sep": (REGULAR, 400, SOFT),
+}
+
 
 def wrap(text, metrics, size, max_lines, width=TEXT_W):
     """Greedy word wrap; if the text doesn't fit, the last line ends in an ellipsis."""
     words = text.split()
     lines, line = [], ""
-    for i, word in enumerate(words):
+    for word in words:
         candidate = f"{line} {word}".strip()
         if metrics.width(candidate, size) <= width:
             line = candidate
@@ -120,9 +154,65 @@ def wrap(text, metrics, size, max_lines, width=TEXT_W):
     return lines
 
 
+def wrap_rich(runs, size, max_lines, width=TEXT_W):
+    """Word-wrap styled runs. Returns lines, each a list of (text, style) pieces.
+
+    Pieces not preceded by whitespace (like the comma after a bold title) stay
+    on the same line as the piece before them. Lines past max_lines are dropped.
+    """
+    # Split into pieces: (text, style, space_before)
+    pieces = []
+    trailing_space = True  # whitespace at the end of the previous run carries over
+    for text, style in runs:
+        for m in re.finditer(r"(\s*)(\S+)", text):
+            pieces.append((m.group(2), style, bool(m.group(1)) or trailing_space))
+            trailing_space = False
+        trailing_space = trailing_space or (text[-1:].isspace())
+    # Group glued pieces into unbreakable units
+    units = []
+    for piece in pieces:
+        if piece[2] or not units:
+            units.append([piece])
+        else:
+            units[-1].append(piece)
+
+    def unit_width(unit, leading_space):
+        w = 0
+        for i, (text, style, space) in enumerate(unit):
+            metrics = STYLES[style][0]
+            if space and (i or leading_space):
+                w += metrics.width(" ", size)
+            w += metrics.width(text, size)
+        return w
+
+    lines, line, line_w = [], [], 0
+    for unit in units:
+        w = unit_width(unit, bool(line))
+        if line and line_w + w > width:
+            lines.append(line)
+            line, line_w = [], 0
+            w = unit_width(unit, False)
+        line.extend(unit)
+        line_w += w
+    if line:
+        lines.append(line)
+    # Merge pieces into (text, style) spans, dropping the space at each line start
+    out = []
+    for line in lines[:max_lines]:
+        spans = []
+        for i, (text, style, space) in enumerate(line):
+            text = (" " if space and i else "") + text
+            if spans and spans[-1][1] == style:
+                spans[-1] = (spans[-1][0] + text, style)
+            else:
+                spans.append((text, style))
+        out.append(spans)
+    return out
+
+
 # --- SVG pieces ---
 
-def embossed(content, y, size, weight, fill, d, hi, lo, extra=""):
+def embossed(content, y, size, weight, fill, d, hi, lo, extra="", x=X):
     """Text with the site's letterpress: a highlight d px below, a shadow d px above.
 
     content is the text markup, or a function: content(colored) returns it, and
@@ -131,7 +221,7 @@ def embossed(content, y, size, weight, fill, d, hi, lo, extra=""):
     if not callable(content):
         text = content
         content = lambda colored: text  # noqa: E731
-    common = f'x="{X}" font-size="{size}" font-weight="{weight}" {extra}'
+    common = f'x="{x}" font-size="{size}" font-weight="{weight}" {extra}'
     return (
         f'<text {common} y="{y - d}" fill="{INK_950}" fill-opacity="{lo}">{content(False)}</text>\n'
         f'<text {common} y="{y + d}" fill="{PAPER}" fill-opacity="{hi}">{content(False)}</text>\n'
@@ -139,8 +229,39 @@ def embossed(content, y, size, weight, fill, d, hi, lo, extra=""):
     )
 
 
+def rich_line(spans, y, size):
+    """One line of styled spans, with the body-text letterpress."""
+    def content(colored):
+        out = []
+        for text, style in spans:
+            _, weight, fill = STYLES[style]
+            fill_attr = f' fill="{fill}"' if colored else ""
+            out.append(f'<tspan font-weight="{weight}"{fill_attr}>{html.escape(text)}</tspan>')
+        return "".join(out)
+    return embossed(content, y, size, 400, BLACK, 2, .5, .05, 'xml:space="preserve"')
+
+
 def logo(y, size):
     return embossed("lynndotpy.dev", y, size, 700, ORANGE, 3, .95, .32)
+
+
+def rule(y):
+    """The engraved underline under .post-title: a dark groove with a highlight under it."""
+    return (f'<rect x="{X}" y="{y}" width="{TEXT_W}" height="2" fill="{INK_950}" fill-opacity=".22"/>\n'
+            f'<rect x="{X}" y="{y + 2}" width="{TEXT_W}" height="2" fill="{PAPER}" fill-opacity=".9"/>\n')
+
+
+def faded(content, top):
+    """Fade content out towards the bottom of the card, starting a little below top."""
+    return f"""<linearGradient id="fade-g" gradientUnits="userSpaceOnUse" x1="0" y1="{top}" x2="0" y2="{H - 24}">
+  <stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
+</linearGradient>
+<mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="{W}" height="{H}">
+  <rect width="{W}" height="{H}" fill="url(#fade-g)"/>
+</mask>
+<g mask="url(#fade)">
+{content}</g>
+"""
 
 
 def svg_doc(body):
@@ -168,34 +289,84 @@ def svg_doc(body):
 """
 
 
-def site_card(active, subtitle):
+# --- Cards ---
+
+LOGO_Y, LOGO_SIZE = 136, 80      # the small logo on page and post cards
+HEAD_Y, HEAD_SIZE, HEAD_STEP = 228, 54, 64
+BODY_SIZE, BODY_STEP = 32, 46
+
+
+def headline(text, y=HEAD_Y):
+    """Like .post-title: bold, the accent colour, the heading letterpress."""
+    return embossed(html.escape(text), y, HEAD_SIZE, 700, ACCENT, 2, .95, .2)
+
+
+def default_card():
     def menu(colored):
-        parts = []
-        for item in MENU:
-            fill = f' fill="{ACCENT}"' if colored and item == active else ""
-            parts.append(f"<tspan{fill}>{item}</tspan>")
-        return " ".join(parts)
-    return svg_doc(
-        logo(180, 112)
-        + embossed(menu, 270, 46, 700, LINK, 2, .74, .11, 'word-spacing="38"')
-        + embossed(html.escape(subtitle), 350, 42, 400, BLACK, 2, .5, .05)
-    )
+        return " ".join(f"<tspan>{item}</tspan>" for item in MENU)
+    out = [logo(180, 112),
+           embossed(menu, 270, 46, 700, LINK, 2, .74, .11, 'word-spacing="38"')]
+    for i, line in enumerate(wrap(DEFAULT_SUBTITLE, REGULAR, 40, 3)):
+        out.append(embossed(html.escape(line), 350 + i * 54, 40, 400, BLACK, 2, .5, .05))
+    return svg_doc("".join(out))
+
+
+def page_card(title, body):
+    """Small logo, a headline with its engraved underline, then body(y) from y on."""
+    y = HEAD_Y + 30
+    return svg_doc(logo(LOGO_Y, LOGO_SIZE) + headline(title) + rule(y) + body(y + 62))
+
+
+def list_card(title, rows):
+    """Like the archive page's list: red date :: link-coloured title, one per line."""
+    size, step = 32, 50
+
+    def body(y):
+        date_w = max(REGULAR.width(d, size) for d, _ in rows)
+        sep_x = X + date_w + 14
+        title_x = sep_x + REGULAR.width("::", size) + 14
+        out = []
+        for date, post_title in rows:
+            if y > H - 30:
+                break
+            line = wrap(post_title, REGULAR, size, 1, width=W - X - title_x)[0]
+            out.append(embossed(html.escape(date), y, size, 400, ACCENT_MUTED, 2, .5, .05,
+                                'style="font-variant-numeric: tabular-nums"'))
+            out.append(embossed("::", y, size, 400, SOFT, 2, .5, .05, x=sep_x))
+            out.append(embossed(html.escape(line), y, size, 400, LINK, 2, .74, .11, x=title_x))
+            y += step
+        return faded("".join(out), HEAD_Y + 60)
+    return page_card(title, body)
+
+
+def rich_card(title, runs, size, step, fade):
+    def body(y):
+        lines = wrap_rich(runs, size, max(1, int((H - 30 - y) // step) + 1))
+        out = "".join(rich_line(spans, y + i * step, size) for i, spans in enumerate(lines))
+        return faded(out, HEAD_Y + 60) if fade else out
+    return page_card(title, body)
+
+
+def text_card(title, text):
+    def body(y):
+        lines = wrap(text, REGULAR, BODY_SIZE, max(1, int((H - 50 - y) // BODY_STEP) + 1))
+        return "".join(embossed(html.escape(line), y + i * BODY_STEP, BODY_SIZE, 400, BLACK, 2, .5, .05)
+                       for i, line in enumerate(lines))
+    return page_card(title, body)
 
 
 def post_card(post):
-    out = [logo(136, 80)]
+    out = [logo(LOGO_Y, LOGO_SIZE)]
 
-    # Title: like .post-title, bold in the accent colour with the heading letterpress.
-    y = 228
-    title_lines = wrap(post["title"], BOLD, 54, 2)
+    # Title: like .post-title, up to two lines.
+    y = HEAD_Y
+    title_lines = wrap(post["title"], BOLD, HEAD_SIZE, 2)
     for i, line in enumerate(title_lines):
-        out.append(embossed(html.escape(line), y + i * 64, 54, 700, ACCENT, 2, .95, .2))
-    y += (len(title_lines) - 1) * 64
+        out.append(headline(line, y + i * HEAD_STEP))
+    y += (len(title_lines) - 1) * HEAD_STEP
 
-    # The title's engraved underline: a dark groove with a highlight under it.
     y += 30
-    out.append(f'<rect x="{X}" y="{y}" width="{TEXT_W}" height="2" fill="{INK_950}" fill-opacity=".22"/>\n'
-               f'<rect x="{X}" y="{y + 2}" width="{TEXT_W}" height="2" fill="{PAPER}" fill-opacity=".9"/>\n')
+    out.append(rule(y))
 
     # Meta: date in --accent-muted, then ":: tags: #a #b" in --color-soft.
     y += 50
@@ -219,19 +390,19 @@ def post_card(post):
 
     # Body: the start of the post, up to 3 lines, as much as fits above the bottom margin.
     y += 64
-    room = max(0, min(3, int((H - 56 - y) // 46) + 1))
+    room = max(0, min(3, int((H - 56 - y) // BODY_STEP) + 1))
     if room and post["body"]:
-        for i, line in enumerate(wrap(post["body"], REGULAR, 32, room)):
-            out.append(embossed(html.escape(line), y + i * 46, 32, 400, BLACK, 2, .5, .05))
+        for i, line in enumerate(wrap(post["body"], REGULAR, BODY_SIZE, room)):
+            out.append(embossed(html.escape(line), y + i * BODY_STEP, BODY_SIZE, 400, BLACK, 2, .5, .05))
     return svg_doc("".join(out))
 
 
-# --- Reading posts from a rendered build ---
+# --- Reading pages from a rendered build ---
 
 class PostParser(html.parser.HTMLParser):
-    """Pulls the title, date, tags and leading body text out of a rendered post page."""
+    """Pulls the title, date, tags and leading body text out of a rendered page."""
     BLOCKS = {"p", "li", "h2", "h3", "h4", "h5", "h6", "dd", "dt"}
-    SKIP = {"pre", "figure", "figcaption", "script", "style", "sup", "table", "nav"}
+    SKIP = {"pre", "figure", "figcaption", "script", "style", "sup", "table", "nav", "details"}
 
     def __init__(self):
         super().__init__()
@@ -287,11 +458,42 @@ class PostParser(html.parser.HTMLParser):
             self.tags[-1] += data
 
 
+class ListParser(html.parser.HTMLParser):
+    """Pulls (date, title) rows out of a page using partials/post_list.html."""
+
+    def __init__(self):
+        super().__init__()
+        self.rows, self.field = [], None
+
+    def handle_starttag(self, tag, attrs):
+        cls = (dict(attrs).get("class") or "").split()
+        if tag == "li" and "post-list" in cls:
+            self.rows.append(["", ""])
+        elif self.rows and "post-date" in cls:
+            self.field = 0
+        elif self.rows and "post-list-title" in cls:
+            self.field = 1
+
+    def handle_endtag(self, tag):
+        if tag == "span":
+            self.field = None
+
+    def handle_data(self, data):
+        if self.field is not None:
+            self.rows[-1][self.field] += data
+
+
 def plain_math(text):
     """KaTeX renders in the browser, so pages hold raw TeX: $O(n \\log n)$ -> O(n log n)."""
     def strip(m):
         return re.sub(r"\\([A-Za-z]+)", r"\1", m.group(1)).replace("{", "").replace("}", "")
     return re.sub(r"\$\$?([^$]+?)\$\$?", strip, text)
+
+
+def parse_page(path):
+    p = PostParser()
+    p.feed(path.read_text())
+    return p
 
 
 def read_posts(site):
@@ -300,8 +502,7 @@ def read_posts(site):
         slug = page.parent.name
         if slug == "page":
             continue
-        p = PostParser()
-        p.feed(page.read_text())
+        p = parse_page(page)
         if not p.title:
             continue
         posts[slug] = {
@@ -311,6 +512,12 @@ def read_posts(site):
             "body": plain_math(" ".join(p.blocks))[:1200],
         }
     return posts
+
+
+def read_archive(site):
+    p = ListParser()
+    p.feed((site / "archive/index.html").read_text())
+    return [(" ".join(d.split()), plain_math(" ".join(t.split()))) for d, t in p.rows[:8]]
 
 
 # --- Rendering ---
@@ -344,7 +551,17 @@ def main():
         profile = tmp / "profile"
         profile.mkdir()
 
-        jobs = [(SVG_DIR / f"{n}.svg", JPG_DIR / f"{n}.jpg", site_card(*c)) for n, c in CARDS.items()]
+        archive = read_archive(site)
+        about = parse_page(site / "about/index.html")
+        cards = {
+            "default": default_card(),
+            "archive": list_card("Archive", archive),
+            "posts": list_card("posts", archive),
+            "about": text_card("about lynn", plain_math(" ".join(about.blocks))),
+            "projects": rich_card("lynn’s projects", PROJECTS, 34, 50, fade=True),
+            "career": rich_card("lynn’s career", CAREER_TEXT, 34, 50, fade=False),
+        }
+        jobs = [(SVG_DIR / f"{n}.svg", JPG_DIR / f"{n}.jpg", svg) for n, svg in cards.items()]
         posts = read_posts(site)
         jobs += [(SVG_DIR / "posts" / f"{s}.svg", JPG_DIR / "posts" / f"{s}.jpg", post_card(p))
                  for s, p in posts.items()]
