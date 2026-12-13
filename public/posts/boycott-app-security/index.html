@@ -397,7 +397,7 @@
 <span class="giallo-l"><span style="color: #79B8FF;">        &quot;source&quot;</span><span>:</span><span style="color: #9ECBFF;"> &quot;https://en.wikipedia.org/wiki/Osem_(company)&quot;</span></span>
 <span class="giallo-l"><span>    },</span></span>
 <span class="giallo-l"><span style="color: #FDAEB7;font-style: italic;">    ...</span></span></code></pre>
-<p>But as you scroll on the starting 'Brands' pane of the app, it <em>loads the logo of each app</em>. Like Boycat, this exposes your IP to various brands, this one with the user-agent <code>Boycott/2 CFNetwork/1492.0.1 Darwin/23.3.0</code>.</p>
+<p>But as you scroll on the starting 'Brands' pane of the app, it <em>loads the logo of each brand</em>. Like Boycat, this exposes your IP to various brands, this one with the user-agent <code>Boycott/2 CFNetwork/1492.0.1 Darwin/23.3.0</code>.</p>
 <p>This seems to have a much wider footprint.</p>
 <p>When you scan a barcode, it makes a query like <code>GET https://world.openfoodfacts.org/api/v2/product/0086600709123.json?fields=code,product_name,brands,brands_tags,image_url HTTP/2.0</code>, with a response body like</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="json"><span class="giallo-l"><span>{</span></span>

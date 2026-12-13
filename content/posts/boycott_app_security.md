@@ -349,7 +349,7 @@ as well as a `GET` to `https://apps.apple.com/us/app/boycott-for-peace/id6472617
     ...
 ```
 
-But as you scroll on the starting 'Brands' pane of the app, it *loads the logo of each app*. Like Boycat, this exposes your IP to various brands, this one with the user-agent `Boycott/2 CFNetwork/1492.0.1 Darwin/23.3.0`.
+But as you scroll on the starting 'Brands' pane of the app, it *loads the logo of each brand*. Like Boycat, this exposes your IP to various brands, this one with the user-agent `Boycott/2 CFNetwork/1492.0.1 Darwin/23.3.0`.
 
 This seems to have a much wider footprint.
 
