@@ -42,7 +42,7 @@ So, I maintain a second phone, for:
 
 (As a fun bonus, a second phone allows you to have two sources of background sounds, two sources of flashlight, or an off-camera source of light when taking photos, etc.)
 
-In my day-to-day life, this has already been useful. I often read a book as I time my stretches, and I am reading with the same focus I had in my youth. I can walk along cliffs and throw off rocks and estimate their height using the stopwatch.
+In my day-to-day life, this has already been useful. I often read a book as I time my stretches, and I am reading with the same focus I had in my youth. I can walk along cliffs, throw rocks off them, and estimate their height using the stopwatch.
 
 While not for the goal of digital minimalism, I have difficulty getting up in the morning, and a second physical alarm is useful for getting me out of bed.
 
