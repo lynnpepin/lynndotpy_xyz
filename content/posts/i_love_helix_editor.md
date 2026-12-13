@@ -12,7 +12,7 @@ Oh Vim, you have been a constant in my life, but try as I might, I cannot love y
 
 # Vim-curious, but never embraced.
 
-I've been programming off and on since the naughts, when my age was in the single digits, making silly GameMaker 5 games and modifying phpBB posting-gamification plugins. I would contort and twist those arcane ruins as best I could. I've used Notepad, GameMaker, Gedit, Eclipse, Atom, Sublime, and VS Code as my IDEs.
+I've been programming off and on since the naughts, when my age was in the single digits, making silly GameMaker 5 games and modifying phpBB posting-gamification plugins. I would contort and twist those arcane runes as best I could. I've used Notepad, GameMaker, Gedit, Eclipse, Atom, Sublime, and VS Code as my IDEs.
 
 I first dipped my toes into Linux in ~2009, which was a gateway drug to "proper development". I fell in love with Linux while chasing performance to play Minecraft on my pathetic hand-me-down laptop. From there, I quickly learned that (1) you need to learn enough Vim to be useful for configuring files, and (2) people who like Vim become *very good at Vim*.
 
