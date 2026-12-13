@@ -55,7 +55,7 @@ Please feel free to reach out and say hi :)
 - I've been called a "computer clown", a "delicate linux flower", and a "phd dropout".
 - I'm a generalist, but my favorite languages are Rust, Python, TypeScript, and Go.
 - Languages I am comfortable-and-experienced in, but would not be my first choice with other factors being equal, are C#, Java, Racket, and Swift.
-- I have been using Godot since 2017. I am quite fond of Godot.
+- I have been using Godot since 2016. I am quite fond of Godot.
 - I very much like to hike.
 - I am a fan of the ocarina musical instrument.
 
