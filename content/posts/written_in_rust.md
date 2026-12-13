@@ -1,6 +1,7 @@
 +++
 title = "Yes, I want to know if your project is written in Rust"
 date = 2024-01-06
+description = "People complain when a project is listed as 'written in Rust', but that information is useful to me, and here is why."
 
 [taxonomies]
 tags = ["post", "rust", "python"]
