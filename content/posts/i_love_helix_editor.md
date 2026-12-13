@@ -1,6 +1,7 @@
 +++
 title = "Goodbye, Vim. I'm in love with Helix."
 date = 2024-07-28
+description = "This is a story about how I was attracted to the idea of Vim, but not Vim itself. Helix presented itself as the editor I could love. Details inside"
 
 [taxonomies]
 tags = ["post", "rust", "helix-editor"]
