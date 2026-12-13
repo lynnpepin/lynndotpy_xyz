@@ -97,7 +97,7 @@ Friends and followers might have heard about another project, *Libera Labyrinth*
 
 Libera Labyrinth was to follow Winter, an amnesiac armor-clad being who awakens in the lowest pit of a dead and impossible world. The goal was to create both a compelling Metroidvania _and_ an open-source 'starter pack' in Godot, à la what AM2R or Metroid Planets is for the community.
 
-Demake86 was originally meant as a stepping-stone project, the idea being that my many small-and-not-finished Godot projects would expand the scope of what I could work with and fit in my head. But instead, Demake86 expanded to that project. Demake86 isn't perfect and is filled with hacky design, but it's all been
+Demake86 was originally meant as a stepping-stone project, the idea being that my many small-and-not-finished Godot projects would expand the scope of what I could work with and fit in my head. But instead, Demake86 expanded to that project. Demake86 isn't perfect and is filled with hacky design, but it's all been useful and toward the goal.
 
 In making Demake86, I've become aware of how infeasible Libera Labyrinth would have been as a solo project. Despite being so tiny, Demake86 is taking a *huge* amount of effort. I wish I could articulate how much work it is to make a game, the site, *everything* on your own. I am sad to have only realized a few days ago that GitHub had not been tracking my commits due to an email snafu, and so my would-be green squares tracking progress are all naught.
 
