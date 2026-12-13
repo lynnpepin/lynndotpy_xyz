@@ -44,8 +44,6 @@ A good alternative should be:
 
 5. **No mandatory arbitration clause**: This is a huge thing. It's increasingly common to include a section in the Terms of Service which requires users to agree *never to sue the company*. In the United States, these are almost always upheld, even in extreme cases.
 
-<!-- more -->
-
 > **Disclosure** - **No AI was used here**. Not in writing this post, not in making this website, and not in hosting this website. I don't even use a spellchecker. But I do write a lot of lists and formatting because I love lists and formatting.
 >
 > I write **long posts**, so I use generous TLDRs and **bold formatting** to make it easier to read and see the main points. I use headers-as-summaries, so a table-of-contents would suffice as a summary.
