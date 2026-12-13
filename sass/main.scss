@@ -821,20 +821,48 @@ a.project-card {
 }
 
 // Heading anchor links (insert_anchor_links in content/posts/_index.md and content/pages/_index.md,
-// markup in templates/anchor-link.html): a faint "#" after the heading, shown on hover or focus.
-// The "#" comes from CSS so the link is empty (invisible) in the Atom feed.
+// markup in templates/anchor-link.html): a faint chain-link glyph in the left gutter, shown on hover
+// or focus. Phones have a 16px gutter, so it shrinks to fit.
+// The glyph is an SVG mask filled with the link color (so it reads as text, not an emoji), drawn
+// by CSS so the link is empty (invisible) in the Atom feed.
+$chain-link: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><g transform='rotate(-45 12 12)' fill='none' stroke='black' stroke-width='2.6'><rect x='1.5' y='8' width='12' height='8' rx='4'/><rect x='10.5' y='8' width='12' height='8' rx='4'/></g></svg>";
+
+:is(h1, h2, h3, h4, h5, h6):has(> .zola-anchor) {
+  position: relative;
+}
+
 .zola-anchor {
-  margin-left: 0.35em;
-
-  &::after {
-    content: "#";
-  }
-
+  // in the gutter, centered on the heading's first line (headings have line-height 1.25)
+  position: absolute;
+  right: 100%;
+  top: 0.225em;
+  width: 0.8em;
+  height: 0.8em;
+  margin-right: 0.3em;
   color: var(--link);
-  font-weight: normal;
   text-decoration: none;
   opacity: 0;
   transition: opacity 0.15s ease;
+  // same letterpress as the menu icons
+  filter: drop-shadow(0 1px 0 var(--emboss-link-c, transparent))
+          drop-shadow(0 -1px 0 var(--emboss-link-top-c, transparent));
+
+  &::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: currentColor;
+    -webkit-mask: url("#{$chain-link}") center / contain no-repeat;
+    mask: url("#{$chain-link}") center / contain no-repeat;
+  }
+
+  @media (max-width: $phone-max-width) {
+    top: calc(0.625em - 6px);
+    width: 12px;
+    height: 12px;
+    margin-right: 3px;
+  }
 
   &:focus-visible,
   :is(h1, h2, h3, h4, h5, h6):hover > & {
