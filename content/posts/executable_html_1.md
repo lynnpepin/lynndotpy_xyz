@@ -31,7 +31,7 @@ tags  = ["project", "rust", "web"]
 
 # First, I wanted to create an HTML preprocessor with a `<md>` tag...
 
-For all its flaws, I write almost everything in Markdown, specifically Obsidian. I draft posts in Obsidian before pasting it elsewhere. For all the horrors of the LLM era, I have to admit that I very much do love that a mainstream tool is Markdown-first. It's akin to the era when social media sites came with vimbindings by default. (Tumblr still does!)
+For all its flaws, I write almost everything in Markdown, specifically in Obsidian. I draft posts in Obsidian before pasting them elsewhere. For all the horrors of the LLM era, I have to admit that I very much do love that a mainstream tool is Markdown-first. It's akin to the era when social media sites came with vimbindings by default. (Tumblr still does!)
 
 But I've grown very disillusioned with static site generators. This site ran my own SSG, a Python script invoking Pandoc, from 2020 through 2023 until I switched to Zola. But Zola's regular breaking changes eventually forced me into a painful update process when I just wanted to post. And I find myself increasingly preferring to simply write HTML, as I did for [the site for my game project](https://carrion.0xpossum.dev/demake86).
 
