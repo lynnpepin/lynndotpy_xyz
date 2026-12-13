@@ -1,4 +1,5 @@
 +++
+description = "Lynn Pepin's professional timeline, academic research, and publications in artificial intelligence, cybersecurity, and autonomous vehicles."
 title = "lynn's career"
 path = "career"
 

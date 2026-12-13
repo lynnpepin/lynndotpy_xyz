@@ -1,4 +1,5 @@
 +++
+description = "About Lynn Pepin - short biography and contact details"
 title = "about lynn"
 path = "about"
 aliases = ["/about.html/"]

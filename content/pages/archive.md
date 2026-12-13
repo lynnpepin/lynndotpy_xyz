@@ -1,4 +1,5 @@
 +++
+description = "Lynn Pepin's blogposts"
 title = "Archive"
 path = "archive"
 template = "archive.html"

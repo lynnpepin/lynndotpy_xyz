@@ -1,4 +1,5 @@
 +++
+description = "Lynn Pepin's personal projects"
 title = "lynn's projects"
 path = "projects"
 aliases = ["/work/", "/projects.html/"]

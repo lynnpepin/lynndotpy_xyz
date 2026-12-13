@@ -1,4 +1,5 @@
 +++
+description = "Lynn Pepin's blogposts"
 render = true
 template = "posts.html"
 #aliases = ["/posts/", "/posts/index.html", "/posts.html/"]
