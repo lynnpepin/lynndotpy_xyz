@@ -276,7 +276,7 @@ I found it was possible to manipulate the vote count, but I won't explain how in
 
 # Boycott for Peace: Close second
 
-The app privacy policy reports "Data Not Linked to You" might be collected, and [the privacy policy](https://boycottforpeace.org/privacy-policy/) correctly reports that embedded content from other apps might allow them to collect data from you. It's super straightforward.
+The App Store privacy card reports "Data Not Linked to You" might be collected, and [the privacy policy](https://boycottforpeace.org/privacy-policy/) correctly reports that embedded content from other apps might allow them to collect data from you. It's super straightforward.
 
 ## Boycott for Peace's network activity
 
