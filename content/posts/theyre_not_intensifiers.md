@@ -1,6 +1,7 @@
 +++
 title = "These words aren't intensifiers"
 date = 2026-11-21
+description = "Everyone talks about 'literally', but I'm seeing words like 'exponentially' and 'ontologically' used incorrectly lately and it's bothersome. Proposals for what to do inside the post."
 
 [taxonomies]
 tags = ["post", "rant"]
