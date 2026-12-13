@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>protip.py: the main-main pattern | // lynndotpy</title>
+        <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="robots" content="noodp"/>
+
+    <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
+    <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
+<meta name="description" content="Keep your Python logic out of the `if __name__ == '__main__'` block so it can be imported and tested, and have `main()` return an exit code.">
+
+    <meta property="og:description" content="Keep your Python logic out of the `if __name__ == '__main__'` block so it can be imported and tested, and have `main()` return an exit code.">
+    <meta property="og:title" content="protip.py: the main-main pattern | // lynndotpy">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://lynndotpy.dev/posts/python-main-main/">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:description" content="Keep your Python logic out of the `if __name__ == '__main__'` block so it can be imported and tested, and have `main()` return an exit code.">
+    <meta name="twitter:title" content="protip.py: the main-main pattern | // lynndotpy">
+    <meta property="twitter:domain" content="lynndotpy.dev/">
+    <meta property="twitter:url" content="https://lynndotpy.dev/posts/python-main-main/">
+
+            
+        <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
+    
+        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
+    
+        <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
+<script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/mathtex-script-type.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/auto-render.min.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: "$$", right: "$$", display: true},
+          {left: "$", right: "$", display: false},
+          {left: "\\begin{equation}", right: "\\end{equation}", display: true},
+          {left: "\\begin{align}", right: "\\end{align}", display: true},
+          {left: "\\begin{alignat}", right: "\\end{alignat}", display: true},
+          {left: "\\begin{gather}", right: "\\end{gather}", display: true},
+          {left: "\\(", right: "\\)", display: false},
+          {left: "\\[", right: "\\]", display: true}
+      ]
+      });
+  });
+</script>
+
+    
+    </head>
+
+<body class="">
+<div class="container">
+    
+    <header class="header">
+        <div class="header__inner">
+            <div class="header__logo">
+                    
+                <a href="https://lynndotpy.dev/" style="text-decoration: none;">
+                    <div class="logo">
+                      
+                            lynndotpy.dev
+                        
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        
+        <nav class="menu">
+            <ul class="menu__inner"><li>
+                    <a href="https://lynndotpy.dev/archive">archive</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/about">about</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/projects">projects</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/career">career</a>
+                </li>
+            <li class="menu__right">
+                    <a href="https://lynndotpy.dev/atom.xml" class="menu__icon" aria-label="RSS feed" title="RSS feed"><svg class="icon icon--badge" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><mask id="icon-mask-rss"><rect width="16" height="16" rx="4" fill="#fff"/><circle cx="4.5" cy="11.5" r="1" fill="#000"/><path d="M4.5 8A3.5 3.5 0 0 1 8 11.5M4.5 4.5A7 7 0 0 1 11.5 11.5" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"/></mask><rect width="16" height="16" rx="4" fill="currentColor" mask="url(#icon-mask-rss)"/></svg>
+</a>
+                </li>
+            <li class="menu__right">
+                    <a href="https://github.com/lynnpepin" class="menu__icon" aria-label="github" title="github" target="_blank" rel="noopener noreferrer"><svg class="icon icon--badge" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><mask id="icon-mask-github"><rect width="16" height="16" rx="4" fill="#fff"/><path fill="#000" transform="translate(8 8) scale(0.75) translate(-8 -8)" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></mask><rect width="16" height="16" rx="4" fill="currentColor" mask="url(#icon-mask-github)"/></svg>
+</a>
+                </li>
+            </ul>
+        </nav>
+    
+    
+        
+    </header>
+    
+
+    <div class="content">
+        
+    <div class="post">
+        <h1 class="post-title"><a href="https://lynndotpy.dev/posts/python-main-main/">protip.py: the main-main pattern</a></h1>
+    <div class="post-meta-inline">
+        <span class="post-date">
+            2023-06-24
+        </span>
+
+    </div>
+
+    
+        <span class="post-tags-inline">
+                :: tags:&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/how-to/">#how-to</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/python/">#python</a></span>
+    
+
+        <div class="post-content">
+            <blockquote>
+<p><strong>TLDR:</strong> Your Python program will be better if you define a <code>main()</code> function separate from the <code>__main__</code> block.</p>
+</blockquote>
+<p>Consider a Python program <code>leftpad.py</code>, which takes an input string (say, <code>trans rights</code>), and pads it to the left (so, <code>python leftpad.py -s 'trans rights' -n 16</code> prints <code>'    trans rights'</code>.)</p>
+<p>This is a great way to structure it:</p>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span style="color: #6A737D;"># leftpad.py</span></span>
+<span class="giallo-l"><span style="color: #F97583;">import</span><span> argparse</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #6A737D;"># leftpad function in global scope can be imported</span></span>
+<span class="giallo-l"><span style="color: #F97583;">def</span><span style="color: #B392F0;"> leftpad</span><span>(string, num_chars):</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    if</span><span style="color: #79B8FF;"> len</span><span>(string)</span><span style="color: #F97583;"> &gt;=</span><span> num_chars:</span></span>
+<span class="giallo-l"><span style="color: #F97583;">        return</span><span> string</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    else</span><span>:</span></span>
+<span class="giallo-l"><span>        pad</span><span style="color: #F97583;"> =</span><span style="color: #9ECBFF;"> &#39; &#39;</span><span style="color: #F97583;"> *</span><span> (num_chars</span><span style="color: #F97583;"> -</span><span style="color: #79B8FF;"> len</span><span>(string))</span></span>
+<span class="giallo-l"><span style="color: #F97583;">        return</span><span> pad</span><span style="color: #F97583;"> +</span><span> string</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>parser</span><span style="color: #F97583;"> =</span><span> argparse.ArgumentParser()</span></span>
+<span class="giallo-l"><span>parser.add_argument(</span><span style="color: #9ECBFF;">&quot;--string&quot;</span><span>,</span><span style="color: #9ECBFF;"> &quot;-s&quot;</span><span>,</span><span style="color: #FFAB70;"> type</span><span style="color: #F97583;">=</span><span style="color: #79B8FF;">str</span><span>,</span><span style="color: #FFAB70;"> nargs</span><span style="color: #F97583;">=</span><span style="color: #79B8FF;">1</span><span>)</span></span>
+<span class="giallo-l"><span>parser.add_argument(</span><span style="color: #9ECBFF;">&quot;--num&quot;</span><span>,</span><span style="color: #9ECBFF;">&quot;-n&quot;</span><span>,</span><span style="color: #FFAB70;"> type</span><span style="color: #F97583;">=</span><span style="color: #79B8FF;">int</span><span>)</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #F97583;">if</span><span style="color: #79B8FF;"> __name__</span><span style="color: #F97583;"> ==</span><span style="color: #9ECBFF;"> &#39;__main__&#39;</span><span>:</span></span>
+<span class="giallo-l"><span>    args</span><span style="color: #F97583;"> =</span><span> parser.parse_args()</span></span>
+<span class="giallo-l"><span style="color: #79B8FF;">    print</span><span>(leftpad(args.string[</span><span style="color: #79B8FF;">0</span><span>], args.num))</span></span></code></pre>
+<p>The main functionality and the parser can be imported as <code>leftpad.leftpad(...)</code> and <code>leftpad.parser</code>. These could not be imported if <code>__main__</code> had the definition for <code>leftpad</code> and the instantiation of <code>parser</code>.</p>
+<p>Here's a template you can use for your Python scripts:</p>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span style="color: #F97583;">import</span><span> sys</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #F97583;">def</span><span style="color: #B392F0;"> main</span><span>():</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    try</span><span>:</span></span>
+<span class="giallo-l"><span style="color: #6A737D;">        # your code here</span></span>
+<span class="giallo-l"><span style="color: #F97583;">        return</span><span style="color: #79B8FF;"> 0</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    except</span><span>:</span></span>
+<span class="giallo-l"><span style="color: #F97583;">        return</span><span style="color: #79B8FF;"> 1</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #F97583;">if</span><span style="color: #79B8FF;"> __name__</span><span style="color: #F97583;"> ==</span><span style="color: #9ECBFF;"> &#39;__main__&#39;</span><span>:</span></span>
+<span class="giallo-l"><span>    sys.exit(main())</span></span></code></pre>
+<p>Let me explain why this is good, how it could be worse, and how it could be better.</p>
+<span id="continue-reading"></span>
+<ol>
+<li>This uses the <code>if __name__ == '__main__'</code> block, so <code>import leftpad</code> won't try to parse args and print them with <code>args = parser.parse_args()</code>.</li>
+<li>Very little functionality is kept inside the <code>__main__</code> block. This allows one to <code>import leftpad</code> and use <code>leftpad.leftpad</code> and <code>leftpad.parser</code>. This is good for code reuse, for code testing, etc.</li>
+</ol>
+<p>Compare it to this naive version, where all the functionality lives inside the <code>__main__</code> block. This is bad!</p>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span style="color: #6A737D;"># leftpad_naive.py -- bad!</span></span>
+<span class="giallo-l"><span style="color: #F97583;">import</span><span> argparse</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #F97583;">if</span><span style="color: #79B8FF;"> __name__</span><span style="color: #F97583;"> ==</span><span style="color: #9ECBFF;"> &#39;__main__&#39;</span><span>:</span></span>
+<span class="giallo-l"><span style="color: #6A737D;">    # parser can&#39;t be imported, it&#39;s trapped in __main__</span></span>
+<span class="giallo-l"><span>    parser</span><span style="color: #F97583;"> =</span><span> argparse.ArgumentParser()</span></span>
+<span class="giallo-l"><span>    parser.add_argument(</span><span style="color: #9ECBFF;">&quot;--string&quot;</span><span>,</span><span style="color: #9ECBFF;"> &quot;-s&quot;</span><span>,</span><span style="color: #FFAB70;"> type</span><span style="color: #F97583;">=</span><span style="color: #79B8FF;">str</span><span>,</span><span style="color: #FFAB70;"> nargs</span><span style="color: #F97583;">=</span><span style="color: #79B8FF;">1</span><span>)</span></span>
+<span class="giallo-l"><span>    parser.add_argument(</span><span style="color: #9ECBFF;">&quot;--num&quot;</span><span>,</span><span style="color: #9ECBFF;">&quot;-n&quot;</span><span>,</span><span style="color: #FFAB70;"> type</span><span style="color: #F97583;">=</span><span style="color: #79B8FF;">int</span><span>)</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>    args</span><span style="color: #F97583;"> =</span><span> parser.parse_args()</span></span>
+<span class="giallo-l"><span>    string</span><span style="color: #F97583;"> =</span><span> args.string[</span><span style="color: #79B8FF;">0</span><span>]</span></span>
+<span class="giallo-l"><span>    num_chars</span><span style="color: #F97583;"> =</span><span> args.num</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #6A737D;">    # the leftpad functionality is also trapped in __main__</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    if</span><span style="color: #79B8FF;"> len</span><span>(string)</span><span style="color: #F97583;"> &gt;=</span><span> num_chars:</span></span>
+<span class="giallo-l"><span style="color: #79B8FF;">        print</span><span>(string)</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    else</span><span>:</span></span>
+<span class="giallo-l"><span>        pad</span><span style="color: #F97583;"> =</span><span style="color: #9ECBFF;"> &#39; &#39;</span><span style="color: #F97583;"> *</span><span> (num_chars</span><span style="color: #F97583;"> -</span><span style="color: #79B8FF;"> len</span><span>(string))</span></span>
+<span class="giallo-l"><span style="color: #79B8FF;">        print</span><span>(pad</span><span style="color: #F97583;"> +</span><span> string)</span></span>
+<span class="giallo-l"></span></code></pre>
+<p><a rel="external" href="https://docs.python.org/3/library/__main__.html">The Python docs consider this pattern idiomatic</a>. Here is a more complete version, which extends the functionality, wraps <code>leftpad.leftpad</code> in a <code>main</code> function which returns exit codes, and provides a function to generate <code>parser</code> (rather than instantiating it as a singleton).</p>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span style="color: #6A737D;"># leftpad_best.py</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #F97583;">import</span><span> sys</span></span>
+<span class="giallo-l"><span style="color: #F97583;">import</span><span> argparse</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #F97583;">def</span><span style="color: #B392F0;"> leftpad</span><span>(string, num_chars, pad_char</span><span style="color: #F97583;">=</span><span style="color: #9ECBFF;">&#39; &#39;</span><span>):</span></span>
+<span class="giallo-l"><span style="color: #6A737D;">    # improvement 1: pad_char parameter</span></span>
+<span class="giallo-l"><span style="color: #6A737D;">    # pad_char defines a default, so we can call leftpad</span></span>
+<span class="giallo-l"><span style="color: #6A737D;">    # as leftpad(&#39;trans rights&#39;, 16), just as before.</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    if</span><span> pad_char</span><span style="color: #F97583;"> is</span><span style="color: #79B8FF;"> None</span><span>:</span></span>
+<span class="giallo-l"><span>        pad_char</span><span style="color: #F97583;"> =</span><span style="color: #9ECBFF;"> &#39; &#39;</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    if</span><span style="color: #79B8FF;"> len</span><span>(string)</span><span style="color: #F97583;"> &gt;=</span><span> num_chars:</span></span>
+<span class="giallo-l"><span style="color: #F97583;">        return</span><span> string</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    else</span><span>:</span></span>
+<span class="giallo-l"><span>        pad</span><span style="color: #F97583;"> =</span><span> pad_char</span><span style="color: #F97583;"> *</span><span> (num_chars</span><span style="color: #F97583;"> -</span><span style="color: #79B8FF;"> len</span><span>(string))</span></span>
+<span class="giallo-l"><span style="color: #F97583;">        return</span><span> pad</span><span style="color: #F97583;"> +</span><span> string</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #F97583;">def</span><span style="color: #B392F0;"> main</span><span>(string, num_chars, pad_char</span><span style="color: #F97583;">=</span><span style="color: #9ECBFF;">&#39; &#39;</span><span>):</span></span>
+<span class="giallo-l"><span style="color: #6A737D;">    # improvement 2: `main()` returns an exit code</span></span>
+<span class="giallo-l"><span style="color: #6A737D;">    # 0 = good, 1 = error</span></span>
+<span class="giallo-l"><span style="color: #6A737D;">    # note: &#39;main&#39; is not a special function name</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    try</span><span>:</span></span>
+<span class="giallo-l"><span style="color: #79B8FF;">        print</span><span>(</span></span>
+<span class="giallo-l"><span>            leftpad(</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">                string</span><span style="color: #F97583;">=</span><span>string,</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">                num_chars</span><span style="color: #F97583;">=</span><span>num_chars,</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">                pad_char</span><span style="color: #F97583;">=</span><span>pad_char</span></span>
+<span class="giallo-l"><span>            )</span></span>
+<span class="giallo-l"><span>        )</span></span>
+<span class="giallo-l"><span style="color: #F97583;">        return</span><span style="color: #79B8FF;"> 0</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    except</span><span>:</span></span>
+<span class="giallo-l"><span style="color: #F97583;">        return</span><span style="color: #79B8FF;"> 1</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #6A737D;"># improvement 3: parser is provided by a function, not a singleton</span></span>
+<span class="giallo-l"><span style="color: #F97583;">def</span><span style="color: #B392F0;"> get_parser</span><span>():</span></span>
+<span class="giallo-l"><span>    parser</span><span style="color: #F97583;"> =</span><span> argparse.ArgumentParser(</span><span style="color: #FFAB70;">description</span><span style="color: #F97583;">=</span><span style="color: #9ECBFF;">&quot;like echo, but leftpad&quot;</span><span>)</span></span>
+<span class="giallo-l"><span>    parser.add_argument(</span></span>
+<span class="giallo-l"><span style="color: #9ECBFF;">        &quot;--string&quot;</span><span>,</span><span style="color: #9ECBFF;"> &quot;-s&quot;</span><span>,</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">        help</span><span style="color: #F97583;">=</span><span style="color: #9ECBFF;">&quot;String to pad.&quot;</span><span>,</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">        type</span><span style="color: #F97583;">=</span><span style="color: #79B8FF;">str</span><span>,</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">        nargs</span><span style="color: #F97583;">=</span><span style="color: #79B8FF;">1</span></span>
+<span class="giallo-l"><span>    )</span></span>
+<span class="giallo-l"><span>    parser.add_argument(</span></span>
+<span class="giallo-l"><span style="color: #9ECBFF;">        &quot;--num&quot;</span><span>,</span><span style="color: #9ECBFF;">&quot;-n&quot;</span><span>,</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">        help</span><span style="color: #F97583;">=</span><span style="color: #9ECBFF;">&quot;Width to pad the string to&quot;</span><span>,</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">        type</span><span style="color: #F97583;">=</span><span style="color: #79B8FF;">int</span></span>
+<span class="giallo-l"><span>    )</span></span>
+<span class="giallo-l"><span>    parser.add_argument(</span></span>
+<span class="giallo-l"><span style="color: #9ECBFF;">        &quot;--char&quot;</span><span>,</span><span style="color: #9ECBFF;"> &quot;-c&quot;</span><span>,</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">        help</span><span style="color: #F97583;">=</span><span style="color: #9ECBFF;">&quot;Char to pad with&quot;</span></span>
+<span class="giallo-l"><span>    )</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    return</span><span> parser</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #F97583;">if</span><span style="color: #79B8FF;"> __name__</span><span style="color: #F97583;"> ==</span><span style="color: #9ECBFF;"> &#39;__main__&#39;</span><span>:</span></span>
+<span class="giallo-l"><span>    parser</span><span style="color: #F97583;"> =</span><span> get_parser()</span></span>
+<span class="giallo-l"><span>    args</span><span style="color: #F97583;"> =</span><span> parser.parse_args()</span></span>
+<span class="giallo-l"><span style="color: #6A737D;">    # improvement 2 (see above): exit code returned here</span></span>
+<span class="giallo-l"><span>    sys.exit(main(args.string[</span><span style="color: #79B8FF;">0</span><span>], args.num, args.char))</span></span></code></pre>
+<p>One can improve the above further with type hints, docstrings, and raising errors.</p>
+<p>For more reading:</p>
+<ul>
+<li><a rel="external" href="https://tldp.org/LDP/abs/html/exitcodes.html">tldp.org/LDP/abs/html/exitcodes.html</a> for standard exit codes to exit on with <code>sys.exit()</code></li>
+<li>Read more about <code>__main__</code>, the top-level code environment, and the main-main pattern: <a rel="external" href="https://docs.python.org/3/library/__main__.html">docs.python.org/3/library/__main__.html</a></li>
+<li>The <code>__main__</code> block is not the only special "dunder". Read more about all the other special names here: <a rel="external" href="https://docs.python.org/3/reference/datamodel.html#special-method-names">docs.python.org/3/reference/datamodel.html#special-method-names</a></li>
+</ul>
+
+        </div>
+
+        
+            <div class="pagination">
+                <div class="pagination__title">
+                    <span class="pagination__title-h">(„• ֊ •„)੭</span>
+                    <hr />
+                </div>
+                <div class="pagination__buttons">
+                        <span class="button previous">
+                            <a href="https://lynndotpy.dev/posts/discord-optout-2023/">
+                                <span class="button__icon">←</span>&nbsp;
+                                <span class="button__text">Opt out of Discord&#39;s arbitration clause by sending a quick email. (Template included)</span>
+                            </a>
+                        </span>
+                    
+                    
+                        <span class="button next">
+                            <a href="https://lynndotpy.dev/posts/bluesky-and-bitcoin/">
+                                <span class="button__text">If Bluesky takes off, Bitcoin will too. (edit - i was wrong)</span>&nbsp;
+                                <span class="button__icon">→</span>
+                            </a>
+                        </span>
+                    </div>
+            </div>
+        
+    </div>
+
+    </div>
+
+    
+    <footer class="footer">
+        <div class="footer__inner">
+                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by  pawroman, panr</div>
+            </div>
+    </footer>
+    
+
+</div>
+</body>
+
+</html>

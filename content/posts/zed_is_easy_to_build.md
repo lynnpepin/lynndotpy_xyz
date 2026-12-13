@@ -122,7 +122,7 @@ Many of the interface buttons are on the bottom, which led to annoying interacti
 
 There was an "Introducing: Claude Code" nag, but it brought me to the interaction button where I could install Extensions. I'd like an automatically-refreshing Web preview for this project (it's pure HTML+CSS+JS), but I could not find one.
 
-Refreshingly, Zed offers both a settings interface and the ability to edit the underlying json, much like VS Code. Zed's settings has a "Disable AI" tab which purports to "disable all AI features in Zed". Toggling that setting won't, say, remove the "MCP Servers" or "Agent Servers" categories from extensions, but that's reasonable, the only other mention of AI I could find was in the keyboard shortcuts. The "Sign In" button can also be disabled.
+Refreshingly, Zed offers both a settings interface and the ability to edit the underlying json, much like VS Code. Zed's settings has a "Disable AI" tab which purports to "disable all AI features in Zed". Toggling that setting won't, say, remove the "MCP Servers" or "Agent Servers" categories from extensions, but that's reasonable; the only other mention of AI I could find was in the keyboard shortcuts. The "Sign In" button can also be disabled.
 
 I couldn't figure out how to get tabs to behave the way I prefer (like a browser, i.e. cycle by order on screen and not open order) and that made it hard for me to get into a deeper editing workflow. I also couldn't figure out how to reset the keymap to default. Whoops.
 
