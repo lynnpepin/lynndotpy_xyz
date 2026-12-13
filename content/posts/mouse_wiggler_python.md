@@ -293,7 +293,7 @@ while True:
 
 > **tldr:** More complicated LED control, and underclocking.
 
-As a bonus, I replaced `_led_red()` with this function which provides a slow "rotating" effect to the LEDs with a time period of `pp = 8`, so a maximum brightness of `pp//2 = 4`. As mentioned, brightness is not logarithmic, so it's less of a 'smooth spinning' and more of a rotating blinking. Still, it feels fancy and fun.
+As a bonus, I replaced `_led_red()` with this function which provides a slow "rotating" effect to the LEDs with a time period of `8` and a maximum brightness of `tt`. As mentioned, brightness is not logarithmic, so it's less of a 'smooth spinning' and more of a rotating blinking. Still, it feels fancy and fun.
 
 ```python
 def _tri(tt, pp):

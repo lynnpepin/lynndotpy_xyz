@@ -353,7 +353,7 @@
 <blockquote>
 <p><strong>tldr:</strong> More complicated LED control, and underclocking.</p>
 </blockquote>
-<p>As a bonus, I replaced <code>_led_red()</code> with this function which provides a slow "rotating" effect to the LEDs with a time period of <code>pp = 8</code>, so a maximum brightness of <code>pp//2 = 4</code>. As mentioned, brightness is not logarithmic, so it's less of a 'smooth spinning' and more of a rotating blinking. Still, it feels fancy and fun.</p>
+<p>As a bonus, I replaced <code>_led_red()</code> with this function which provides a slow "rotating" effect to the LEDs with a time period of <code>8</code> and a maximum brightness of <code>tt</code>. As mentioned, brightness is not logarithmic, so it's less of a 'smooth spinning' and more of a rotating blinking. Still, it feels fancy and fun.</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span style="color: #F97583;">def</span><span style="color: #B392F0;"> _tri</span><span>(tt, pp):</span></span>
 <span class="giallo-l"><span style="color: #6A737D;">  # triangle wave maxing at pp//2</span></span>
 <span class="giallo-l"><span>  tp</span><span style="color: #F97583;"> =</span><span> tt</span><span style="color: #F97583;">%</span><span>pp</span></span>
