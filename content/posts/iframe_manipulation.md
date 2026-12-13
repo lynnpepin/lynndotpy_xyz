@@ -9,7 +9,7 @@ tags = ["post", "security"]
 
 I was searching for hits on a CreditKarma.com error phrase "It looks like we're having some trouble accessing your Credit Karma account" when I found a result at `https://www.middlesex.mass.edu/templateinframes/?Site=Help&Url=https://lrmdz.bartikus.site`.
 
-Look at the structure of this URL! You can put `https://www.middlesex.mass.edu/templateinframes/?Site=Help&Url={ANYTHING YOU WANT}`, and in this case, it looks like `bartikus.site` is using the legitimacy of Middlesex Massachusetts to host a Credit Karma phishing link.
+Look at the structure of this URL! You can put `https://www.middlesex.mass.edu/templateinframes/?Site=Help&Url={ANYTHING YOU WANT}`, and in this case, it looks like `bartikus.site` is using the legitimacy of Middlesex Community College to host a Credit Karma phishing link.
 
 This is similar to [how scam sites abuse improperly-configured internal search engines to hit Google's front page](https://lynndotpy.xyz/posts/seo-dating-spam/).
 
