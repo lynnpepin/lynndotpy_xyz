@@ -15,7 +15,7 @@ I feel stressed right now, and I wanted to chronicle this moment in time.
 
 I spent some time as a cybersecurity researcher and AI researcher. Since 2018 or so, I was very aware that there is a theoretical risk that anyone with a laptop and an internet connection, if they could find the magic string of characters, could hack the planet and cause worldwide armageddon overnight, causing the events of [Leave the World Behind (2020)](https://en.wikipedia.org/wiki/Leave_the_World_Behind_(novel)).
 
-The "genius hacker with a million 0days" fear ranked below, say, a giant meteor hitting the earth, or nuclear war. That'd be silly. But in 2026, we saw the theoretical concerns of AI-driven vulnerability discovery turn true.
+The "genius hacker with a million 0days" fear ranked below, say, a giant meteor hitting the earth, or nuclear war. That'd be silly. But in 2026, we saw the theoretical concerns of AI-driven vulnerability discovery come true.
 
 The same number of human defenders had a much higher caseload to deal with. LLMs allowed people without the time, knowledge, or skills to be able to reverse engineer exploits from patches when they wouldn't have been able to otherwise. And longstanding 0days just kept popping up. Everyone will remember php2shell, but that bombshell came *after* the eMudhra private-key-is-four thing earlier that same day.
 
