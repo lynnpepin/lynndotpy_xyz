@@ -7,7 +7,6 @@ description = "Discord's ID requirement is motivating a move to alternatives. I 
 tags = ["post", "internet", "discord"]
 
 +++
----
 
 > **TLDR**:
 >
