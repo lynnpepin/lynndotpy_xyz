@@ -73,7 +73,7 @@ So, people might instead **derive a password**. There are many ways someone migh
 
 Remember the hacker's distribution $P$? The "derive a password" strategy is one with the intention of generating a password *deterministically* in a way that has a higher apparent entropy than there is. The **apparent entropy** is the measure of how much lower the given password is in the attacker's distribution $P$. That is to say, the n-th password the hacker would guess has an apparent entropy of $\log_2{n}$.
 
-> "**Apparent entropy**" is not a term-of-art, by the way. It's a term I made up and didn't end up publishing. It's the best way I know to articulate the idea that these password-derivation techniques do provide some security, against the "normal" case of an attacker using `hashcat` against a leaked corpus of hashes. My game theory is rusty but I am *certain* the idea of "apparent entropy" must exist in the literature. If there is such a term or framework, please email me!
+> "**Apparent entropy**" is not a term-of-art, by the way. It's a term I made up and didn't end up publishing. It's the best way I know to articulate the idea that these password-derivation techniques do provide some security, against the "normal" case of an attacker using `hashcat` against a leaked corpus of hashes. My information theory is rusty but I am *certain* the idea of "apparent entropy" must exist in the literature. If there is such a term or framework, please email me!
 
 Anyways, let's look at an example of how this works:
 
