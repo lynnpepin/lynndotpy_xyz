@@ -11,7 +11,7 @@ I took the excellent [Atkinson Hyperlegible](https://en.wikipedia.org/wiki/Atkin
 
 ![The letter A in Atkinson Hyperlegible Next and in Atkinson Round, with a close-up of the bottom-left of the A and its crossbar, showing the rounded shape over a teal silhouette of the original.](/posts/images/atkinson_round_comparison.svg)
 
-You can [download the rounded variant of Atkinson Hyperlegible Next](https://github.com/lynnpepin/lynndotpy_xyz/tree/main/static/fonts/atkinson-round) here.
+You can [download the rounded variant of Atkinson Hyperlegible Next](https://github.com/lynnpepin/lynndotpy_xyz/tree/main/static/fonts/atkinson-round).
 
 <!-- more -->
 
