@@ -1,6 +1,7 @@
 +++
 title = "Demake86, the Legally Distinct Action Adventure Platforming Game set on a METEOROID, released today in homage to Metroid for its 40th anniversary"
 date = 2026-08-06
+description = "Demake86, my tiny free Metroidvania and homage to the original Metroid, is out today for Metroid's 40th anniversary. Play it in your browser on itch.io."
 
 
 [taxonomies]
