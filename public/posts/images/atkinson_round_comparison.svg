@@ -3,7 +3,6 @@
 .bg{fill:#FFFCF0} .edge{fill:none;stroke:#DAD8CE;stroke-width:1.5}
 .ink{fill:#100F0F} .soft{fill:#6F6E69} .accent{fill:#AF3029}
 .ghost{fill:#100F0F;fill-opacity:.11} .ghost-o{fill:#100F0F;fill-opacity:.11;stroke:#AF3029;stroke-width:1.5;stroke-dasharray:4 3}
-.outline{fill:none;stroke:#AF3029;stroke-width:2.5;stroke-dasharray:8 5;vector-effect:non-scaling-stroke}
 .lens{fill:#F2F0E5} .ring{fill:none;stroke:#AF3029;stroke-width:2}
 .ring-soft{fill:none;stroke:#AF3029;stroke-width:1.5;stroke-opacity:.55}
 .rule{stroke:#DAD8CE;stroke-width:1.5}
@@ -12,7 +11,7 @@
 .bg{fill:#18222B} .edge{stroke:#2A333B}
 .ink{fill:#CECDC3} .soft{fill:#9F9D96} .accent{fill:#E8705F}
 .ghost,.ghost-o{fill:#CECDC3;fill-opacity:.13} .ghost-o{stroke:#E8705F}
-.outline,.ring,.ring-soft{stroke:#E8705F}
+.ring,.ring-soft{stroke:#E8705F}
 .lens{fill:#1E2830} .rule{stroke:#2A333B} .grid{stroke:#FFFCF0;stroke-opacity:.05}
 }
 </style>
@@ -36,7 +35,6 @@
 <g transform="translate(414.50 371.50) scale(0.9)">
 <use href="#ao" class="ghost"/>
 <use href="#ar" class="ink"/>
-<use href="#ao" class="outline"/>
 </g>
 </g>
 <rect class="ring" x="405.5" y="101.5" width="369.0" height="297.0" rx="16"/>
