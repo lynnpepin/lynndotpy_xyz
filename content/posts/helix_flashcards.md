@@ -68,7 +68,7 @@ Copy this entire code block into any Obsidian note, then install and enable the 
 `y`::: yank (copy) selection
 `p`::: Paste after cursor
 `P`::: Paste before cursor
- <ctrl+c>::: Toggle comment on selection
+`<ctrl+c>`::: Toggle comment on selection
 `.`::: Repeat last command
 `Q`::: Start and stop recording macros
 `q`::: Play macro
