@@ -2,7 +2,7 @@
 <style>
 .bg{fill:#FFFCF0} .edge{fill:none;stroke:#DAD8CE;stroke-width:1.5}
 .ink{fill:#100F0F} .soft{fill:#6F6E69} .accent{fill:#AF3029}
-.ghost{fill:#1C6C66} .ghost-o{fill:#100F0F;fill-opacity:.11;stroke:#AF3029;stroke-width:1.5;stroke-dasharray:4 3}
+.ghost{fill:#24837B} .ghost-o{fill:#100F0F;fill-opacity:.11;stroke:#AF3029;stroke-width:1.5;stroke-dasharray:4 3}
 .lens{fill:#F2F0E5} .ring{fill:none;stroke:#AF3029;stroke-width:2}
 .ring-soft{fill:none;stroke:#AF3029;stroke-width:1.5;stroke-opacity:.55}
 .rule{stroke:#DAD8CE;stroke-width:1.5}
