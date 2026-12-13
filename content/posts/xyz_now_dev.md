@@ -1,6 +1,7 @@
 +++
 title = "lynndotpy.xyz is now lynndotpy.dev"
 date = 2024-07-18
+description = "This site lynndotpy.xyz is now hosted at lynndotpy.dev, because (1) .xyz domains are associated with spam, and (2) .dev domains are trendy!! More deets inside."
 
 [taxonomies]
 tags = ["post", "meta"]
