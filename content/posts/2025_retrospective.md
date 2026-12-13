@@ -8,7 +8,7 @@ tags = ["post", "blog"]
 +++
 
 
-In my [post for 2024](@/posts/2024_retrospective.md), I took sum of a number of accomplishments and things I created. But this 2025, I produced less software. What gives?
+In my [post for 2024](@/posts/2024_retrospective.md), I took stock of a number of accomplishments and things I created. But this 2025, I produced less software. What gives?
 
 <!-- more -->
 
