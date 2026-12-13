@@ -50,7 +50,7 @@ Before I create any new tooling for myself, I have to address numerous ideas tha
 
 First is **portability and accessibility**. The single most portable and accessible way to distribute tooling is as a single `.html` file. It's how this [IPS ROM patcher works](https://bbbradsmith.github.io/ipstool/), it's how the [GrapheneOS web installer works](https://grapheneos.org/install/web), etc. It works on iPhones, Android phones, feature phones which run neither, Windows, Linux, BSD, etc. It runs on everything with a browser.
 
-The only problem here is that this excludes terminal users. There is no standard for exposing JavaScript functionality in a .html file in the CLI. So, I'll need a tool for that too which _does_ run in the terminal. Luckily, the **second most portable and accessible way** to distribute tooling is with Rust. As I've noted before, [`cargo` is better than `npm` et al, and statically-compiled executables are the best thing since sliced bread](https://lynndotpy.dev/posts/written-in-rust/).
+The only problem here is that this excludes terminal users. There is no standard for exposing JavaScript functionality in a .html file in the CLI. So, I'll need a tool for that too which _does_ run in the terminal. Luckily, the **second most portable and accessible way** to distribute tooling is with Rust. As I've noted before, [`cargo` is better than `npm` et al, and statically-compiled executables are the best thing since sliced bread](@/posts/written_in_rust.md).
 
 I think this "execute HTML in your terminal" will require:
 
