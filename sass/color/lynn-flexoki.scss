@@ -232,10 +232,20 @@ $fx-magenta-950: #24131D;
 
 body {
   background-color: var(--background);
+}
+
+// The corner glows sit on a fixed layer the size of the screen, not on body with
+// background-attachment: fixed. iOS Safari ignores that, sizing the glow to the whole page,
+// which turned the top of every page solid peach and left pale bands under Safari's bars.
+html::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   background-image:
     radial-gradient(ellipse var(--background-glow-size) at 0% 0%, var(--background-glow-1), transparent 70%),
     radial-gradient(ellipse var(--background-glow-size) at 100% 100%, var(--background-glow-2), transparent 70%);
-  background-attachment: fixed;
 }
 
 a {

@@ -394,8 +394,10 @@ hr {
 // Academia section on /career/: the whole page background shifts while the section is in view.
 // Scroll-driven (no JS): a fixed layer behind everything fades in on the section's view timeline.
 // Colors come from --academia-bg / --academia-glow in the color scheme.
+// Only on pages that have the section: with no view timeline to follow, Safari shows the layer
+// at full strength (Chrome and Firefox hide it), which tinted every page and its toolbars.
 @supports (animation-timeline: view()) and (timeline-scope: none) {
-  body {
+  body:has(.academia) {
     timeline-scope: --academia;
 
     &::before {
