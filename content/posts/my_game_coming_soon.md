@@ -20,7 +20,7 @@ People laud CRT displays for the vibrant colors and response times we've only ju
 
 So, when I first saw Super Metroid at 3 or 4 years old, I had absolutely no concept of the tricks and magic they use to create these worlds. I could barely maneuver Samus, but the instantaneous response time just lent further physicality and credence to the existence of the entire world. I was convinced and mystified.
 
-With much effort, I was eventually able to get from K2L to Zebes (or maybe someone helped me - I can't quite recall). But then, I could barely get past the first few doors. It was impressed upon me that this was only a small part of the game. To me, the rest of that world was mysterious and impossible.
+With much effort, I was eventually able to get from Ceres to Zebes (or maybe someone helped me - I can't quite recall). But then, I could barely get past the first few doors. It was impressed upon me that this was only a small part of the game. To me, the rest of that world was mysterious and impossible.
 
 I always strived against being told that I would understand something when I was older, etc. but I understood Super Metroid as something simply too large to grasp. I would beat it for the first time when I was thirteen, years later.
 
