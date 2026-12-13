@@ -13,7 +13,7 @@ tags = ["post", "meta"]
 
 Exciting times, huh?
 
-I set up this blog in 2020 as a custom static-site generator. The `.xyz` domains were cheap, fun, and didn't require TLS.
+I set up this blog in 2020 with a custom static-site generator. The `.xyz` domains were cheap, fun, and didn't require TLS.
 
 I would occasionally send my friends links to posts on my blog, and as [SpotVirtual](https://www.spotvirtual.com/blog/the-perils-of-an-xyz-domain) noted, many cellular and email providers would *silently drop messages which contain any URL with a `.xyz` domain.*
 
