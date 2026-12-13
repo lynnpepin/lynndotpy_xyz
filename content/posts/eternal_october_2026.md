@@ -63,7 +63,7 @@ We call this "Black October". It came to a boil a month later in November 2026. 
 3. The AI-maths rumor mill had also been spot on, with my math academia people reliably rumoring about what was about to drop.
 4. The AI-maths rumor mill suggested that the math questions on which cryptography (and so internet security) rely were about to be the latest slate of maths to be proven.
 
-Maybe you're reading this in 2027 when this is quaint, old news. Just a few months prior, I was feeling dire over maths like the Unique Games Conjecture being proven, and Terence Tao was predicting the Riemann Hypothesis might get broken as early as 2050 (which was still considered fantastically early in October 2026. It would have been a ludicrous prediction even in October 2025).
+Maybe you're reading this in 2027 when this is quaint, old news. Just a few months prior, I was feeling dire over maths like the Unique Games Conjecture being proven, and Terence Tao was predicting the Riemann Hypothesis might get broken open and proven as early as 2050 (which was still considered fantastically early in October 2026. It would have been a ludicrous prediction even in October 2025).
 
 # And then November 2026 saw our biggest math questions shattered and rumors that cryptography was soon to follow.
 
