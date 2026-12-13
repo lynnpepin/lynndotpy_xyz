@@ -15,7 +15,7 @@ tags = ["post", "internet", "discord"]
 > - **Stoat looks like the best**. I think it is the ship to jump to.
 >     - Of the alternatives, all of them are either proprietary or use LLM-generated code, and a lot of the proprietary ones seem Evil.
 >     - If you are concerned about Stoat having had a few small LLM commits, know that **Stoat is the most anti-AI alternative**.
-> - The Stoat LLM controversy is blown out of the water, since (1) Stoat has a very rare anti-AI policy, and (2) almost everything else has AI in it now anyways. You are definitely using software with LLM-generated code in it, directly and indirectly.
+> - The Stoat LLM controversy is blown out of proportion, since (1) Stoat has a very rare anti-AI policy, and (2) almost everything else has AI in it now anyways. You are definitely using software with LLM-generated code in it, directly and indirectly.
 >
 > This article goes over the criteria for an alternative, why TeamSpeak, Mumble, etc. aren't up to par, and why the "LLM controversy" about Stoat is ill-informed.
 
