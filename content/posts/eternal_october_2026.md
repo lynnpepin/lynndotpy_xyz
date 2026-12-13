@@ -84,7 +84,7 @@ But for five days from the 25th through the 30th? I was left with this unease. I
 3. Something in between.
 4. Or, the rumor mill is entirely false, but I still need to be on edge. *The fucking Riemann Hypothesis* was proven. Anything is possible for the rest of my life.
 
-I start panicking, admittedly. What do I do? Do I abandon computers? Do I take money out of the bank? Do I start prepping? Should I tell my friends?
+I started panicking, admittedly. What do I do? Do I abandon computers? Do I take money out of the bank? Do I start prepping? Should I tell my friends?
 
 I consider myself a grateful person, but I was looking at the world with fresh eyes on these days. I was grappling with the possibility *all of this* might come to an end. The yellow pigment and the plastic molding and the light bulbs that go into the McDonald's sign, the people to put it together. The woman calling her husband to pull up to the Goodwill parking lot, and him dutifully arriving. Someone next to me standing scrolling TikTok and smoking a cigarette. The food in my belly now, the food in my belly next.
 
