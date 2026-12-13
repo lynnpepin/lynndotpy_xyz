@@ -3,9 +3,6 @@ title = "lynn's career"
 path = "career"
 +++
 
-
-
-
 I've been working in a professional capacity since 2015, as a STEM tutor, a PhD student researcher in artificial intelligence and cybersecurity, a GPU server system administrator for my lab, and a full-stack software engineer.
 
 You might be interested in [the works and projects I've produced in my non-professional capacity](@/pages/projects.md) as well.
@@ -59,7 +56,7 @@ Some projects I worked on were porting our core administration service from a Wi
 
 Under Prof. Fei Miao. See [academic publications below](#academic-research).
 
-- TA for CSE 5819: Graduate level Introduction to Machine Learning, covering traditional methods through modern deep learning artificial intelligence.
+- TA for CSE 5819: Graduate-level Introduction to Machine Learning, covering traditional methods through modern deep learning artificial intelligence.
 - TA for CSE 1729: Introduction to Principles of Programming, a freshman-level course following the [SICP textbook](https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs).
 
 </div>
@@ -297,7 +294,7 @@ Extending spatial-temporal dynamics network with 3D capsulenets for traffic dema
 
 [NYC Dataset Processing](https://github.com/lynnpepin/NYCDatasetProcessing) *May 2018*
 
-Widely used data-preprocessing library for the NYC taxi traffic dataset, for use in spatial-temporal traffic demand analysis and prediction work. Emphasis on code quality and documentation made this library a stand-out in otherwise dire academia.
+Widely used data-preprocessing library for the NYC taxi traffic dataset, for use in spatial-temporal traffic demand analysis and prediction work. Emphasis on code quality and documentation made this library a standout in otherwise dire academia.
 
 </div>
 
@@ -307,9 +304,9 @@ Widely used data-preprocessing library for the NYC taxi traffic dataset, for use
 
 Senior design project; I was the chief architect, lead, engineer, and documentation author. In addition to this work, I hosted educational workshops to upskill my team and impart Python lessons and catch us up on the state of neural network design and training.
 
-I helped invent "hacks" which would go on to be mainstays of the AI boom of the 2020s: Dataset synthesis and augmentation via permutation, and reinforcement learning with human-feedback to train the models live and eke out improvement on performance.
+I helped invent "hacks" which would go on to be mainstays of the AI boom of the 2020s: Dataset synthesis and augmentation via permutation, and reinforcement learning with human feedback to train the models live and eke out improvement on performance.
 
-As students, we only had weak laptops to train and run inference on. We utilized SpaCy for NLP preprocessing of test cases, allowing for extremely efficient representations suitable for training tiny neural networks. Work done in relation with CGI, Inc. Read more [here](@/pages/sdp-cgi.md).
+As students, we only had weak laptops to train and run inference on. We utilized spaCy for NLP preprocessing of test cases, allowing for extremely efficient representations suitable for training tiny neural networks. Work done in relation with CGI, Inc. Read more [here](@/pages/sdp-cgi.md).
 
 </div>
 
@@ -323,8 +320,9 @@ TODO
 
 Python: Most recent
 
-Mostly for coursework: Java: 
+Mostly for coursework: Java:
 
 Only for coursework: SML, Scheme (Dr. Racket, taught it!), more todo
 
 ## TODO
+-->
