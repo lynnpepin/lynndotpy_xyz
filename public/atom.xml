@@ -405,7 +405,7 @@ Since September of 2025, Apple has been changing longstanding norms about how th
         <summary type="html">&lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;tldr:&lt;/strong&gt; Reso has been re-implemented in Rust, deprecating the Python original. The underlying data structure is new, with an incidence-map based algorithm. This makes Reso very fast, at about 20000x faster than the original in some cases.&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;Reso is a logic circuit language and simulator, &lt;a rel=&quot;external&quot; href=&quot;https://lynndotpy.dev/posts/reso-intro/&quot;&gt;first written in Python&lt;/a&gt; and now revived in Rust. It&#39;s a visual language, where inputs and outputs are both &lt;code&gt;.png&lt;/code&gt; images, making MS Paint a totally appropriate IDE. :)&lt;/p&gt;
+&lt;p&gt;Reso is a logic circuit language and simulator, &lt;a href=&quot;https://lynndotpy.dev/posts/reso-intro/&quot;&gt;first written in Python&lt;/a&gt; and now revived in Rust. It&#39;s a visual language, where inputs and outputs are both &lt;code&gt;.png&lt;/code&gt; images, making MS Paint a totally appropriate IDE. :)&lt;/p&gt;
 &lt;p&gt;This post assumes you already know the idea behind Reso. You can &lt;a rel=&quot;external&quot; href=&quot;https://github.com/resolang/reso&quot;&gt;check Reso out on GitHub&lt;/a&gt; and &lt;a rel=&quot;external&quot; href=&quot;https://crates.io/crates/reso&quot;&gt;crates.io&lt;/a&gt;. You can install it with &lt;code&gt;cargo install reso&lt;/code&gt;.&lt;/p&gt;</summary>
         
     </entry>
