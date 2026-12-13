@@ -53,7 +53,7 @@ The word "exponential" is useful (and, for belonging to math, perhaps one of the
 
 ---
 
-[**Ontologically**](https://en.wikipedia.org/wiki/Ontology) is perhaps one of the funnier general-purpose intensifiers which have grown to common use nowadays, especially with the phrase "ontologically evil".
+[**Ontologically**](https://en.wikipedia.org/wiki/Ontology) is perhaps one of the funnier general-purpose intensifiers which have grown into common use nowadays, especially with the phrase "ontologically evil".
 
 In the most generous interpretation, I think people often mean "fundamentally" or "inherently" when they use the word "ontologically". This word is tied with "epistemically" for being the most embarrassingly-misused word here. When did people even start misusing this word? Where did this come from? [Google Trends](https://trends.google.com/trends/explore?date=all&geo=US&q=ontologically&hl=en-US) shows its use rising since May 2022 and spiking in May 2026.
 
