@@ -428,11 +428,11 @@ Since September of 2025, Apple has been changing longstanding norms about how th
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;tldr:&lt;/strong&gt; A post is titled &quot;My cool new thing, written in Rust.&quot; The top comment asks, &quot;Why should I care that it&#39;s written in Rust?&quot;&lt;/p&gt;
 &lt;p&gt;Well, I care! I love knowing when something is written in Rust. The main thing is that it&#39;s probably easy to &lt;code&gt;cargo install your_cool_new_thing&lt;/code&gt;. I can&#39;t say the same for anything asking me to interact with &lt;code&gt;npm&lt;/code&gt;, &lt;code&gt;pip&lt;/code&gt;, &lt;code&gt;make&lt;/code&gt;, &lt;code&gt;apt&lt;/code&gt;, flatpaks or appimages, etc.&lt;/p&gt;
-&lt;p&gt;This post starts with a diatribe about &lt;code&gt;pip&lt;/code&gt; and &lt;code&gt;npm&lt;/code&gt;, evangelizing the virtues of &lt;code&gt;cargo&lt;/code&gt;. The other benefits listed are the performance benefits from Rust&#39;s memory safety, and reassurances that Rust won&#39;t die anything soon (meaning it won&#39;t drag other projects down with it.)&lt;/p&gt;
+&lt;p&gt;This post starts with a diatribe about &lt;code&gt;pip&lt;/code&gt; and &lt;code&gt;npm&lt;/code&gt;, evangelizing the virtues of &lt;code&gt;cargo&lt;/code&gt;. The other benefits listed are the performance benefits from Rust&#39;s memory safety, and reassurances that Rust won&#39;t die any time soon (meaning it won&#39;t drag other projects down with it.)&lt;/p&gt;
 &lt;p&gt;So, yes, I want to know your thing is written in Rust!&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;Over the past few years, line after line, project after project, I&#39;ve become one of those annoying Rust evangelists. It&#39;s hard to go back to the old way of doing things, and a big reason is &lt;code&gt;cargo&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;On occasion, a new Rust project will be posted to a site like &lt;a rel=&quot;external&quot; href=&quot;https://lobste.rs/s/hheh5v/cli_email_client_written_rust&quot;&gt;lobste.rs&lt;/a&gt;, with a title like &quot;A &lt;code&gt;$THING&lt;/code&gt;, written in Rust&quot;. Somone will invariable reply &quot;Why should I care it&#39;s written in Rust?&quot;&lt;/p&gt;
+&lt;p&gt;On occasion, a new Rust project will be posted to a site like &lt;a rel=&quot;external&quot; href=&quot;https://lobste.rs/s/hheh5v/cli_email_client_written_rust&quot;&gt;lobste.rs&lt;/a&gt;, with a title like &quot;A &lt;code&gt;$THING&lt;/code&gt;, written in Rust&quot;. Someone will invariably reply &quot;Why should I care it&#39;s written in Rust?&quot;&lt;/p&gt;
 &lt;p&gt;Well, I care, and this is why.&lt;/p&gt;</summary>
         
     </entry>
