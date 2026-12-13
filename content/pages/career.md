@@ -236,7 +236,7 @@ Improvement on PassGAN for state-of-the-art password cracking by improving neura
 
 <div class="pub">
 
-[Securing Power Distribution Grid Against Power Botnet Attacks](https://par.nsf.gov/servlets/purl/10181657) *IEEE Power & Energy Society General Meeting (PESGM), pp. 1–5, August 2019, for NSF*
+[Securing Power Distribution Grid Against Power Botnet Attacks](https://par.nsf.gov/servlets/purl/10181657) *IEEE Power & Energy Society General Meeting (PESGM), pp. 1–5, August 2019 (NSF-funded)*
 
 Lizhi Wang, **Lynn Pepin**, Yan Li, Fei Miao, Amir Herzberg, Peng Zhang, and Christopher Leigh
 
