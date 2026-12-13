@@ -15,7 +15,7 @@ aliases = ["/about.html/"]
 
 
 <div style="text-align: center; display: flow">
-lynn pepin ❖ 1996 ❖ based in Connecticut 
+lynn pepin ❖ 1996 ❖ based in Connecticut
 </div>
 
 
@@ -27,9 +27,9 @@ lynn pepin ❖ 1996 ❖ based in Connecticut
 | last updated | *2026, December 11th*.                                                                                                                                                                                                              |
 
 
-Researcher in artificial intelligence with an interest in cyber-security, with a research interest in connected autonomous vehicles. Software engineer with an emphasis on the "engineer" part, data-scientist with an emphasis on the "science" part. 
+Researcher in artificial intelligence with an interest in cybersecurity, with a research interest in connected autonomous vehicles. Software engineer with an emphasis on the "engineer" part, data scientist with an emphasis on the "science" part.
 
-I grew up on the "old internet" of the 00s; I've been tinkering with code since I was nine and using Linux since I was twelve. I like to write posts with **lists** and **formatting** and **summaries** at the top which unfortunately look like "slop". 
+I grew up on the "old internet" of the 00s; I've been tinkering with code since I was nine and using Linux since I was twelve. I like to write posts with **lists** and **formatting** and **summaries** at the top which unfortunately look like "slop".
 
 I spend a lot of time creating on the computer; you can see more on my [projects](/projects/) page, and a small sampling of my digital art on my [Cara gallery](https://cara.app/opossumcarrion).
 
@@ -41,9 +41,9 @@ This page is mostly a blog to host my posts. You can see a list of writings and 
 
 What am I up to nowadays?
 
-I took a sabbatical over 2026, spending the first half of the year working on personal projects including the videogame [Demake86](https://carrion.0xpossum.dev/demake86/) and the iOS keyboard [JoeysBoard](https://joeysboard.app/). I travelled through August to visit family and old friends, and I spent the ember months hiking peaks along the Appalachian Trail.
+I took a sabbatical over 2026, spending the first half of the year working on personal projects including the video game [Demake86](https://carrion.0xpossum.dev/demake86/) and the iOS keyboard [JoeysBoard](https://joeysboard.app/). I travelled through August to visit family and old friends, and I spent the ember months hiking peaks along the Appalachian Trail.
 
-Before that, I spent three and a half years as a full-stack engineer at Solventum (formerly 3M Health Care). And for four years before that, I was a PhD student at UConn researching AI for cybersecurity and connected autonomous vehicles, leaving early with a master's. You can read more about my professional timeline and academic publications on my [career page](/career/). 
+Before that, I spent three and a half years as a full-stack engineer at Solventum (formerly 3M Health Care). And for four years before that, I was a PhD student at UConn researching AI for cybersecurity and connected autonomous vehicles, leaving early with a master's. You can read more about my professional timeline and academic publications on my [career page](/career/).
 
 ---
 
@@ -60,5 +60,5 @@ Please feel free to reach out and say hi :)
 - I am a fan of the ocarina musical instrument.
 
 
-Between 2020 and 2023, this site ran on my [diy-static-site-generator](https://github.com/lynnpepin/diy-static-site-generator), until I switched to [Zola](https://getzola.org). My theme has seen several redesigns, most notably in 2020, 2023 in my swap to Zola, and 2024 before I settled on new colors. I revamped this theme to its most recent iteration in the end of 2026.
+Between 2020 and 2023, this site ran on my [diy-static-site-generator](https://github.com/lynnpepin/diy-static-site-generator), until I switched to [Zola](https://getzola.org). My theme has seen several redesigns, most notably in 2020, 2023 in my swap to Zola, and 2024 before I settled on new colors. I revamped this theme to its most recent iteration at the end of 2026.
 </details>
