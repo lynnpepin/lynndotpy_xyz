@@ -35,7 +35,7 @@ https://lynndotpy.dev {
 }
 ```
 
-(You can read more about the `Permissions-Policy` in my header [here](https://lynndotpy.dev/posts/caddy-topics-optout/).)
+(You can read more about the `Permissions-Policy` in my header [here](@/posts/caddy_topics_optout.md).)
 
 I liked my `.xyz` domain because it felt quirky and fun, and suited to the miscellany I wanted my blog to be about. I make card games! I make Blender renders! I make little Godot games! I contain multitudes, and all that jazz!
 
