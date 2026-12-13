@@ -19,7 +19,7 @@ As a note: This is one of the things I really love about Rust. The only painful 
 
 # Microsoft products considered harmful
 
-> **tldr**: Microsoft bought GitHub and started ruining it in 2022. It's gotten worse every year since. We've also seen Microsoft Windows and Office get worse. So, I do not want to use VS Code.
+> **tldr**: Microsoft bought GitHub in 2018 and started ruining it around 2022. It's gotten worse every year since. We've also seen Microsoft Windows and Office get worse. So, I do not want to use VS Code.
 >
 > I've used a number of text editors. I like Helix and Gedit but VS Code has been the default recommendation for a GUI editor since about 2016. I would like a GUI editor and Zed is an appealing option, but I am worried about a rugpull. So, I will try to build it as the first part of my evaluation.
 
