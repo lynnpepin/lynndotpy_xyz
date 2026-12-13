@@ -1,6 +1,7 @@
 +++
 title = "What I'm working on, December 2023"
 date = 2023-12-14
+description = "A short rundown of my side-projects as of the end of 2023."
 
 [taxonomies]
 tags = ["post", "blog"]
