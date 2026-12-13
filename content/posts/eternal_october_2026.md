@@ -97,7 +97,7 @@ Now, December 2nd 2026, [the NSA has published](https://www.nsa.gov/Press-Room/P
 
 I'm wondering, what can I do? What do I do? Well, it looks like I just need to `sudo apt update; sudo apt upgrade` my servers whenever the patches roll out, which is also what almost all of these patches looked like. But only probably. I'll wait until I hear specifics about my stack.
 
-I wonder if the loudest voices in the rumor mill weren't paid a visit by the NSA or DoD, asking them kindly to hush under wraps. I wonder if the CIRG's announcement was not something meant to placate panic. Maybe P-time integer factorization and discrete log really is out there, and maybe it's not galactic.
+I wonder if the loudest voices in the rumor mill weren't paid a visit by the NSA or DoD, asking them kindly to keep it under wraps. I wonder if the CIRG's announcement was not something meant to placate panic. Maybe P-time integer factorization and discrete log really is out there, and maybe it's not galactic.
 
 But now, for the first time in years, I am realizing: *I am exhausted by selfhosting*, but not from fear or stress. I have to admit that I think I enjoy the stress, though. I enjoy being on edge, I enjoy my heart pounding. I enjoy existing in drama. It's been almost 20 years since I first started using Linux, but it still feels kind of cool to open up a terminal, or to say phrases like "I need to keep international hackers out of my servers" or "I need to transition to post-quantum cryptography". Most people don't get to say words that are these cool.
 
