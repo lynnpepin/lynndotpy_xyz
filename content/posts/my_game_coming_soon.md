@@ -1,6 +1,7 @@
 +++
 title = "I've been working very hard on a game, please play it when it releases August 6th"
 date = 2026-04-22
+description = "I'm making Demake86, a tiny free Metroidvania and homage to the original NES Metroid, releasing for its 40th anniversary on August 6th, 2026."
 
 [taxonomies]
 tags = ["post", "blog", "games"]
