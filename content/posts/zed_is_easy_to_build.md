@@ -47,7 +47,7 @@ The [Zed](https://zed.dev/) editor is one I've been aware of but hadn't used yet
 2. It's open source! Zed does not have the spread that Microsoft does to do the same rugpull.
 3. I really, *really* want an editor I can recommend to my non-programmer friends which is not VS Code.
 
-But its hackability and how useful it being open source is depends on how easy it is to build. For *most* Rust projects, it's a simple `cargo run` to build and run the project. So, in addition to the usual "is this a good tool for editing code", I want to check at least
+But how hackable it is, and how much its being open source helps, depends on how easy it is to build. For *most* Rust projects, it's a simple `cargo run` to build and run the project. So, in addition to the usual "is this a good tool for editing code", I want to check at least:
 
 1. Is Zed easy to build?
 2. But also, is it easy for an end-user to disable all the AI stuff? (Especially relevant when recommending a GUI editor for my non-programmer friends!)
