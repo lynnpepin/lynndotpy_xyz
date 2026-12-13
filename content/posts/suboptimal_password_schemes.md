@@ -1,6 +1,7 @@
 +++
 title = "(Pt 1) Schemes for the Passwords you Don't Put in the Password Manager"
 date = 2026-02-24
+description = "Some thoughts on password schemes for when you absolutely can't use a password manager. Part 1, details inside."
 
 [taxonomies]
 tags = ["post", "security", "passwords"]
