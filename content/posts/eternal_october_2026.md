@@ -1,6 +1,7 @@
 +++
 title = "It might be December, but October 2026 will never end, huh"
 date = 2026-12-02
+description = "The year 2026 was an emotional rollercoaster regarding advances in AI, and October and November represented tipping points. This isn't a technical post, it's a feelings post. Things feel electric right now, more inside."
 
 [taxonomies]
 tags = ["blog"]
