@@ -39,7 +39,7 @@ This post is **part one** of a two-parter. **Part two** has an improved actual p
 >
 > We need a scheme which is low on the mental burden of memory, for which compromising one password does not necessarily compromise the rest. We can improve on memorizing unique entropic passwords.
 >
-> Some memory tricks include preferring words over random strings (for the same amount of entropy), and using capitalization and numbers-as-delimiters to get some extra entropy. Those help, but still, we can do a little better than memorizing N-passwords for N-devices.
+> Some memory tricks include preferring words over random strings (for the same amount of entropy), or memorizing lowercase characters with a song or poem. Those help, but still, we can do a little better than memorizing N-passwords for N-devices.
 
 
 ---
