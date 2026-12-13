@@ -24,7 +24,7 @@ With much effort, I was eventually able to get from K2L to Zebes (or maybe someo
 
 I always strived against being told that I would understand something when I was older, etc. but I understood Super Metroid as something simply too large to grasp. I would beat it for the first time when I was thirteen, years later.
 
-I would soon play Metroid Prime, a spiritual remake of Super Metroid (which itself was a spiritual remake of Zero Mission), and eventually crown myself "The Biggest Metroid Fan in the World". This probably is not true, but I digress.
+I would soon play Metroid Prime, a spiritual remake of Super Metroid (which itself was a spiritual remake of the original Metroid), and eventually crown myself "The Biggest Metroid Fan in the World". This probably is not true, but I digress.
 
 I would eventually play and beat Super Metroid on an emulator, years later, ahead of the release of Other M.
 
