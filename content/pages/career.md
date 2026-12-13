@@ -120,7 +120,7 @@ I was responsible for the design of CARLA simulator experiments, the Linux GPU A
 
 <div class="pub">
 
-[Surrogate Lagrangian Relaxation: A Path to Retrain-free Deep Neural Network Pruning](https://dl.acm.org/doi/10.1145/3624476) *ACM Transactions on Design Automation of Electronic Systems (TODAES), September 2023*
+[Surrogate Lagrangian Relaxation: A Path to Retrain-free Deep Neural Network Pruning](https://dl.acm.org/doi/10.1145/3624476) *ACM Transactions on Design Automation of Electronic Systems (TODAES), 28(6): 1–19, November 2023*
 
 Shanglin Zhou, Mikhail Bragin, Deniz Gurevin, **Lynn Pepin**, Fei Miao, and Caiwen Ding
 
@@ -196,7 +196,7 @@ The design and implementation of a stealthy "power botnet" attack allowing overs
 
 <div class="pub">
 
-[Data-Driven Distributionally Robust Vehicle Balancing for Mobility on Demand Systems](https://dl.acm.org/doi/10.1145/3418287) *ACM Transactions on Cyber-Physical Systems (TCPS), 5(2): Article 17, January 2021*
+[Data-driven Distributionally Robust Optimization For Vehicle Balancing of Mobility-on-Demand Systems](https://dl.acm.org/doi/10.1145/3418287) *ACM Transactions on Cyber-Physical Systems (TCPS), 5(2): Article 17, January 2021*
 
 Fei Miao, Sihong He, **Lynn Pepin**, Shuo Han, Abdeltawab M. Hendawi, Mohamed E. Khalefa, John A. Stankovic, and George J. Pappas
 
