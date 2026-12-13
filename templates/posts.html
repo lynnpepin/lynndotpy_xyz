@@ -5,6 +5,7 @@
 <head>
     <title>{%- block title %}{{ config.title }}{% endblock title -%}</title>
     {% include "partials/head.html" %}
+    {% include "partials/open_graph.html" %}
 
     {%- if config.generate_feeds %}
         <link rel="alternate" type="application/atom+xml" title="RSS" href="{{ get_url(path="atom.xml") | safe }}">

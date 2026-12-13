@@ -2,7 +2,7 @@
 {%- if page %}
     {%- set permalink = page.permalink %}
     {%- set page_title = page.title %}
-    {%- set description = page.description %}
+    {%- set description = page.description | default(value="") %}
     {%- set type = "article" %}
     {%- if page.extra and page.extra.og_image %}
         {%- if page.colocated_path %}
@@ -31,7 +31,7 @@
             {%- set page_title = term.name %}
             {%- set description = "All posts tagged " ~ term.name %}
         {% else %}
-            {%- set permalink = config.base_url ~ "/" ~ taxonomy.slug %}
+            {%- set permalink = get_url(path=taxonomy.slug ~ "/") %}
             {%- set page_title = taxonomy.name %}
             {%- set description = "All " ~ taxonomy.name %}
         {% endif %}
@@ -45,25 +45,31 @@
         {%- set og_image = config.extra.default_og_image %}
     {%- endif %}
 {%- endif -%}
-{#- Inlined from partials/title.html: an include cannot return a value -#}
-{%- if config.extra.page_titles and config.extra.page_titles == "combined" -%}
-    {%- if page_title %}{% set title = page_title ~ " | " ~ config.title %}{% else %}{% set title = config.title %}{% endif -%}
-{%- elif config.extra.page_titles and config.extra.page_titles == "page_only" -%}
-    {%- if page_title %}{% set title = page_title %}{% else %}{% set title = config.title %}{% endif -%}
+{#- Link-preview title: a page's own title, else config.extra.og_title -#}
+{%- if page and page.title -%}
+    {%- set title = page.title -%}
 {%- else -%}
-    {%- set title = config.title -%}
+    {%- set title = config.extra.og_title | default(value=config.title) -%}
+{%- endif -%}
+{%- if not description -%}
+    {%- set description = config.description -%}
 {%- endif -%}{# #}
     <meta name="description" content="{{ description | safe }}">
 
     <meta property="og:description" content="{{ description | safe }}">
     <meta property="og:title" content="{{ title | safe }}">
     <meta property="og:type" content="{{ type }}">
+{%- if config.extra.og_site_name %}
+    <meta property="og:site_name" content="{{ config.extra.og_site_name | safe }}">
+{%- endif %}
     <meta property="og:url" content="{{ permalink | safe }}">
 {% if og_image %}
     <meta property="og:image" content="{{ get_url(path=og_image) }}">
     <meta name="twitter:image" content="{{ get_url(path=og_image) }}">
-{% endif %}
     <meta name="twitter:card" content="summary_large_image">
+{% else %}
+    <meta name="twitter:card" content="summary">
+{% endif %}
     <meta name="twitter:description" content="{{ description | safe }}">
     <meta name="twitter:title" content="{{ title | safe }}">
     <meta property="twitter:domain" content="{{ config.base_url | replace(from="https://", to="") }}">
