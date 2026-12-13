@@ -18,7 +18,7 @@ tags = ["how-to", "project", "python", "circuitpython", "embedded"]
 
 > **tldr:** My employer enforces a 10-minute screen shutoff, but I have the atypical case of juggling two laptops which I often have to switch between. I dug into my microcontroller reserves with the goal of making a USB mouse wiggler that I can keep active while I am at my desk.
 
-In my day job, I have a problem: I have two laptops, a Mac and a Windows machine, both of which have a mandatory 5-minute screen timeout.
+In my day job, I have a problem: I have two laptops, a Mac and a Windows machine, both of which have a mandatory 10-minute screen timeout.
 
 I often find myself swapping between both laptops, working on one for a bit, while the other locks. So, I am punished by these screen timeouts, even while sitting in front of both laptops! Logging in several times an hour is laborious and breaks my flow-state, and extended sleep turns off network connections.
 
