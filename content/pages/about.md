@@ -27,7 +27,7 @@ lynn pepin ❖ 1996 ❖ based in Connecticut
 | last updated | *2026, December 11th*.                                                                                                                                                                                                              |
 
 
-Researcher in artificial intelligence with an interest in cybersecurity, with a research interest in connected autonomous vehicles. Software engineer with an emphasis on the "engineer" part, data scientist with an emphasis on the "science" part.
+Researcher in artificial intelligence, with interests in cybersecurity and connected autonomous vehicles. Software engineer with an emphasis on the "engineer" part, data scientist with an emphasis on the "science" part.
 
 I grew up on the "old internet" of the 00s; I've been tinkering with code since I was nine and using Linux since I was twelve. I like to write posts with **lists** and **formatting** and **summaries** at the top which unfortunately look like "slop".
 
