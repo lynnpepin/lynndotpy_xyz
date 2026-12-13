@@ -7,7 +7,7 @@ description = "Updating the style for my site, I wanted a hyperspecific font: A 
 tags = ["post", "project"]
 +++
 
-I took the excellent [Atkinson Hyperlegible](https://en.wikipedia.org/wiki/Atkinson_Hyperlegible) font from [the Braille Institute](https://www.brailleinstitute.org/freefont/) and used a script to round its corners to make it more like [Nunito](https://fonts.adobe.com/fonts/nunito). As of this post, I use this new typeface everywhere on this site.
+I took the excellent [Atkinson Hyperlegible Next](https://en.wikipedia.org/wiki/Atkinson_Hyperlegible) font from [the Braille Institute](https://www.brailleinstitute.org/freefont/) and used a script to round its corners to make it more like [Nunito](https://fonts.adobe.com/fonts/nunito). As of this post, I use this new typeface everywhere on this site.
 
 ![The letter A in Atkinson Hyperlegible Next and in Atkinson Round, with a close-up of the bottom-left of the A and its crossbar, showing the rounded shape over a teal silhouette of the original.](/posts/images/atkinson_round_comparison.svg)
 
