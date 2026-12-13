@@ -4,12 +4,22 @@
     {%- set page_title = page.title %}
     {%- set description = page.description | default(value="") %}
     {%- set type = "article" %}
+    {#- Posts use their generated card (tools/og_image.py) when it exists -#}
+    {%- set post_card = "" %}
+    {%- if page.components and page.components[0] == "posts" %}
+        {%- set post_card_path = "img/og/posts/" ~ page.slug ~ ".jpg" %}
+        {%- if get_image_metadata(path=post_card_path, allow_missing=true) %}
+            {%- set post_card = post_card_path %}
+        {%- endif %}
+    {%- endif %}
     {%- if page.extra and page.extra.og_image %}
         {%- if page.colocated_path %}
             {%- set og_image = page.path ~ page.extra.og_image %}
         {%- else %}
             {%- set og_image = page.extra.og_image %}
         {% endif %}
+    {%- elif post_card %}
+        {%- set og_image = post_card %}
     {%- elif config.extra.default_og_image %}
         {%- set og_image = config.extra.default_og_image %}
     {%- endif %}

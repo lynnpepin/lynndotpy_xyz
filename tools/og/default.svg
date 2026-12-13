@@ -22,16 +22,13 @@ text { font-family: "Atkinson Round", sans-serif; }
 <rect width="1200" height="630" fill="#F2F0E5"/>
 <rect width="1200" height="630" fill="url(#glow1)"/>
 <rect width="1200" height="630" fill="url(#glow2)"/>
-<text x="80" font-size="136" font-weight="700"  y="197" fill="#1C1B1A" fill-opacity="0.32">lynndotpy.dev</text>
-<text x="80" font-size="136" font-weight="700"  y="203" fill="#FFFCF0" fill-opacity="0.95">lynndotpy.dev</text>
-<text x="80" font-size="136" font-weight="700"  y="200" fill="#CB6120">lynndotpy.dev</text>
-
-<text x="80" font-size="46" font-weight="700" word-spacing="38" y="298" fill="#1C1B1A" fill-opacity="0.11"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
-<text x="80" font-size="46" font-weight="700" word-spacing="38" y="302" fill="#FFFCF0" fill-opacity="0.74"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
-<text x="80" font-size="46" font-weight="700" word-spacing="38" y="300" fill="#1C6C66"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
-
-<text x="80" font-size="42" font-weight="400"  y="378" fill="#1C1B1A" fill-opacity="0.05">(Lynn Pepin&#8217;s personal webpage)</text>
-<text x="80" font-size="42" font-weight="400"  y="382" fill="#FFFCF0" fill-opacity="0.5">(Lynn Pepin&#8217;s personal webpage)</text>
-<text x="80" font-size="42" font-weight="400"  y="380" fill="#100F0F">(Lynn Pepin&#8217;s personal webpage)</text>
-
+<text x="80" font-size="112" font-weight="700"  y="177" fill="#1C1B1A" fill-opacity="0.32">lynndotpy.dev</text>
+<text x="80" font-size="112" font-weight="700"  y="183" fill="#FFFCF0" fill-opacity="0.95">lynndotpy.dev</text>
+<text x="80" font-size="112" font-weight="700"  y="180" fill="#CB6120">lynndotpy.dev</text>
+<text x="80" font-size="46" font-weight="700" word-spacing="38" y="268" fill="#1C1B1A" fill-opacity="0.11"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
+<text x="80" font-size="46" font-weight="700" word-spacing="38" y="272" fill="#FFFCF0" fill-opacity="0.74"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
+<text x="80" font-size="46" font-weight="700" word-spacing="38" y="270" fill="#1C6C66"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
+<text x="80" font-size="42" font-weight="400"  y="348" fill="#1C1B1A" fill-opacity="0.05">(Lynn Pepin’s personal webpage)</text>
+<text x="80" font-size="42" font-weight="400"  y="352" fill="#FFFCF0" fill-opacity="0.5">(Lynn Pepin’s personal webpage)</text>
+<text x="80" font-size="42" font-weight="400"  y="350" fill="#100F0F">(Lynn Pepin’s personal webpage)</text>
 </svg>
