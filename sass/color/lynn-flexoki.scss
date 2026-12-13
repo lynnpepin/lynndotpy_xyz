@@ -246,6 +246,15 @@ html::before {
   background-image:
     radial-gradient(ellipse var(--background-glow-size) at 0% 0%, var(--background-glow-1), transparent 70%),
     radial-gradient(ellipse var(--background-glow-size) at 100% 100%, var(--background-glow-2), transparent 70%);
+
+  // iOS (Safari 26+): fixed layers are clipped to the strip between the status bar and the bottom
+  // toolbar, and the page shows plain --background beyond it, so the glows ended in hard lines.
+  // Fade them out over the last few px at each edge instead. -webkit-touch-callout is iOS-only.
+  @supports (-webkit-touch-callout: none) {
+    $fade: linear-gradient(to bottom, transparent, #000 64px, #000 calc(100% - 64px), transparent);
+    -webkit-mask-image: $fade;
+    mask-image: $fade;
+  }
 }
 
 a {
