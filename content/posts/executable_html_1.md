@@ -84,7 +84,7 @@ My goal is to minimize dependencies for the users, especially users of browser-b
     - This will answer questions like "how to structure the code when the CLI and GUI will have slightly different functionality".
 2. Improve the MVP with a "gold standard" CLI-falling-back-to-TUI.
     - I hope I can contrive this to involve every CLI primitive.
-3. At this point, I hope I have a name for the (1) html "standard", the (2) Rust .html executor, and the concepts of (3) a CLI-falling-back-to-TUI and the combined GUI/TUI/CLI.
+3. At this point, I hope I have names for the HTML "standard", the Rust .html executor, the CLI-falling-back-to-TUI concept, and the combined GUI/TUI/CLI.
 4. Repeat steps 1 and 2 with my specialized Markdown preprocessor.
 5. At this point, I hope I can answer the rest of the questions above, and have a ready-made "specification".
 
