@@ -842,7 +842,6 @@ $chain-link: "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' vi
   color: var(--link);
   text-decoration: none;
   opacity: 0;
-  transition: opacity 0.15s ease;
   // same letterpress as the menu icons
   filter: drop-shadow(0 1px 0 var(--emboss-link-c, transparent))
           drop-shadow(0 -1px 0 var(--emboss-link-top-c, transparent));
