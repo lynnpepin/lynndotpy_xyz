@@ -74,8 +74,8 @@
 {%- endif %}
     <meta property="og:url" content="{{ permalink | safe }}">
 {% if og_image %}
-    <meta property="og:image" content="{{ get_url(path=og_image) }}">
-    <meta name="twitter:image" content="{{ get_url(path=og_image) }}">
+    <meta property="og:image" content="{{ get_url(path=og_image, cachebust=true) }}">
+    <meta name="twitter:image" content="{{ get_url(path=og_image, cachebust=true) }}">
     <meta name="twitter:card" content="summary_large_image">
 {% else %}
     <meta name="twitter:card" content="summary">

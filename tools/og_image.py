@@ -55,9 +55,12 @@ PROJECTS = [
     ("diy-ssg", "title"), (", static-site generator script", "text"), SEP,
     ("Apocalypse Sirens", "title"), (" FOSS trading card game", "text"), SEP,
     ("Arbitration opt-out templates", "title"), SEP,
-    ("Cellular automata experiments", "title"), SEP,
+    ("Cellular automata experiments", "title"), (" brainbow and rgb-life", "text"), SEP,
     ("5095", "title"), (": networked particle swarm and visualization", "text"), SEP,
-    ("…", "text"),
+    ("Godot shader", "title"), (" rolling-log a-la Animal Crossing", "text"), SEP,
+    ("Open source", "title"), (" contributions", "text"), SEP,
+    ("Cybersecurity", "title"), (" presentations and workshops", "text"), SEP,
+    ("Postmill", "title"), (" system administration and misc contributions", "text"),
 ]
 CAREER_TEXT = [
     ("A brief accounting of Lynn Pepin’s professional career. Click for my ", "text"),
@@ -251,9 +254,9 @@ def rule(y):
             f'<rect x="{X}" y="{y + 2}" width="{TEXT_W}" height="2" fill="{PAPER}" fill-opacity=".9"/>\n')
 
 
-def faded(content, top):
-    """Fade content out towards the bottom of the card, starting a little below top."""
-    return f"""<linearGradient id="fade-g" gradientUnits="userSpaceOnUse" x1="0" y1="{top}" x2="0" y2="{H - 24}">
+def faded(content, top, end=H - 24):
+    """Fade content out towards the bottom of the card: fully faded at y=end."""
+    return f"""<linearGradient id="fade-g" gradientUnits="userSpaceOnUse" x1="0" y1="{top}" x2="0" y2="{end}">
   <stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
 </linearGradient>
 <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="{W}" height="{H}">
@@ -340,10 +343,13 @@ def list_card(title, rows):
 
 
 def rich_card(title, runs, size, step, fade):
+    """Rich text under a headline. With fade, it runs off the bottom edge as it fades,
+    as if the list kept going."""
     def body(y):
-        lines = wrap_rich(runs, size, max(1, int((H - 30 - y) // step) + 1))
+        bottom = H + step if fade else H - 30
+        lines = wrap_rich(runs, size, max(1, int((bottom - y) // step) + 1))
         out = "".join(rich_line(spans, y + i * step, size) for i, spans in enumerate(lines))
-        return faded(out, HEAD_Y + 60) if fade else out
+        return faded(out, HEAD_Y + 60, end=H + 50) if fade else out
     return page_card(title, body)
 
 
