@@ -4,7 +4,7 @@ path = "career/sdp-cgi"
 aliases = ["/work/sdp-cgi/"]
 +++
 
-> **Update from 2026:** Document was exported from Google Docs to Markdown. Document was modified to update with author's professional name and new email, and other people's email addresses were removed. The Google Drive folders it refers to are not public.
+> **Update from 2026:** Document was exported from Google Docs to Markdown. Document was modified to update with author's professional name and new email, other people's email addresses were removed, and the names of the CGI team members were omitted. The Google Drive folders it refers to are not public.
 
 ## An Extensive "README" for the 'Natural Language Processing of Software Test Cases' Project
 
@@ -93,7 +93,7 @@ Ian Sajkowicz worked primarily on the preprocessing module alongside Dylan.
 
 ## The CGI Team {#the-cgi-team}
 
-Kristin Baca, Chris Lee, Fred Miskawi, Wes Murphree, Steven Lacroix, Karen Thomas, Vivian Yung.  
+*(Names omitted.)*  
 The CGI Team provided advice and kept us on track with regular meetings. The aforementioned individuals from CGI were involved in these regular meetings and/or were members of the Slack channel we used to communicate. This is written assuming the reader is a member of the CGI team, or is in direct communication with the CGI Team, and so in-depth explanations of their roles are omitted.
 
 # Google Drive Guide {#google-drive-guide}
