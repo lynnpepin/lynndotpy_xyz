@@ -66,7 +66,7 @@ This is what the article is about, so let's get into it:
 
 **Stoat** hits all the boxes. It's open source, has the strongest anti-AI stance I can find (and I don't even mind LLM-generated code that much), and the devs publicly prostrated themselves removing the few LLM-generated bits of code they had. Stoat has a good user experience, can be self hosted (for being open source), and is built with privacy and whatnot in mind. They even operate a main instance.
 
-I even spent some time looking into the public profiles of the main devs. One of the main devs of Stoat is queer, [explicitly antifascist](https://vale.rocks/), and has [impassioned pro-accessibility writing](https://vale.rocks/posts/accessibility-importance) with other devs who [fought off Andrew Tate's abusive advances and won](https://insrt.uk/post/andrew-tate-stealing-software-revolt) as a teenager. The Stoat devs are very cool, actually.
+I even spent some time looking into the public profiles of the main devs. One of the main devs of Stoat is queer, [explicitly antifascist](https://vale.rocks/), and has [impassioned pro-accessibility writing](https://vale.rocks/posts/accessibility-importance). Another dev [fought off Andrew Tate's abusive advances and won](https://insrt.uk/post/andrew-tate-stealing-software-revolt) as a teenager. The Stoat devs are very cool, actually.
 
 **Discord** trains its AI models on all of your messages and calls, will be requiring an ID or video selfie, and you can't sue them on the matter. Not much to say here- you're probably here because we all are angry at Discord.
 
