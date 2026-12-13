@@ -3,6 +3,7 @@
 +++
 title = "Holy shit: Apple's iOS 18.7.8 update installs iOS 26 instead"
 date  = 2026-08-04
+description = "Liquid glass has been wildly unpopular. Apple has resorted to lies, pushing update prompts labelled for iOS 18 which actually install iOS 26."
 aliases = ["/posts/apples-worst-deceipt-ios-26/"]
 
 [taxonomies]
