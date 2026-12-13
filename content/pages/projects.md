@@ -43,9 +43,9 @@ This is a page largely chronicling my hobby-craft, extra-professional output, pa
   style="width: 384px; image-rendering: pixelated;"
 /> }}
 
-[Demake86](https://carrion.0xpossum.dev/demake86/), 2024-2026. Demake86, or the Legally Distinct Action Adventure Platforming Game set on a Meteoroid, is a tiny Metroidvania which takes place in a 8^6 pixel meteoroid: 8×8 pixels per tile, 8×8 tiles per room, 8×8 rooms in the whole meteoroid. Can you beat it in 86 seconds?
+[Demake86](https://carrion.0xpossum.dev/demake86/), 2024-2026. Demake86, or the Legally Distinct Action Adventure Platforming Game set on a Meteoroid, is a tiny Metroidvania which takes place in an 8^6-pixel meteoroid: 8×8 pixels per tile, 8×8 tiles per room, 8×8 rooms in the whole meteoroid. Can you beat it in 86 seconds?
 
-Demake86 is free and open-source, tiny Metroidvania, made in homage for Metroid's 40th anniversary. A passion project made with absolutely no AI :)
+Demake86 is a free and open-source tiny Metroidvania, made in homage to Metroid's 40th anniversary. A passion project made with absolutely no AI :)
 
 - Watch [**the trailer on Vimeo**](https://vimeo.com/1215988276),
 - Read more [on **the homepage**](https://carrion.0xpossum.dev/demake86/),
@@ -70,7 +70,7 @@ Demake86 is free and open-source, tiny Metroidvania, made in homage for Metroid'
 
 [I updated and presented Reso for !!Con 2021](https://bangbangcon.com/2021/speakers.html#:~:text=off%20her%20skateboard.-,Lynn%20Pepin,-Making%20a%20pixel). See [an introduction to Reso from this era here](@/posts/reso_intro.md).
 
-In 2024, I ported Reso to Rust (see [GitHub](https://github.com/resolang/reso), [website](https://resolang.dev/), [crates.io](https://crates.io/crates/reso)), with implementation and algorithmic improvements [yielding a 20,000x speedup](https://lynndotpy.dev/posts/reso-2023/).
+In 2024, I ported Reso to Rust (see [GitHub](https://github.com/resolang/reso), [website](https://resolang.dev/), [crates.io](https://crates.io/crates/reso)), with implementation and algorithmic improvements [yielding a 20,000x speedup](@/posts/reso_2023.md).
 
 In 2026, Reso hit v0.1.0, with a small improvement to algorithmic ergonomics, and a huge improvement to accessibility and utility: You can now run [Reso in your browser](https://resolang.dev/), with a [web editor](https://resolang.dev/editor/) and everything!!
 
@@ -166,13 +166,13 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 <div class="figure-row">
 {{ <figure
   src="/posts/images/rgblife_med.gif"
-  alt="A conways-game-of-life esque simulation, with three parties intermingling."
+  alt="A Conway's Game of Life-esque simulation, with three parties intermingling."
   position="center"
   style=""
   caption="RGBLife"
 /> }} {{ <figure
   src="/posts/images/brainbow_med.gif"
-  alt="A brians-brain esque automata with three colored states, bouncing around."
+  alt="A Brian's Brain-esque automaton with three colored states, bouncing around."
   position="center"
   style=""
   caption="Brainbow"
@@ -180,7 +180,7 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 </div>
 
 
-[RGBLife](https://github.com/lynnpepin/RGBLife) and [Brainbow](https://github.com/lynnpepin/brainbow), 2017-2018, Python. These are both cellular automata with four states (red, green, blue, and dead) with some neat behavior. By the way, I learned ["test-driven development"](https://en.wikipedia.org/wiki/Test-driven_development) (TDD) when working on these projects. I highly recommend TDD to anyone who hasn't tried it, it really improved the way I code. :)
+[RGBLife](https://github.com/lynnpepin/RGBLife) and [Brainbow](https://github.com/lynnpepin/brainbow), 2017-2018, Python. These are both cellular automata with four states (red, green, blue, and dead) with some neat behavior. By the way, I learned ["test-driven development"](https://en.wikipedia.org/wiki/Test-driven_development) (TDD) when working on these projects. I highly recommend TDD to anyone who hasn't tried it; it really improved the way I code. :)
 
 </div>
 
@@ -211,9 +211,9 @@ A modification of the Atkinson Hyperlegible Next ([wikipedia](https://en.wikiped
 
 <div class="misc-item">
 
-**Cybersecurity communications and workshops**, *2025-ongoing, New Haven*
+**Cybersecurity communications and workshops** *2025-present, New Haven*
 
-I hosted a small series of educational workshops in New Haven, virtually and in-person at Never Ending books.
+I hosted a small series of educational workshops in New Haven, virtually and in-person at Never Ending Books.
 
 <!-- see esp. 2025-Mar-6 workshop -->
 
@@ -229,9 +229,10 @@ I maintained a small repository of templates to help people find and follow the 
 
 <div class="misc-item">
 
-[USB Mouse Wiggler](https://lynndotpy.dev/posts/mouse-wiggler-python/) *2024*
+[USB Mouse Wiggler](@/posts/mouse_wiggler_python.md) *2024*
 
-Just what it says on the tin, I needed a mouse wiggler which I could trust with high certainty, and I had a Trinkey laying around.
+Just what it says on the tin: I needed a mouse wiggler which I could trust with high certainty, and I had a Trinkey lying around.
+
 </div>
 
 <div class="misc-item">
