@@ -25,7 +25,7 @@ In a few weeks, it will be March, and Discord will require every user to upload 
 
 This is on top of Discord having a [mandatory arbitration clause and class action waiver](@/posts/discord_optout_2023.md) which prevents you from being able to sue them in court (and, yes, this works in the United States), and this is on top of Discord scanning all your messages to train its AI models.
 
-**Discord has been bad for years and is getting worse, it's time to jump ship**. I've been gaming on The Computer for years, and I've used IRC, Skype, Steam chat, TeamSpeak, Mumble, Ventrilo, and integrated game chats in everything from huge games like RuneScape to tiny long-defunct games like Goomba Online or Halo Crusades. I'm also a cybersecurity person, software engineer, and deep learning researcher who left in 2022 as I started to sour on the industry.
+**Discord has been bad for years and is getting worse, it's time to jump ship**. I've been gaming on The Computer for years, and I've used IRC, Skype, Steam chat, TeamSpeak, Mumble, Ventrilo, and integrated game chats in everything from huge games like RuneScape to tiny long-defunct games like Goomba Online or Halo Crusades. I'm also a cybersecurity person, software engineer, and a former deep learning researcher; I left the field in 2022 as I started to sour on it.
 
 Having looked at the alternatives, I believe **Stoat is the ship to jump to**. But it [is facing some backlash over having had a few small LLM commits](https://github.com/orgs/stoatchat/discussions/1022), which I believe is disproportionate.
 
