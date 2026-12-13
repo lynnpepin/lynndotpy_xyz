@@ -1,6 +1,7 @@
 +++
 title = "Looking back on a differently productive 2025"
 date = 2025-12-31
+description = "2025 was quieter for me as I focused on my position with Solventum, moving, and my new community."
 
 [taxonomies]
 tags = ["post", "blog"]
