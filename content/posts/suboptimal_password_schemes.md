@@ -98,7 +98,7 @@ Using the name of what you're signing into (e.g. "phone", "laptop", "1password")
 
 Then there are the **decisions** someone has to make when deriving a pattern. These give us more "free" bits of entropy: **Two bits of entropy** for choosing how many characters (1, 2, 3, or 4) to use from the input, and **another bit of entropy** for choosing whether to pull from the front or the back.
 
-Let's assume the user is *not* memorizing a lookup table, and is choosing one of a few obvious QWERTY-based patterns. The actual pattern might add, *generously*, 3.5 bits of entropy to make for **a total of seven bits of entropy from decisions on how to derive the password**. Again, this is "free". But seven bits of entropy *is about the same that you get for just one extra character*.
+Let's assume the user is *not* memorizing a lookup table, and is choosing one of a few obvious QWERTY-based patterns. The actual pattern might add, *generously*, 1.5 bits of entropy to make for **a total of seven bits of entropy from decisions on how to derive the password**. Again, this is "free". But seven bits of entropy *is about the same that you get for just one extra character*.
 
 The main benefit comes from the **apparent entropy** from the derived string. In the example above, `l;poaswqp[-0` technically provides zero bits of entropy for being deterministically generated. But *if* it would take an attacker one trillion more guesses after `Q-R!yFqq-2DkF!pEEq` to guess `Q-R!yFqq-2DkF!pEEql;poaswqp[-0`, that would provide almost 40 extra bits of apparent entropy!
 
