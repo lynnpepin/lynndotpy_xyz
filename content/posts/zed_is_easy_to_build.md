@@ -9,7 +9,7 @@ tags = ["post", "rust"]
 
 **tldr**: I have very low trust in Microsoft and their products. I am in the market for a GUI code editor to recommend and use in lieu of VS Code. I've used Atom, KATE, Lapce, VS Code, and VS Codium.
 
-At a minimum, I want something that is open source and easy to build. Zed was annoying to build on MacOS because of Xcode, but **Zed was effortless to build on Linux!** This makes me think Zed would be less likely to be able to do a successful rugpull. (Plus, Zed does not have the same market position as Microsoft).
+At a minimum, I want something that is open source and easy to build. Zed was annoying to build on macOS because of Xcode, but **Zed was effortless to build on Linux!** This makes me think Zed would be less likely to be able to do a successful rugpull. (Plus, Zed does not have the same market position as Microsoft).
 
 Zed is familiar and good and it's easy to disable all the AI features with one toggle.
 
@@ -54,13 +54,13 @@ But how hackable it is, and how much its being open source helps, depends on how
 
 So, **for Zed to be something I can consider**, I need to be able to build it, and to do so easily.
 
-On MacOS, the Zed editor's provided `.dmg` installer *does not work*, which is not a promising sign. So, my first assessment of Zed will be in building it.
+On macOS, the Zed editor's provided `.dmg` installer *does not work*, which is not a promising sign. So, my first assessment of Zed will be in building it.
 
 # zed is annoying to build on a Mac, but that's because of xcode
 
 > **tldr**: Building on a Mac sucks because I have to install Xcode (which uses up much of my 512GB space and has other annoyances), because Rust uses a lot of RAM (and my Mac only has 16GB). But it's doable!
 
-Zed's [building for MacOS](https://github.com/zed-industries/zed/blob/main/docs/src/development/macos.md) instructions are pretty discouraging, since they require installing Xcode. The [Windows build instructions](https://github.com/zed-industries/zed/blob/main/docs/src/development/windows.md) are also rather harrowing, but that's not a problem for me.
+Zed's [building for macOS](https://github.com/zed-industries/zed/blob/main/docs/src/development/macos.md) instructions are pretty discouraging, since they require installing Xcode. The [Windows build instructions](https://github.com/zed-industries/zed/blob/main/docs/src/development/windows.md) are also rather harrowing, but that's not a problem for me.
 
 But [the Linux instructions show me what I like to see](https://github.com/zed-industries/zed/blob/main/docs/src/development/linux.md): [Some required dependencies](https://github.com/zed-industries/zed/blob/main/script/linux) alongside Rustup, and building is just a `cargo run`. (I prefer when Rust programs require *no* system dependencies, but this is still really straightforward as far as building goes!)
 
@@ -93,7 +93,7 @@ xcodebuild -downloadComponent MetalToolchain
 
 But this also fails, since it's a universal truth that Xcode is an unwieldy mess which hates you. I also needed to run `xcodebuild -runFirstLaunch` before downloading `MetalToolchain`.
 
-All together, this is the full script to build and run Zed on MacOS:
+All together, this is the full script to build and run Zed on macOS:
 
 ```sh
 brew install cmake
