@@ -31,11 +31,11 @@ Researcher in artificial intelligence, with interests in cybersecurity and conne
 
 I grew up on the "old internet" of the 00s; I've been tinkering with code since I was nine and using Linux since I was twelve. I like to write posts with **lists** and **formatting** and **summaries** at the top which unfortunately look like "slop".
 
-I spend a lot of time creating on the computer; you can see more on my [projects](/projects/) page, and a small sampling of my digital art on my [Cara gallery](https://cara.app/opossumcarrion).
+I spend a lot of time creating on the computer; you can see more on my [projects](@/pages/projects.md) page, and a small sampling of my digital art on my [Cara gallery](https://cara.app/opossumcarrion).
 
 I believe computing for data science and visualization has a social role [not unlike cryptography](https://web.cs.ucdavis.edu/~rogaway/papers/moral-fn.pdf). Outside of my employ, I sysadmin for a few online communities, run small security workshops, and do data analysis for local housing activism.
 
-This page is mostly a blog to host my posts. You can see a list of writings and ramblings in [the archive](/archive/).
+This page is mostly a blog to host my posts. You can see a list of writings and ramblings in [the archive](@/pages/archive.md).
 
 ---
 
@@ -43,7 +43,7 @@ What am I up to nowadays?
 
 I took a sabbatical over 2026, spending the first half of the year working on the video game [Demake86](https://carrion.0xpossum.dev/demake86/). I travelled through August to visit family and old friends, and I spent the ember months hiking peaks along the Appalachian Trail. In November, I started building the iOS keyboard [JoeysBoard](https://joeysboard.app/).
 
-Before that, I spent three and a half years as a full-stack engineer at Solventum (formerly 3M Health Care). And for four years before that, I was a PhD student at UConn researching AI for cybersecurity and connected autonomous vehicles, leaving early with a master's. You can read more about my professional timeline and academic publications on my [career page](/career/).
+Before that, I spent three and a half years as a full-stack engineer at Solventum (formerly 3M Health Care). And for four years before that, I was a PhD student at UConn researching AI for cybersecurity and connected autonomous vehicles, leaving early with a master's. You can read more about my professional timeline and academic publications on my [career page](@/pages/career.md).
 
 ---
 
