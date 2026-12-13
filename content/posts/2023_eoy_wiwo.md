@@ -47,7 +47,7 @@ For Christmas, I've been preparing a **Commodore 64 emulator** on a Raspberry Pi
 
 **Variable Hamming weight hash:** Years ago, during a course project during my PhD work, I came up with a proposal for an extra-evil cryptocurrency, which existed to offer bounties for cracking password hashes. Like traditional Bitcoin Proof-of-Work, you can roughly adjust the difficulty level, but only by a bit mask (meaning it has far less fidelity than Bitcoin's PoW protocol). The idea was to offer a primitive, *built on other password-hashing primitives*, that rewarded people if their hash cracked the password or matched a mask.
 
-But to control the difficulty, the mask needed a variable Hamming weight (i.e. a controllable number of bits which are on.) I.e. Instead of $hash(x)$ with digest size $N$, you have $hash(x;k)$ with $0 \leq k \leq N$. I got stuck on the security definition (because it's substantially less preimage resistance, especially for $k$ near $0$ or $N$) and my only proposed implementations had variable runtime (making it unsuitable for real-world cryptography, which would require a constant runtime.)
+But to control the difficulty, the mask needed a variable Hamming weight (i.e. a controllable number of bits which are on.) That is, instead of $hash(x)$ with digest size $N$, you have $hash(x;k)$ with $0 \leq k \leq N$. I got stuck on the security definition (because it's substantially less preimage-resistant, especially for $k$ near $0$ or $N$) and my only proposed implementations had variable runtime (making it unsuitable for real-world cryptography, which would require a constant runtime.)
 
 I don't intend to create the cryptocurrency (ewww), but I would love to finally formalize this hash idea and get it out of my head.
 
