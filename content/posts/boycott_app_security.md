@@ -377,7 +377,7 @@ and then loads the image. It's a bit less complex than Boycat.
 
 ---
 
-# "NoThanks": Facebook, Google, and no Terms of Service or Privacy Policy
+# "No Thanks": Facebook, Google, and no Terms of Service or Privacy Policy
 
 When I opened the app, it made seven calls to `graph.facebook.com`, four to `googleads.g.doubleclick.net`, four to `pagead2.googlesyndication.com`, one to `googletagservices.com`, and then while I was typing this, four more to `googleapis.com` and two more to `googleads.g.doubleclick.net`.
 
