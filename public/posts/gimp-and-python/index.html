@@ -7,6 +7,18 @@
         <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="robots" content="noodp"/>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <link rel="canonical" href="https://lynndotpy.dev/posts/gimp-and-python/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://lynndotpy.dev/favicon_package/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://lynndotpy.dev/favicon_package/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://lynndotpy.dev/favicon_package/apple-touch-icon.png">
+    <link rel="manifest" href="https://lynndotpy.dev/favicon_package/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@lynndotpy">
+    <meta name="fediverse:creator" content="@lynndotpy@mastodon.social">
 
     <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
     <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
@@ -29,8 +41,6 @@
 
             
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
-    
-        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
     
         <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
 <script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
@@ -131,11 +141,13 @@
 <span class="giallo-l"><span>title_layer</span><span style="color: #F97583;"> =</span><span> pdb.gimp_image_get_layer_by_name(img,</span><span style="color: #9ECBFF;"> &#39;Title&#39;</span><span>)</span></span>
 <span class="giallo-l"><span>pdb.gimp_text_layer_set_text(title_layer,</span><span style="color: #9ECBFF;"> &quot;Hello world!&quot;</span><span>)</span></span></code></pre></blockquote>
 </blockquote>
-<span id="continue-reading"></span><h1 id="gimp-is-a-good-image-editor-and-you-can-automate-it-with-python">gimp is a good image editor, and you can automate it with python</h1>
+<span id="continue-reading"></span><h1 id="gimp-is-a-good-image-editor-and-you-can-automate-it-with-python">gimp is a good image editor, and you can automate it with python<a class="zola-anchor" href="#gimp-is-a-good-image-editor-and-you-can-automate-it-with-python" aria-label="Anchor link for: gimp-is-a-good-image-editor-and-you-can-automate-it-with-python"></a>
+</h1>
 <p>For those unfamiliar with <a rel="external" href="https://www.gimp.org/">GIMP (gimp.org)</a>, it is a free and open-source image editor, and one of my favorite tools.</p>
 <p>I'm a long-time GIMP user and a long-time Python user. GIMP has this nifty feature called "Python-Fu" that allows you to modify images using Python code. (GIMP also exposes a Scheme interface.) With GIMP and Python knowledge, it enables one to automatically edit images. There are plenty of tutorials and documentation, but none of them enabled me to "get my hands dirty", which is why I'm writing this post.</p>
 <p>Automating GIMP was useful for me when making a little Yu-Gi-Oh inspired card game. Instead of editing 60+ card titles and descriptions by hand, I used a script to read a spreadsheet and do it for me.</p>
-<h1 id="the-dev-experience-is-janky-here-s-how-i-do-it">the dev experience is janky! here's how i do it</h1>
+<h1 id="the-dev-experience-is-janky-here-s-how-i-do-it">the dev experience is janky! here's how i do it<a class="zola-anchor" href="#the-dev-experience-is-janky-here-s-how-i-do-it" aria-label="Anchor link for: the-dev-experience-is-janky-here-s-how-i-do-it"></a>
+</h1>
 <blockquote>
 <p><strong>tldr:</strong> In four corners: GIMP editor, GIMP Python procedure browser for documentation, Python console, and a Python editor. Run scripts by copy and pasting them.</p>
 </blockquote>
@@ -149,7 +161,8 @@
 <li>A text editor as a workspace / scratchpad.</li>
 </ol>
 <p>For those unfamiliar, the GIMP Python console is interactive. <strong>Paste code into the console, hit enter, and the commands will execute within GIMP.</strong></p>
-<h1 id="some-other-tips">some other tips</h1>
+<h1 id="some-other-tips">some other tips<a class="zola-anchor" href="#some-other-tips" aria-label="Anchor link for: some-other-tips"></a>
+</h1>
 <p>Get your hands dirty, try something out in the console! Most work that one can do manually can also be reproduced in code. (Some exceptions exist, such as text editing). The procedure browser is your friend when exploring and experimenting, and it is the most complete documentation I could find. This hacky workflow was instrumental in a number of small projects I was able to complete, and was one of the best GIMP skills I learned in these past 10 years. :)</p>
 <p>Here are some other small things that I wish someone told me from the start:</p>
 <ul>
@@ -160,7 +173,8 @@
 <li>... But some documented parameters will not match the Python library. For example, the blur plugin "<code>plug-in-gauss-iir</code>" lists a "<code>run-mode</code>" parameter, but the function "<code>pdb.plug_in_gauss_iir</code>" does not use that parameter.</li>
 <li>GIMP uses Python 2.7, but should be using Python 3 in 2021.</li>
 </ul>
-<h1 id="hello-world">hello world!</h1>
+<h1 id="hello-world">hello world!<a class="zola-anchor" href="#hello-world" aria-label="Anchor link for: hello-world"></a>
+</h1>
 <p>As a quick "hello world" example, consider the following steps:</p>
 <ol>
 <li>Create a new image in GIMP</li>

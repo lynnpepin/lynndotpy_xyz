@@ -7,6 +7,18 @@
         <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="robots" content="noodp"/>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <link rel="canonical" href="https://lynndotpy.dev/posts/helix-flashcards/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://lynndotpy.dev/favicon_package/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://lynndotpy.dev/favicon_package/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://lynndotpy.dev/favicon_package/apple-touch-icon.png">
+    <link rel="manifest" href="https://lynndotpy.dev/favicon_package/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@lynndotpy">
+    <meta name="fediverse:creator" content="@lynndotpy@mastodon.social">
 
     <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
     <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
@@ -29,8 +41,6 @@
 
             
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
-    
-        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
     
         <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
 <script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
@@ -125,7 +135,8 @@
         <div class="post-content">
             <p>I compiled these flashcards when going through the <code>hx --tutor</code>. I then put them into my <a rel="external" href="https://obsidian.md/">Obsidian</a>, using the <a rel="external" href="https://forum.obsidian.md/t/plugin-for-flashcards-note-level-spaced-repetition-all-inside-obsidian/16498">spaced repetition</a> plugin. By the time I finished the tutor, I knew enough to mass-edit my notes to the specific format spaced repetition expects.</p>
 <p>Flashcards really help with my on-the-fly recollection, which helped me actually <em>use</em> the more advanced Helix actions in practice. I recommend making your own flashcards, if that's a thing you do.</p>
-<span id="continue-reading"></span><h1 id="the-flashcards">The flashcards</h1>
+<span id="continue-reading"></span><h1 id="the-flashcards">The flashcards<a class="zola-anchor" href="#the-flashcards" aria-label="Anchor link for: the-flashcards"></a>
+</h1>
 <p>Copy this entire code block into any Obsidian note, then install and enable the spaced repetition plugin. :)</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>#flashcards/helix</span></span>
 <span class="giallo-l"><span>`hjkl`:::move</span></span>
@@ -209,7 +220,8 @@
 <span class="giallo-l"><span>`:vsplit`::: Split into two vertical buffers</span></span>
 <span class="giallo-l"><span>`&lt;t&gt;&lt;enter&gt;&lt;S&gt;&lt; &gt;&lt;enter&gt;&lt;i&gt;&lt;enter&gt;`::: Break spaces to newlines until end of line</span></span>
 <span class="giallo-l"><span>`&lt;10&gt;&lt;x&gt;&lt;s&gt;&lt;char&gt;&lt;enter&gt;&lt;&amp;&gt;`::: Align next 10 lines on character</span></span>
-<span class="giallo-l"><span>`&lt;*&gt;&lt;v&gt;&lt;n&gt;`::: Selection to search, enter visual mode, and add matches to selection</span></span></code></pre><h1 id="p-s-helix-made-writing-this-post-a-lot-easier">p.s. helix made writing this post a lot easier</h1>
+<span class="giallo-l"><span>`&lt;*&gt;&lt;v&gt;&lt;n&gt;`::: Selection to search, enter visual mode, and add matches to selection</span></span></code></pre><h1 id="p-s-helix-made-writing-this-post-a-lot-easier">p.s. helix made writing this post a lot easier<a class="zola-anchor" href="#p-s-helix-made-writing-this-post-a-lot-easier" aria-label="Anchor link for: p-s-helix-made-writing-this-post-a-lot-easier"></a>
+</h1>
 <p>When I added these flashcards here, they came with Spaced Repetition's tracking comments. The file looked like this:</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>#flashcards/helix</span></span>
 <span class="giallo-l"></span>
@@ -232,7 +244,8 @@
 <li><code>x</code> selects the entire line, and</li>
 <li><code>d</code> deletes my selection.</li>
 </ul>
-<h1 id="p-p-s-here-are-my-regex-flashcards-too">p.p.s. Here are my regex flashcards too</h1>
+<h1 id="p-p-s-here-are-my-regex-flashcards-too">p.p.s. Here are my regex flashcards too<a class="zola-anchor" href="#p-p-s-here-are-my-regex-flashcards-too" aria-label="Anchor link for: p-p-s-here-are-my-regex-flashcards-too"></a>
+</h1>
 <p>Thanks for reading this far :) Being good at regex was also super helpful. My regex flashcards helped me too. Flashcards are unreasonably effective.</p>
 <p>Sorry, "learning but never remembering regex", I've fallen in love with "learning and remembering regex".</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>#flashcards/regex</span></span>

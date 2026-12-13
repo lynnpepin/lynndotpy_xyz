@@ -7,6 +7,18 @@
         <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="robots" content="noodp"/>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <link rel="canonical" href="https://lynndotpy.dev/posts/seo-dating-spam/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://lynndotpy.dev/favicon_package/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://lynndotpy.dev/favicon_package/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://lynndotpy.dev/favicon_package/apple-touch-icon.png">
+    <link rel="manifest" href="https://lynndotpy.dev/favicon_package/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@lynndotpy">
+    <meta name="fediverse:creator" content="@lynndotpy@mastodon.social">
 
     <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
     <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
@@ -29,8 +41,6 @@
 
             
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
-    
-        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
     
         <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
 <script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
@@ -125,7 +135,8 @@
             <blockquote>
 <p><strong>tldr:</strong> Malicious entities are abusing sites' internal search engines to promote their own URLs. This effectively allows them to advertise using the target site's domain in the search results of major search engines. If you own such a site, fix this by putting a <code>disallow</code> entry in your <code>robots.txt</code>, or adding the <code>noindex</code> meta tag.</p>
 </blockquote>
-<span id="continue-reading"></span><h1 id="a-mystery-of-malware-in-my-school-s-search-results">A Mystery of Malware in My School's Search Results</h1>
+<span id="continue-reading"></span><h1 id="a-mystery-of-malware-in-my-school-s-search-results">A Mystery of Malware in My School's Search Results<a class="zola-anchor" href="#a-mystery-of-malware-in-my-school-s-search-results" aria-label="Anchor link for: a-mystery-of-malware-in-my-school-s-search-results"></a>
+</h1>
 <p>Recently, a colleague of mine was trying to see if our university had any carbon dating expertise. A search on Google for <code>uconn carbon dating</code> yielded some results she considered sus:</p>
 <p><img src="/posts/images/datego-edu-spam-uconn.png" alt="A screenshot of a Google Search for &#39;UConn Carbon Dating&#39;, showing some malicious looking results promoting some malicious dating sites." title="A screenshot of a Google Search for &#39;UConn Carbon Dating&#39;, showing some malicious looking results promoting some malicious dating sites." /></p>
 <p>Like any fool, I clicked through the link to see what was going on. Here's that first link, with linebreaks to make it easier to interpret:</p>
@@ -155,7 +166,8 @@
 <p>It seems UConn isn't the only one impacted. While not exclusive to .edu domains, it looks like they're the primary targets. Here, we see the same thing for other .edu domains:</p>
 <p><img src="/posts/images/datego-edu-spam.png" alt="A screenshot of a Google Search for &#39;datego.xyz site:edu&#39;, showing some malicious looking results promoting some malicious dating sites." title="A screenshot of a Google Search for &#39;datego.xyz site:edu&#39;, showing some malicious looking results promoting some malicious dating sites." /></p>
 <p>So, what's going on here? I think I have an idea.</p>
-<h1 id="an-explanation-for-these-egregious-search-results">An Explanation for these Egregious Search Results</h1>
+<h1 id="an-explanation-for-these-egregious-search-results">An Explanation for these Egregious Search Results<a class="zola-anchor" href="#an-explanation-for-these-egregious-search-results" aria-label="Anchor link for: an-explanation-for-these-egregious-search-results"></a>
+</h1>
 <p>So, my guess here is that the attack works like this:</p>
 <ol>
 <li>Find websites with 'search' boxes following the convention of <code>{url}/?s={search text}</code>.</li>
@@ -166,14 +178,16 @@
 </ol>
 <p>There's surely a name for this kind of attack, but this is my first time seeing it! Please let me know if you've seen this before.</p>
 <p>And now, a curious mind might wonder, does this work for big search engines? Can one abuse this to do <code>google.com/search?q=some+arbitrary+text</code> or <code>duckduckgo.com/?q=some+arbitrary+text</code>? No! Why? Let's see.</p>
-<h1 id="how-to-stop-this-salacious-shady-search-meta-seo">How to Stop this Salacious Shady Search Meta-SEO</h1>
+<h1 id="how-to-stop-this-salacious-shady-search-meta-seo">How to Stop this Salacious Shady Search Meta-SEO<a class="zola-anchor" href="#how-to-stop-this-salacious-shady-search-meta-seo" aria-label="Anchor link for: how-to-stop-this-salacious-shady-search-meta-seo"></a>
+</h1>
 <p>I'm not a web developer, but one usually doesn't want their search results to be indexed on other search engines. They clutter up results for the end-user, and, as we see here, it opens you up for a rather ugly attack. As far as I can tell, there are two main ways to fix this. Luckily, they're both easy!</p>
 <ol>
 <li><strong>Fix the <code>robots.txt</code>.</strong></li>
 <li><strong>Add the <code>noindex</code> metatag.</strong></li>
 </ol>
 <p>We can see both of these in action by observing Google (which uses <code>robots.txt</code>) and DuckDuckGo (which uses both <code>robots.txt</code> and the <code>noindex</code> tag). While not strictly required, major search engines will respect these tags.</p>
-<h2 id="fix-this-using-robots-txt">Fix this using robots.txt</h2>
+<h2 id="fix-this-using-robots-txt">Fix this using robots.txt<a class="zola-anchor" href="#fix-this-using-robots-txt" aria-label="Anchor link for: fix-this-using-robots-txt"></a>
+</h2>
 <p>First, let's look at <a rel="external" href="https://google.com/robots.txt">google.com/robots.txt</a>. The first few lines are copied below:</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>User-agent: *</span></span>
 <span class="giallo-l"><span>Disallow: /search</span></span>
@@ -205,13 +219,15 @@
 <span class="giallo-l"><span>Crawl-Delay: 20</span></span></code></pre>
 <p>Here, they don't block crawlers from any part of the site, but will ask crawlers to slow down a little and crawl a page only once every 20 seconds.</p>
 <p><strong>A heads up!</strong> You need to set up your <code>robots.txt</code> properly <strong>for every subdomain</strong>. For example, I noticed at least 25 UConn subdomains that had this problem. But the robots.txt at <code>uconn.edu/robots.txt</code> had the correct entry, <code>Disallow: /*?s=</code>.</p>
-<h2 id="alternatively-fix-this-using-noindex">Alternatively, fix this using 'noindex'.</h2>
+<h2 id="alternatively-fix-this-using-noindex">Alternatively, fix this using 'noindex'.<a class="zola-anchor" href="#alternatively-fix-this-using-noindex" aria-label="Anchor link for: alternatively-fix-this-using-noindex"></a>
+</h2>
 <p>If one were to search on DuckDuckGo and inspect the page, one would see this in the <code>&lt;head&gt;</code> section of the page:</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="html"><span class="giallo-l"><span>&lt;</span><span style="color: #85E89D;">meta</span><span style="color: #B392F0;"> name</span><span>=</span><span style="color: #9ECBFF;">&quot;robots&quot;</span><span style="color: #B392F0;"> content</span><span>=</span><span style="color: #9ECBFF;">&quot;noindex,nofollow&quot;</span><span>&gt;</span></span></code></pre>
 <p>Now, because of DuckDuckGo's <code>robots.txt</code> file, an indexer won't even see this. But if it did, it would know not to index it (per <code>noindex</code>) and not to follow any links on the page (per <code>nofollow</code>).</p>
 <p>One can also, alternatively, add <code>X-Robots-Tag: noindex</code> to the HTTP response header. Google has more information on their page <a rel="external" href="https://developers.google.com/search/docs/advanced/crawling/block-indexing">"Block Search indexing with 'noindex'" at developers.google.com/search/docs/advanced/crawling/block-indexing</a></p>
 <p>Note that <code>robots.txt</code> and <code>noindex</code> don't stack exactly. A bot following <code>robots.txt</code> never sees <code>noindex</code>, and Googlebot will still list a blocked URL if it follows another link (which is why Google recommends <code>noindex</code> over <code>robots.txt</code>).</p>
-<h1 id="neat-so-did-you-disclose-this-disaster">Neat! So, Did you disclose this disaster?</h1>
+<h1 id="neat-so-did-you-disclose-this-disaster">Neat! So, Did you disclose this disaster?<a class="zola-anchor" href="#neat-so-did-you-disclose-this-disaster" aria-label="Anchor link for: neat-so-did-you-disclose-this-disaster"></a>
+</h1>
 <p>Regarding responsible disclosure, I did give a heads up to UConn's IT department, since I am a UConn student and employee. But given the low impact of this attack and how widespread it is, I figured a blogpost would be more than appropriate.</p>
 
         </div>

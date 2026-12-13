@@ -7,6 +7,18 @@
         <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="robots" content="noodp"/>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <link rel="canonical" href="https://lynndotpy.dev/posts/reso-intro/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://lynndotpy.dev/favicon_package/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://lynndotpy.dev/favicon_package/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://lynndotpy.dev/favicon_package/apple-touch-icon.png">
+    <link rel="manifest" href="https://lynndotpy.dev/favicon_package/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@lynndotpy">
+    <meta name="fediverse:creator" content="@lynndotpy@mastodon.social">
 
     <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
     <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
@@ -29,8 +41,6 @@
 
             
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
-    
-        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
     
         <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
 <script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
@@ -156,7 +166,8 @@
 </ul>
 <p>Ew, right?! This means that Reso is software made <em>entirely for fun!</em> And it isn't even a video game!</p>
 <p>With that out of the way, I'm happy you're still reading this blog post! Now that you have a good idea of why Reso is bad, let's get into how to actually use it.</p>
-<h1 id="reso-circuits-101">Reso circuits 101</h1>
+<h1 id="reso-circuits-101">Reso circuits 101<a class="zola-anchor" href="#reso-circuits-101" aria-label="Anchor link for: reso-circuits-101"></a>
+</h1>
 <p>I'll assume you -- the reader -- are already familiar with digital logic circuits. That is, you should be comfortable with:</p>
 <ol>
 <li>What 'True' and 'False' mean.</li>
@@ -164,7 +175,8 @@
 <li>The fact that you can build a computer from these if you put your mind to it!!</li>
 </ol>
 <p>With that out of the way, let's get started!</p>
-<h2 id="reso-s-10-color-palette">Reso's 10-color palette</h2>
+<h2 id="reso-s-10-color-palette">Reso's 10-color palette<a class="zola-anchor" href="#reso-s-10-color-palette" aria-label="Anchor link for: reso-s-10-color-palette"></a>
+</h2>
 <p><img src="/posts/images/reso_full_palette.png" alt="A full 24-color Reso palette" title="A full 24-color Reso palette" /></p>
 <p>Reso circuits are defined by contiguous regions of pixels (called Resels).</p>
 <p>While we define 24 colors as "reserved", in practice, there are 10 colors that we use in Reso:</p>
@@ -186,21 +198,25 @@
 <p>Two colors (dark and bright teal) are dedicated to logical-AND and logical-XOR.</p>
 <p>It'd be nice if we could just connect a wire blob to, say, a logical-XOR blob, but then we'd lack directionality! How would we tell input from output wires? Reso circuits are defined by adjacencies of pixel blobs, and that is inherently undirected.</p>
 <p>So, to cheat, we use purple to add input and output nodes for logic. This adds directionality as-needed. With that out of the way...</p>
-<h1 id="logic-gates-in-reso">Logic gates in Reso</h1>
+<h1 id="logic-gates-in-reso">Logic gates in Reso<a class="zola-anchor" href="#logic-gates-in-reso" aria-label="Anchor link for: logic-gates-in-reso"></a>
+</h1>
 <p>... Let's discuss logic gates!</p>
 <p><img src="/posts/images/reso_basic_gates.png" alt="Four gates (and, or, not, xor) implemented in Reso." title="Four gates (and, or, not, xor) implemented in Reso." /></p>
 <p>This... This is pretty much it. Stare at it until it makes sense! These are the four basic logic gates, as implemented in Reso. (Note that the choice of wire color doesn't matter here.)</p>
 <p>The magic of Reso is that you can copy-paste these all around. You can perform any lossless transformation on it. Flip it, rotate it (by 90 degrees, of course), anything that doesn't interpolate pixel colors or mess with contiguities of regions! This makes everything you make entirely modular.</p>
 <p>Note that the black and white pixels are <em>outside</em> of the palette. They are semantically insignificant! You can use these colors like comments or for diagrams, like I do here! You can make your circuits sparse and readable, or you can tightly knit your gates together.</p>
-<h1 id="example-a-one-bit-adder">Example: A one-bit adder.</h1>
+<h1 id="example-a-one-bit-adder">Example: A one-bit adder.<a class="zola-anchor" href="#example-a-one-bit-adder" aria-label="Anchor link for: example-a-one-bit-adder"></a>
+</h1>
 <p><img src="/posts/images/reso_adder.png" alt="A one-bit half adder in Reso." title="A one-bit half adder in Reso." /></p>
 <p>Here is an example of a one-bit half adder in Reso. It is implemented in two ways: A "verbose" adder that labels inputs and outputs, and a "mini" adder that is better suited for more tightly-knit circuits.</p>
 <p>Note that the blue and orange wires here cross over one another diagonally: A neat trick in Reso is that wires are the only elements for which contiguity is defined on the diagonals.</p>
-<h1 id="example-a-digital-clock">Example: A digital clock</h1>
+<h1 id="example-a-digital-clock">Example: A digital clock<a class="zola-anchor" href="#example-a-digital-clock" aria-label="Anchor link for: example-a-digital-clock"></a>
+</h1>
 <p><img src="/posts/images/reso_clock.png" alt="Three Reso clocks forming a 3-bit counter." title="Three Reso clocks forming a 3-bit counter." /></p>
 <p>Clocks are rather easy to build for small periods. This is a small, 3-bit (8 value) counter, formed from three digital clocks. An edge-triggered flip-flop can be used to double the period of a clock, but I didn't do that here, because these are small and simple enough.</p>
 <p>Note the timing of these things. We add an input/output pair at the edge to prevent someone from accidentally messing with the clock by setting the output wire "on". This causes a delay of one timestep, which is accounted for in the design of the clock. The minimum period for a clock is 2 timesteps (i.e. on for one timestep, off for one timestep.)</p>
-<h1 id="the-rest">The rest?</h1>
+<h1 id="the-rest">The rest?<a class="zola-anchor" href="#the-rest" aria-label="Anchor link for: the-rest"></a>
+</h1>
 <p>So, you can totally build a computer in this and all sorts of other wacky things! It is Turing Complete, after all. But this is an introductory blog post.</p>
 <p>The repository is at <a rel="external" href="https://github.com/lynnpepin/reso">github.com/lynnpepin/reso</a>. Go check it out, run the code, and play around with it!</p>
 <p>And if you make something neat, I'd love to know! :) This work was presented at !!Con 2021, and you can watch the livestream of that presentation at <a rel="external" href="https://www.youtube.com/watch?v=2Mst6EWqQJc">youtube.com/watch?v=2Mst6EWqQJc</a> on YouTube.</p>

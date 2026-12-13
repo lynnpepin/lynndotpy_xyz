@@ -3,6 +3,17 @@
     {%- set permalink = page.permalink %}
     {%- set page_title = page.title %}
     {%- set description = page.description | default(value="") %}
+    {#- No description: use the page's opening text, cut at a word near 160 characters.
+        striptags leaves HTML entities, so decode them (&amp; last) and let autoescape re-encode. -#}
+    {%- if not description %}
+        {%- set text = page.content | striptags | replace(from="\n", to=" ") | replace(from="  ", to=" ") | replace(from="  ", to=" ") | replace(from="  ", to=" ") | replace(from="  ", to=" ") %}
+        {%- set text = text | replace(from="&quot;", to='"') | replace(from="&#39;", to="'") | replace(from="&#x27;", to="'") | replace(from="&lt;", to="<") | replace(from="&gt;", to=">") | replace(from="&amp;", to="&") | trim %}
+        {%- if text | length > 160 %}
+            {%- set words = text | truncate(length=161, end="") | split(pat=" ") %}
+            {%- set text = words[:-1] | join(sep=" ") ~ "…" %}
+        {%- endif %}
+        {%- set description = text %}
+    {%- endif %}
     {%- set type = "article" %}
     {#- Posts use their generated card (tools/og_image.py) when it exists -#}
     {%- set post_card = "" %}

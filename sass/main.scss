@@ -820,6 +820,37 @@ a.project-card {
   }
 }
 
+// Heading anchor links (insert_anchor_links in content/posts/_index.md and content/pages/_index.md,
+// markup in templates/anchor-link.html): a faint "#" after the heading, shown on hover or focus.
+// The "#" comes from CSS so the link is empty (invisible) in the Atom feed.
+.zola-anchor {
+  margin-left: 0.35em;
+
+  &::after {
+    content: "#";
+  }
+
+  color: var(--link);
+  font-weight: normal;
+  text-decoration: none;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+
+  &:focus-visible,
+  :is(h1, h2, h3, h4, h5, h6):hover > & {
+    opacity: 0.55;
+  }
+
+  &:hover {
+    opacity: 0.85;
+  }
+
+  // touch screens have no hover: keep it faintly visible
+  @media (hover: none) {
+    opacity: 0.35;
+  }
+}
+
 // Front-page intro blurb (body of content/_index.md), above the post list
 .home-intro {
   margin: 0 0 40px;

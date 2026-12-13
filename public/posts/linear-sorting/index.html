@@ -7,6 +7,18 @@
         <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="robots" content="noodp"/>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <link rel="canonical" href="https://lynndotpy.dev/posts/linear-sorting/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://lynndotpy.dev/favicon_package/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://lynndotpy.dev/favicon_package/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://lynndotpy.dev/favicon_package/apple-touch-icon.png">
+    <link rel="manifest" href="https://lynndotpy.dev/favicon_package/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@lynndotpy">
+    <meta name="fediverse:creator" content="@lynndotpy@mastodon.social">
 
     <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
     <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
@@ -29,8 +41,6 @@
 
             
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
-    
-        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
     
         <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
 <script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
@@ -139,7 +149,8 @@
 <li>This can be used in the real world.</li>
 <li>However, it is not an in-place sorting algorithm.</li>
 </ul>
-<span id="continue-reading"></span><h1 id="ok-how-does-counting-sort-work">ok, how does counting sort work?</h1>
+<span id="continue-reading"></span><h1 id="ok-how-does-counting-sort-work">ok, how does counting sort work?<a class="zola-anchor" href="#ok-how-does-counting-sort-work" aria-label="Anchor link for: ok-how-does-counting-sort-work"></a>
+</h1>
 <p>The idea of the algorithm is that you count how many times a number appears in a list.</p>
 <ol>
 <li>Get input a list <code>L</code> of numbers from some finite set <code>K</code>.</li>
@@ -162,7 +173,8 @@
 <blockquote>
 <p>Note: This example implementation uses a dict for clarity and generality, so it's technically not guaranteed Θ(k+n)!</p>
 </blockquote>
-<h1 id="a-real-world-example-of-counting-sort-on-integers">a real-world example of counting sort on integers</h1>
+<h1 id="a-real-world-example-of-counting-sort-on-integers">a real-world example of counting sort on integers<a class="zola-anchor" href="#a-real-world-example-of-counting-sort-on-integers" aria-label="Anchor link for: a-real-world-example-of-counting-sort-on-integers"></a>
+</h1>
 <blockquote>
 <p><strong>TLDR:</strong> Imagine you have a 1-billion letter corpus. Here, n = 1000000000 and k=26. So, the O(n+k) counting-sort algorithm will be faster than the conventional $O(n \log n)$ sorting algorithms.</p>
 </blockquote>
@@ -191,7 +203,8 @@
 </li>
 </ol>
 <p>This algorithm is <code>O(|L| + |K|)</code>. This is also written as <code>O(n + k)</code>, where <code>k</code> is the size of the set we want to sort.</p>
-<h1 id="tell-me-more-about-sorting">tell me more about sorting</h1>
+<h1 id="tell-me-more-about-sorting">tell me more about sorting<a class="zola-anchor" href="#tell-me-more-about-sorting" aria-label="Anchor link for: tell-me-more-about-sorting"></a>
+</h1>
 <p>So far we assume you need to perfectly sort an arbitrary list of values.</p>
 <p>You can speed things up if:</p>
 <ol>
@@ -200,7 +213,8 @@
 </ol>
 <p>If you're sorting floats, but you know most of your values are NaN or 0.0, you can use counting-sort for NaN and 0.0, and use a traditional sort on the rest.</p>
 <p>What if your sort doesn't need to be super accurate? Say, for a very niche case, you want to sort a histogram on the logarithm of some list of values. Then, you can sort your float64s on the 11-bit exponent, which means <code>k = 2^11 = 2048</code>, which means you can use counting-sort!</p>
-<h1 id="okay-so-what-s-the-take-away-here">okay so what's the take-away here</h1>
+<h1 id="okay-so-what-s-the-take-away-here">okay so what's the take-away here<a class="zola-anchor" href="#okay-so-what-s-the-take-away-here" aria-label="Anchor link for: okay-so-what-s-the-take-away-here"></a>
+</h1>
 <p>Well, I've only ever written sorting algorithms in job-interviews and university exams. I'm happy to say some of them were linear, and I'm very happy to say I've never had to performance-engineer things like this.</p>
 <p>There is a small rift between the model of computing used in computer-science and the actual computers we use. The space between that rift is really cool, and leads to fun facts like "you can sort in linear time".</p>
 <p>Remember to like, comment, and subscribe* for more fun blog-posts, such as:</p>

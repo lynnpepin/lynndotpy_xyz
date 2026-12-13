@@ -68,13 +68,6 @@ post_view_navigation_prompt = "(„• ֊ •„)੭"#"Thanks for reading! Read 
 # Defaults to false.
 use_full_hack_font = false
 
-# Optional: Global favicon URL and mimetype.
-#           Mimetype defaults to "image/x-icon".
-#           The URL should point at a file located
-#           in your site's "static" directory.
-favicon = "/favicon_package/favicon-32x32.png"
-favicon_mimetype = "image/png"
-
 # Optional: Set how <title> elements are rendered.
 # Values:
 # - "main_only" -- only the main title (`config.title`) is rendered.

@@ -7,6 +7,18 @@
         <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="robots" content="noodp"/>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <link rel="canonical" href="https://lynndotpy.dev/posts/boycott-app-security/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://lynndotpy.dev/favicon_package/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://lynndotpy.dev/favicon_package/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://lynndotpy.dev/favicon_package/apple-touch-icon.png">
+    <link rel="manifest" href="https://lynndotpy.dev/favicon_package/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@lynndotpy">
+    <meta name="fediverse:creator" content="@lynndotpy@mastodon.social">
 
     <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
     <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
@@ -29,8 +41,6 @@
 
             
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
-    
-        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
     
         <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
 <script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
@@ -143,7 +153,8 @@
 <p>So I decided to take a look into these apps. I used mitmproxy to inspect and modify traffic between the app and the server for this analysis, but I did not touch the server or internal code in any other way.</p>
 <span id="continue-reading"></span>
 <hr />
-<h1 id="boycat-my-personal-favorite">Boycat: My personal favorite</h1>
+<h1 id="boycat-my-personal-favorite">Boycat: My personal favorite<a class="zola-anchor" href="#boycat-my-personal-favorite" aria-label="Anchor link for: boycat-my-personal-favorite"></a>
+</h1>
 <blockquote>
 <p><strong>TLDR:</strong> Boycat has the cleanest network stack of them all, and has the best UI/UX to boot. It requires no email to scan, only to recommend alternatives or report problems. It does not ping to Google or Facebook or other adware companies or report location data.</p>
 <p>There are a few minor issues: The ToS has an arbitration clause and the Privacy Policy is broader than the app network stack implies, the alternatives are vulnerable to vote manipulation, and the app makes requests directly to third-parties like Walmart to load images.</p>
@@ -152,14 +163,16 @@
 <p><a rel="external" href="https://apps.apple.com/us/app/boycat/id6474510742">Boycat</a> is one of the many new barcode-scanning apps meant to make boycotting easier. Initially aimed at the BDS boycotts, it's promising to be useful for any particular boycott campaign.</p>
 <p>This is going to be a dry post about pretty rote security analysis. This post only looks at the legal promises (in the Terms of Service and Privacy Policy), as well as the actual network calls the app makes, but I can't say anything else about what goes on inside the app or the servers it talks to.</p>
 <p>I reached out to the dev on 2024-Feb-21, detailing two issues with the Terms of Service and Privacy Policy, the IP-leakage to third parties when loading images, and an exploit allowing technical users to manipulate votes.</p>
-<h2 id="suggestions-to-the-devs">Suggestions to the devs</h2>
+<h2 id="suggestions-to-the-devs">Suggestions to the devs<a class="zola-anchor" href="#suggestions-to-the-devs" aria-label="Anchor link for: suggestions-to-the-devs"></a>
+</h2>
 <ol>
 <li>Currently, devices request images directly from third-party servers, like <code>walmartimages.com</code>. Consider proxying images, so that users' IP addresses are not leaked to third parties.</li>
 <li>The Terms of Service has a mandatory arbitration clause with no opt-out provision. Consider adding an opt-out provision.</li>
 <li>The Privacy Policy is overly broad. The app does not collect as much data as the Privacy Policy states.</li>
 <li>Users can recommend arbitrary alternatives and manipulate the vote counts. The details are not published in this blog, but details on how to reproduce and fix this bug were sent to the app creator.</li>
 </ol>
-<h2 id="the-boycat-legal-promises">The Boycat legal promises</h2>
+<h2 id="the-boycat-legal-promises">The Boycat legal promises<a class="zola-anchor" href="#the-boycat-legal-promises" aria-label="Anchor link for: the-boycat-legal-promises"></a>
+</h2>
 <blockquote>
 <p><strong>TLDR:</strong> Boycat's Privacy Policy has the standard red-flags, including the sale of location data to third-parties. The ToS has a mandatory arbitration clause with no opt-out, but the developer says an opt-out is coming. Until arbitration is opt-out, this is "proceed with caution". But the app thankfully is far less invasive than its ToS and Privacy Policy suggest.</p>
 </blockquote>
@@ -179,7 +192,8 @@
 </ul>
 <p>The Privacy Policy permits selling data, including for marketing and advertising.</p>
 <p>To make things worse, <a rel="external" href="https://www.boycat.io/terms-of-service">the Terms of Service</a> has a mandatory arbitration clause. These are widely upheld in the United States and are a red flag for any consumer. <em>(P.S.! I maintain <a rel="external" href="https://github.com/lynnpepin/arbitration-opt-out-templates/">arbitration opt-out templates</a> to make it easier to opt out of these. If Boycat adds an arbitration opt-out, I'll update this at the earliest convenience.)</em></p>
-<h2 id="boycat-network-activity">Boycat network activity</h2>
+<h2 id="boycat-network-activity">Boycat network activity<a class="zola-anchor" href="#boycat-network-activity" aria-label="Anchor link for: boycat-network-activity"></a>
+</h2>
 <blockquote>
 <p><strong>TLDR:</strong> This app has a very clean network trace. The only concerning things are calls to third-parties like Walmart Images.</p>
 </blockquote>
@@ -189,7 +203,8 @@
 <li>Make an account</li>
 <li>Report a problem or provide an alternative</li>
 </ol>
-<h3 id="what-happens-when-you-scan-an-item">What happens when you scan an item?</h3>
+<h3 id="what-happens-when-you-scan-an-item">What happens when you scan an item?<a class="zola-anchor" href="#what-happens-when-you-scan-an-item" aria-label="Anchor link for: what-happens-when-you-scan-an-item"></a>
+</h3>
 <blockquote>
 <p><strong>TLDR:</strong> This app uses Supabase and the network call stack is clean, with HTTP calls only made when necessary. One call to scan the barcode, and another call to load the image of the product. This call to load the image is concerning, since it pings arbitrary IPs with a user agent from the Boycat app, leaking the user's IP to third parties. But otherwise, this is a clean app.</p>
 <p>Besides IP, I could find no location or other usage information transmitted.</p>
@@ -268,7 +283,8 @@
 <span class="giallo-l"><span style="color: #79B8FF;">    &quot;upc&quot;</span><span>:</span><span style="color: #9ECBFF;"> &quot;811369007506&quot;</span></span>
 <span class="giallo-l"><span>}</span></span></code></pre>
 <p>Nothing surprising or concerning.</p>
-<h3 id="what-happens-when-you-sign-up">What happens when you sign up?</h3>
+<h3 id="what-happens-when-you-sign-up">What happens when you sign up?<a class="zola-anchor" href="#what-happens-when-you-sign-up" aria-label="Anchor link for: what-happens-when-you-sign-up"></a>
+</h3>
 <blockquote>
 <p><strong>TLDR:</strong> Nothing surprising or concerning. After signing up, a number of calls are made to fetch boycott and alternatives information. They're <code>POST</code> calls, but are used like <code>GET</code>. It might be a little inefficient, but this is better than most apps out there.</p>
 </blockquote>
@@ -303,7 +319,8 @@
 <p>encoding <em>all</em> the brands to boycott. This is only 20kB now, but it's unclear why this data is fetched in advance rather than living in the server-side API. I might be misinterpreting this.</p>
 <p>Next is a <code>POST</code> call to <code>https://tjqnayzkemnkjthmraae.supabase.co/functions/v1/fetch-recent-alternatives</code>  which yields a 7.5kB list of alternatives. This is another thing which seems like it should live server-side.</p>
 <p>Then a call to <code>https://tjqnayzkemnkjthmraae.supabase.co/functions/v1/fetch-recent-no-alternatives</code> which lists only Pringles, Oreos, and Tide, and then another call to <code>https://tjqnayzkemnkjthmraae.supabase.co/functions/v1/fetch-campaign-data</code>. Not sure why.</p>
-<h3 id="what-happens-when-you-scan-an-alternative">What happens when you scan an alternative?</h3>
+<h3 id="what-happens-when-you-scan-an-alternative">What happens when you scan an alternative?<a class="zola-anchor" href="#what-happens-when-you-scan-an-alternative" aria-label="Anchor link for: what-happens-when-you-scan-an-alternative"></a>
+</h3>
 <blockquote>
 <p><strong>TLDR:</strong> Nothing surprising or concerning, but it is possible to push alternatives to the top of the leaderboard by modifying network calls.</p>
 </blockquote>
@@ -337,9 +354,11 @@
 <span class="giallo-l"><span>}</span></span></code></pre>
 <p>I found it was possible to manipulate the vote count, but I won't explain how in this post. I undid the exploit and let the devs know.</p>
 <hr />
-<h1 id="boycott-for-peace-close-second">Boycott for Peace: Close second</h1>
+<h1 id="boycott-for-peace-close-second">Boycott for Peace: Close second<a class="zola-anchor" href="#boycott-for-peace-close-second" aria-label="Anchor link for: boycott-for-peace-close-second"></a>
+</h1>
 <p>The App Store privacy card reports "Data Not Linked to You" might be collected, and <a rel="external" href="https://boycottforpeace.org/privacy-policy/">the privacy policy</a> correctly reports that embedded content from other apps might allow them to collect data from you. It's super straightforward.</p>
-<h2 id="boycott-for-peace-s-network-activity">Boycott for Peace's network activity</h2>
+<h2 id="boycott-for-peace-s-network-activity">Boycott for Peace's network activity<a class="zola-anchor" href="#boycott-for-peace-s-network-activity" aria-label="Anchor link for: boycott-for-peace-s-network-activity"></a>
+</h2>
 <p>When you start the <a rel="external" href="https://apps.apple.com/us/app/boycott-for-peace/id6472617524">'Boycott for Peace'</a> app, it makes one <code>GET</code> call to <code>https://apps.apple.com/us/app/boycott-for-peace/id6472617524</code> with a body like</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="json"><span class="giallo-l"><span>[</span></span>
 <span class="giallo-l"><span>    {</span></span>
@@ -420,7 +439,8 @@
 <span class="giallo-l"><span>}</span></span></code></pre>
 <p>and then loads the image. It's a bit less complex than Boycat.</p>
 <hr />
-<h1 id="no-thanks-facebook-google-and-no-terms-of-service-or-privacy-policy">"No Thanks": Facebook, Google, and no Terms of Service or Privacy Policy</h1>
+<h1 id="no-thanks-facebook-google-and-no-terms-of-service-or-privacy-policy">"No Thanks": Facebook, Google, and no Terms of Service or Privacy Policy<a class="zola-anchor" href="#no-thanks-facebook-google-and-no-terms-of-service-or-privacy-policy" aria-label="Anchor link for: no-thanks-facebook-google-and-no-terms-of-service-or-privacy-policy"></a>
+</h1>
 <p>When I opened the app, it made seven calls to <code>graph.facebook.com</code>, four to <code>googleads.g.doubleclick.net</code>, four to <code>pagead2.googlesyndication.com</code>, one to <code>googletagservices.com</code>, and then while I was typing this, four more to <code>googleapis.com</code> and two more to <code>googleads.g.doubleclick.net</code>.</p>
 <p>To make matters worse, the app falsely claims "No data collected" on the iOS App Store, and has a broken link to a Privacy Policy at "termly.io", another third party. Visiting that site invokes a binding arbitration agreement.</p>
 <p>I'm not going to spend much time analyzing this app. There is no reason for the dev to falsely claim no data is collected.</p>

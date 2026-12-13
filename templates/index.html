@@ -18,9 +18,6 @@
         <link rel="alternate" type="application/{{ feed_type }}" title="RSS" href="{{ get_url(path=feed_filename) | safe }}">
     {% endif -%}
 
-    {%- if config.extra.favicon %}
-        <link rel="shortcut icon" type="{{ config.extra.favicon_mimetype | default(value="image/x-icon") | safe }}" href="{{ config.extra.favicon | safe }}">
-    {% endif -%}
     {%- if config.extra.katex %}
         {% include "partials/katex.html" %}
     {% endif %}

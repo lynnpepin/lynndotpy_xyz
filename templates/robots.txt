@@ -1,6 +1,9 @@
 #
 # Ichido AI Bot Blocker.
 #
+# Removed from the list so links still preview, feeds still read, and the site is archived:
+# Slackbot, Slack-ImgProxy, SummalyBot, Facebot, Pinterest, OpenGraphCheck, theoldreader.com, Fever, Netvibes, g2reader-bot, FeedBurner, archive.org_bot, ia_archiver, ia_archiver-web.archive.org, ArchiveBot
+#
 User-agent: 007ac9 Crawler
 Disallow: /
 
@@ -104,9 +107,6 @@ User-agent: Applebot-Extended
 Disallow: /
 
 User-agent: Aqua_Products
-Disallow: /
-
-User-agent: ArchiveBot
 Disallow: /
 
 User-agent: Arquivo-web-crawler
@@ -460,22 +460,13 @@ Disallow: /
 User-agent: FacebookBot
 Disallow: /
 
-User-agent: Facebot
-Disallow: /
-
 User-agent: FairAd Client
 Disallow: /
 
 User-agent: FediDB
 Disallow: /
 
-User-agent: FeedBurner
-Disallow: /
-
 User-agent: FemtosearchBot
-Disallow: /
-
-User-agent: Fever
 Disallow: /
 
 User-agent: FindITAnswersbot
@@ -856,9 +847,6 @@ Disallow: /
 User-agent: Neticle Crawler
 Disallow: /
 
-User-agent: Netvibes
-Disallow: /
-
 User-agent: NewsNow
 Disallow: /
 
@@ -893,9 +881,6 @@ User-agent: OdklBot
 Disallow: /
 
 User-agent: Offline Explorer
-Disallow: /
-
-User-agent: OpenGraphCheck
 Disallow: /
 
 User-agent: OpenHoseBot
@@ -944,9 +929,6 @@ User-agent: PerplexityBot
 Disallow: /
 
 User-agent: Pingdom
-Disallow: /
-
-User-agent: Pinterest
 Disallow: /
 
 User-agent: PiplBot
@@ -1129,12 +1111,6 @@ Disallow: /
 User-agent: Siteimprove.com
 Disallow: /
 
-User-agent: Slack-ImgProxy
-Disallow: /
-
-User-agent: Slackbot
-Disallow: /
-
 User-agent: Slurp
 Disallow: /
 
@@ -1175,9 +1151,6 @@ User-agent: StractBot
 Disallow: /
 
 User-agent: Streamline3Bot
-Disallow: /
-
-User-agent: SummalyBot
 Disallow: /
 
 User-agent: SuperBot
@@ -1498,9 +1471,6 @@ Disallow: /
 User-agent: arabot
 Disallow: /
 
-User-agent: archive.org_bot
-Disallow: /
-
 User-agent: asknread.com
 Disallow: /
 
@@ -1666,9 +1636,6 @@ Disallow: /
 User-agent: g00g1e.net
 Disallow: /
 
-User-agent: g2reader-bot
-Disallow: /
-
 User-agent: gnam gnam spider
 Disallow: /
 
@@ -1700,12 +1667,6 @@ User-agent: hypestat
 Disallow: /
 
 User-agent: hyscore.io
-Disallow: /
-
-User-agent: ia_archiver
-Disallow: /
-
-User-agent: ia_archiver-web.archive.org
 Disallow: /
 
 User-agent: ichiro
@@ -1951,9 +1912,6 @@ Disallow: /
 User-agent: tagoobot
 Disallow: /
 
-User-agent: theoldreader.com
-Disallow: /
-
 User-agent: tigerbot
 Disallow: /
 
@@ -2076,3 +2034,5 @@ Disallow: /
 
 User-agent: zgrab
 Disallow: /
+
+Sitemap: {{ get_url(path="sitemap.xml") | safe }}

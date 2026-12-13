@@ -1,4 +1,5 @@
 +++
+insert_anchor_links = "right"
 description = "Lynn Pepin's blogposts"
 render = true
 template = "posts.html"

@@ -7,6 +7,18 @@
         <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="robots" content="noodp"/>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <link rel="canonical" href="https://lynndotpy.dev/posts/suboptimal-password-schemes/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://lynndotpy.dev/favicon_package/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://lynndotpy.dev/favicon_package/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://lynndotpy.dev/favicon_package/apple-touch-icon.png">
+    <link rel="manifest" href="https://lynndotpy.dev/favicon_package/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@lynndotpy">
+    <meta name="fediverse:creator" content="@lynndotpy@mastodon.social">
 
     <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
     <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
@@ -29,8 +41,6 @@
 
             
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
-    
-        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
     
         <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
 <script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
@@ -149,7 +159,8 @@
 <p>Some memory tricks include preferring words over random strings (for the same amount of entropy), or memorizing lowercase characters with a song or poem. Those help, but still, we can do a little better than memorizing N-passwords for N-devices.</p>
 </blockquote>
 <hr />
-<h1 id="writing-down-passwords-works-but-has-obvious-risks-memorizing-many-random-passwords-is-good-but-difficult">Writing down passwords works, but has obvious risks. Memorizing many random passwords is good but difficult.</h1>
+<h1 id="writing-down-passwords-works-but-has-obvious-risks-memorizing-many-random-passwords-is-good-but-difficult">Writing down passwords works, but has obvious risks. Memorizing many random passwords is good but difficult.<a class="zola-anchor" href="#writing-down-passwords-works-but-has-obvious-risks-memorizing-many-random-passwords-is-good-but-difficult" aria-label="Anchor link for: writing-down-passwords-works-but-has-obvious-risks-memorizing-many-random-passwords-is-good-but-difficult"></a>
+</h1>
 <blockquote>
 <p><strong>tldr</strong>: Besides password managers, some people write down passwords (which can be good!) Another opportunity is just to memorize unique, entropic passwords, but this depends on having a strong memory. This does not scale well if you have multiple devices.</p>
 </blockquote>
@@ -159,7 +170,8 @@
 <p>But that requires a hefty memory! What if people could only memorize 36 characters? That brings us to about 79 bits per password, which might not be enough.</p>
 <p>Let's assume they can still only remember $N=36$ random characters worth of entropy, or about 240 bits. This lets us account for entropy in the form of <a rel="external" href="https://xkcd.com/936/">random words</a> or random characters alike.</p>
 <p><strong>Just memorizing passwords</strong> is difficult to recommend. What if you <em>also</em> need to memorize, say, passwords for your work phone and laptop? And for a volunteer phone and laptop? Bank PINs? What if you have a bad memory <em>and</em> you need to stretch it for a dozen devices?</p>
-<h1 id="deriving-passwords-lets-you-get-extra-entropy-for-free-without-burdening-your-memory-but-you-can-lose-most-of-that-entropy-with-just-one-leak">"Deriving passwords" lets you get extra entropy 'for free' without burdening your memory. But you can lose most of that entropy with just one leak.</h1>
+<h1 id="deriving-passwords-lets-you-get-extra-entropy-for-free-without-burdening-your-memory-but-you-can-lose-most-of-that-entropy-with-just-one-leak">"Deriving passwords" lets you get extra entropy 'for free' without burdening your memory. But you can lose most of that entropy with just one leak.<a class="zola-anchor" href="#deriving-passwords-lets-you-get-extra-entropy-for-free-without-burdening-your-memory-but-you-can-lose-most-of-that-entropy-with-just-one-leak" aria-label="Anchor link for: deriving-passwords-lets-you-get-extra-entropy-for-free-without-burdening-your-memory-but-you-can-lose-most-of-that-entropy-with-just-one-leak"></a>
+</h1>
 <blockquote>
 <p><strong>tldr</strong>: If you can keep your password derivation scheme private, you can have passwords which might appear highly entropic. But this relies on security by obscurity. Just one leaked password compromises the rest of them. In this example, a password with 165 bits of entropy drops to less than 60 bits of entropy with a compromise of just one other password.</p>
 </blockquote>
@@ -189,7 +201,8 @@
 <p>Let's assume the user is <em>not</em> memorizing a lookup table, and is choosing one of a few obvious QWERTY-based patterns. The actual pattern might add, <em>generously</em>, 1.5 bits of entropy to make for <strong>a total of seven bits of entropy from decisions on how to derive the password</strong>. Again, this is "free". But seven bits of entropy <em>is about the same that you get for just one extra character</em>.</p>
 <p>The main benefit comes from the <strong>apparent entropy</strong> from the derived string. In the example above, <code>l;poaswqp[-0</code> technically provides zero bits of entropy for being deterministically generated. But <em>if</em> it would take an attacker one trillion more guesses after <code>Q-R!yFqq-2DkF!pEEq</code> to guess <code>Q-R!yFqq-2DkF!pEEql;poaswqp[-0</code>, that would provide almost 40 extra bits of apparent entropy!</p>
 <p>This all relies on <strong>security by the obscurity of your strategy</strong>, making a more rigorous analysis elusive. Security people are quick to deride any security-by-obscurity schemes, and for good reason. If just one of these passwords leaks, or even two, you can kiss all that extra entropy goodbye for your other passwords. You miss the 7 bits of entropy from the derivation scheme, the ~40 bits of apparent entropy from your pattern, but importantly, <strong>you also lose the base password</strong>. So, you lose ~59 bits from the base password, ~39.9 bits of apparent entropy, and ~7 bits of entropy you get for free from the details of the construction. So, you move from 165 bits of apparent entropy to merely ~59 bits of entropy from your "extra" password.</p>
-<h1 id="geeze-passwords-sound-impossible">Geeze, passwords sound impossible.</h1>
+<h1 id="geeze-passwords-sound-impossible">Geeze, passwords sound impossible.<a class="zola-anchor" href="#geeze-passwords-sound-impossible" aria-label="Anchor link for: geeze-passwords-sound-impossible"></a>
+</h1>
 <blockquote>
 <p><strong>tldr</strong>: Solving this problem requires some kind of derivation scheme which (1) does not rely on obscurity of the scheme and (2) does not compromise every other password if just one leaks.</p>
 </blockquote>
@@ -202,7 +215,8 @@
 <p>I, personally, have to memorize passwords for two phones, a laptop, a desktop (decryption key <em>and</em> sudo), my servers, and (formerly) a work laptop.</p>
 <p>For my phones, one is a "throwaway" phone and only has a long PIN. My primary phone also has a long PIN. Both of which are protected by hardware modules which make it difficult to brute-force the password. For my work laptop, it demanded a new password every few months, so my password was unique and weak.</p>
 <p>But I am still left with <em>six</em> random passwords I need to memorize!</p>
-<h1 id="memory-tricks-before-we-get-to-the-password-scheme">Memory tricks <em>before</em> we get to the password scheme</h1>
+<h1 id="memory-tricks-before-we-get-to-the-password-scheme">Memory tricks <em>before</em> we get to the password scheme<a class="zola-anchor" href="#memory-tricks-before-we-get-to-the-password-scheme" aria-label="Anchor link for: memory-tricks-before-we-get-to-the-password-scheme"></a>
+</h1>
 <blockquote>
 <p><strong>tldr</strong>: If you are character-limited, I think it's better to use random lowercase characters, and to memorize them using a song, poem, or phrase.</p>
 <p>Other than that, just go with random words! It's the easiest.</p>
@@ -213,7 +227,8 @@
 <p>So, I argue for memorizing <em>more</em> characters from a <em>limited</em> set by <em>writing a poem about it</em>. It helps if you happen to know other languages. This is something meant to get more entropy-per-memory-burden. It's not based in any actual research.</p>
 <p>But I'd say <strong>just go with random words</strong>. 1Password's <a rel="external" href="https://github.com/1Password/spg/blob/master/testdata/agwordlist.txt">wordlist</a> is 18325 words long, which comes out to about 14.16 bits per word. The average word is 6.2 characters long and the longest is 8, so even a password capped at a conservative 63 characters (seven words plus separators) gets 99 bits of entropy at minimum with seven words.</p>
 <p>To memorize a long password the user will use every day, they can start by writing it down, and destroying one element each day as they commit each word to memory. How to commit something new to your memory is up to you to figure out.</p>
-<h1 id="so-what-s-the-scheme">So, what's the scheme?</h1>
+<h1 id="so-what-s-the-scheme">So, what's the scheme?<a class="zola-anchor" href="#so-what-s-the-scheme" aria-label="Anchor link for: so-what-s-the-scheme"></a>
+</h1>
 <p>That's for part two! I'm still writing it! :)</p>
 
         </div>

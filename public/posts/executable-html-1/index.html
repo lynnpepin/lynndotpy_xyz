@@ -7,6 +7,18 @@
         <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="robots" content="noodp"/>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <link rel="canonical" href="https://lynndotpy.dev/posts/executable-html-1/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://lynndotpy.dev/favicon_package/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://lynndotpy.dev/favicon_package/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://lynndotpy.dev/favicon_package/apple-touch-icon.png">
+    <link rel="manifest" href="https://lynndotpy.dev/favicon_package/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@lynndotpy">
+    <meta name="fediverse:creator" content="@lynndotpy@mastodon.social">
 
     <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
     <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
@@ -29,8 +41,6 @@
 
             
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
-    
-        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
     
         <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
 <script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
@@ -139,12 +149,14 @@
 <p>As a first use case, I have <a rel="external" href="https://bbbradsmith.github.io/ipstool/">this IPS patcher</a> in my sights.</p>
 <p>Incidentally, I also want to get good at "vibe coding". Employability and whatnot. Rest assured I will never put LLM-generated prose in a post. Not even in this summary.</p>
 </blockquote>
-<span id="continue-reading"></span><h1 id="first-i-wanted-to-create-an-html-preprocessor-with-a-md-tag">First, I wanted to create an HTML preprocessor with a <code>&lt;md&gt;</code> tag...</h1>
+<span id="continue-reading"></span><h1 id="first-i-wanted-to-create-an-html-preprocessor-with-a-md-tag">First, I wanted to create an HTML preprocessor with a <code>&lt;md&gt;</code> tag...<a class="zola-anchor" href="#first-i-wanted-to-create-an-html-preprocessor-with-a-md-tag" aria-label="Anchor link for: first-i-wanted-to-create-an-html-preprocessor-with-a-md-tag"></a>
+</h1>
 <p>For all its flaws, I write almost everything in Markdown, specifically in Obsidian. I draft posts in Obsidian before pasting them elsewhere. For all the horrors of the LLM era, I have to admit that I very much do love that a mainstream tool is Markdown-first. It's akin to the era when social media sites came with vimbindings by default. (Tumblr still does!)</p>
 <p>But I've grown very disillusioned with static site generators. This site ran my own SSG, a Python script invoking Pandoc, from 2020 through 2023 until I switched to Zola. But Zola's regular breaking changes eventually forced me into a painful update process when I just wanted to post. And I find myself increasingly preferring to simply write HTML, as I did for <a rel="external" href="https://carrion.0xpossum.dev/demake86">the site for my game project</a>.</p>
 <p>But it's <em>painful</em> to write all those <code>&lt;p&gt;</code> tags. Maybe I could write a client-side JavaScript DOM processor which takes a bespoke <code>&lt;md&gt;</code> tag and replaces it with HTML, but then I'd subject readers to need JavaScript. Instead, I'd like to write a preprocessor that can take my almost-HTML and produce real-HTML, doing very little else.</p>
 <p>But before I start work on this project, I have another.</p>
-<h1 id="but-i-am-insane">But I am insane,</h1>
+<h1 id="but-i-am-insane">But I am insane,<a class="zola-anchor" href="#but-i-am-insane" aria-label="Anchor link for: but-i-am-insane"></a>
+</h1>
 <blockquote>
 <p><strong>tldr</strong>:</p>
 <ul>
@@ -168,7 +180,8 @@
 <li>In either case, how?</li>
 </ol>
 <p>I don't really know the best way to do this. I think the best way to climb a mountain is to take a few steps first. So,</p>
-<h1 id="a-rough-map-of-the-road-ahead">A rough map of the road ahead</h1>
+<h1 id="a-rough-map-of-the-road-ahead">A rough map of the road ahead<a class="zola-anchor" href="#a-rough-map-of-the-road-ahead" aria-label="Anchor link for: a-rough-map-of-the-road-ahead"></a>
+</h1>
 <blockquote>
 <p><strong>tldr</strong>: A few MVPs and sample projects will provide the answers I seek.</p>
 </blockquote>

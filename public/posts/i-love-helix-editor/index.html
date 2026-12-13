@@ -7,6 +7,18 @@
         <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="robots" content="noodp"/>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <link rel="canonical" href="https://lynndotpy.dev/posts/i-love-helix-editor/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://lynndotpy.dev/favicon_package/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://lynndotpy.dev/favicon_package/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://lynndotpy.dev/favicon_package/apple-touch-icon.png">
+    <link rel="manifest" href="https://lynndotpy.dev/favicon_package/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@lynndotpy">
+    <meta name="fediverse:creator" content="@lynndotpy@mastodon.social">
 
     <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
     <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
@@ -29,8 +41,6 @@
 
             
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
-    
-        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
     
         <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
 <script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
@@ -124,7 +134,8 @@
 
         <div class="post-content">
             <p>Oh Vim, you have been a constant in my life, but try as I might, I cannot love you the way others have. You demand incantations, arcane and obtuse, and I'll have no more of it. I'm in love with another editor. Its name is Helix. We're getting married. Goodbye, Vim.</p>
-<span id="continue-reading"></span><h1 id="vim-curious-but-never-embraced">Vim-curious, but never embraced.</h1>
+<span id="continue-reading"></span><h1 id="vim-curious-but-never-embraced">Vim-curious, but never embraced.<a class="zola-anchor" href="#vim-curious-but-never-embraced" aria-label="Anchor link for: vim-curious-but-never-embraced"></a>
+</h1>
 <p>I've been programming off and on since the naughts, when my age was in the single digits, making silly GameMaker 5 games and modifying phpBB posting-gamification plugins. I would contort and twist those arcane runes as best I could. I've used Notepad, GameMaker, Gedit, Eclipse, Atom, Sublime, and VS Code as my IDEs.</p>
 <p>I first dipped my toes into Linux in ~2009, which was a gateway drug to "proper development". I fell in love with Linux while chasing performance to play Minecraft on my pathetic hand-me-down laptop. From there, I quickly learned that (1) you need to learn enough Vim to be useful for configuring files, and (2) people who like Vim become <em>very good at Vim</em>.</p>
 <p>I knew of Vim's fame, but it would be many years before I <em>saw</em> someone using Vim. His name was Dylan, and this was 2014. Standing tall, ThinkPad in his right hand, typing with his left, I saw him <em>fly</em> through his code with Vim bindings, making edits that seemed bonkers-style.</p>
@@ -139,7 +150,8 @@
 <p>Statically linked executables come at a cost: Longer compile times, larger compiled binaries, and a need to re-build whenever even one dependency has a security update. But it has a <em>huge</em> benefit: There's just <em>one</em> binary to drop into the $PATH. (Unless you're on a system that uses musl instead of glibc. Sorry, Alpine users, you'll have to <code>apk add</code> it.)</p>
 <p>Anyways, the big impetus for using Helix was that I was also using Caddy... I needed a way to modify my increasingly-large <code>Caddyfile</code> on my server. Micro was nice, but I wanted to learn something else, and Caddyfiles are relatively shallow and simple.</p>
 <p>Then I heard about the "Helix" editor.</p>
-<h1 id="on-again-off-again-goodbye-forever-helix-is-my-new-best-friend-forever">On again, off again, goodbye forever. Helix is my new best friend, forever</h1>
+<h1 id="on-again-off-again-goodbye-forever-helix-is-my-new-best-friend-forever">On again, off again, goodbye forever. Helix is my new best friend, forever<a class="zola-anchor" href="#on-again-off-again-goodbye-forever-helix-is-my-new-best-friend-forever" aria-label="Anchor link for: on-again-off-again-goodbye-forever-helix-is-my-new-best-friend-forever"></a>
+</h1>
 <p><a rel="external" href="https://helix-editor.com/">Helix</a> is wonderful.</p>
 <p>Mouse reporting like in Micro. LSP support like in Neovim. Syntax highlighting. Multiple cursors. TUI file-picker. Buffers (aka 'tabs'). The <code>:o</code> previews files and folders as you type. Menu for the register picker, buffer picker, windows, etc. Themes. All of this is built in.</p>
 <p>But, most important compared to Vim: Helix uses visual editing, which lets you see what you're doing before you do it. I'm never surprised by the result of my actions in Helix. Combined with the excellent mouse support, this yielded a gentle learning curve.</p>
@@ -166,7 +178,8 @@
 <p>(Mnemonics and flashcards did help me get over the hump to "getting really good at Helix.")</p>
 <p>While Xi brands itself as the editor "for the next 20 years", I have to say that I think Helix will really take that moniker. This is because Helix is very good. I don't think Helix will displace Vim as "that text editor preinstalled on every server ever", but I do think Helix is better on its merits than the competition. It was ten years ago I saw my friend fly through their code with Vim, like a nimble wizard. It is today that I finally don that wizard robe and hat.</p>
 <p>It only took a few hours of practice over a week or two to go from "I know <code>i</code>/<code>esc</code>/<code>:q</code>/<code>:w</code>" to "Y'know what? <code>10</code> <code>x</code> <code>s</code> <code>\.</code> <code>&lt;enter&gt;</code> <code>&amp;</code>s your list".*</p>
-<h2 id="seriously-helix-only-took-a-week-of-some-practice-to-learn">Seriously, Helix only took a week of some practice to learn.</h2>
+<h2 id="seriously-helix-only-took-a-week-of-some-practice-to-learn">Seriously, Helix only took a week of some practice to learn.<a class="zola-anchor" href="#seriously-helix-only-took-a-week-of-some-practice-to-learn" aria-label="Anchor link for: seriously-helix-only-took-a-week-of-some-practice-to-learn"></a>
+</h2>
 <p>I spent two hours going through <code>hx tutor</code> and making flashcards, which I use with <a rel="external" href="https://obsidian.md/">Obsidian's</a> <a rel="external" href="https://github.com/st3v3nmw/obsidian-spaced-repetition">Spaced Repetition</a> plugin. Then I think I've spent a cumulative three more hours using the flashcards, and a few dozen cumulative hours actually using Helix. That's what took me over the top to becoming <em>pretty good with Helix</em>. It really just took a week of moderate effort! I'm not a genius, and you can learn Helix too!</p>
 <p>The only thorn on the Helix rose is in language servers, specifically C#. I'm using dotnet 6, and as far as I can tell, the best C# language server is one Microsoft makes only for VS Code. For all the nice things about C#, I'm happy to continue not using it in my day to day life.</p>
 <p>Btw, here's my Helix <code>~/.config/helix/config.toml</code> file. The <code>auto-format</code> stops configured formatters from operating on write, <code>auto-pairs</code> prevents matching <code>[brackets]</code> and <code>"quotes"</code> and whatnot from being inserted, <code>bufferline</code> shows a "tab bar" when I have multiple buffers open, <code>indent-guides.render</code> renders helpful <code>|</code> indicators on whitespace, <code>cursorline</code> softly highlights the line my cursor is at, <code>color-modes</code> uses a color-coded guide for <code>INS</code>, <code>NOR</code>, <code>SEL</code> modes. Finally, <code>editor.soft-wrap.enable</code> makes it so that lines wrap, breaking on whitespace. (Very good for writing Markdown, like this post).</p>

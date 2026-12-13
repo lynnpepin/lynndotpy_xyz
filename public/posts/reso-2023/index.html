@@ -7,6 +7,18 @@
         <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="robots" content="noodp"/>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <link rel="canonical" href="https://lynndotpy.dev/posts/reso-2023/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://lynndotpy.dev/favicon_package/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://lynndotpy.dev/favicon_package/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://lynndotpy.dev/favicon_package/apple-touch-icon.png">
+    <link rel="manifest" href="https://lynndotpy.dev/favicon_package/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@lynndotpy">
+    <meta name="fediverse:creator" content="@lynndotpy@mastodon.social">
 
     <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
     <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
@@ -29,8 +41,6 @@
 
             
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
-    
-        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
     
         <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
 <script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
@@ -128,7 +138,8 @@
 </blockquote>
 <p>Reso is a logic circuit language and simulator, <a href="https://lynndotpy.dev/posts/reso-intro/">first written in Python</a> and now revived in Rust. It's a visual language, where inputs and outputs are both <code>.png</code> images, making MS Paint a totally appropriate IDE. :)</p>
 <p>This post assumes you already know the idea behind Reso. You can <a rel="external" href="https://github.com/resolang/reso">check Reso out on GitHub</a> and <a rel="external" href="https://crates.io/crates/reso">crates.io</a>. You can install it with <code>cargo install reso</code>.</p>
-<span id="continue-reading"></span><h1 id="the-story-behind-reso">The story behind Reso</h1>
+<span id="continue-reading"></span><h1 id="the-story-behind-reso">The story behind Reso<a class="zola-anchor" href="#the-story-behind-reso" aria-label="Anchor link for: the-story-behind-reso"></a>
+</h1>
 <blockquote>
 <p><strong>TLDR:</strong> I made Reso out of the desire to have a Redstone-like circuit tool.</p>
 </blockquote>
@@ -144,7 +155,8 @@ It's ugly as hell, but I like it, and it showcases the basic language features: 
 <p>In the latter parts of 2023, I wrote a number of projects along the way to learn, like <a rel="external" href="https://github.com/lynnpepin/phantasm">this fantasy assembly language</a>. During this time, I had to deprecate the original Python Reso because of some breaking changes in dependencies. I didn't care to fix it, in favor of the new Rust port.</p>
 <p>In December 2023, I finally ran my first Reso cycle in Rust. With all exports and printing disabled, and using the logo as a test case, I got to about <em>two milliseconds per iteration!</em> Recall the original logo took about 40 seconds per iteration. That means we see a <em>20000x performance boost!</em></p>
 <p>I expected swapping to Rust alone would yield a 10x to 100x performance boost, as would the algorithmic changes, so a 10000x boost was the upper limit of what I expected. A very welcome surprise :)</p>
-<h1 id="the-big-algorithmic-change-is-in-the-logic-graph">The big algorithmic change is in the logic graph</h1>
+<h1 id="the-big-algorithmic-change-is-in-the-logic-graph">The big algorithmic change is in the logic graph<a class="zola-anchor" href="#the-big-algorithmic-change-is-in-the-logic-graph" aria-label="Anchor link for: the-big-algorithmic-change-is-in-the-logic-graph"></a>
+</h1>
 <blockquote>
 <p><strong>tldr:</strong> The Python version uses an <a rel="external" href="https://en.wikipedia.org/wiki/Adjacency_list">adjacency list</a> based on a dictionary (hashmap) to identify which nodes are adjacent to one another. The Rust rewrite uses an incidence list based on dense indices to identify which nodes are adjacent to one another, using no hashmaps to maintain relationships.</p>
 <p>Generally, direct integer indexing is faster than using a hashmap.</p>
@@ -153,7 +165,8 @@ It's ugly as hell, but I like it, and it showcases the basic language features: 
 <p>Reso works by compiling down to a list of nodes and their adjacencies. A minimal "AND" has six elements: Two input wires, an input node, the "AND" node, the output node, and an output wire.</p>
 <p>The key thing here is that every region has a global "region index" integer which identifies it, as well as a "dense index" which identifies it among a class. (Wires, inputs, outputs, and logic nodes each have their own indices.) So, a wire might be the 10th region, but the 3rd wire.</p>
 <p>The code is the best description of the algorithms: <a rel="external" href="https://github.com/resolang/reso">check Reso out on GitHub</a>.</p>
-<h1 id="here-s-to-a-bright-2024">Here's to a bright 2024</h1>
+<h1 id="here-s-to-a-bright-2024">Here's to a bright 2024<a class="zola-anchor" href="#here-s-to-a-bright-2024" aria-label="Anchor link for: here-s-to-a-bright-2024"></a>
+</h1>
 <p>I have so many ideas, and so little time. I want to make Reso more colorblind-friendly, I want to build tooling to make it easier to build in Reso, I want to make prefab components (i.e. sprites), I want to build a circuit in Reso, I want to make it easy to run a Reso circuit on a microcontroller, to make it easy to connect Reso wires to real-world GPIO pins, etc.</p>
 <p>The main thing is I want Reso to be <em>a toy</em> people can use to make <em>cool things</em>. The ideal end state is a web editor with a bunch of tools built in.</p>
 <p>I'm on a roll with Reso, but I'm pausing to do <a rel="external" href="https://genuary.art">genuary</a> in Rust. <a rel="external" href="https://github.com/lynnpepin/genuary">You can see my progress here.</a></p>

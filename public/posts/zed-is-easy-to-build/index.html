@@ -7,6 +7,18 @@
         <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="robots" content="noodp"/>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <link rel="canonical" href="https://lynndotpy.dev/posts/zed-is-easy-to-build/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://lynndotpy.dev/favicon_package/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://lynndotpy.dev/favicon_package/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://lynndotpy.dev/favicon_package/apple-touch-icon.png">
+    <link rel="manifest" href="https://lynndotpy.dev/favicon_package/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@lynndotpy">
+    <meta name="fediverse:creator" content="@lynndotpy@mastodon.social">
 
     <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
     <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
@@ -29,8 +41,6 @@
 
             
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
-    
-        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
     
         <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
 <script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
@@ -126,7 +136,8 @@
 <p>At a minimum, I want something that is open source and easy to build. Zed was annoying to build on macOS because of Xcode, but <strong>Zed was effortless to build on Linux!</strong> This makes me think Zed would be less likely to be able to do a successful rugpull. (Plus, Zed does not have the same market position as Microsoft).</p>
 <p>Zed is familiar and good and it's easy to disable all the AI features with one toggle.</p>
 <p>As a note: This is one of the things I really love about Rust. The only painful thing about the build was that it took a while to bake. But I had no debugging steps or effort to do when building Zed (on Linux).</p>
-<span id="continue-reading"></span><h1 id="microsoft-products-considered-harmful">Microsoft products considered harmful</h1>
+<span id="continue-reading"></span><h1 id="microsoft-products-considered-harmful">Microsoft products considered harmful<a class="zola-anchor" href="#microsoft-products-considered-harmful" aria-label="Anchor link for: microsoft-products-considered-harmful"></a>
+</h1>
 <blockquote>
 <p><strong>tldr</strong>: Microsoft bought GitHub in 2018 and started ruining it around 2022. It's gotten worse every year since. We've also seen Microsoft Windows and Office get worse. So, I do not want to use VS Code.</p>
 <p>I've used a number of text editors. I like Helix and Gedit but VS Code has been the default recommendation for a GUI editor since about 2016. I would like a GUI editor and Zed is an appealing option, but I am worried about a rugpull. So, I will try to build it as the first part of my evaluation.</p>
@@ -155,7 +166,8 @@
 </ol>
 <p>So, <strong>for Zed to be something I can consider</strong>, I need to be able to build it, and to do so easily.</p>
 <p>On macOS, the Zed editor's provided <code>.dmg</code> installer <em>does not work</em>, which is not a promising sign. So, my first assessment of Zed will be in building it.</p>
-<h1 id="zed-is-annoying-to-build-on-a-mac-but-that-s-because-of-xcode">zed is annoying to build on a Mac, but that's because of xcode</h1>
+<h1 id="zed-is-annoying-to-build-on-a-mac-but-that-s-because-of-xcode">zed is annoying to build on a Mac, but that's because of xcode<a class="zola-anchor" href="#zed-is-annoying-to-build-on-a-mac-but-that-s-because-of-xcode" aria-label="Anchor link for: zed-is-annoying-to-build-on-a-mac-but-that-s-because-of-xcode"></a>
+</h1>
 <blockquote>
 <p><strong>tldr</strong>: Building on a Mac sucks because I have to install Xcode (which uses up much of my 512GB space and has other annoyances), because Rust uses a lot of RAM (and my Mac only has 16GB). But it's doable!</p>
 </blockquote>
@@ -188,7 +200,8 @@
 <span class="giallo-l"></span>
 <span class="giallo-l"><span style="color: #B392F0;">cargo</span><span style="color: #9ECBFF;"> run</span><span style="color: #79B8FF;"> --release</span></span></code></pre>
 <p>My Mac only has 16GB RAM, so I close out all other applications while this runs.</p>
-<h1 id="the-zed-experience">the zed experience</h1>
+<h1 id="the-zed-experience">the zed experience<a class="zola-anchor" href="#the-zed-experience" aria-label="Anchor link for: the-zed-experience"></a>
+</h1>
 <blockquote>
 <p><strong>tldr</strong>: It's snappy, and has a simple "Disable AI" toggle for those who don't want a single hint of the stuff. But I didn't do much more editing, since I got stuck on a tab switching annoyance.</p>
 </blockquote>
@@ -198,7 +211,8 @@
 <p>Refreshingly, Zed offers both a settings interface and the ability to edit the underlying json, much like VS Code. Zed's settings has a "Disable AI" tab which purports to "disable all AI features in Zed". Toggling that setting won't, say, remove the "MCP Servers" or "Agent Servers" categories from extensions, but that's reasonable; the only other mention of AI I could find was in the keyboard shortcuts. The "Sign In" button can also be disabled.</p>
 <p>I couldn't figure out how to get tabs to behave the way I prefer (like a browser, i.e. cycle by order on screen and not open order) and that made it hard for me to get into a deeper editing workflow. I also couldn't figure out how to reset the keymap to default. Whoops.</p>
 <p>My laptop battery now nearing 0%, I decide to pack it up and go home. I hope Zed is not difficult to build on Linux.</p>
-<h1 id="zed-is-incredibly-easy-to-build-on-linux">Zed is incredibly easy to build on Linux</h1>
+<h1 id="zed-is-incredibly-easy-to-build-on-linux">Zed is incredibly easy to build on Linux<a class="zola-anchor" href="#zed-is-incredibly-easy-to-build-on-linux" aria-label="Anchor link for: zed-is-incredibly-easy-to-build-on-linux"></a>
+</h1>
 <p>Zed was incredibly easy to build on Linux. The installation steps <em>just work</em>:</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="shellscript"><span class="giallo-l"><span style="color: #B392F0;">git</span><span style="color: #9ECBFF;"> clone git@github.com:zed-industries/zed.git</span></span>
 <span class="giallo-l"><span style="color: #79B8FF;">cd</span><span style="color: #9ECBFF;"> zed/script</span></span>
@@ -207,7 +221,8 @@
 <span class="giallo-l"><span style="color: #79B8FF;">cd</span><span style="color: #9ECBFF;"> ..</span></span>
 <span class="giallo-l"><span style="color: #B392F0;">cargo</span><span style="color: #9ECBFF;"> run</span><span style="color: #79B8FF;"> --release</span></span></code></pre>
 <p>(The <code>./install-wild</code> is optional, but I had no problems with it.)</p>
-<h1 id="i-feel-good-about-zed">I feel good about Zed</h1>
+<h1 id="i-feel-good-about-zed">I feel good about Zed<a class="zola-anchor" href="#i-feel-good-about-zed" aria-label="Anchor link for: i-feel-good-about-zed"></a>
+</h1>
 <p>So, I'm someone who feels very cautious about VC funding and VC rugpulls. I use Astral's tooling with caution, I use Brave while being ready to jump ship any day, I use TrueNAS while worrying quite a bit about it going proprietary, I use Obsidian (proprietary!) with the hope that the community will be able to create an alternative should the author go haywire.</p>
 <p>Zed looks like something I can happily add to that same pile of software I have a tenuous relationship with. That's a good thing!</p>
 

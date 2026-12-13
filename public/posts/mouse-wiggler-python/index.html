@@ -7,6 +7,18 @@
         <meta http-equiv="content-type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="robots" content="noodp"/>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <link rel="canonical" href="https://lynndotpy.dev/posts/mouse-wiggler-python/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://lynndotpy.dev/favicon_package/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://lynndotpy.dev/favicon_package/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://lynndotpy.dev/favicon_package/apple-touch-icon.png">
+    <link rel="manifest" href="https://lynndotpy.dev/favicon_package/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@lynndotpy">
+    <meta name="fediverse:creator" content="@lynndotpy@mastodon.social">
 
     <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
     <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
@@ -29,8 +41,6 @@
 
             
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
-    
-        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
     
         <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
 <script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
@@ -131,7 +141,8 @@
 </blockquote>
 <span id="continue-reading"></span>
 <hr />
-<h1 id="life-s-hard-with-two-laptops-that-are-eager-to-nap">Life's hard with two laptops that are eager to nap...</h1>
+<h1 id="life-s-hard-with-two-laptops-that-are-eager-to-nap">Life's hard with two laptops that are eager to nap...<a class="zola-anchor" href="#life-s-hard-with-two-laptops-that-are-eager-to-nap" aria-label="Anchor link for: life-s-hard-with-two-laptops-that-are-eager-to-nap"></a>
+</h1>
 <blockquote>
 <p><strong>tldr:</strong> My employer enforces a 10-minute screen shutoff, but I have the atypical case of juggling two laptops which I often have to switch between. I dug into my microcontroller reserves with the goal of making a USB mouse wiggler that I can keep active while I am at my desk.</p>
 </blockquote>
@@ -147,7 +158,8 @@
 <p>Over the years, I've purchased many Raspberry Pis from Adafruit, and many microcontrollers to bring myself over the "free shipping" bump. The <a rel="external" href="https://learn.adafruit.com/adafruit-feather-rp2040-pico/overview">Adafruit Feather RP2040</a> with a <a rel="external" href="https://www.adafruit.com/product/5328">USB-C to USB-C adapter</a> looked like just the thing I need.</p>
 <p>This has an integrated button and an LED, and is based on the RP2040 (the microcontroller powering the Pi Pico). I want to prototype with CircuitPython and eventually reimplement this in Rust. Adafruit products almost universally have good CircuitPython support, and the RP2040 platform (which powers the Pi Pico) is popular enough that I imagine it must be well-supported for embedded Rust by now. (<a rel="external" href="https://crates.io/crates/adafruit-feather-rp2040">Plus, there is also a whole crate titled <code>adafruit-feather-rp2040</code></a>, so my hopes are pretty high.)</p>
 <p>This blog post will cover the prototype in CircuitPython.</p>
-<h1 id="and-python-makes-life-too-easy">... And Python makes life too easy.</h1>
+<h1 id="and-python-makes-life-too-easy">... And Python makes life too easy.<a class="zola-anchor" href="#and-python-makes-life-too-easy" aria-label="Anchor link for: and-python-makes-life-too-easy"></a>
+</h1>
 <blockquote>
 <p><strong>tldr:</strong> I want to prototype with CircuitPython first. Here are the steps to replicate:</p>
 <ol>
@@ -168,7 +180,8 @@
 <p>You can skip this section if you're already familiar-- the actual <code>code.py</code> you install onto the Trinkey is at the end.</p>
 </blockquote>
 <hr />
-<h2 id="i-want-to-use-circuitpython-to-prototype-but-i-need-to-actually-install-it-first">I want to use CircuitPython to prototype but I need to actually install it first.</h2>
+<h2 id="i-want-to-use-circuitpython-to-prototype-but-i-need-to-actually-install-it-first">I want to use CircuitPython to prototype but I need to actually install it first.<a class="zola-anchor" href="#i-want-to-use-circuitpython-to-prototype-but-i-need-to-actually-install-it-first" aria-label="Anchor link for: i-want-to-use-circuitpython-to-prototype-but-i-need-to-actually-install-it-first"></a>
+</h2>
 <blockquote>
 <p><strong>tldr:</strong> I <a rel="external" href="https://circuitpython.org/board/adafruit_feather_rp2040/">download the latest CircuitPython UF2 for this board</a>, copy over the <code>.uf2</code> file. CircuitPython starts instantly! Then, one uses <code>ls /dev/tty.*</code> to find where the REPL lives. For me, it's on <code>/dev/tty.usbmodem101</code>, so I run <code>screen /dev/tty.usbmodem101</code>, and voila, I'm in the REPL.</p>
 </blockquote>
@@ -177,7 +190,8 @@
 <p>... Actually, those are pretty much the only questions I have. <a rel="external" href="https://github.com/micropython/micropython">MicroPython</a> and its easier fork <a rel="external" href="https://learn.adafruit.com/welcome-to-circuitpython">CircuitPython</a> are fantastic for iterating. It exposes a USB filesystem with a <code>code.py</code> with a REPL and live-reload.</p>
 <p>Adafruit has examples and code for CircuitPython, so I'm starting by <a rel="external" href="https://circuitpython.org/board/adafruit_feather_rp2040/">downloading the latest CircuitPython UF2 for this board</a>, which instantly starts running CircuitPython. Hooray :)</p>
 <p><a rel="external" href="https://learn.adafruit.com/welcome-to-circuitpython/advanced-serial-console-on-mac-and-linux">Per Adafruit, on macOS and Linux,</a> you can find the TTY where CircuitPython exposes the terminal using <code>ls /dev/tty.*</code>. For me, it's <code>/dev/tty.usbmodem101</code>, so I run <code>screen /dev/tty.usbmodem101</code> to connect to it.</p>
-<h2 id="prototype-priority-one-this-led-is-hurting-my-eyes-so-i-want-to-turn-it-off">Prototype priority one: This LED is hurting my eyes so I want to turn it off</h2>
+<h2 id="prototype-priority-one-this-led-is-hurting-my-eyes-so-i-want-to-turn-it-off">Prototype priority one: This LED is hurting my eyes so I want to turn it off<a class="zola-anchor" href="#prototype-priority-one-this-led-is-hurting-my-eyes-so-i-want-to-turn-it-off" aria-label="Anchor link for: prototype-priority-one-this-led-is-hurting-my-eyes-so-i-want-to-turn-it-off"></a>
+</h2>
 <p>When plugged in, the bright neopixel activates. This LED (an Adafruit "neopixel") is hurting my eyes, so I want to turn it off. A quick <code>help("modules")</code> shows me the <code>neopixel_write</code>, so I use <code>help</code> to figure things out and...</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span style="color: #6A737D;"># this LED is hurting my eyes so I want to turn it off</span></span>
 <span class="giallo-l"><span style="color: #F97583;">import</span><span> neopixel_write</span><span style="color: #F97583;"> as</span><span> nw</span></span>
@@ -211,7 +225,8 @@
 <span class="giallo-l"><span>_led_off</span><span style="color: #F97583;"> = lambda</span><span>: neopixel_write(pin,</span><span style="color: #79B8FF;"> bytearray</span><span>([</span><span style="color: #79B8FF;">0</span><span>,</span><span style="color: #79B8FF;">0</span><span>,</span><span style="color: #79B8FF;">0</span><span>]))</span></span>
 <span class="giallo-l"><span>_led_red</span><span style="color: #F97583;"> = lambda</span><span>: neopixel_write(pin,</span><span style="color: #79B8FF;"> bytearray</span><span>([</span><span style="color: #79B8FF;">0</span><span>,</span><span style="color: #79B8FF;">1</span><span>,</span><span style="color: #79B8FF;">0</span><span>]))</span></span></code></pre>
 <p>(Btw, my neopixel is indexed GRB, and even <code>[0,1,0]</code> of 255 is bright enough for me. <a rel="external" href="https://mastodon.social/@lynndotpy/112144884913215202">This is because these values control wattage and aren't normalized for perceived brightness</a>.)</p>
-<h2 id="prototype-priority-two-oh-wait-i-have-a-way-better-adafruit-devboard">Prototype priority two: Oh wait I have a way better Adafruit devboard</h2>
+<h2 id="prototype-priority-two-oh-wait-i-have-a-way-better-adafruit-devboard">Prototype priority two: Oh wait I have a way better Adafruit devboard<a class="zola-anchor" href="#prototype-priority-two-oh-wait-i-have-a-way-better-adafruit-devboard" aria-label="Anchor link for: prototype-priority-two-oh-wait-i-have-a-way-better-adafruit-devboard"></a>
+</h2>
 <blockquote>
 <p><strong>tldr:</strong> I switched to <a rel="external" href="https://www.adafruit.com/product/4870">my Adafruit Neo Trinkey</a>. I needed to flash a different version of CircuitPython, and because this has four neopixels and not one, I have to push a 12-byte array and not a 3-byte array.</p>
 </blockquote>
@@ -230,11 +245,13 @@
 <span class="giallo-l"><span>_led_off</span><span style="color: #F97583;"> = lambda</span><span>: neopixel_write(pin,</span><span style="color: #79B8FF;"> bytearray</span><span>([</span><span style="color: #79B8FF;">0</span><span>]</span><span style="color: #F97583;">*</span><span style="color: #79B8FF;">12</span><span>))</span></span>
 <span class="giallo-l"><span>_led_red</span><span style="color: #F97583;"> = lambda</span><span>: neopixel_write(pin,</span><span style="color: #79B8FF;"> bytearray</span><span>([</span><span style="color: #79B8FF;">0</span><span>,</span><span style="color: #79B8FF;">1</span><span>,</span><span style="color: #79B8FF;">0</span><span>]</span><span style="color: #F97583;">*</span><span style="color: #79B8FF;">4</span><span>))</span></span>
 <span class="giallo-l"></span>
-<span class="giallo-l"><span>_led_off()</span></span></code></pre><h2 id="prototype-priority-three-okay-rad-let-s-activate-those-buttons-and-wiggle-that-mouse">Prototype priority three: Okay rad, let's activate those buttons and wiggle that mouse</h2>
+<span class="giallo-l"><span>_led_off()</span></span></code></pre><h2 id="prototype-priority-three-okay-rad-let-s-activate-those-buttons-and-wiggle-that-mouse">Prototype priority three: Okay rad, let's activate those buttons and wiggle that mouse<a class="zola-anchor" href="#prototype-priority-three-okay-rad-let-s-activate-those-buttons-and-wiggle-that-mouse" aria-label="Anchor link for: prototype-priority-three-okay-rad-let-s-activate-those-buttons-and-wiggle-that-mouse"></a>
+</h2>
 <p><a rel="external" href="https://learn.adafruit.com/adafruit-proximity-trinkey/capacitive-touch">Adafruit's examples make this very straightforward.</a></p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span style="color: #F97583;">import</span><span> touchio</span></span>
 <span class="giallo-l"><span>touch</span><span style="color: #F97583;"> =</span><span> touchio.TouchIn(board.</span><span style="color: #79B8FF;">TOUCH1</span><span>)</span></span>
-<span class="giallo-l"><span style="color: #79B8FF;">print</span><span>(touch.value)</span></span></code></pre><h2 id="prototype-priority-four-and-let-s-wiggle-that-mouse">Prototype priority four: And let's wiggle that mouse</h2>
+<span class="giallo-l"><span style="color: #79B8FF;">print</span><span>(touch.value)</span></span></code></pre><h2 id="prototype-priority-four-and-let-s-wiggle-that-mouse">Prototype priority four: And let's wiggle that mouse<a class="zola-anchor" href="#prototype-priority-four-and-let-s-wiggle-that-mouse" aria-label="Anchor link for: prototype-priority-four-and-let-s-wiggle-that-mouse"></a>
+</h2>
 <p>The first reference I ended up finding <a rel="external" href="https://www.reddit.com/r/raspberrypipico/comments/16accfj/circuitpython_mouse_jiggler/">was <code>user/daedalusesq</code>'s post on <code>r/raspberrypipico</code></a>.</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span style="color: #F97583;">import</span><span> usb_hid</span></span>
 <span class="giallo-l"><span style="color: #F97583;">from</span><span> adafruit_hid.mouse</span><span style="color: #F97583;"> import</span><span> Mouse</span></span>
@@ -243,7 +260,8 @@
 <span class="giallo-l"><span style="color: #6A737D;"># yesss</span></span>
 <span class="giallo-l"><span>m.move(</span><span style="color: #79B8FF;">1</span><span>,</span><span style="color: #79B8FF;">0</span><span>)</span></span>
 <span class="giallo-l"><span>m.move(</span><span style="color: #79B8FF;">0</span><span>,</span><span style="color: #79B8FF;">1</span><span>)</span></span>
-<span class="giallo-l"><span>m.move(</span><span style="color: #F97583;">-</span><span style="color: #79B8FF;">1</span><span>,</span><span style="color: #79B8FF;">1</span><span>)</span></span></code></pre><h2 id="prototype-priority-five-handle-the-basic-input">Prototype priority five: Handle the basic input.</h2>
+<span class="giallo-l"><span>m.move(</span><span style="color: #F97583;">-</span><span style="color: #79B8FF;">1</span><span>,</span><span style="color: #79B8FF;">1</span><span>)</span></span></code></pre><h2 id="prototype-priority-five-handle-the-basic-input">Prototype priority five: Handle the basic input.<a class="zola-anchor" href="#prototype-priority-five-handle-the-basic-input" aria-label="Anchor link for: prototype-priority-five-handle-the-basic-input"></a>
+</h2>
 <blockquote>
 <p><strong>tldr:</strong> I want to toggle the mouse wiggler by touching either of the capacitive buttons. This requires debouncing the input, otherwise the state will rapidly invert while the buttons are pressed.</p>
 </blockquote>
@@ -290,7 +308,8 @@
 <span class="giallo-l"><span>    _led_off()</span></span>
 <span class="giallo-l"></span></code></pre>
 <p>Awesome. Now all that's left is to add mouse wiggling :)</p>
-<h1 id="prototype-complete-sunglasses-let-s-wiggle-sunglasses">Prototype complete. 😎 Let's wiggle 😎</h1>
+<h1 id="prototype-complete-sunglasses-let-s-wiggle-sunglasses">Prototype complete. 😎 Let's wiggle 😎<a class="zola-anchor" href="#prototype-complete-sunglasses-let-s-wiggle-sunglasses" aria-label="Anchor link for: prototype-complete-sunglasses-let-s-wiggle-sunglasses"></a>
+</h1>
 <p>All that's left is to add the appropriate <code>mouse.move</code> and <code>_led_red()</code>/<code>_led_off()</code> calls.</p>
 <p>This will wiggle the mouse every four minutes while active :) This is the code you can copy-and-paste directly into <code>code.py</code>. Keep in mind you'll need to change specifics for different Adafruit boards.</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span style="color: #F97583;">import</span><span> board</span></span>
@@ -353,7 +372,8 @@
 <span class="giallo-l"></span>
 <span class="giallo-l"><span style="color: #F97583;">  else</span><span>:</span></span>
 <span class="giallo-l"><span>    start_time</span><span style="color: #F97583;"> =</span><span> time.monotonic()</span></span>
-<span class="giallo-l"><span>    _led_off()</span></span></code></pre><h1 id="p-s-what-s-next">P.S. What's next?</h1>
+<span class="giallo-l"><span>    _led_off()</span></span></code></pre><h1 id="p-s-what-s-next">P.S. What's next?<a class="zola-anchor" href="#p-s-what-s-next" aria-label="Anchor link for: p-s-what-s-next"></a>
+</h1>
 <blockquote>
 <p><strong>tldr:</strong> More complicated LED control, and underclocking.</p>
 </blockquote>
