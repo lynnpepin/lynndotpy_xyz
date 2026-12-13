@@ -26,7 +26,7 @@ tags  = ["post", "security", "privacy", "activism"]
 
 Boycotting a corporation is hard to do when there are so many corporations to keep track of.
 
-There are a number of apps coming out lately which promise to make it easier to participate [in BDS boycotts](https://en.wikipedia.org/wiki/Boycott,_Divestment_and_Sanctions). Thirty-seven US states [have passed anti-BDS laws](https://en.wikipedia.org/wiki/Anti-BDS_laws) alongside Canada, France, Germany, Spain, and the UK. Given the US Government's long history of using apps to spy, [such as with the U.S. Military buying location data from Muslim prayer and Quran apps](https://www.vice.com/en/article/jgqm5x/us-military-location-data-xmode-locate-x),
+There are a number of apps coming out lately which promise to make it easier to participate [in BDS boycotts](https://en.wikipedia.org/wiki/Boycott,_Divestment_and_Sanctions). Thirty-seven US states [have passed anti-BDS laws](https://en.wikipedia.org/wiki/Anti-BDS_laws) alongside Canada, France, Germany, Spain, and the UK. Given the US Government's long history of using apps to spy, [such as with the U.S. Military buying location data from Muslim prayer and Quran apps](https://www.vice.com/en/article/jgqm5x/us-military-location-data-xmode-locate-x), I'm wary of any app that could reveal who is participating.
 
 I'm one of those big skeptical privacy freaks. Apps, either through malice or unawareness, can leak huge amounts of data that can later be used to surveil and suppress people.
 
