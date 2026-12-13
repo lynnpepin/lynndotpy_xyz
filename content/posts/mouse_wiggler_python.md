@@ -1,6 +1,7 @@
 +++
 title = "Prototyping a USB mouse wiggler with CircuitPython"
 date = 2024-03-23
+description = "I prototyped a USB mouse wiggler in CircuitPython on an Adafruit Trinkey. Deets and code included"
 
 [taxonomies]
 tags = ["how-to", "project", "python", "circuitpython", "embedded"]
