@@ -1,6 +1,7 @@
 +++
 title = "Digital minimalism through two smartphones works for me"
 date = 2026-02-14
+description = "This is a post about my philosophy of digital minimalism. I use two phones for it actually, details inside."
 
 [taxonomies]
 tags = ["how-to", "blog", "post"]
