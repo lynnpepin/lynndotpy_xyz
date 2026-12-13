@@ -3,7 +3,7 @@ title = "Yes, I want to know if your project is written in Rust"
 date = 2024-01-06
 
 [taxonomies]
-tags = ["post", "rust"]
+tags = ["post", "rust", "python"]
 +++
 
 
