@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>The flashcards I used to memorize Helix commands | // lynndotpy</title>
+        <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="robots" content="noodp"/>
+
+    <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
+    <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
+<meta name="description" content="I fell in love with Helix and wrote flashcards for Obsidian's Spaced Repetition plugin">
+
+    <meta property="og:description" content="I fell in love with Helix and wrote flashcards for Obsidian's Spaced Repetition plugin">
+    <meta property="og:title" content="The flashcards I used to memorize Helix commands | // lynndotpy">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://lynndotpy.dev/posts/helix-flashcards/">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:description" content="I fell in love with Helix and wrote flashcards for Obsidian's Spaced Repetition plugin">
+    <meta name="twitter:title" content="The flashcards I used to memorize Helix commands | // lynndotpy">
+    <meta property="twitter:domain" content="lynndotpy.dev/">
+    <meta property="twitter:url" content="https://lynndotpy.dev/posts/helix-flashcards/">
+
+            
+        <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
+    
+        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
+    
+        <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
+<script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/mathtex-script-type.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/auto-render.min.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: "$$", right: "$$", display: true},
+          {left: "$", right: "$", display: false},
+          {left: "\\begin{equation}", right: "\\end{equation}", display: true},
+          {left: "\\begin{align}", right: "\\end{align}", display: true},
+          {left: "\\begin{alignat}", right: "\\end{alignat}", display: true},
+          {left: "\\begin{gather}", right: "\\end{gather}", display: true},
+          {left: "\\(", right: "\\)", display: false},
+          {left: "\\[", right: "\\]", display: true}
+      ]
+      });
+  });
+</script>
+
+    
+    </head>
+
+<body class="">
+<div class="container">
+    
+    <header class="header">
+        <div class="header__inner">
+            <div class="header__logo">
+                    
+                <a href="https://lynndotpy.dev/" style="text-decoration: none;">
+                    <div class="logo">
+                      
+                            lynndotpy.dev
+                        
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        
+        <nav class="menu">
+            <ul class="menu__inner"><li>
+                    <a href="https://lynndotpy.dev/archive">archive</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/about">about</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/projects">projects</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/career">career</a>
+                </li>
+            <li class="menu__right">
+                    <a href="https://lynndotpy.dev/atom.xml" class="menu__icon" aria-label="RSS feed" title="RSS feed"><svg class="icon icon--badge" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><mask id="icon-mask-rss"><rect width="16" height="16" rx="4" fill="#fff"/><circle cx="4.5" cy="11.5" r="1" fill="#000"/><path d="M4.5 8A3.5 3.5 0 0 1 8 11.5M4.5 4.5A7 7 0 0 1 11.5 11.5" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"/></mask><rect width="16" height="16" rx="4" fill="currentColor" mask="url(#icon-mask-rss)"/></svg>
+</a>
+                </li>
+            <li class="menu__right">
+                    <a href="https://github.com/lynnpepin" class="menu__icon" aria-label="github" title="github" target="_blank" rel="noopener noreferrer"><svg class="icon icon--badge" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><mask id="icon-mask-github"><rect width="16" height="16" rx="4" fill="#fff"/><path fill="#000" transform="translate(8 8) scale(0.75) translate(-8 -8)" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></mask><rect width="16" height="16" rx="4" fill="currentColor" mask="url(#icon-mask-github)"/></svg>
+</a>
+                </li>
+            </ul>
+        </nav>
+    
+    
+        
+    </header>
+    
+
+    <div class="content">
+        
+    <div class="post">
+        <h1 class="post-title"><a href="https://lynndotpy.dev/posts/helix-flashcards/">The flashcards I used to memorize Helix commands</a></h1>
+    <div class="post-meta-inline">
+        <span class="post-date">
+            2024-07-30
+        </span>
+
+    </div>
+
+    
+        <span class="post-tags-inline">
+                :: tags:&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/helix-editor/">#helix-editor</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/regex/">#regex</a></span>
+    
+
+        <div class="post-content">
+            <p>I compiled these flashcards when going through the <code>hx --tutor</code>. I then put them into my <a rel="external" href="https://obsidian.md/">Obsidian</a>, using the <a rel="external" href="https://forum.obsidian.md/t/plugin-for-flashcards-note-level-spaced-repetition-all-inside-obsidian/16498">spaced repetition</a> plugin. By the time I finished the tutor, I knew enough to mass-edit my notes to the specific format spaced repetition expects.</p>
+<p>Flashcards really help with my on-the-fly recollection, which helped me actually <em>use</em> the more advanced Helix actions in practice. I recommend making your own flashcards, if that's a thing you do.</p>
+<span id="continue-reading"></span><h1 id="the-flashcards">The flashcards</h1>
+<p>Copy this entire code block into any Obsidian note, then install and enable the spaced repetition plugin. :)</p>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>#flashcards/helix</span></span>
+<span class="giallo-l"><span>`hjkl`:::move</span></span>
+<span class="giallo-l"><span>`d`::: delete</span></span>
+<span class="giallo-l"><span>`i`::: insert before selection</span></span>
+<span class="giallo-l"><span>`a`::: insert after selection</span></span>
+<span class="giallo-l"><span>`I`::: insert start of line</span></span>
+<span class="giallo-l"><span>`A`::: insert end of line</span></span>
+<span class="giallo-l"><span>`o`::: to open new line under cursor</span></span>
+<span class="giallo-l"><span>`O`::: to open new line above cursor</span></span>
+<span class="giallo-l"><span>`w`::: select until start of next word</span></span>
+<span class="giallo-l"><span>`W`::: select until start of next WORD</span></span>
+<span class="giallo-l"><span>`e`::: select until end of current word</span></span>
+<span class="giallo-l"><span>`E`::: select until end of current WORD</span></span>
+<span class="giallo-l"><span>`b`::: select backward to start of current word</span></span>
+<span class="giallo-l"><span>`B`::: select backward to start of current WORD</span></span>
+<span class="giallo-l"><span>`x`::: select whole line</span></span>
+<span class="giallo-l"><span>`X`::: select whole line (does not skip linebreaks)</span></span>
+<span class="giallo-l"><span>`v`::: Begin selection</span></span>
+<span class="giallo-l"><span>`*`::: Selection to search</span></span>
+<span class="giallo-l"><span>`s`::: Search matches in the selection</span></span>
+<span class="giallo-l"><span>`S`::: Select matches in selection and split into separate cursors</span></span>
+<span class="giallo-l"><span>`alt+s`::: Split selection on newlines. Equivalent to `&lt;S&gt;&lt;enter&gt;`</span></span>
+<span class="giallo-l"><span>`&amp;`::: Align heads of selection</span></span>
+<span class="giallo-l"><span>`d`::: Delete</span></span>
+<span class="giallo-l"><span>`r&lt;ch&gt;`::: Replace all of selection with character</span></span>
+<span class="giallo-l"><span>`R`::: Replace selection with yanked text</span></span>
+<span class="giallo-l"><span>`J`::: Join selected lines (remove break)</span></span>
+<span class="giallo-l"><span>`&gt;`::: Indent selection</span></span>
+<span class="giallo-l"><span>`&lt;`::: Dedent selection</span></span>
+<span class="giallo-l"><span>`&lt;ctrl+a&gt;`::: Increment number in selection</span></span>
+<span class="giallo-l"><span>`&lt;ctrl+x&gt;`::: Decrement number under selection</span></span>
+<span class="giallo-l"><span>`f`::: Search and select forward to character; inclusive</span></span>
+<span class="giallo-l"><span>`F`::: Search and select backward to character; inclusive</span></span>
+<span class="giallo-l"><span>`t`::: Search and select forward to character; exclusive</span></span>
+<span class="giallo-l"><span>`T`::: Search and select backward to character; exclusive</span></span>
+<span class="giallo-l"><span>`/`::: Search forward</span></span>
+<span class="giallo-l"><span>`n`, `N`::: Cycle matches</span></span>
+<span class="giallo-l"><span>`?`::: Search backwards</span></span>
+<span class="giallo-l"><span>`%`::: Select entire document</span></span>
+<span class="giallo-l"><span>`c`::: change selection (equivalent to `di`)</span></span>
+<span class="giallo-l"><span>`C`::: new cursor below</span></span>
+<span class="giallo-l"><span>`;`::: to collapse to single cursor</span></span>
+<span class="giallo-l"><span>`d`::: delete selection</span></span>
+<span class="giallo-l"><span>`u`::: Undo</span></span>
+<span class="giallo-l"><span>`U`::: Redo</span></span>
+<span class="giallo-l"><span>`y`::: yank (copy) selection</span></span>
+<span class="giallo-l"><span>`p`::: Paste after cursor</span></span>
+<span class="giallo-l"><span>`P`::: Paste before cursor</span></span>
+<span class="giallo-l"><span>`&lt;ctrl+c&gt;`::: Toggle comment on selection</span></span>
+<span class="giallo-l"><span>`.`::: Repeat last command</span></span>
+<span class="giallo-l"><span>`Q`::: Start and stop recording macros</span></span>
+<span class="giallo-l"><span>`q`::: Play macro</span></span>
+<span class="giallo-l"><span>`mm`::: Select matching bracket</span></span>
+<span class="giallo-l"><span>`mi(`::: Select inside `(` brackets</span></span>
+<span class="giallo-l"><span>`ma(`::: Select around `(` brackets</span></span>
+<span class="giallo-l"><span>`md(`::: Delete surrounding `(` brackets</span></span>
+<span class="giallo-l"><span>`ms(`::: Add `(` brackets around selection</span></span>
+<span class="giallo-l"><span>`mr([`::: Replace `(` brackets with `[` brackets</span></span>
+<span class="giallo-l"><span>`space`::: Command menu</span></span>
+<span class="giallo-l"><span>`g`::: Goto</span></span>
+<span class="giallo-l"><span>`&lt;ctrl+w&gt;`::: Window menu</span></span>
+<span class="giallo-l"><span>`space`::: Command menu</span></span>
+<span class="giallo-l"><span>`&quot;`::: Register picker / menu. (Multiple clipboards / macros)</span></span>
+<span class="giallo-l"><span>`m`::: Matching brace jump menu</span></span>
+<span class="giallo-l"><span>`&lt;space&gt;&lt;f&gt;`::: File picker</span></span>
+<span class="giallo-l"><span>`&lt;space&gt;&lt;F&gt;`::: File picker at cwd</span></span>
+<span class="giallo-l"><span>`&lt;space&gt;&lt;b&gt;`::: Buffer picker</span></span>
+<span class="giallo-l"><span>`g`    ::: goto</span></span>
+<span class="giallo-l"><span>`gg`   ::: goto start</span></span>
+<span class="giallo-l"><span>`ge`   ::: goto end</span></span>
+<span class="giallo-l"><span>`g&lt;n&gt;g`::: goto nth line</span></span>
+<span class="giallo-l"><span>`&lt;ctrl+w&gt;&lt;s&gt;`::: Split horizontally</span></span>
+<span class="giallo-l"><span>`&lt;ctrl+w&gt;&lt;v&gt;`::: Split vertically</span></span>
+<span class="giallo-l"><span>`&lt;ctrl+w&gt;&lt;o&gt;`::: Close to return to single window view</span></span>
+<span class="giallo-l"><span>`&lt;ctrl+s&gt;`::: Save selection into jumplist</span></span>
+<span class="giallo-l"><span>`&lt;ctrl+o&gt;`::: Jump &quot;out&quot; from last movement</span></span>
+<span class="giallo-l"><span>`&lt;ctrl+i&gt;`::: Jump &quot;in&quot; to next movement</span></span>
+<span class="giallo-l"><span>`:clipboard-yank`::: `:cy`; Yank to clipboard</span></span>
+<span class="giallo-l"><span>`:buffer-new`::: `:bn`; Open new buffer</span></span>
+<span class="giallo-l"><span>`:vsplit`::: Split into two vertical buffers</span></span>
+<span class="giallo-l"><span>`&lt;t&gt;&lt;enter&gt;&lt;S&gt;&lt; &gt;&lt;enter&gt;&lt;i&gt;&lt;enter&gt;`::: Break spaces to newlines until end of line</span></span>
+<span class="giallo-l"><span>`&lt;10&gt;&lt;x&gt;&lt;s&gt;&lt;char&gt;&lt;enter&gt;&lt;&amp;&gt;`::: Align next 10 lines on character</span></span>
+<span class="giallo-l"><span>`&lt;*&gt;&lt;v&gt;&lt;n&gt;`::: Selection to search, enter visual mode, and add matches to selection</span></span></code></pre><h1 id="p-s-helix-made-writing-this-post-a-lot-easier">p.s. helix made writing this post a lot easier</h1>
+<p>When I added these flashcards here, they came with Spaced Repetition's tracking comments. The file looked like this:</p>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>#flashcards/helix</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span> `hjkl`:::move</span></span>
+<span class="giallo-l"><span>&lt;!--SR:!2024-08-04,14,290!2024-08-06,16,294--&gt;</span></span>
+<span class="giallo-l"><span>`d`::: delete</span></span>
+<span class="giallo-l"><span>&lt;!--SR:!2024-08-07,17,291!2024-08-05,15,294--&gt;</span></span>
+<span class="giallo-l"><span>`i`::: insert before selection</span></span>
+<span class="giallo-l"><span>&lt;!--SR:!2024-08-06,16,290!2024-07-31,10,270--&gt;</span></span>
+<span class="giallo-l"><span>`a`::: insert after selection</span></span>
+<span class="giallo-l"><span>&lt;!--SR:!2024-08-02,12,274!2024-08-01,12,277--&gt;</span></span>
+<span class="giallo-l"><span>`I`::: insert start of line</span></span>
+<span class="giallo-l"><span>(and so forth)</span></span></code></pre>
+<p>That's almost 100 lines of comments I'd have to remove manually! I was able to do so with the commands <code>%</code> <code>s</code> <code>^&lt;!--</code> <code>&lt;enter&gt;</code> <code>x</code> <code>d</code>, which turned the edit from a three-minute-thing into a one-second-thing. This sequence of commands:</p>
+<ul>
+<li><code>%</code> selects the entire document (this post!)</li>
+<li><code>s</code> selects regex matches within my selection.</li>
+<li><code>^&lt;!--SR</code> is regex, which searches within my selection for any lines starting with <code>&lt;!--</code>. The <code>^</code> is important regex for "start of line".</li>
+<li><code>&lt;enter&gt;</code> confirms my selection, splitting into a separate cursor on each matching line.</li>
+<li><code>x</code> selects the entire line, and</li>
+<li><code>d</code> deletes my selection.</li>
+</ul>
+<h1 id="p-p-s-here-are-my-regex-flashcards-too">p.p.s. Here are my regex flashcards too</h1>
+<p>Thanks for reading this far :) Being good at regex was also super helpful. My regex flashcards helped me too. Flashcards are unreasonably effective.</p>
+<p>Sorry, "learning but never remembering regex", I've fallen in love with "learning and remembering regex".</p>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>#flashcards/regex</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>`\`:::Escape character</span></span>
+<span class="giallo-l"><span>`^`:::Start of string/line</span></span>
+<span class="giallo-l"><span>`$`:::End of string/line</span></span>
+<span class="giallo-l"><span>`.`:::Match any character</span></span>
+<span class="giallo-l"><span>`[ ]`:::Bracket expression</span></span>
+<span class="giallo-l"><span>`|`:::Boolean or</span></span>
+<span class="giallo-l"><span>`( )`:::Subpattern</span></span>
+<span class="giallo-l"><span>`?`:::Zero or one quantifier</span></span>
+<span class="giallo-l"><span>`*`:::Zero or more quantifier</span></span>
+<span class="giallo-l"><span>`+`:::One or more quantifier</span></span>
+<span class="giallo-l"><span>`{n}`:::Match exactly `n` times</span></span>
+<span class="giallo-l"><span>`{min,max}`:::Match `min` to `max` times, inclusive</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>`\d+`:::Match a digit `[0-9]` one or more times</span></span>
+<span class="giallo-l"><span>`colou?r`:::Match `color` or `colour`</span></span>
+<span class="giallo-l"><span>`gr(a|e)y`:::Match `gray` or `grey`</span></span>
+<span class="giallo-l"><span>`.at`:::Match `hat`, `cat`, `bat`, `gat`, `7at`, ` at`, etc.</span></span>
+<span class="giallo-l"><span>`[hc]at`:::Match `hat` or `cat`</span></span>
+<span class="giallo-l"><span>`[^b]at`:::Match any `.at` string other than `bat`</span></span>
+<span class="giallo-l"><span>`^[hc]at`:::Match any string `hat` or `cat` starting a line.</span></span>
+<span class="giallo-l"><span>`\[.\]`:::Match any single character surrounded by brackets</span></span>
+<span class="giallo-l"><span>`s.*`:::Match `s` followed by anything (including nothing)</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>`[a-z]`:::Lowercase characters</span></span>
+<span class="giallo-l"><span>`[^abc]`:::Match any character OTHER than `abc`</span></span>
+<span class="giallo-l"><span>`[A-Z]`:::Uppercase characters</span></span>
+<span class="giallo-l"><span>`[0-9]`:::Numbers</span></span>
+<span class="giallo-l"><span>`[A-Za-z0-9]`:::Alphanumeric characters</span></span>
+<span class="giallo-l"><span>`[ \t]`:::Space and tab</span></span>
+<span class="giallo-l"><span>`[A-Fa-f0-9]`:::Hex digits</span></span></code></pre>
+        </div>
+
+        
+            <div class="pagination">
+                <div class="pagination__title">
+                    <span class="pagination__title-h">(„• ֊ •„)੭</span>
+                    <hr />
+                </div>
+                <div class="pagination__buttons">
+                        <span class="button previous">
+                            <a href="https://lynndotpy.dev/posts/i-love-helix-editor/">
+                                <span class="button__icon">←</span>&nbsp;
+                                <span class="button__text">Goodbye, Vim. I&#39;m in love with Helix.</span>
+                            </a>
+                        </span>
+                    
+                    
+                        <span class="button next">
+                            <a href="https://lynndotpy.dev/posts/2024-retrospective/">
+                                <span class="button__text">Looking back on a productive 2024</span>&nbsp;
+                                <span class="button__icon">→</span>
+                            </a>
+                        </span>
+                    </div>
+            </div>
+        
+    </div>
+
+    </div>
+
+    
+    <footer class="footer">
+        <div class="footer__inner">
+                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by  pawroman, panr</div>
+            </div>
+    </footer>
+    
+
+</div>
+</body>
+
+</html>

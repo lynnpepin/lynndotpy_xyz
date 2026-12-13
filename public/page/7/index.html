@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>// lynndotpy</title>
+        <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="robots" content="noodp"/>
+
+    <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
+    <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
+
+        <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
+    
+        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
+    
+    </head>
+
+<body class="">
+<div class="container">
+    
+    <header class="header">
+        <div class="header__inner">
+            <div class="header__logo">
+                    
+                <a href="https://lynndotpy.dev/" style="text-decoration: none;">
+                    <div class="logo">
+                      
+                            lynndotpy.dev
+                        
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        
+        <nav class="menu">
+            <ul class="menu__inner"><li>
+                    <a href="https://lynndotpy.dev/archive">archive</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/about">about</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/projects">projects</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/career">career</a>
+                </li>
+            <li class="menu__right">
+                    <a href="https://lynndotpy.dev/atom.xml" class="menu__icon" aria-label="RSS feed" title="RSS feed"><svg class="icon icon--badge" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><mask id="icon-mask-rss"><rect width="16" height="16" rx="4" fill="#fff"/><circle cx="4.5" cy="11.5" r="1" fill="#000"/><path d="M4.5 8A3.5 3.5 0 0 1 8 11.5M4.5 4.5A7 7 0 0 1 11.5 11.5" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"/></mask><rect width="16" height="16" rx="4" fill="currentColor" mask="url(#icon-mask-rss)"/></svg>
+</a>
+                </li>
+            <li class="menu__right">
+                    <a href="https://github.com/lynnpepin" class="menu__icon" aria-label="github" title="github" target="_blank" rel="noopener noreferrer"><svg class="icon icon--badge" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><mask id="icon-mask-github"><rect width="16" height="16" rx="4" fill="#fff"/><path fill="#000" transform="translate(8 8) scale(0.75) translate(-8 -8)" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></mask><rect width="16" height="16" rx="4" fill="currentColor" mask="url(#icon-mask-github)"/></svg>
+</a>
+                </li>
+            </ul>
+        </nav>
+    
+    
+        
+    </header>
+    
+
+    <div class="content">
+        
+        <div class="posts">
+            <!-- This points `index.html` to `posts` -->
+            
+                <div class="post on-list">
+                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/boycott-app-security/">Privacy breakdown of three recent boycott apps</a></h1>
+    <div class="post-meta-inline">
+        <span class="post-date">
+            2024-02-29
+        </span>
+
+    </div>
+
+    
+        <span class="post-tags-inline">
+                :: tags:&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/activism/">#activism</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/privacy/">#privacy</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/security/">#security</a></span>
+    
+
+                    
+        <div class="post-content">
+            <blockquote>
+<p><strong>Super short TLDR:</strong> I looked at three barcode-scanning boycott apps. "Boycat" and "Boycott for Peace" have reasonable network traces, but loading images exposes your IP to third parties. "No Thanks" has no Privacy Policy, falsely claims to collect no data, and makes numerous unnecessary calls to Facebook and Google.</p>
+</blockquote>
+<br>
+<blockquote>
+<p><strong>Longer TLDR:</strong></p>
+<p>The iOS versions of these apps were analyzed in February.</p>
+<p><a rel="external" href="https://apps.apple.com/us/app/boycat/id6474510742">"Boycat"</a> and <a rel="external" href="https://apps.apple.com/us/app/boycott-for-peace/id6472617524">"Boycott for Peace"</a> expose your IPs to some third parties to load images, and have similar features. Both are good and easy to recommend, but Boycat has an overly-broad Privacy Policy and a Terms of Service which includes Arbitration.</p>
+<p>Boycat aims to be a more general-purpose boycotting platform, whereas Boycott for Peace is focused singularly on the BDS movement.</p>
+<p>"No Thanks" makes many tracking calls to Facebook and Google and has integrated advertisements. It offers no compelling features over Boycat or Boycott for Peace, and cannot be recommended. Further, it does not have a working link to a Privacy Policy, and falsely claims "No Data Collected" on the iOS app store.</p>
+</blockquote>
+<br>
+<hr />
+<p>Boycotting a corporation is hard to do when there are so many corporations to keep track of.</p>
+<p>There are a number of apps coming out lately which promise to make it easier to participate <a rel="external" href="https://en.wikipedia.org/wiki/Boycott,_Divestment_and_Sanctions">in BDS boycotts</a>. Thirty-seven US states <a rel="external" href="https://en.wikipedia.org/wiki/Anti-BDS_laws">have passed anti-BDS laws</a> alongside Canada, France, Germany, Spain, and the UK. Given the US Government's long history of using apps to spy, <a rel="external" href="https://www.vice.com/en/article/jgqm5x/us-military-location-data-xmode-locate-x">such as with the U.S. Military buying location data from Muslim prayer and Quran apps</a>, I'm wary of any app that could reveal who is participating.</p>
+<p>I'm one of those big skeptical privacy freaks. Apps, either through malice or unawareness, can leak huge amounts of data that can later be used to surveil and suppress people.</p>
+<p>So I decided to take a look into these apps. I used mitmproxy to inspect and modify traffic between the app and the server for this analysis, but I did not touch the server or internal code in any other way.</p>
+        </div>
+        <div>
+            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
+            <a class="read-more button" href="https://lynndotpy.dev/posts/boycott-app-security/">
+                <span class="button__text">Read more</span>&nbsp;
+                <span class="button__icon">&#8617;&#xFE0E;</span>
+            </a>
+        </div>
+    
+
+                </div>
+                <!--
+                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
+                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
+                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
+                -->
+            
+                <div class="post on-list">
+                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/reso-2023/">Reso: Rewritten in Rust and now 20000x faster!!</a></h1>
+    <div class="post-meta-inline">
+        <span class="post-date">
+            2024-01-13
+        </span>
+
+    </div>
+
+    
+        <span class="post-tags-inline">
+                :: tags:&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/project/">#project</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/reso/">#reso</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/rust/">#rust</a></span>
+    
+
+                    
+        <div class="post-content">
+            <blockquote>
+<p><strong>tldr:</strong> Reso has been re-implemented in Rust, deprecating the Python original. The underlying data structure is new, with an incidence-map based algorithm. This makes Reso very fast, at about 20000x faster than the original in some cases.</p>
+</blockquote>
+<p>Reso is a logic circuit language and simulator, <a href="https://lynndotpy.dev/posts/reso-intro/">first written in Python</a> and now revived in Rust. It's a visual language, where inputs and outputs are both <code>.png</code> images, making MS Paint a totally appropriate IDE. :)</p>
+<p>This post assumes you already know the idea behind Reso. You can <a rel="external" href="https://github.com/resolang/reso">check Reso out on GitHub</a> and <a rel="external" href="https://crates.io/crates/reso">crates.io</a>. You can install it with <code>cargo install reso</code>.</p>
+        </div>
+        <div>
+            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
+            <a class="read-more button" href="https://lynndotpy.dev/posts/reso-2023/">
+                <span class="button__text">Read more</span>&nbsp;
+                <span class="button__icon">&#8617;&#xFE0E;</span>
+            </a>
+        </div>
+    
+
+                </div>
+                <!--
+                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
+                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
+                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
+                -->
+            
+                <div class="post on-list">
+                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/written-in-rust/">Yes, I want to know if your project is written in Rust</a></h1>
+    <div class="post-meta-inline">
+        <span class="post-date">
+            2024-01-06
+        </span>
+
+    </div>
+
+    
+        <span class="post-tags-inline">
+                :: tags:&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/python/">#python</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/rust/">#rust</a></span>
+    
+
+                    
+        <div class="post-content">
+            <blockquote>
+<p><strong>tldr-tldr:</strong> If your project is written in Rust, it's probably <strong>easy to install</strong>, <strong>fast</strong>, and because <strong>Rust is here to stay,</strong> it's unlikely to die a premature death.</p>
+</blockquote>
+<hr />
+<blockquote>
+<p><strong>tldr:</strong> A post is titled "My cool new thing, written in Rust." The top comment asks, "Why should I care that it's written in Rust?"</p>
+<p>Well, I care! I love knowing when something is written in Rust. The main thing is that it's probably easy to <code>cargo install your_cool_new_thing</code>. I can't say the same for anything asking me to interact with <code>npm</code>, <code>pip</code>, <code>make</code>, <code>apt</code>, flatpaks or appimages, etc.</p>
+<p>This post starts with a diatribe about <code>pip</code> and <code>npm</code>, evangelizing the virtues of <code>cargo</code>. The other benefits listed are the performance benefits from Rust's memory safety, and reassurances that Rust won't die any time soon (meaning it won't drag other projects down with it.)</p>
+<p>So, yes, I want to know your thing is written in Rust!</p>
+</blockquote>
+<p>Over the past few years, line after line, project after project, I've become one of those annoying Rust evangelists. It's hard to go back to the old way of doing things, and a big reason is <code>cargo</code>.</p>
+<p>On occasion, a new Rust project will be posted to a site like <a rel="external" href="https://lobste.rs/s/hheh5v/cli_email_client_written_rust">lobste.rs</a>, with a title like "A <code>$THING</code>, written in Rust". Someone will invariably reply "Why should I care that it's written in Rust?"</p>
+<p>Well, I care, and this is why.</p>
+        </div>
+        <div>
+            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
+            <a class="read-more button" href="https://lynndotpy.dev/posts/written-in-rust/">
+                <span class="button__text">Read more</span>&nbsp;
+                <span class="button__icon">&#8617;&#xFE0E;</span>
+            </a>
+        </div>
+    
+
+                </div>
+                <!--
+                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
+                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
+                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
+                -->
+            <div class="pagination">
+                <div class="pagination__buttons">
+                    <span class="button previous">
+                        <a href="https://lynndotpy.dev/page/6/">
+                            <span class="button__icon">←</span>&nbsp;
+                            <span class="button__text">Newer posts</span>
+                        </a>
+                    </span>
+                
+                    <span class="button next">
+                        <a href="https://lynndotpy.dev/page/8/">
+                            <span class="button__text">Older posts</span>&nbsp;
+                            <span class="button__icon">→</span>
+                        </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+
+
+    
+    <footer class="footer">
+        <div class="footer__inner">
+                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by  pawroman, panr</div>
+            </div>
+    </footer>
+    
+
+</div>
+</body>
+
+</html>

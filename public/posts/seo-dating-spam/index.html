@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Oh no, dating spam sites are abusing improperly-configured internal search engines | // lynndotpy</title>
+        <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="robots" content="noodp"/>
+
+    <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
+    <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
+<meta name="description" content="Spammers are using universities' site search pages to get their URLs into Google results, and how to stop it with noindex or robots.txt.">
+
+    <meta property="og:description" content="Spammers are using universities' site search pages to get their URLs into Google results, and how to stop it with noindex or robots.txt.">
+    <meta property="og:title" content="Oh no, dating spam sites are abusing improperly-configured internal search engines | // lynndotpy">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://lynndotpy.dev/posts/seo-dating-spam/">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:description" content="Spammers are using universities' site search pages to get their URLs into Google results, and how to stop it with noindex or robots.txt.">
+    <meta name="twitter:title" content="Oh no, dating spam sites are abusing improperly-configured internal search engines | // lynndotpy">
+    <meta property="twitter:domain" content="lynndotpy.dev/">
+    <meta property="twitter:url" content="https://lynndotpy.dev/posts/seo-dating-spam/">
+
+            
+        <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
+    
+        <link rel="shortcut icon" type="image/png" href="/favicon_package/favicon-32x32.png">
+    
+        <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
+<script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/mathtex-script-type.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/auto-render.min.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: "$$", right: "$$", display: true},
+          {left: "$", right: "$", display: false},
+          {left: "\\begin{equation}", right: "\\end{equation}", display: true},
+          {left: "\\begin{align}", right: "\\end{align}", display: true},
+          {left: "\\begin{alignat}", right: "\\end{alignat}", display: true},
+          {left: "\\begin{gather}", right: "\\end{gather}", display: true},
+          {left: "\\(", right: "\\)", display: false},
+          {left: "\\[", right: "\\]", display: true}
+      ]
+      });
+  });
+</script>
+
+    
+    </head>
+
+<body class="">
+<div class="container">
+    
+    <header class="header">
+        <div class="header__inner">
+            <div class="header__logo">
+                    
+                <a href="https://lynndotpy.dev/" style="text-decoration: none;">
+                    <div class="logo">
+                      
+                            lynndotpy.dev
+                        
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        
+        <nav class="menu">
+            <ul class="menu__inner"><li>
+                    <a href="https://lynndotpy.dev/archive">archive</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/about">about</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/projects">projects</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/career">career</a>
+                </li>
+            <li class="menu__right">
+                    <a href="https://lynndotpy.dev/atom.xml" class="menu__icon" aria-label="RSS feed" title="RSS feed"><svg class="icon icon--badge" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><mask id="icon-mask-rss"><rect width="16" height="16" rx="4" fill="#fff"/><circle cx="4.5" cy="11.5" r="1" fill="#000"/><path d="M4.5 8A3.5 3.5 0 0 1 8 11.5M4.5 4.5A7 7 0 0 1 11.5 11.5" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"/></mask><rect width="16" height="16" rx="4" fill="currentColor" mask="url(#icon-mask-rss)"/></svg>
+</a>
+                </li>
+            <li class="menu__right">
+                    <a href="https://github.com/lynnpepin" class="menu__icon" aria-label="github" title="github" target="_blank" rel="noopener noreferrer"><svg class="icon icon--badge" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><mask id="icon-mask-github"><rect width="16" height="16" rx="4" fill="#fff"/><path fill="#000" transform="translate(8 8) scale(0.75) translate(-8 -8)" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></mask><rect width="16" height="16" rx="4" fill="currentColor" mask="url(#icon-mask-github)"/></svg>
+</a>
+                </li>
+            </ul>
+        </nav>
+    
+    
+        
+    </header>
+    
+
+    <div class="content">
+        
+    <div class="post">
+        <h1 class="post-title"><a href="https://lynndotpy.dev/posts/seo-dating-spam/">Oh no, dating spam sites are abusing improperly-configured internal search engines</a></h1>
+    <div class="post-meta-inline">
+        <span class="post-date">
+            2021-04-30
+        </span>
+
+    </div>
+
+    
+        <span class="post-tags-inline">
+                :: tags:&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/security/">#security</a>&nbsp;
+                <a class="post-tag" href="https://lynndotpy.dev/tags/web/">#web</a></span>
+    
+
+        <div class="post-content">
+            <blockquote>
+<p><strong>tldr:</strong> Malicious entities are abusing sites' internal search engines to promote their own URLs. This effectively allows them to advertise using the target site's domain in the search results of major search engines. If you own such a site, fix this by putting a <code>disallow</code> entry in your <code>robots.txt</code>, or adding the <code>noindex</code> meta tag.</p>
+</blockquote>
+<span id="continue-reading"></span><h1 id="a-mystery-of-malware-in-my-school-s-search-results">A Mystery of Malware in My School's Search Results</h1>
+<p>Recently, a colleague of mine was trying to see if our university had any carbon dating expertise. A search on Google for <code>uconn carbon dating</code> yielded some results she considered sus:</p>
+<p><img src="/posts/images/datego-edu-spam-uconn.png" alt="A screenshot of a Google Search for &#39;UConn Carbon Dating&#39;, showing some malicious looking results promoting some malicious dating sites." title="A screenshot of a Google Search for &#39;UConn Carbon Dating&#39;, showing some malicious looking results promoting some malicious dating sites." /></p>
+<p>Like any fool, I clicked through the link to see what was going on. Here's that first link, with linebreaks to make it easier to interpret:</p>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>https://chemistry.uconn.edu/?s=</span></span>
+<span class="giallo-l"><span>%F0%9F%AA%80%E2%9D%A4%EF%B8%8F%EF%B8%8Fwww.datego.xyz</span></span>
+<span class="giallo-l"><span>%F0%9F%AA%80%E2%9D%A4%EF%B8%8F%EF%B8%8Fcarbon+dating+past+50000+years+year+</span></span>
+<span class="giallo-l"><span>%F0%9F%AA%80%E2%9D%A4%EF%B8%8F%EF%B8%8F+BEST+DATING+SITE+</span></span>
+<span class="giallo-l"><span>%F0%9F%AA%80%E2%9D%A4%EF%B8%8F%EF%B8%8F</span></span>
+<span class="giallo-l"><span>+carbon+dating+past+50000+years+year+carbon+dating+past+50000+years+year+</span></span>
+<span class="giallo-l"><span>carbon+dating+past+50000+years+year+carbon+dating+past+50000+years+year+</span></span>
+<span class="giallo-l"><span>carbon+dating+past+50000+years+year+carbon+dating+past+50000+years+year+</span></span>
+<span class="giallo-l"><span>%F0%9F%AA%80%E2%9D%A4%EF%B8%8F%EF%B8%8Fwww.datego.xyz</span></span>
+<span class="giallo-l"><span>%F0%9F%AA%80%E2%9D%A4%EF%B8%8F%EF%B8%8F+BEST+DATING+SITE</span></span></code></pre>
+<p>Ugly! Let's use Python's <code>urllib.parse.unquote(string)</code> function to clean this up. This gives us:</p>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>https://chemistry.uconn.edu/?s=</span></span>
+<span class="giallo-l"><span>🪀❤️️www.datego.xyz</span></span>
+<span class="giallo-l"><span>🪀❤️️carbon+dating+past+50000+years+year+</span></span>
+<span class="giallo-l"><span>🪀❤️️+BEST+DATING+SITE+</span></span>
+<span class="giallo-l"><span>🪀❤️️</span></span>
+<span class="giallo-l"><span>+carbon+dating+past+50000+years+year+carbon+dating+past+50000+years+year+</span></span>
+<span class="giallo-l"><span>carbon+dating+past+50000+years+year+carbon+dating+past+50000+years+year+</span></span>
+<span class="giallo-l"><span>carbon+dating+past+50000+years+year+carbon+dating+past+50000+years+year+</span></span>
+<span class="giallo-l"><span>🪀❤️️www.datego.xyz</span></span>
+<span class="giallo-l"><span>🪀❤️️+BEST+DATING+SITE</span></span></code></pre>
+<p>where '🪀' and '❤️️', if you can't see it, are Yo-Yo and Heart emojis, respectively. Upon inspection, it seems that these are just searches abusing the site's internal search engine. They become emoji in the URL.</p>
+<p>It's pretty standard, you can make searches for arbitrary text. For example, <code>chemistry.uconn.edu/?s=some+arbitrary+text</code> yields such a URL: <a rel="external" href="https://chemistry.uconn.edu/?s=some+arbitrary+text">https://chemistry.uconn.edu/?s=some+arbitrary+text</a></p>
+<p>It seems UConn isn't the only one impacted. While not exclusive to .edu domains, it looks like they're the primary targets. Here, we see the same thing for other .edu domains:</p>
+<p><img src="/posts/images/datego-edu-spam.png" alt="A screenshot of a Google Search for &#39;datego.xyz site:edu&#39;, showing some malicious looking results promoting some malicious dating sites." title="A screenshot of a Google Search for &#39;datego.xyz site:edu&#39;, showing some malicious looking results promoting some malicious dating sites." /></p>
+<p>So, what's going on here? I think I have an idea.</p>
+<h1 id="an-explanation-for-these-egregious-search-results">An Explanation for these Egregious Search Results</h1>
+<p>So, my guess here is that the attack works like this:</p>
+<ol>
+<li>Find websites with 'search' boxes following the convention of <code>{url}/?s={search text}</code>.</li>
+<li>Enter a search pointing to your very cool and totally legit dating site.</li>
+<li>Abuse search engine optimization so this malicious search result hits the top!</li>
+<li>???</li>
+<li>... Profit?</li>
+</ol>
+<p>There's surely a name for this kind of attack, but this is my first time seeing it! Please let me know if you've seen this before.</p>
+<p>And now, a curious mind might wonder, does this work for big search engines? Can one abuse this to do <code>google.com/search?q=some+arbitrary+text</code> or <code>duckduckgo.com/?q=some+arbitrary+text</code>? No! Why? Let's see.</p>
+<h1 id="how-to-stop-this-salacious-shady-search-meta-seo">How to Stop this Salacious Shady Search Meta-SEO</h1>
+<p>I'm not a web developer, but one usually doesn't want their search results to be indexed on other search engines. They clutter up results for the end-user, and, as we see here, it opens you up for a rather ugly attack. As far as I can tell, there are two main ways to fix this. Luckily, they're both easy!</p>
+<ol>
+<li><strong>Fix the <code>robots.txt</code>.</strong></li>
+<li><strong>Add the <code>noindex</code> metatag.</strong></li>
+</ol>
+<p>We can see both of these in action by observing Google (which uses <code>robots.txt</code>) and DuckDuckGo (which uses both <code>robots.txt</code> and the <code>noindex</code> tag). While not strictly required, major search engines will respect these tags.</p>
+<h2 id="fix-this-using-robots-txt">Fix this using robots.txt</h2>
+<p>First, let's look at <a rel="external" href="https://google.com/robots.txt">google.com/robots.txt</a>. The first few lines are copied below:</p>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>User-agent: *</span></span>
+<span class="giallo-l"><span>Disallow: /search</span></span>
+<span class="giallo-l"><span>Allow: /search/about</span></span>
+<span class="giallo-l"><span>Allow: /search/static</span></span>
+<span class="giallo-l"><span>Allow: /search/howsearchworks</span></span>
+<span class="giallo-l"><span>Disallow: /sdch</span></span>
+<span class="giallo-l"><span>Disallow: /groups</span></span>
+<span class="giallo-l"><span>Disallow: /index.html?</span></span>
+<span class="giallo-l"><span>Disallow: /?</span></span>
+<span class="giallo-l"><span>...</span></span></code></pre>
+<p>And let's also take a look at <a rel="external" href="https://duckduckgo.com/robots.txt">duckduckgo.com/robots.txt</a>. Their entire <code>robots.txt</code> is copied verbatim here:</p>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>User-agent: *</span></span>
+<span class="giallo-l"><span>Disallow: /lite</span></span>
+<span class="giallo-l"><span>Disallow: /html</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span># No search result pages</span></span>
+<span class="giallo-l"><span>Disallow: /*?</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span># chrome new tab page</span></span>
+<span class="giallo-l"><span>Disallow: /chrome_newtab</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>User-agent: ia_archiver</span></span>
+<span class="giallo-l"><span>Disallow: /</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>Sitemap: https://duckduckgo.com/sitemap.xml</span></span></code></pre>
+<p>The syntax is pretty clear! Observing other sites impacted by this shows that <code>robots.txt</code> does <em>not</em> disallow search. For example, <a rel="external" href="https://upike.edu/robots.txt">upike.edu/robots.txt</a> is listed verbatim below:</p>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>User-agent: * </span></span>
+<span class="giallo-l"><span>Crawl-Delay: 20</span></span></code></pre>
+<p>Here, they don't block crawlers from any part of the site, but will ask crawlers to slow down a little and crawl a page only once every 20 seconds.</p>
+<p><strong>A heads up!</strong> You need to set up your <code>robots.txt</code> properly <strong>for every subdomain</strong>. For example, I noticed at least 25 UConn subdomains that had this problem. But the robots.txt at <code>uconn.edu/robots.txt</code> had the correct entry, <code>Disallow: /*?s=</code>.</p>
+<h2 id="alternatively-fix-this-using-noindex">Alternatively, fix this using 'noindex'.</h2>
+<p>If one were to search on DuckDuckGo and inspect the page, one would see this in the <code>&lt;head&gt;</code> section of the page:</p>
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="html"><span class="giallo-l"><span>&lt;</span><span style="color: #85E89D;">meta</span><span style="color: #B392F0;"> name</span><span>=</span><span style="color: #9ECBFF;">&quot;robots&quot;</span><span style="color: #B392F0;"> content</span><span>=</span><span style="color: #9ECBFF;">&quot;noindex,nofollow&quot;</span><span>&gt;</span></span></code></pre>
+<p>Now, because of DuckDuckGo's <code>robots.txt</code> file, an indexer won't even see this. But if it did, it would know not to index it (per <code>noindex</code>) and not to follow any links on the page (per <code>nofollow</code>).</p>
+<p>One can also, alternatively, add <code>X-Robots-Tag: noindex</code> to the HTTP response header. Google has more information on their page <a rel="external" href="https://developers.google.com/search/docs/advanced/crawling/block-indexing">"Block Search indexing with 'noindex'" at developers.google.com/search/docs/advanced/crawling/block-indexing</a></p>
+<p>Note that <code>robots.txt</code> and <code>noindex</code> don't stack exactly. A bot following <code>robots.txt</code> never sees <code>noindex</code>, and Googlebot will still list a blocked URL if it follows another link (which is why Google recommends <code>noindex</code> over <code>robots.txt</code>).</p>
+<h1 id="neat-so-did-you-disclose-this-disaster">Neat! So, Did you disclose this disaster?</h1>
+<p>Regarding responsible disclosure, I did give a heads up to UConn's IT department, since I am a UConn student and employee. But given the low impact of this attack and how widespread it is, I figured a blogpost would be more than appropriate.</p>
+
+        </div>
+
+        
+            <div class="pagination">
+                <div class="pagination__title">
+                    <span class="pagination__title-h">(„• ֊ •„)੭</span>
+                    <hr />
+                </div>
+                <div class="pagination__buttons">
+                        <span class="button previous">
+                            <a href="https://lynndotpy.dev/posts/gimp-and-python/">
+                                <span class="button__icon">←</span>&nbsp;
+                                <span class="button__text">GIMP &lt;3 Python! Let&#39;s make a YuGiOh rip off</span>
+                            </a>
+                        </span>
+                    
+                    
+                        <span class="button next">
+                            <a href="https://lynndotpy.dev/posts/reso-intro/">
+                                <span class="button__text">Reso, a colorful pixel-art circuit simulator</span>&nbsp;
+                                <span class="button__icon">→</span>
+                            </a>
+                        </span>
+                    </div>
+            </div>
+        
+    </div>
+
+    </div>
+
+    
+    <footer class="footer">
+        <div class="footer__inner">
+                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by  pawroman, panr</div>
+            </div>
+    </footer>
+    
+
+</div>
+</body>
+
+</html>
