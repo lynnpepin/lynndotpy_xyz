@@ -5,7 +5,7 @@ description = "Demake86, my tiny free Metroidvania and homage to the original Me
 
 
 [taxonomies]
-tags = ["project", "game", "art", "release", "demake86", "metroid"]
+tags = ["project", "games", "art", "release", "demake86", "metroid"]
 
 +++
 

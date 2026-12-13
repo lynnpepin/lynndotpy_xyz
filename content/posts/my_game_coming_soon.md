@@ -4,7 +4,7 @@ date = 2026-04-22
 description = "I'm making Demake86, a tiny free Metroidvania and homage to the original NES Metroid, releasing for its 40th anniversary on August 6th, 2026."
 
 [taxonomies]
-tags = ["post", "blog", "games"]
+tags = ["post", "blog", "games", "demake86"]
 +++
 
 > **TLDR** I'm making a free tiny Metroidvania as a very heavy homage to the original. It is very good and I am working very hard on it. It will release August 6th 2026, [check out details here on my other site](https://carrion.0xpossum.dev/demake86/).
