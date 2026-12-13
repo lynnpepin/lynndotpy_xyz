@@ -1,6 +1,7 @@
 +++
 title = "Privacy breakdown of three recent boycott apps"
 date  = 2024-02-29
+description = "This post is a short breakdown of the network traffic and legal terms of three similar barcode-scanning boycott apps. Tldr: I prefer Boycat and Boycott for Peace, while No Thanks tracks heavily despite stating it does not."
 
 [taxonomies]
 tags  = ["post", "security", "privacy", "activism"]
