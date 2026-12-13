@@ -1,6 +1,7 @@
 +++
 title = "The flashcards I used to memorize Helix commands"
 date = 2024-07-30
+description = "I fell in love with Helix and wrote flashcards for Obsidian's Spaced Repetition plugin"
 
 [taxonomies]
 tags = ["post", "helix-editor", "regex"]
