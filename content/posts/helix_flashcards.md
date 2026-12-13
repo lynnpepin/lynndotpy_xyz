@@ -102,7 +102,6 @@ Copy this entire code block into any Obsidian note, then install and enable the 
 `:vsplit`::: Split into two vertical buffers
 `<t><enter><S>< ><enter><i><enter>`::: Break spaces to newlines until end of line
 `<10><x><s><char><enter><&>`::: Align next 10 lines on character
-`<10><x><s><char><enter><&>`::: Align next 10 lines on character
 `<*><v><n>`::: Selection to search, enter visual mode, and add matches to selection
 ```
 
