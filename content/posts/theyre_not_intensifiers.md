@@ -73,7 +73,7 @@ For my writing, I would tend to avoid this when it's not necessary. But I'm just
 
 ---
 
-There's no conclusion to this post. I'm shaking my fists at a cloud, complaining about words being misused, waving up my arms and saying "well, what can ya do". But hey, while you're here, I've got more shaking-my-fist-at-cloud to do:
+There's no conclusion to this post. I'm shaking my fists at a cloud, complaining about words being misused, throwing up my arms and saying "well, what can ya do". But hey, while you're here, I've got more shaking-my-fist-at-cloud to do:
 
 - [Cognitive dissonance](https://en.wikipedia.org/wiki/Cognitive_dissonance) is the internal feeling one has while holding conflicting beliefs. I guess enough people have misunderstood the idea that now, one says "the cognitive dissonance" in reaction to someone exhibiting hypocrisy. [Here is how people are using the phrase "cognitive dissonance" online](https://bsky.app/search?q=cognitive+dissonance). This is maybe the worst of these.
 - "[Bad faith](https://en.wikipedia.org/wiki/Bad_faith)" was a useful phrase to point out that someone is not sincerely arguing from a position they hold. Now, I think the meta is to be the first to accuse your interlocutor of bad faith, since the internet is an elementary school playground. By being the first to accuse, a retort that "actually, *you* are the one acting in bad faith" sounds like "I know you are, but what am I?" This is very frustrating to me. [Here is how people are using the phrase "bad faith" online](https://bsky.app/search?q=bad+faith).
