@@ -4,7 +4,7 @@ date = 2026-12-02
 description = "The year 2026 was an emotional rollercoaster regarding advances in AI, and October and November represented tipping points. This isn't a technical post, it's a feelings post. Things feel electric right now, more inside."
 
 [taxonomies]
-tags = ["blog"]
+tags = ["post", "blog", "security"]
 +++
 
 Hi, this post was written hastily. It's not a technical post. This is a blogpost about the emotional turmoil of the AI-driven cybersecurity era of late 2026, and the foreboding of what is to come.
