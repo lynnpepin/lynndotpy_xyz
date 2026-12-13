@@ -45,7 +45,7 @@ This post is **part one** of a two-parter. **Part two** has an improved actual p
 ---
 
 
-# Writing down passwords is risky. Memorizing many random passwords is good but difficult.
+# Writing down passwords works, but has obvious risks. Memorizing many random passwords is good but difficult.
 
 > **tldr**: Besides password managers, some people write down passwords (which can be good!) Another opportunity is just to memorize unique, entropic passwords, but this depends on having a strong memory. This does not scale well if you have multiple devices.
 
