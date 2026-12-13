@@ -55,7 +55,7 @@ Let's assume you've already considered writing down your passwords, and that won
 
 **Just memorizing** random passwords is another choice. Let's say a given person can memorize 72 characters worth of random passwords. This is enough to dedicate 24 random characters to your password manager, 24 random characters to your desktop/laptop, and 24 random characters to your phone. At about 6.55 bits per character, this brings us to 157 bits of entropy per password. So, **this is good enough** by a lot.
 
-But that requires a hefty memory! What if people could only memorize 36 characters? That brings us to 78.5 bits, which might not be enough.
+But that requires a hefty memory! What if people could only memorize 36 characters? That brings us to about 79 bits per password, which might not be enough.
 
 Let's assume they can still only remember $N=36$ random characters worth of entropy, or about 240 bits. This lets us account for entropy in the form of [random words](https://xkcd.com/936/) or random characters alike.
 
