@@ -69,7 +69,7 @@ I think we can trace the rise of the word "epistemic" or "epistemically" into co
 
 This one isn't so bad, though. [Here is how people are using "epistemic" online](https://bsky.app/search?q=epistemic): largely correctly, with many of the misuses in jest, such as "epistemic gooning".
 
-For my writing, I would tend to avoid this when it's not necessary. But I'm just a no-name blogger on the internet. Don't place too much weight into what I write.
+For my writing, I would tend to avoid this when it's not necessary. But I'm just a no-name blogger on the internet. Don't place too much weight on what I write.
 
 ---
 
