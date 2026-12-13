@@ -103,7 +103,7 @@ But now, for the first time in years, I am realizing: *I am exhausted by selfhos
 
 But I'm too high, too on-edge. It's like selfhosting in late 2026 comes with stimulants delivered directly to your veins.
 
-So at the same time, my insomnia has flared up, I am taking moments to check my phone all day every day. I am scared about the unknowable horrors. I worry about scenarios like getting hospitalized, and finding out I was pwned because I spent a mere 40 hours offline.
+So at the same time, my insomnia has flared up, and I am taking moments to check my phone all day every day. I am scared about the unknowable horrors. I worry about scenarios like getting hospitalized, and finding out I was pwned because I spent a mere 40 hours offline.
 
 # December 3rd, 2026? What about January 2027?
 
