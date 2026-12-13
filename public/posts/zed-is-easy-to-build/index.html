@@ -171,7 +171,7 @@
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="shellscript"><span class="giallo-l"><span style="color: #B392F0;">sudo</span><span style="color: #9ECBFF;"> xcode-select</span><span style="color: #79B8FF;"> --switch</span><span style="color: #9ECBFF;"> /Applications/Xcode.app/Contents/Developer</span></span>
 <span class="giallo-l"><span style="color: #B392F0;">xcodebuild</span><span style="color: #79B8FF;"> -downloadComponent</span><span style="color: #9ECBFF;"> MetalToolchain</span></span></code></pre>
 <p>But this also fails, since it's a universal truth that Xcode is an unwieldy mess which hates you. I also needed to run <code>xcodebuild -runFirstLaunch</code> before downloading <code>MetalToolchain</code>.</p>
-<p>All combined, this is a combined script to build and run Zed on MacOS:</p>
+<p>All together, this is the full script to build and run Zed on MacOS:</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="shellscript"><span class="giallo-l"><span style="color: #B392F0;">brew</span><span style="color: #9ECBFF;"> install cmake</span></span>
 <span class="giallo-l"></span>
 <span class="giallo-l"><span style="color: #B392F0;">xcode-select</span><span style="color: #79B8FF;"> --install</span></span>

@@ -93,7 +93,7 @@ xcodebuild -downloadComponent MetalToolchain
 
 But this also fails, since it's a universal truth that Xcode is an unwieldy mess which hates you. I also needed to run `xcodebuild -runFirstLaunch` before downloading `MetalToolchain`.
 
-All combined, this is a combined script to build and run Zed on MacOS:
+All together, this is the full script to build and run Zed on MacOS:
 
 ```sh
 brew install cmake
