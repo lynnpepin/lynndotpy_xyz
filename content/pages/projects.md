@@ -57,7 +57,7 @@ Demake86 is a free and open-source tiny Metroidvania, made in homage to Metroid'
 
 <div class="project-section">
 
-# Resolang v1
+# Reso
 
 {{ <image
   src="/posts/images/reso_logo.gif"
@@ -66,13 +66,13 @@ Demake86 is a free and open-source tiny Metroidvania, made in homage to Metroid'
   style=""
 /> }}
 
-[Resolang](https://github.com/lynnpepin/reso) (Python, 2018-2026) is a graph-automata circuit-programming language inspired by redstone and wireworld. It is Turing complete, but not very pretty to use.
+[Resolang](https://github.com/lynnpepin/reso) (Python, 2018-2022) is a graph-automata circuit-programming language inspired by redstone and wireworld. It is Turing complete, but not very pretty to use.
 
 [I updated and presented Reso for !!Con 2021](https://bangbangcon.com/2021/speakers.html#:~:text=off%20her%20skateboard.-,Lynn%20Pepin,-Making%20a%20pixel). See [an introduction to Reso from this era here](@/posts/reso_intro.md).
 
 In 2024, I ported Reso to Rust (see [GitHub](https://github.com/resolang/reso), [website](https://resolang.dev/), [crates.io](https://crates.io/crates/reso)), with implementation and algorithmic improvements [yielding a 20,000x speedup](@/posts/reso_2023.md).
 
-In 2026, Reso hit v0.1.0, with a small improvement to algorithmic ergonomics, and a huge improvement to accessibility and utility: You can now run [Reso in your browser](https://resolang.dev/), with a [web editor](https://resolang.dev/editor/) and everything!!
+In 2026, Reso hit v0.1.0, with an algorithmic improvement to circuit-design ergonomics, and a huge improvement to accessibility and utility: You can now run [Reso in your browser](https://resolang.dev/), with a [web editor](https://resolang.dev/editor/) and everything!!
 
 </div>
 
@@ -195,7 +195,7 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 
 **Postmill contributions and community sysadmin** *2024-present*
 
-I have made minor documentation and reporting contributions to [Postmill](https://codeberg.org/Postmill/Postmill), a FOSS Reddit-style link aggregator. This work is used by institutions including Microsoft, MIT, Carnegie Mellon, NYU, and more in multi-agent AI training arenas.
+I have made minor documentation and reporting contributions to [Postmill](https://codeberg.org/Postmill/Postmill), a FOSS Reddit-style link aggregator. Postmill is used by institutions including Microsoft, MIT, Carnegie Mellon, NYU, and more in multi-agent AI training arenas.
 
 </div>
 
@@ -261,7 +261,7 @@ A small CLI around the [reed-solomon crate](https://crates.io/crates/reed-solomo
 
 <div class="misc-item">
 
-[cli-tui-py](https://github.com/lynnpepin/cli-tui-py)
+[cli-tui-py](https://github.com/lynnpepin/cli-tui-py) *2023*
 
 A Python "starter template" for CLI+TUI projects.
 
@@ -279,7 +279,7 @@ A fantasy assembly language, written for education. v2 is on hold.
 
 [VoxelNet](https://github.com/lynnpepin/voxelnet) implementation *2021-2022*
 
-VoxelNet reimplementation in TensorFlow 2.0, Keras. This reimplementation was a study and motivated by issues with other implementations. This reimplementation emphasized code-quality, minimal non-TensorFlow dependencies, functional-programming approaches, reasonable default arguments, modularity (flat library over a deep system) and parameter transparency (fewer dicts-as-arguments; `params` and `args` are an antipattern). It's well made and documented, albeit mostly complete per conflicting deadlines.
+VoxelNet reimplementation in TensorFlow 2.0, Keras. This reimplementation was a study and motivated by issues with other implementations. This reimplementation emphasized code-quality, minimal non-TensorFlow dependencies, functional-programming approaches, reasonable default arguments, modularity (flat library over a deep system) and parameter transparency (fewer dicts-as-arguments; `params` and `args` are an antipattern). It's well made and documented, though some parts were left unfinished because of conflicting deadlines.
 
 </div>
 
@@ -319,7 +319,7 @@ A small collection of mostly-Python snippets, tricks, or writeups. Sometimes for
 
 [RegionMapper](https://github.com/lynnpepin/Region-Mapper) *2018-2020*
 
-For use in [Reso v1](#resolang-v1).
+For use in the Python version of [Reso](#reso).
 
 </div>
 
