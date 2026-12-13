@@ -123,7 +123,7 @@ I write this site by hand, but I'm drafting this post on Obsidian, on an Apple M
 
 LLM generated code is unavoidable. **It didn't have to be this way, but it is**.
 
-So, **[Stoat is an increasingly rare outlier](https://github.com/orgs/stoatchat/discussions/1022) in having a no-LLM stance**. (Again, I think a stringent policy is better for transparency, but whatever). They are **still facing bullying and backlash**. Here are some quotes which I will disagree with.
+So, **[Stoat is an increasingly rare outlier](https://github.com/orgs/stoatchat/discussions/1022) in having a no-LLM stance**. (Again, I think a transparency-focused policy is better than a strict ban, but whatever). They are **still facing bullying and backlash**. Here are some quotes which I will disagree with.
 
 # The Stoat controversy is far, far overblown
 
