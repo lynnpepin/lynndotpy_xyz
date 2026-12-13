@@ -55,16 +55,16 @@ Copy this entire code block into any Obsidian note, then install and enable the 
 `t`::: Search and select forward to character; exclusive
 `T`::: Search and select backward to character; exclusive
 `/`::: Search forward
-`n`, `N`-  Ccycle matches
+`n`, `N`-  Cycle matches
 `?`::: Search backwards
 `%`::: Select entire document
 `c`::: change selection (equivalent to `di`)
 `C`::: new cursor below
-`;`:::  to collapse to single cursor
+`;`::: to collapse to single cursor
 `d`::: delete selection
 `u`::: Undo
 `U`::: Redo
-`y`::: yank (copy)  selection
+`y`::: yank (copy) selection
 `p`::: Paste after cursor
 `P`::: Paste before cursor
  <ctrl+c>::: Toggle comment on selection
@@ -102,7 +102,7 @@ Copy this entire code block into any Obsidian note, then install and enable the 
 `<t><enter><S>< ><enter><i><enter>`::: Break spaces to newlines until end of line
 `<10><x><s><char><enter><&>`::: Align next 10 lines on character
 `<10><x><s><char><enter><&>`::: Align next 10 lines on character
-`<*><v><n>`::: Selection  to  search,  enter  visual  mode, and  add  matches  to  selection
+`<*><v><n>`::: Selection to search, enter visual mode, and add matches to selection
 ```
 
 # p.s. helix made writing this post a lot easier
@@ -124,7 +124,7 @@ When I added these flashcards here, they came with Spaced Repetition's tracking 
 (and so forth)
 ```
 
-That's almost 100 lines of comments I'd have to remove manually! I was able to do so with the commands `%` `s` `^<!--` `<enter>` `x` `d`, which tuned the edit from a three-minute-thing into a one-second-thing. This sequence of commands:
+That's almost 100 lines of comments I'd have to remove manually! I was able to do so with the commands `%` `s` `^<!--` `<enter>` `x` `d`, which turned the edit from a three-minute-thing into a one-second-thing. This sequence of commands:
 
 - `%` selects the entire document (this post!)
 - `s` enters "selection mode", so I can search within my selection.

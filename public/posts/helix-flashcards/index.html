@@ -159,16 +159,16 @@
 <span class="giallo-l"><span>`t`::: Search and select forward to character; exclusive</span></span>
 <span class="giallo-l"><span>`T`::: Search and select backward to character; exclusive</span></span>
 <span class="giallo-l"><span>`/`::: Search forward</span></span>
-<span class="giallo-l"><span>`n`, `N`-  Ccycle matches</span></span>
+<span class="giallo-l"><span>`n`, `N`-  Cycle matches</span></span>
 <span class="giallo-l"><span>`?`::: Search backwards</span></span>
 <span class="giallo-l"><span>`%`::: Select entire document</span></span>
 <span class="giallo-l"><span>`c`::: change selection (equivalent to `di`)</span></span>
 <span class="giallo-l"><span>`C`::: new cursor below</span></span>
-<span class="giallo-l"><span>`;`:::  to collapse to single cursor</span></span>
+<span class="giallo-l"><span>`;`::: to collapse to single cursor</span></span>
 <span class="giallo-l"><span>`d`::: delete selection</span></span>
 <span class="giallo-l"><span>`u`::: Undo</span></span>
 <span class="giallo-l"><span>`U`::: Redo</span></span>
-<span class="giallo-l"><span>`y`::: yank (copy)  selection</span></span>
+<span class="giallo-l"><span>`y`::: yank (copy) selection</span></span>
 <span class="giallo-l"><span>`p`::: Paste after cursor</span></span>
 <span class="giallo-l"><span>`P`::: Paste before cursor</span></span>
 <span class="giallo-l"><span> &lt;ctrl+c&gt;::: Toggle comment on selection</span></span>
@@ -206,7 +206,7 @@
 <span class="giallo-l"><span>`&lt;t&gt;&lt;enter&gt;&lt;S&gt;&lt; &gt;&lt;enter&gt;&lt;i&gt;&lt;enter&gt;`::: Break spaces to newlines until end of line</span></span>
 <span class="giallo-l"><span>`&lt;10&gt;&lt;x&gt;&lt;s&gt;&lt;char&gt;&lt;enter&gt;&lt;&amp;&gt;`::: Align next 10 lines on character</span></span>
 <span class="giallo-l"><span>`&lt;10&gt;&lt;x&gt;&lt;s&gt;&lt;char&gt;&lt;enter&gt;&lt;&amp;&gt;`::: Align next 10 lines on character</span></span>
-<span class="giallo-l"><span>`&lt;*&gt;&lt;v&gt;&lt;n&gt;`::: Selection  to  search,  enter  visual  mode, and  add  matches  to  selection</span></span></code></pre><h1 id="p-s-helix-made-writing-this-post-a-lot-easier">p.s. helix made writing this post a lot easier</h1>
+<span class="giallo-l"><span>`&lt;*&gt;&lt;v&gt;&lt;n&gt;`::: Selection to search, enter visual mode, and add matches to selection</span></span></code></pre><h1 id="p-s-helix-made-writing-this-post-a-lot-easier">p.s. helix made writing this post a lot easier</h1>
 <p>When I added these flashcards here, they came with Spaced Repetition's tracking comments. The file looked like this:</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>#flashcards/helix</span></span>
 <span class="giallo-l"></span>
@@ -220,7 +220,7 @@
 <span class="giallo-l"><span>&lt;!--SR:!2024-08-02,12,274!2024-08-01,12,277--&gt;</span></span>
 <span class="giallo-l"><span>`I`::: insert start of line</span></span>
 <span class="giallo-l"><span>(and so forth)</span></span></code></pre>
-<p>That's almost 100 lines of comments I'd have to remove manually! I was able to do so with the commands <code>%</code> <code>s</code> <code>^&lt;!--</code> <code>&lt;enter&gt;</code> <code>x</code> <code>d</code>, which tuned the edit from a three-minute-thing into a one-second-thing. This sequence of commands:</p>
+<p>That's almost 100 lines of comments I'd have to remove manually! I was able to do so with the commands <code>%</code> <code>s</code> <code>^&lt;!--</code> <code>&lt;enter&gt;</code> <code>x</code> <code>d</code>, which turned the edit from a three-minute-thing into a one-second-thing. This sequence of commands:</p>
 <ul>
 <li><code>%</code> selects the entire document (this post!)</li>
 <li><code>s</code> enters "selection mode", so I can search within my selection.</li>
