@@ -21,7 +21,7 @@ tags = ["post", "rust"]
 
 Over the past few years, line after line, project after project, I've become one of those annoying Rust evangelists. It's hard to go back to the old way of doing things, and a big reason is `cargo`.
 
-On occasion, a new Rust project will be posted to a site like [lobste.rs](https://lobste.rs/s/hheh5v/cli_email_client_written_rust), with a title like "A `$THING`, written in Rust". Someone will invariably reply "Why should I care it's written in Rust?"
+On occasion, a new Rust project will be posted to a site like [lobste.rs](https://lobste.rs/s/hheh5v/cli_email_client_written_rust), with a title like "A `$THING`, written in Rust". Someone will invariably reply "Why should I care that it's written in Rust?"
 
 Well, I care, and this is why.
 
