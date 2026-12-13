@@ -136,7 +136,7 @@
 <li>Derive a password for these through a scheme, or</li>
 <li>Just memorize random passwords.</li>
 </ol>
-<p>This post is <strong>part one</strong> of a two parter. <strong>Part two</strong> has an improved actual password scheme, which is upcoming!</p>
+<p>This post is <strong>part one</strong> of a two-parter. <strong>Part two</strong> has an improved actual password scheme, which is upcoming!</p>
 <blockquote>
 <p><strong>tldr</strong>:</p>
 <p>Password managers and 2FA are great, but you still need to memorize some passwords (such as the one to your laptop, your phone, or to your password manager). Assuming you don't write these down, how can you remember all these?</p>
@@ -165,7 +165,7 @@
 <li>Have a highly entropic "<strong>base password</strong>" that is used in the password.</li>
 <li>Have a highly entropic "<strong>extra password</strong>" that is used in the password.</li>
 </ol>
-<p>Remember the hacker's distribution $P$? The "derive a password" strategy is one with the intention of generating a password <em>deterministically</em> in a way that has a higher apparent entropy than there is. The <strong>apparent entropy</strong> is the measure of how much lower the given password is in the attacker's distribution $P$. That is to say, the n-th password the hacker would guess has an apparent entropy of $log_2{n}$.</p>
+<p>Remember the hacker's distribution $P$? The "derive a password" strategy is one with the intention of generating a password <em>deterministically</em> in a way that has a higher apparent entropy than there is. The <strong>apparent entropy</strong> is the measure of how much lower the given password is in the attacker's distribution $P$. That is to say, the n-th password the hacker would guess has an apparent entropy of $\log_2{n}$.</p>
 <blockquote>
 <p>"<strong>Apparent entropy</strong>" is not a term-of-art, by the way. It's a term I made up and didn't end up publishing. It's the best way I know to articulate the idea that these password-derivation techniques do provide some security, against the "normal" case of an attacker using <code>hashcat</code> against a leaked corpus of hashes. My game theory is rusty but I am <em>certain</em> the idea of "apparent entropy" must exist in the literature. If there is such a term or framework, please email me!</p>
 </blockquote>
@@ -177,14 +177,14 @@
 <p>Their EXTRA PASSWORD is unique to their laptop: <code>2DkF!pEEq</code>.</p>
 <p>Finally, they derive a pattern from the first three characters <code>LAP</code>, by drawing a spiral on the keys: L yields <code>l;po</code>, A yields <code>aswq</code>, and P yields <code>p[-0</code>.</p>
 <p>Their password is <code>Q-R!yFqq-2DkF!pEEql;poaswqp[-0</code>.</p>
-<p>Traditional security advice will tell you the derived parts provide no entropy, but it's almost certain an attacker would guess <code>Q-R!yFqq-2DkF!pEEql</code> long before they guess <code>Q-R!yFqq-2DkF!pEEql;poaswqp[-0</code>.</p>
-<p><em>(Except for the fact that string appears in this very-publicly-online text post!</em>)</p>
+<p>Traditional security advice will tell you the derived parts provide no entropy, but it's almost certain an attacker would guess <code>Q-R!yFqq-2DkF!pEEq</code> long before they guess <code>Q-R!yFqq-2DkF!pEEql;poaswqp[-0</code>.</p>
+<p><em>(Except for the fact that string appears in this very-publicly-online text post!)</em></p>
 </blockquote>
-<p>Using the name of what you're signing into (e.g. "phone", "laptop", "1password") carries with it extra decisions:  Do you input the whole name? Do you use the first 1, 2, 3, 4 characters? Maybe you map the characters to a pattern on the keyboard, or the phonetic alphabet, or some personal lookup table? And the order of these elements matter: Input, base, extra? Base, input, extra? There are three such orderings, so this gives us about <strong>1.5 bits of entropy</strong> "for free", since they presumably don't burden ones memory.</p>
+<p>Using the name of what you're signing into (e.g. "phone", "laptop", "1password") carries with it extra decisions: Do you input the whole name? Do you use the first 1, 2, 3, 4 characters? Maybe you map the characters to a pattern on the keyboard, or the phonetic alphabet, or some personal lookup table? And the order of these elements matters: Input, base, extra? Base, input, extra? There are three such orderings, so this gives us about <strong>1.5 bits of entropy</strong> "for free", since they presumably don't burden one's memory.</p>
 <p>For the <strong>decisions</strong> someone has to make when deriving a pattern. This gives us more "free" bits of entropy: <strong>Two bits of entropy</strong> for choosing how many characters (1, 2, 3, or 4) to use from the input, and <strong>another bit of entropy</strong> for choosing whether to pull from the front or the back.</p>
-<p>Let's assume the user is <em>not</em> memorizing a lookup table, and is choosing one of a few obvious QWERTY-based patterns. The actual pattern might add, <em>generously</em>, 3.5 bits of entropy to make for <strong>a total of seven bits of entropy total from decisions on how to derive the password</strong>. Again, this is "free". But seven bits of entropy <em>is about the same that you get for just one extra character</em>.</p>
-<p>The main benefit comes from the <strong>apparent entropy</strong> from the derived string. In the example above, <code>l;poaswqp[-0</code> technically provides zero bits of entropy for being deterministically generated. But <em>if</em> it would take an attacker one trillion more guesses after <code>Q-R!yFqq-2DkF!pEEq</code> to guess <code>Q-R!yFqq-2DkF!pEEql;poaswqp[-0</code>,  that would provide almost 40 extra bits of apparent entropy!</p>
-<p>This all relies on <strong>security by the obscurity of your strategy</strong>, making a more rigorous analysis elusive. Security people are oft to deride any security-by-obscurity schemes, and for good reason. If just one of these passwords leak, or even two, you can kiss all that extra entropy goodbye for your other passwords. You miss the 7 bits of entropy from the derivation scheme, the ~40 bits of apparent entropy from your pattern, but importantly, <strong>you also lose the base password</strong>. So, you lose ~58.9 bits from the base password, ~39.9 bits of apparent entropy, and ~7 bits of entropy you get for free from the details of the construction. So, you move from 165 bits of apparent entropy to merely 58.9 bits of entropy from your "extra" password.</p>
+<p>Let's assume the user is <em>not</em> memorizing a lookup table, and is choosing one of a few obvious QWERTY-based patterns. The actual pattern might add, <em>generously</em>, 3.5 bits of entropy to make for <strong>a total of seven bits of entropy from decisions on how to derive the password</strong>. Again, this is "free". But seven bits of entropy <em>is about the same that you get for just one extra character</em>.</p>
+<p>The main benefit comes from the <strong>apparent entropy</strong> from the derived string. In the example above, <code>l;poaswqp[-0</code> technically provides zero bits of entropy for being deterministically generated. But <em>if</em> it would take an attacker one trillion more guesses after <code>Q-R!yFqq-2DkF!pEEq</code> to guess <code>Q-R!yFqq-2DkF!pEEql;poaswqp[-0</code>, that would provide almost 40 extra bits of apparent entropy!</p>
+<p>This all relies on <strong>security by the obscurity of your strategy</strong>, making a more rigorous analysis elusive. Security people are oft to deride any security-by-obscurity schemes, and for good reason. If just one of these passwords leaks, or even two, you can kiss all that extra entropy goodbye for your other passwords. You miss the 7 bits of entropy from the derivation scheme, the ~40 bits of apparent entropy from your pattern, but importantly, <strong>you also lose the base password</strong>. So, you lose ~58.9 bits from the base password, ~39.9 bits of apparent entropy, and ~7 bits of entropy you get for free from the details of the construction. So, you move from 165 bits of apparent entropy to merely 58.9 bits of entropy from your "extra" password.</p>
 <h1 id="geeze-passwords-sound-impossible">Geeze, passwords sound impossible.</h1>
 <blockquote>
 <p><strong>tldr</strong>: Solving this problem requires some kind of derivation scheme which (1) does not rely on obscurity of the scheme and (2) does not compromise every other password if just one leaks.</p>
@@ -200,17 +200,17 @@
 <p>But I am still left with <em>six</em> random passwords I need to memorize!</p>
 <h1 id="memory-tricks-before-we-get-to-the-password-scheme">Memory tricks <em>before</em> we get to the password scheme</h1>
 <blockquote>
-<p><strong>tldr</strong>: If you are character-limited, I think it's better to use random lowerchase characters, and to memorize them using a song, poem, or phrase.</p>
+<p><strong>tldr</strong>: If you are character-limited, I think it's better to use random lowercase characters, and to memorize them using a song, poem, or phrase.</p>
 <p>Other than that, just go with random words! It's the easiest.</p>
 <p>A user can memorize a password they use every day by writing it down, and destroying the password element-by-element.</p>
 </blockquote>
 <p>I have difficulty memorizing long strings with random punctuation. One gets 4.70 bits-per-character for the set of lowercase characters, up to 5.17 if you add numbers, and up to 5.95 bits per character if you include capital letters. You need two symbols to make that a perfect 6.0.</p>
 <p>Further, though the idea of memorizing 72 random characters is scary, I still remember <em>Jingle Bells</em> and <em>The Declaration of Independence</em> and most of Hamlet's <em>To Be or Not To Be</em> soliloquy. Socrates famously rallied against writing, instead preferring people rely on their own memory. The oral tradition is what carried knowledge on, and music and poem is the way that was done.</p>
 <p>So, I argue for memorizing <em>more</em> characters from a <em>limited</em> set by <em>writing a poem about it</em>. It helps if you happen to know other languages. This is something meant to get more entropy-per-memory-burden. It's not based in any actual research.</p>
-<p>But I'd say <strong>just go with random words</strong>. 1passwords <a rel="external" href="https://github.com/1Password/spg/blob/master/testdata/agwordlist.txt">wordlist</a> is 18325 words long, which comes out to about 14.16 bits per word. The average word is 6.2 characters long and the longest is 9, so even a conservative 63-max character password gets 99 bits of entropy at minimum with seven words.</p>
+<p>But I'd say <strong>just go with random words</strong>. 1Password's <a rel="external" href="https://github.com/1Password/spg/blob/master/testdata/agwordlist.txt">wordlist</a> is 18325 words long, which comes out to about 14.16 bits per word. The average word is 6.2 characters long and the longest is 9, so even a conservative 63-max character password gets 99 bits of entropy at minimum with seven words.</p>
 <p>To memorize a long password the user will use every day, they can start by writing it down, and destroying one element each day as they commit each word to memory. How to commit something new to your memory is up to you to figure out.</p>
 <h1 id="so-what-s-the-scheme">So, what's the scheme?</h1>
-<p>That's for part two! I'm still writing it! :)i</p>
+<p>That's for part two! I'm still writing it! :)</p>
 
         </div>
 
