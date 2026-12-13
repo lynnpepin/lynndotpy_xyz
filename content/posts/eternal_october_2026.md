@@ -12,12 +12,11 @@ I feel stressed right now, and I wanted to chronicle this moment in time.
 
 <!-- more -->
 
-
-I spent some time as a cybersecurity researcher and AI researcher. Since 2018 or so, I was very aware that there is a theoretical risk that anyone with a laptop and an internet connection, if they could find the magic string of characters, could hack the planet and cause worldwide armageddon overnight, causing the events of [Leave the World Behind (2020)](https://en.wikipedia.org/wiki/Leave_the_World_Behind_(novel)). 
+I spent some time as a cybersecurity researcher and AI researcher. Since 2018 or so, I was very aware that there is a theoretical risk that anyone with a laptop and an internet connection, if they could find the magic string of characters, could hack the planet and cause worldwide armageddon overnight, causing the events of [Leave the World Behind (2020)](https://en.wikipedia.org/wiki/Leave_the_World_Behind_(novel)).
 
 The "genius hacker with a million 0days" fear ranked below, say, a giant meteor hitting the earth, or nuclear war. That'd be silly. But in 2026, we saw the theoretical concerns of AI-driven vulnerability discovery turn true.
 
-The same amount of human defenders had a much higher caseload to deal with. LLMs allowed people without the time, knowledge, or skills to be able to reverse engineer exploits from patches when they wouldn't have been able to otherwise. And longstanding 0days just kept popping up. Everyone will remember php2shell, but that bombshell came *after* the eMudhra private-key-is-four thing earlier that same day.
+The same number of human defenders had a much higher caseload to deal with. LLMs allowed people without the time, knowledge, or skills to be able to reverse engineer exploits from patches when they wouldn't have been able to otherwise. And longstanding 0days just kept popping up. Everyone will remember php2shell, but that bombshell came *after* the eMudhra private-key-is-four thing earlier that same day.
 
 # I started selfhosting seriously in 2019 as a longtime Linux user in an effort to completely degoogle
 
@@ -25,7 +24,7 @@ I started selfhosting seriously in 2019, and while it has paid dividends for me,
 
 I took up a new selfhosting gig when a beloved internet forum of mine went down in 2024. It was a Heroku app which mostly worked, until a botched forced PostgreSQL migration killed the site in ways the sysadmins didn't know how to fix. I found myself manually fixing a broken Postgres dump and hosting the forum on a proper VPS.
 
-I didn't mind the selfhosting, I actually enjoy it. I certainly don't regret taking on these responsibilities. I have most of my regrets from choosing not to selfhost. When I went with MelonCube in ~2021, I thought it would lighten my load. It was cheaper and less maintenance, I thought. That was until they pushed a control plane update which, on top of being a cosmetic travesty, also deleted my commands, disabled my whitelist, and deleted my backups, allowing griefers to irreparably destroy my world. 
+I didn't mind the selfhosting, I actually enjoy it. I certainly don't regret taking on these responsibilities. I have most of my regrets from choosing not to selfhost. When I went with MelonCube in ~2021, I thought it would lighten my load. It was cheaper and less maintenance, I thought. That was until they pushed a control plane update which, on top of being a cosmetic travesty, also deleted my commands, disabled my whitelist, and deleted my backups, allowing griefers to irreparably destroy my world.
 
 MelonCube's forced and atrocious migration was around ~Jan 2025, and was the last time I'd been burned by forgoing selfhosting.
 
@@ -34,9 +33,9 @@ MelonCube's forced and atrocious migration was around ~Jan 2025, and was the las
 
 The last time I felt this degree of foreboding was in the time spanning from December 2019 through February 2020.
 
-I forget all the details. Somewhere, I think on HackerNews, I read about the mysterious flu in Wuhan, and its potential to become the pandemic people worried SARS was going to be. Over the coming months, it spread, trackers started appearing, and professors of mine started plainly anticipating a total shift in the global economy.
+I forget all the details. Somewhere, I think on Hacker News, I read about the mysterious flu in Wuhan, and its potential to become the pandemic people worried SARS was going to be. Over the coming months, it spread, trackers started appearing, and professors of mine started plainly anticipating a total shift in the global economy.
 
-I felt more uncertainty than I ever had in my life. What if the entire global economy shut down? What do I stock up on? What do I not? 
+I felt more uncertainty than I ever had in my life. What if the entire global economy shut down? What do I stock up on? What do I not?
 
 We don't talk about this much any more. Everyone accepts and understands that 2020 was probably the most transformative year most people alive today have experienced.
 
@@ -58,16 +57,16 @@ October 2026 is when I became a doomscroller. I check my phone with frequency no
 
 We call this "Black October". It came to a boil a month later in November 2026. For posterity, I need to paint a picture:
 
-1. Before 2026, we had math problems like the "Unique Games Conjecture", "Matrix multiplication theoretical runtime", and the "Riemann Hypothesis". These are among questions most of us thought would never get solved.
+1. Before 2026, we had math problems like the "Unique Games Conjecture", "Matrix multiplication theoretical runtime", and the "Riemann Hypothesis". These are among the questions most of us thought would never get solved.
 2. The AI-cybersecurity rumor mill had been spot on, and has reliably forecasted 0days like php2shell which required immediate action on my part.
 3. The AI-maths rumor mill had also been spot on, with my math academia people reliably rumoring about what was about to drop.
-4. The AI-maths rumor mill suggested that the math questions on which cryptography (and so internet security) rely were about to be the latest slate of maths to be proven. 
+4. The AI-maths rumor mill suggested that the math questions on which cryptography (and so internet security) rely were about to be the latest slate of maths to be proven.
 
 Maybe you're reading this in 2027 when this is quaint, old news. Just a few months prior, I was feeling dire over maths like the Unique Games Conjecture being proven, and Terence Tao was predicting the Riemann Hypothesis might get broken as early as 2050 (which was still considered fantastically early in October 2026. It would have been a ludicrous prediction even in October 2025).
 
 # And then November 2026 saw our biggest math questions shattered and rumors that cryptography was soon to follow.
 
-So, questions like "is there a polytime integer factorization algorithm" or "is P=NP" were on the table to be solved at any moment. As I'm writing this, it feels like these could drop at any second. 
+So, questions like "is there a polytime integer factorization algorithm" or "is P=NP" were on the table to be solved at any moment. As I'm writing this, it feels like these could drop at any second.
 
 So, leading up to the US Thanksgiving holiday, the rumor mill suggested that integer factorization and the discrete log were broken. The context was of multiple outages across multiple services, including Apple, Microsoft, and the third ever FAA nationwide ground stop. At first blush people blamed this on botched AI integrations, but it seemed more likely this was the result of rushed cryptographic patches.
 
@@ -80,16 +79,15 @@ What the CIRG announced on November 30th was ultimately a nothingburger. I wonde
 But for five days from the 25th through the 30th? I was left with this unease. I saw a spectrum of possibilities:
 
 1. Best case, the coming storm is only a storm. It's years of Y2K-style relentless patching. We see hacks and outages, but that's all.
-2. Worst case, it's a flood which wipes out the world. Cryptography is broken forever, WWIII starts one day and ends 40 minutes later. Everything goes dark and doesn't come back on. Nobody knows how to transition to a pre-20th-century style economy and hundreds of millions die. 
-3. Something inbetween.
+2. Worst case, it's a flood which wipes out the world. Cryptography is broken forever, WWIII starts one day and ends 40 minutes later. Everything goes dark and doesn't come back on. Nobody knows how to transition to a pre-20th-century style economy and hundreds of millions die.
+3. Something in between.
 4. Or, the rumor mill is entirely false, but I still need to be on edge. *The fucking Riemann Hypothesis* was proven. Anything is possible for the rest of my life.
 
 I start panicking, admittedly. What do I do? Do I abandon computers? Do I take money out of the bank? Do I start prepping? Should I tell my friends?
 
-I consider myself a grateful person, but I was looking at the world with fresh eyes on these days. I was grappling with the possibility *all of this* might come to an end. The yellow pigment and the plastic molding and the light bulbs that go into the McDonalds sign, the people to put it together. The woman calling her husband to pull up to the Goodwill parking lot, and him dutifully arriving. Someone next to me standing scrolling TikTok and smoking a cigarette. The food in my belly now, the food in my belly next.
+I consider myself a grateful person, but I was looking at the world with fresh eyes on these days. I was grappling with the possibility *all of this* might come to an end. The yellow pigment and the plastic molding and the light bulbs that go into the McDonald's sign, the people to put it together. The woman calling her husband to pull up to the Goodwill parking lot, and him dutifully arriving. Someone next to me standing scrolling TikTok and smoking a cigarette. The food in my belly now, the food in my belly next.
 
-I attended two Thanksgivings this year, carrying the solemn gravity that the world might be upturned by this time next year. 
-
+I attended two Thanksgivings this year, carrying the solemn gravity that the world might be upturned by this time next year.
 
 
 # And now, December 2nd 2026. I am emotionally exhausted.
@@ -98,9 +96,9 @@ Now, December 2nd 2026, [the NSA has published](https://www.nsa.gov/Press-Room/P
 
 I'm wondering, what can I do? What do I do? Well, it looks like I just need to `sudo apt update; sudo apt upgrade` my servers whenever the patches roll out, which is also what almost all of these patches looked like. But only probably. I'll wait until I hear specifics about my stack.
 
-I wonder if the loudest voices in the rumor mill weren't paid a visit by the NSA or DoD, asking them kindly to hush under wraps. I wonder if the CIRG's announcement was not something meant to placate panic. Maybe P-time integer factorization and discrete log really is out there, and maybe it's not galactic. 
+I wonder if the loudest voices in the rumor mill weren't paid a visit by the NSA or DoD, asking them kindly to hush under wraps. I wonder if the CIRG's announcement was not something meant to placate panic. Maybe P-time integer factorization and discrete log really is out there, and maybe it's not galactic.
 
-But now, for the first time in years, I am realizing: *I am exhausted by selfhosting*, but not from fear or stress. I have to admit that I think I enjoy the stress, though. I enjoy being on edge, I enjoy my heart pounding. I enjoy existing in drama. It's been almost 20 years since I first started using Linux, but it still feels kind of cool to open up a terminal, or to say phrases like "I need to keep international hackers out of my servers" or "I need to transition to post quantum cryptography". Most people don't get to say words that are these cool. 
+But now, for the first time in years, I am realizing: *I am exhausted by selfhosting*, but not from fear or stress. I have to admit that I think I enjoy the stress, though. I enjoy being on edge, I enjoy my heart pounding. I enjoy existing in drama. It's been almost 20 years since I first started using Linux, but it still feels kind of cool to open up a terminal, or to say phrases like "I need to keep international hackers out of my servers" or "I need to transition to post-quantum cryptography". Most people don't get to say words that are these cool.
 
 But I'm too high, too on-edge. It's like selfhosting in late 2026 comes with stimulants delivered directly to your veins.
 
@@ -108,6 +106,6 @@ So at the same time, my insomnia has flared up, I am taking moments to check my 
 
 # December 3rd, 2026? What about January 2027?
 
-I don't know what comes next. I update OpenSSH, LetsEncrypt, Caddy, and so forth? I tell my friends they need to update their phones?
+I don't know what comes next. I update OpenSSH, Let's Encrypt, Caddy, and so forth? I tell my friends they need to update their phones?
 
 The world is changing so fast. Maybe this is just what that "exponential curve" is supposed to feel like.
