@@ -130,7 +130,7 @@ But I am still left with *six* random passwords I need to memorize!
 
 I have difficulty memorizing long strings with random punctuation. One gets 4.70 bits-per-character for the set of lowercase characters, up to 5.17 if you add numbers, and up to 5.95 bits per character if you include capital letters. You need two symbols to make that a perfect 6.0.
 
-Further, though the idea of memorizing 72 random characters is scary, I still remember *Jingle Bells* and *The Declaration of Independence* and most of Hamlet's *To Be or Not To Be* soliloquy. Socrates famously rallied against writing, instead preferring people rely on their own memory. The oral tradition is what carried knowledge on, and music and poem is the way that was done.
+Further, though the idea of memorizing 72 random characters is scary, I still remember *Jingle Bells* and *The Declaration of Independence* and most of Hamlet's *To Be or Not To Be* soliloquy. Socrates famously railed against writing, instead preferring people rely on their own memory. The oral tradition is what carried knowledge on, and music and poetry are how that was done.
 
 So, I argue for memorizing *more* characters from a *limited* set by *writing a poem about it*. It helps if you happen to know other languages. This is something meant to get more entropy-per-memory-burden. It's not based in any actual research.
 
