@@ -7,6 +7,8 @@ description = "I'm making Demake86, a tiny free Metroidvania and homage to the o
 tags = ["post", "blog", "games", "demake86"]
 +++
 
+> **Update**: [Demake86 is out now!](@/posts/demake86.md)
+>
 > **TLDR** I'm making a free tiny Metroidvania as a very heavy homage to the original. It is very good and I am working very hard on it. It will release August 6th 2026, [check out details here on my other site](https://carrion.0xpossum.dev/demake86/).
 
 
