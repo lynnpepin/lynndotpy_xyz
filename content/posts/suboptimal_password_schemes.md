@@ -134,7 +134,7 @@ Further, though the idea of memorizing 72 random characters is scary, I still re
 
 So, I argue for memorizing *more* characters from a *limited* set by *writing a poem about it*. It helps if you happen to know other languages. This is something meant to get more entropy-per-memory-burden. It's not based in any actual research.
 
-But I'd say **just go with random words**. 1Password's [wordlist](https://github.com/1Password/spg/blob/master/testdata/agwordlist.txt) is 18325 words long, which comes out to about 14.16 bits per word. The average word is 6.2 characters long and the longest is 9, so even a password capped at a conservative 63 characters gets 99 bits of entropy at minimum with seven words.
+But I'd say **just go with random words**. 1Password's [wordlist](https://github.com/1Password/spg/blob/master/testdata/agwordlist.txt) is 18325 words long, which comes out to about 14.16 bits per word. The average word is 6.2 characters long and the longest is 8, so even a password capped at a conservative 63 characters (seven words plus separators) gets 99 bits of entropy at minimum with seven words.
 
 To memorize a long password the user will use every day, they can start by writing it down, and destroying one element each day as they commit each word to memory. How to commit something new to your memory is up to you to figure out.
 
