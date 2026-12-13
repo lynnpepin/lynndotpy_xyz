@@ -73,6 +73,25 @@ body {
   padding-right: env(safe-area-inset-right);
 }
 
+// "Skip to content": off-screen until it gets keyboard focus (the first Tab on a page), then a small
+// pill at the top left. The target is the .content wrapper (id="main-content", tabindex="-1").
+.skip-link {
+  position: absolute;
+  top: calc(env(safe-area-inset-top, 0px) + 8px);
+  left: calc(env(safe-area-inset-left, 0px) + 8px);
+  z-index: 1002;
+  padding: .35em .8em;
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  color: var(--link);
+  transform: translateY(calc(-100% - 16px - env(safe-area-inset-top, 0px)));
+
+  &:focus { transform: none; }
+}
+
+#main-content:focus { outline: none; }
+
 // Opaque strip behind the iOS status bar (notch / Dynamic Island) so content doesn't scroll
 // up underneath it. Zero height wherever there's no top safe-area inset (desktop, Android, older
 // iPhones). Same background as body, with the glow sized to the viewport so it lines up.

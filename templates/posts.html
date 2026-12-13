@@ -17,6 +17,7 @@
 </head>
 
 <body class="">
+<a class="skip-link" href="#main-content">Skip to content</a>
 <div class="container">
     {% block header %}
     <header class="header">
@@ -47,7 +48,7 @@
     </header>
     {% endblock header %}
 
-    <div class="content">
+    <div class="content" id="main-content" tabindex="-1">
         {% block content %}
         <div class="posts">
             {#- Intro blurb: the body of the rendered section's _index.md, on its first page only -#}

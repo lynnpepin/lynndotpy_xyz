@@ -94,6 +94,16 @@
     <meta property="og:site_name" content="{{ config.extra.og_site_name }}">
 {%- endif %}
     <meta property="og:url" content="{{ permalink | safe }}">
+{%- if page and page.date %}
+    <meta property="article:published_time" content="{{ page.date }}">
+{%- if page.updated %}
+    <meta property="article:modified_time" content="{{ page.updated }}">
+{%- endif %}
+    <meta property="article:author" content="{{ config.base_url | safe }}">
+{%- for tag in page.taxonomies.tags | default(value=[]) %}
+    <meta property="article:tag" content="{{ tag }}">
+{%- endfor %}
+{%- endif %}
 {% if og_image %}
     <meta property="og:image" content="{{ get_url(path=og_image, cachebust=true) }}">
     <meta name="twitter:image" content="{{ get_url(path=og_image, cachebust=true) }}">
@@ -114,3 +124,27 @@
     <meta name="twitter:title" content="{{ title }}">
     <meta property="twitter:domain" content="{{ config.base_url | replace(from="https://", to="") }}">
     <meta property="twitter:url" content="{{ permalink | safe }}">
+{#- Structured data for search engines: a BlogPosting for dated pages, a WebSite for the home page.
+    json_encode quotes and escapes each value; "</" is broken up so nothing can close the script tag. -#}
+{%- set ld_author = '{"@type":"Person","name":' ~ config.extra.author | json_encode ~ ',"url":' ~ config.base_url | json_encode ~ '}' %}
+{%- if page and page.date %}
+    {%- set ld = '{"@context":"https://schema.org","@type":"BlogPosting"'
+        ~ ',"headline":' ~ title | json_encode
+        ~ ',"description":' ~ description | json_encode
+        ~ ',"url":' ~ permalink | json_encode
+        ~ ',"mainEntityOfPage":' ~ permalink | json_encode
+        ~ ',"datePublished":' ~ page.date | json_encode %}
+    {%- if page.updated %}{% set ld = ld ~ ',"dateModified":' ~ page.updated | json_encode %}{% endif %}
+    {%- if og_image %}{% set ld = ld ~ ',"image":' ~ get_url(path=og_image, cachebust=true) | json_encode %}{% endif %}
+    {%- if page.taxonomies.tags %}{% set ld = ld ~ ',"keywords":' ~ page.taxonomies.tags | json_encode %}{% endif %}
+    {%- set ld = ld ~ ',"author":' ~ ld_author ~ '}' %}
+{%- elif current_path and current_path == "/" %}
+    {%- set ld = '{"@context":"https://schema.org","@type":"WebSite"'
+        ~ ',"name":' ~ config.extra.og_site_name | default(value=config.title) | json_encode
+        ~ ',"description":' ~ config.description | json_encode
+        ~ ',"url":' ~ config.base_url | json_encode
+        ~ ',"author":' ~ ld_author ~ '}' %}
+{%- endif %}
+{%- if ld %}
+    <script type="application/ld+json">{{ ld | replace(from="</", to="<\/") | safe }}</script>
+{%- endif %}

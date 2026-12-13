@@ -4,6 +4,10 @@
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+{%- if config.extra.author %}
+    <meta name="author" content="{{ config.extra.author }}">
+    <link rel="author" href="{{ config.base_url | safe }}">
+{%- endif %}
 {%- if current_url %}
     <link rel="canonical" href="{{ current_url | safe }}">
 {%- endif %}

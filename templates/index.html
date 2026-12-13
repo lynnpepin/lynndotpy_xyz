@@ -27,6 +27,7 @@
 </head>
 
 <body class="">
+<a class="skip-link" href="#main-content">Skip to content</a>
 <div class="container">
     {% block header %}
     <header class="header">
@@ -57,7 +58,7 @@
     </header>
     {% endblock header %}
 
-    <div class="content">
+    <div class="content" id="main-content" tabindex="-1">
         {% block content %}
         <div class="posts">
             <!-- This points `index.html` to `posts`, when pagination is not enabledi -->
