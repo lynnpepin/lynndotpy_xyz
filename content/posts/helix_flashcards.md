@@ -94,7 +94,7 @@ Copy this entire code block into any Obsidian note, then install and enable the 
 `<ctrl+w><s>`::: Split horizontally
 `<ctrl+w><v>`::: Split vertically
 `<ctrl+w><o>`::: Close to return to single window view
-`<ctrl+s>`::: Save space into jumplist
+`<ctrl+s>`::: Save selection into jumplist
 `<ctrl+o>`::: Jump "out" from last movement
 `<ctrl+i>`::: Jump "in" to next movement
 `:clipboard-yank`::: `:cy`; Yank to clipboard
