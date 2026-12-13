@@ -133,7 +133,7 @@ That's almost 100 lines of comments I'd have to remove manually! I was able to d
 - `x` selects the entire line, and
 - `d` deletes my selection.
 
-# p.p.s. Here's my regex flashcards too
+# p.p.s. Here are my regex flashcards too
 
 Thanks for reading this far :) Being good at regex was also super helpful. My regex flashcards helped me too. Flashcards are unreasonably effective.
 
