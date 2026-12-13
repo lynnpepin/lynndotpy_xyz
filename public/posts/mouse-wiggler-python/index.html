@@ -122,7 +122,7 @@
 
         <div class="post-content">
             <blockquote>
-<p><strong>tldr:</strong> I need a USB mouse wiggler and I want to make it myself. I used a spare <a rel="external" href="https://www.adafruit.com/product/4870">Adafruit Neopixel Trinkey</a> with CircuitPython to prototype a simple mouse wiggler, which can be enabled/disabled with a touch. Handling "wiggling" state and input required some debouncing code, which was the most complicated part. The whole <code>code.py</code> script is available at the end.</p>
+<p><strong>tldr:</strong> I need a USB mouse wiggler and I want to make it myself. I used a spare <a rel="external" href="https://www.adafruit.com/product/4870">Adafruit Neo Trinkey</a> with CircuitPython to prototype a simple mouse wiggler, which can be enabled/disabled with a touch. Handling "wiggling" state and input required some debouncing code, which was the most complicated part. The whole <code>code.py</code> script is available at the end.</p>
 <p>This is a prototype-- I've had a hankering to learn embedded Rust, and this is how I made a quick prototype with CircuitPython. <a rel="external" href="https://mastodon.social/@lynndotpy/112144884913215202">A picture and comments are on my Mastodon</a>.</p>
 </blockquote>
 <span id="continue-reading"></span>
@@ -159,7 +159,7 @@
 <li>Then I use <code>screen /dev/tty.usbmodem101</code> to connect to the REPL.</li>
 </ol>
 </li>
-<li>Iteratively implement the bits and pieces of work I need to do. During this process, I switch instead to <a rel="external" href="https://www.adafruit.com/product/4870">my Adafruit Neopixel Trinkey</a> with a USB A-to-C adapter.</li>
+<li>Iteratively implement the bits and pieces of work I need to do. During this process, I switch instead to <a rel="external" href="https://www.adafruit.com/product/4870">my Adafruit Neo Trinkey</a> with a USB A-to-C adapter.</li>
 </ol>
 <p>You can skip this section if you're already familiar-- the actual <code>code.py</code> you install onto the Trinkey is at the end.</p>
 </blockquote>
@@ -209,10 +209,10 @@
 <p>(Btw, my neopixel is indexed GRB, and even <code>[0,1,0]</code> of 255 is bright enough for me. <a rel="external" href="https://mastodon.social/@lynndotpy/112144884913215202">This is because these values control wattage and aren't normalized for perceived brightness</a>.)</p>
 <h2 id="prototype-priority-two-oh-wait-i-have-a-way-better-adafruit-devboard">Prototype priority two: Oh wait I have a way better Adafruit devboard</h2>
 <blockquote>
-<p><strong>tldr:</strong> I switched to <a rel="external" href="https://www.adafruit.com/product/4870">my Adafruit Neopixel Trinkey</a>. I needed to flash a different version of CircuitPython, and because this has four neopixels and not one, I have to push a 12-byte array and not a 3-byte array.</p>
+<p><strong>tldr:</strong> I switched to <a rel="external" href="https://www.adafruit.com/product/4870">my Adafruit Neo Trinkey</a>. I needed to flash a different version of CircuitPython, and because this has four neopixels and not one, I have to push a 12-byte array and not a 3-byte array.</p>
 </blockquote>
 <p>Like I said, I've bought a lot of Adafruit devboards over the years to bump my Raspberry Pis over to free shipping.</p>
-<p>It was at this point I realized <a rel="external" href="https://www.adafruit.com/product/4870">my Adafruit Neopixel Trinkey</a> was way more appropriate for this. It has four LEDs, so I write a twelve-byte bytearray.</p>
+<p>It was at this point I realized <a rel="external" href="https://www.adafruit.com/product/4870">my Adafruit Neo Trinkey</a> was way more appropriate for this. It has four LEDs, so I write a twelve-byte bytearray.</p>
 <p>A quick update to my grimoire:</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span style="color: #F97583;">import</span><span> board</span></span>
 <span class="giallo-l"><span style="color: #F97583;">from</span><span> neopixel_write</span><span style="color: #F97583;"> import</span><span> neopixel_write</span></span>

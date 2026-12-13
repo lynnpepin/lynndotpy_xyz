@@ -6,7 +6,7 @@ date = 2024-03-23
 tags = ["how-to", "project", "python", "circuitpython", "embedded"]
 +++
 
-> **tldr:** I need a USB mouse wiggler and I want to make it myself. I used a spare [Adafruit Neopixel Trinkey](https://www.adafruit.com/product/4870) with CircuitPython to prototype a simple mouse wiggler, which can be enabled/disabled with a touch. Handling "wiggling" state and input required some debouncing code, which was the most complicated part. The whole `code.py` script is available at the end.
+> **tldr:** I need a USB mouse wiggler and I want to make it myself. I used a spare [Adafruit Neo Trinkey](https://www.adafruit.com/product/4870) with CircuitPython to prototype a simple mouse wiggler, which can be enabled/disabled with a touch. Handling "wiggling" state and input required some debouncing code, which was the most complicated part. The whole `code.py` script is available at the end.
 >
 > This is a prototype-- I've had a hankering to learn embedded Rust, and this is how I made a quick prototype with CircuitPython. [A picture and comments are on my Mastodon](https://mastodon.social/@lynndotpy/112144884913215202).
 
@@ -45,7 +45,7 @@ This blog post will cover the prototype in CircuitPython.
 > 2. Start the CircuitPython REPL:
 >    1. From my terminal, use `ls /dev/tty.*` to find the name of the TTY ("shell") which exposes the CircuitPython REPL.
 >    2. Then I use `screen /dev/tty.usbmodem101` to connect to the REPL.
-> 3. Iteratively implement the bits and pieces of work I need to do. During this process, I switch instead to [my Adafruit Neopixel Trinkey](https://www.adafruit.com/product/4870) with a USB A-to-C adapter.
+> 3. Iteratively implement the bits and pieces of work I need to do. During this process, I switch instead to [my Adafruit Neo Trinkey](https://www.adafruit.com/product/4870) with a USB A-to-C adapter.
 >
 > You can skip this section if you're already familiar-- the actual `code.py` you install onto the Trinkey is at the end.
 
@@ -116,11 +116,11 @@ _led_red = lambda: neopixel_write(pin, bytearray([0,1,0]))
 
 ## Prototype priority two: Oh wait I have a way better Adafruit devboard
 
-> **tldr:** I switched to [my Adafruit Neopixel Trinkey](https://www.adafruit.com/product/4870). I needed to flash a different version of CircuitPython, and because this has four neopixels and not one, I have to push a 12-byte array and not a 3-byte array.
+> **tldr:** I switched to [my Adafruit Neo Trinkey](https://www.adafruit.com/product/4870). I needed to flash a different version of CircuitPython, and because this has four neopixels and not one, I have to push a 12-byte array and not a 3-byte array.
 
 Like I said, I've bought a lot of Adafruit devboards over the years to bump my Raspberry Pis over to free shipping.
 
-It was at this point I realized [my Adafruit Neopixel Trinkey](https://www.adafruit.com/product/4870) was way more appropriate for this. It has four LEDs, so I write a twelve-byte bytearray.
+It was at this point I realized [my Adafruit Neo Trinkey](https://www.adafruit.com/product/4870) was way more appropriate for this. It has four LEDs, so I write a twelve-byte bytearray.
 
 A quick update to my grimoire:
 
