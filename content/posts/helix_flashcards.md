@@ -56,7 +56,7 @@ Copy this entire code block into any Obsidian note, then install and enable the 
 `t`::: Search and select forward to character; exclusive
 `T`::: Search and select backward to character; exclusive
 `/`::: Search forward
-`n`, `N`-  Cycle matches
+`n`, `N`::: Cycle matches
 `?`::: Search backwards
 `%`::: Select entire document
 `c`::: change selection (equivalent to `di`)
