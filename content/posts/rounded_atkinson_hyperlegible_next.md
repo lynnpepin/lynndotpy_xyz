@@ -1,6 +1,7 @@
 +++
 title = "Introducing a variation on a typeface: Atkinson Hyperlegible Next Rounded"
 date = 2026-12-11
+description = "Updating the style for my site, I wanted a hyperspecific font: A rounded Atkinson Hyperlegible. Some details here"
 
 [taxonomies]
 tags = ["post", "project"]
