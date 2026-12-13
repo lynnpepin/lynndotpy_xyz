@@ -2,7 +2,8 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-# Update posts
+# Update link-preview images (static/img/og/), then posts
+python3 tools/og_image.py
 zola build
 
 # Get commit message and push

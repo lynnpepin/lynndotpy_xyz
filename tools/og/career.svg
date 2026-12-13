@@ -28,7 +28,7 @@ text { font-family: "Atkinson Round", sans-serif; }
 <text x="80" font-size="46" font-weight="700" word-spacing="38" y="268" fill="#1C1B1A" fill-opacity="0.11"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
 <text x="80" font-size="46" font-weight="700" word-spacing="38" y="272" fill="#FFFCF0" fill-opacity="0.74"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan>career</tspan></text>
 <text x="80" font-size="46" font-weight="700" word-spacing="38" y="270" fill="#1C6C66"><tspan>archive</tspan> <tspan>about</tspan> <tspan>projects</tspan> <tspan fill="#AF3029">career</tspan></text>
-<text x="80" font-size="42" font-weight="400"  y="348" fill="#1C1B1A" fill-opacity="0.05">(Software and AI research and all that jazz)</text>
-<text x="80" font-size="42" font-weight="400"  y="352" fill="#FFFCF0" fill-opacity="0.5">(Software and AI research and all that jazz)</text>
-<text x="80" font-size="42" font-weight="400"  y="350" fill="#100F0F">(Software and AI research and all that jazz)</text>
+<text x="80" font-size="42" font-weight="400"  y="348" fill="#1C1B1A" fill-opacity="0.05">Software and AI research and all that jazz</text>
+<text x="80" font-size="42" font-weight="400"  y="352" fill="#FFFCF0" fill-opacity="0.5">Software and AI research and all that jazz</text>
+<text x="80" font-size="42" font-weight="400"  y="350" fill="#100F0F">Software and AI research and all that jazz</text>
 </svg>

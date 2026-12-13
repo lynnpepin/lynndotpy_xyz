@@ -12,7 +12,7 @@ SVGs embed the site's fonts and are rendered at 1200x630 with headless Firefox
 (headless Chromium hangs here), then saved as JPEG by ImageMagick. A card is only
 re-rendered when its SVG changed or its JPEG is missing.
 
-Run it before `zola build`. Needs: zola, Firefox, ImageMagick, fontTools.
+Run it before `zola build` (update_and_push.sh does). Needs: zola, Firefox, ImageMagick, fontTools.
 Usage: python3 tools/og_image.py [path-to-firefox-binary]
 """
 import base64
@@ -34,11 +34,11 @@ BROWSER = sys.argv[1] if len(sys.argv) > 1 else "/Applications/Firefox.app/Conte
 
 # name -> (highlighted menu item or None, subtitle)
 CARDS = {
-    "default": (None, "(Lynn Pepin’s personal webpage)"),
-    "archive": ("archive", "(All my posts)"),
-    "about": ("about", "(About Lynn)"),
-    "projects": ("projects", "(Videogames, iOS keyboards, art, and more, oh my)"),
-    "career": ("career", "(Software and AI research and all that jazz)"),
+    "default": (None, "Lynn Pepin’s personal webpage"),
+    "archive": ("archive", "All my posts"),
+    "about": ("about", "About Lynn"),
+    "projects": ("projects", "Videogames, iOS keyboards, art, and more, oh my"),
+    "career": ("career", "Software and AI research and all that jazz"),
 }
 MENU = ["archive", "about", "projects", "career"]
 
