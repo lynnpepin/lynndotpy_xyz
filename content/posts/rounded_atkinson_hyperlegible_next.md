@@ -4,7 +4,7 @@ date = 2026-12-11
 description = "Updating the style for my site, I wanted a hyperspecific font: A rounded Atkinson Hyperlegible. Some details here"
 
 [taxonomies]
-tags = ["post", "project"]
+tags = ["post", "project", "web"]
 +++
 
 I took the excellent [Atkinson Hyperlegible Next](https://en.wikipedia.org/wiki/Atkinson_Hyperlegible) font from [the Braille Institute](https://www.brailleinstitute.org/freefont/) and used a script to round its corners to make it more like [Nunito](https://fonts.adobe.com/fonts/nunito). As of this post, I use this new typeface everywhere on this site.
