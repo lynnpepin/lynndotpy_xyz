@@ -59,7 +59,7 @@ But that requires a hefty memory! What if people could only memorize 36 characte
 
 Let's assume they can still only remember $N=36$ random characters worth of entropy, or about 240 bits. This lets us account for entropy in the form of [random words](https://xkcd.com/936/) or random characters alike.
 
-**Just memorizing passwords** is difficult to recommend. What if you *also* need to memorize, say, passwords for your work phone and laptop? And for a volunteer phone and laptop? Bank pins? What if you have a bad memory *and* you need to stretch it for a dozen devices?
+**Just memorizing passwords** is difficult to recommend. What if you *also* need to memorize, say, passwords for your work phone and laptop? And for a volunteer phone and laptop? Bank PINs? What if you have a bad memory *and* you need to stretch it for a dozen devices?
 
 # "Deriving passwords" lets you get extra entropy 'for free' without burdening your memory. But you can lose most of that entropy with just one leak.
 
@@ -116,7 +116,7 @@ The problem is as follows:
 
 I, personally, have to memorize passwords for two phones, a laptop, a desktop (decryption key _and_ sudo), my servers, and (formerly) a work laptop.
 
-For my phones, one is a "throwaway" phone and only has a long pin. My primary phone also has a long pin. Both of which are protected by hardware modules which make it difficult to brute-force the password. For my work laptop, it demanded a new password every few months, so my password was unique and weak.
+For my phones, one is a "throwaway" phone and only has a long PIN. My primary phone also has a long PIN. Both of which are protected by hardware modules which make it difficult to brute-force the password. For my work laptop, it demanded a new password every few months, so my password was unique and weak.
 
 But I am still left with *six* random passwords I need to memorize!
 
