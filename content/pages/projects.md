@@ -80,7 +80,7 @@ In 2026, Reso hit v0.1.0, with an algorithmic improvement to circuit-design ergo
 
 # DIY static-site-generator
 
-[My old blog engine](https://github.com/lynnpepin/diy-static-site-generator), 2020-2023, Python, HTML, CSS. Using Pandoc for the real work, this was a quick-and-dirty static site generator! I started this in 2020 to learn basic web design. I like to think I made a minimal, lightweight, and nice looking static site. :) I've since moved this blog to Zola.
+[My old blog engine](https://github.com/lynnpepin/diy-static-site-generator), 2020-2023, Python, HTML, CSS. Using Pandoc for the markdown-to-html heavy lifting, this was a quick-and-dirty static site generator! I started this in 2020 to learn basic web design. I like to think I made a minimal, lightweight, and nice looking static site. :) I've since moved this blog to Zola.
 
 </div>
 
