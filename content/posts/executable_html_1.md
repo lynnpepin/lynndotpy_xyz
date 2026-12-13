@@ -1,6 +1,7 @@
 +++
 title = "Before I write my markdown-tag preprocessor, I want to create a new standard for distributing software tools: The executable .html"
 date  = 2026-09-25
+description = "Before I write a Markdown preprocessor for my blog, I want to make single-file HTML tools runnable from the terminal, with one specification for GUI, TUI, and CLI. Deets inside the post"
 
 [taxonomies]
 tags  = ["project", "rust", "web"]
