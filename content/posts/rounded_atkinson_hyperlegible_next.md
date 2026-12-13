@@ -33,7 +33,7 @@ In 2008, I adopted a small caps "architectural lettering" handwriting style, esc
 
 So, the [2011 OpenDyslexic font](https://en.wikipedia.org/wiki/OpenDyslexic) intrigued me, but... I just *don't like the font*. It strikes a funner tone than I'd like to give off and I personally find it harder to read. I respect its creator, [Abbie Gonzalez](https://abbiegonzalez.com/), very much, and she uses it on her site to good effect. But it simply isn't for me.
 
-So, [when Atkinson Hyperlegible Next](https://en.wikipedia.org/wiki/Atkinson_Hyperlegible) hit in 2025, I was excited. It was ugly in all the *right ways*. The number 0 has that lovely diagonal, the letter I gets its distinguishing serifs, etc. I have no respect for typeface conventions when they sacrifice legibility, and I'm happy Atkinson Hyperlegible doesn't either.
+So, when [Atkinson Hyperlegible Next](https://en.wikipedia.org/wiki/Atkinson_Hyperlegible) hit in 2025, I was excited. It was ugly in all the *right ways*. The number 0 has that lovely diagonal, the letter I gets its distinguishing serifs, etc. I have no respect for typeface conventions when they sacrifice legibility, and I'm happy Atkinson Hyperlegible doesn't either.
 
 But...
 
