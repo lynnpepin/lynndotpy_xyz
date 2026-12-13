@@ -1,6 +1,7 @@
 +++
 title = "Discord is dying, Stoat looks like the replacement we need"
 date = 2026-02-11
+description = "Discord's ID requirement is motivating a move to alternatives. I compare them in this post and a clear winner comes out on top: Stoat"
 
 [taxonomies]
 tags = ["post", "internet", "discord"]
