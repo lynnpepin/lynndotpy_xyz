@@ -24,7 +24,7 @@ lynn pepin ❖ 1996 ❖ based in Connecticut
 | email        | <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#108;&#121;&#110;&#110;&#64;&#108;&#121;&#110;&#110;&#100;&#111;&#116;&#112;&#121;&#46;&#100;&#101;&#118;">lynn<!---->&#64;<!---->lynndotpy<!---->&#46;<!---->dev</a> |
 | mastodon     | [lynndotpy@mastodon.social](https://mastodon.social/@lynndotpy)                                                                                                                                                                     |
 | git origin   | [github.com/lynnpepin](https://github.com/lynnpepin/)                                                                                                                                                                               |
-| last updated | *2026, December 11th*.                                                                                                                                                                                                              |
+| last updated | *2026, December 12th*.                                                                                                                                                                                                              |
 
 
 Researcher in artificial intelligence, with interests in cybersecurity and connected autonomous vehicles. Software engineer with an emphasis on the "engineer" part, data scientist with an emphasis on the "science" part.
