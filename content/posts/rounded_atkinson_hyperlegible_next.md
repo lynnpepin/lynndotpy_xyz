@@ -28,7 +28,7 @@ In my writing, I am inspired by dyslexia-friendly style guides. In the early 201
 
 Bullet-point everything and Table-of-Contents-as-summary aren't suitable for short-form text like this, though. And such a writing style makes writing look more like slop. But I digress. The point is that I am always looking to make writing *more legible and easy-to-read*.
 
-In 2008, I adopted a smallcaps "architectural lettering" handwriting style, eschewing my cursive education as soon as I could. Lettering and typefaces are an easy place to improve on readability "for free".
+In 2008, I adopted a small caps "architectural lettering" handwriting style, eschewing my cursive education as soon as I could. Lettering and typefaces are an easy place to improve on readability "for free".
 
 So, the [2011 OpenDyslexic font](https://en.wikipedia.org/wiki/OpenDyslexic) intrigued me, but... I just *don't like the font*. It strikes a funner tone than I'd like to give off and I personally find it harder to read. I respect its creator, [Abbie Gonzalez](https://abbiegonzalez.com/), very much, and she uses it on her site to good effect. But it simply isn't for me.
 
@@ -43,9 +43,9 @@ I *really* like two things:
 
 These work especially well together. Letterpressed ink is stamped by metal into the soft flesh of heavy paper, which naturally rebounds a bit, curving it. The rounded typeface better implies a letterpressed effect. And at high resolutions this effect simply _looks_ better without sharp angles which might break the illusion.
 
-So... My dream font then was a rounded variant of Atkinson Hyperlegible Next. I tried my hand at this, and it promptly and permanently went on my back-burner TODO list. I simply could not do it. You won't be surprised to learn this was a "throw an LLM at it and see if it works" task. Sorry to my never-AI friends. My preferred LLM service did this better than I ever could and I'm *very* happy with the result.
+So... my dream font then was a rounded variant of Atkinson Hyperlegible Next. I tried my hand at this, and it promptly and permanently went on my back-burner TODO list. I simply could not do it. You won't be surprised to learn this was a "throw an LLM at it and see if it works" task. Sorry to my never-AI friends. My preferred LLM service did this better than I ever could and I'm *very* happy with the result.
 
-The script it generated to convert the fonts is [`roundfont.py`](https://github.com/lynnpepin/lynndotpy_xyz/blob/main/tools/roundfont.py). 
+The script it generated to convert the fonts is [`roundfont.py`](https://github.com/lynnpepin/lynndotpy_xyz/blob/main/tools/roundfont.py).
 
 In keeping with the original license, both fonts are licensed under the [SIL Open Font License 1.1](/fonts/atkinson-round/OFL.txt).
 
