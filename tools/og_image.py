@@ -42,31 +42,31 @@ BROWSER = sys.argv[1] if len(sys.argv) > 1 else "/Applications/Firefox.app/Conte
 
 MENU = ["archive", "about", "projects", "career"]
 
-DEFAULT_SUBTITLE = ("Lynn Pepin’s personal webpage: Posts, projects, professional experience, "
-                    "publication history, and post.")
+DEFAULT_SUBTITLE = "Lynn Pepin’s personal webpage"  # set in italics
 
 # Rich text is a list of (text, style) runs; see STYLES.
 SEP = (" ◆ ", "sep")
+# "~" marks a hyphenation point (see wrap_rich); real hyphens are break points too.
 PROJECTS = [
-    ("Demake86", "title"), (", Godot, free homage Metroidvania", "text"), SEP,
-    ("JoeysBoard", "title"), (", simple and powerful iOS keyboard", "text"), SEP,
-    ("Reso", "title"), (", graphical logic-circuit language and simulator", "text"), SEP,
-    ("Cara", "title"), (" digital art gallery", "text"), SEP,
-    ("diy-ssg", "title"), (", static-site generator script", "text"), SEP,
-    ("Apocalypse Sirens", "title"), (" FOSS trading card game", "text"), SEP,
-    ("Arbitration opt-out templates", "title"), SEP,
-    ("Cellular automata experiments", "title"), (" brainbow and rgb-life", "text"), SEP,
-    ("5095", "title"), (": networked particle swarm and visualization", "text"), SEP,
-    ("Godot shader", "title"), (" rolling-log a-la Animal Crossing", "text"), SEP,
-    ("Open source", "title"), (" contributions", "text"), SEP,
-    ("Cybersecurity", "title"), (" presentations and workshops", "text"), SEP,
-    ("Postmill", "title"), (" system administration and misc contributions", "text"),
+    ("Demake86", "title"), (", Godot, free ho~mage Metroid~vania", "text"), SEP,
+    ("Joeys~Board", "title"), (", sim~ple and pow~er~ful iOS key~board", "text"), SEP,
+    ("Reso", "title"), (", graph~i~cal logic-cir~cuit lan~guage and sim~u~la~tor", "text"), SEP,
+    ("Cara", "title"), (" dig~i~tal art gal~lery", "text"), SEP,
+    ("diy-ssg", "title"), (", static-site gen~er~a~tor script", "text"), SEP,
+    ("Apoc~a~lypse Si~rens", "title"), (" FOSS trad~ing card game", "text"), SEP,
+    ("Ar~bi~tra~tion opt-out tem~plates", "title"), SEP,
+    ("Cel~lu~lar au~tom~a~ta ex~per~i~ments", "title"), (" brain~bow and rgb-life", "text"), SEP,
+    ("5095", "title"), (": net~worked par~ti~cle swarm and vi~su~al~iza~tion", "text"), SEP,
+    ("Godot sha~der", "title"), (" rolling-log a-la An~i~mal Cross~ing", "text"), SEP,
+    ("Open source", "title"), (" con~tri~bu~tions", "text"), SEP,
+    ("Cy~ber~se~cu~ri~ty", "title"), (" pre~sen~ta~tions and work~shops", "text"), SEP,
+    ("Post~mill", "title"), (" sys~tem ad~min~is~tra~tion and misc con~tri~bu~tions", "text"),
 ]
 CAREER_TEXT = [
     ("A brief accounting of Lynn Pepin’s professional career. Click for my ", "text"),
-    ("professional timeline", "strong"),
+    ("professional timeline", "title"),
     (", as well as my ", "text"),
-    ("academic research and publications", "strong"),
+    ("academic research and publications", "title"),
     (" in artificial intelligence with applications in cybersecurity, cyber-physical systems, "
      "and connected autonomous vehicles", "text"),
 ]
@@ -98,6 +98,8 @@ FONT_CSS = f"""@font-face {{ font-family: "Atkinson Round"; font-weight: 400;
 @font-face {{ font-family: "Atkinson Round"; font-weight: 700;
   src: url(data:font/woff2;base64,{font_b64("AtkinsonRound-Bold.woff2")}) format("woff2"); }}
 text {{ font-family: "Atkinson Round", sans-serif; }}"""
+ITALIC_CSS = f"""@font-face {{ font-family: "Atkinson Round"; font-weight: 400; font-style: italic;
+  src: url(data:font/woff2;base64,{font_b64("AtkinsonRound-Italic.woff2")}) format("woff2"); }}"""
 
 
 # --- Text measuring and wrapping (advance widths from the full .ttf builds) ---
@@ -120,6 +122,7 @@ class Metrics:
 
 REGULAR = Metrics(FONTS / "AtkinsonRound-Regular.ttf")
 BOLD = Metrics(FONTS / "AtkinsonRound-Bold.ttf")
+ITALIC = Metrics(FONTS / "AtkinsonRound-Italic.ttf")
 
 # style -> (metrics, font-weight, fill)
 STYLES = {
@@ -158,10 +161,13 @@ def wrap(text, metrics, size, max_lines, width=TEXT_W):
 
 
 def wrap_rich(runs, size, max_lines, width=TEXT_W):
-    """Word-wrap styled runs. Returns lines, each a list of (text, style) pieces.
+    """Word-wrap styled runs. Returns (spans, is_last) per line, where spans is a
+    list of (text, style) and is_last marks the final line of the text.
 
     Pieces not preceded by whitespace (like the comma after a bold title) stay
-    on the same line as the piece before them. Lines past max_lines are dropped.
+    on the same line as the piece before them. A word may also break after a
+    real hyphen, or at a "~" (a hand-placed hyphenation point, shown as "-" when
+    the line breaks there and dropped otherwise). Lines past max_lines are dropped.
     """
     # Split into pieces: (text, style, space_before)
     pieces = []
@@ -185,31 +191,54 @@ def wrap_rich(runs, size, max_lines, width=TEXT_W):
             metrics = STYLES[style][0]
             if space and (i or leading_space):
                 w += metrics.width(" ", size)
-            w += metrics.width(text, size)
+            w += metrics.width(text.replace("~", ""), size)
         return w
+
+    def split_unit(unit, room, leading_space):
+        """Break unit at its last hyphenation point that fits in room, or None."""
+        best = None
+        for i, (text, style, space) in enumerate(unit):
+            for j in range(1, len(text)):
+                if text[j - 1] == "~":
+                    head, tail = text[:j - 1] + "-", text[j:]
+                elif text[j - 1] == "-":
+                    head, tail = text[:j], text[j:]
+                else:
+                    continue
+                if len(head.replace("~", "").rstrip("-")) < 2 or len(tail.replace("~", "")) < 2:
+                    continue
+                prefix = unit[:i] + [(head, style, space)]
+                if unit_width(prefix, leading_space) <= room:
+                    best = (prefix, [(tail, style, False)] + unit[i + 1:])
+        return best
 
     lines, line, line_w = [], [], 0
     for unit in units:
-        w = unit_width(unit, bool(line))
-        if line and line_w + w > width:
+        while True:
+            w = unit_width(unit, bool(line))
+            if not line or line_w + w <= width:
+                line.extend(unit)
+                line_w += w
+                break
+            split = split_unit(unit, width - line_w, True)
+            if split:
+                line.extend(split[0])
+                unit = split[1]
             lines.append(line)
             line, line_w = [], 0
-            w = unit_width(unit, False)
-        line.extend(unit)
-        line_w += w
     if line:
         lines.append(line)
     # Merge pieces into (text, style) spans, dropping the space at each line start
     out = []
-    for line in lines[:max_lines]:
+    for n, line in enumerate(lines[:max_lines]):
         spans = []
         for i, (text, style, space) in enumerate(line):
-            text = (" " if space and i else "") + text
+            text = (" " if space and i else "") + text.replace("~", "")
             if spans and spans[-1][1] == style:
                 spans[-1] = (spans[-1][0] + text, style)
             else:
                 spans.append((text, style))
-        out.append(spans)
+        out.append((spans, n == len(lines) - 1))
     return out
 
 
@@ -232,8 +261,20 @@ def embossed(content, y, size, weight, fill, d, hi, lo, extra="", x=X):
     )
 
 
-def rich_line(spans, y, size):
-    """One line of styled spans, with the body-text letterpress."""
+def rich_line(spans, y, size, justify=False):
+    """One line of styled spans, with the body-text letterpress.
+
+    justify stretches the line to the full text width: word spacing takes up the
+    slack, and textLength corrects what the (kerning-blind) measuring missed.
+    """
+    extra = 'xml:space="preserve"'
+    if justify:
+        natural = sum(STYLES[style][0].width(text, size) for text, style in spans)
+        spaces = sum(text.count(" ") for text, _ in spans)
+        if spaces:
+            extra += (f' word-spacing="{(TEXT_W - natural) / spaces:.2f}"'
+                      f' textLength="{TEXT_W}" lengthAdjust="spacing"')
+
     def content(colored):
         out = []
         for text, style in spans:
@@ -241,7 +282,7 @@ def rich_line(spans, y, size):
             fill_attr = f' fill="{fill}"' if colored else ""
             out.append(f'<tspan font-weight="{weight}"{fill_attr}>{html.escape(text)}</tspan>')
         return "".join(out)
-    return embossed(content, y, size, 400, BLACK, 2, .5, .05, 'xml:space="preserve"')
+    return embossed(content, y, size, 400, BLACK, 2, .5, .05, extra)
 
 
 def logo(y, size):
@@ -267,11 +308,12 @@ def faded(content, top, end=H - 24):
 """
 
 
-def svg_doc(body):
+def svg_doc(body, italic=False):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
 <defs>
 <style>
 {FONT_CSS}
+{ITALIC_CSS if italic else ""}
 </style>
 <!-- The page background: two soft glows, orange top-left and cyan bottom-right -->
 <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse"
@@ -309,9 +351,10 @@ def default_card():
         return " ".join(f"<tspan>{item}</tspan>" for item in MENU)
     out = [logo(180, 112),
            embossed(menu, 270, 46, 700, LINK, 2, .74, .11, 'word-spacing="38"')]
-    for i, line in enumerate(wrap(DEFAULT_SUBTITLE, REGULAR, 40, 3)):
-        out.append(embossed(html.escape(line), 350 + i * 54, 40, 400, BLACK, 2, .5, .05))
-    return svg_doc("".join(out))
+    for i, line in enumerate(wrap(DEFAULT_SUBTITLE, ITALIC, 40, 3)):
+        out.append(embossed(html.escape(line), 350 + i * 54, 40, 400, BLACK, 2, .5, .05,
+                            'font-style="italic"'))
+    return svg_doc("".join(out), italic=True)
 
 
 def page_card(title, body):
@@ -342,13 +385,15 @@ def list_card(title, rows):
     return page_card(title, body)
 
 
-def rich_card(title, runs, size, step, fade):
+def rich_card(title, runs, size, step, fade, justify=False):
     """Rich text under a headline. With fade, it runs off the bottom edge as it fades,
-    as if the list kept going."""
+    as if the list kept going. With justify, every line but the last is set flush
+    to both margins."""
     def body(y):
         bottom = H + step if fade else H - 30
         lines = wrap_rich(runs, size, max(1, int((bottom - y) // step) + 1))
-        out = "".join(rich_line(spans, y + i * step, size) for i, spans in enumerate(lines))
+        out = "".join(rich_line(spans, y + i * step, size, justify and not last)
+                      for i, (spans, last) in enumerate(lines))
         return faded(out, HEAD_Y + 60, end=H + 50) if fade else out
     return page_card(title, body)
 
@@ -564,7 +609,7 @@ def main():
             "archive": list_card("Archive", archive),
             "posts": list_card("posts", archive),
             "about": text_card("about lynn", plain_math(" ".join(about.blocks))),
-            "projects": rich_card("lynn’s projects", PROJECTS, 34, 50, fade=True),
+            "projects": rich_card("lynn’s projects", PROJECTS, 34, 50, fade=True, justify=True),
             "career": rich_card("lynn’s career", CAREER_TEXT, 34, 50, fade=False),
         }
         jobs = [(SVG_DIR / f"{n}.svg", JPG_DIR / f"{n}.jpg", svg) for n, svg in cards.items()]
