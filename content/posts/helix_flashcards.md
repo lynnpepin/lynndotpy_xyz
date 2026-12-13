@@ -127,7 +127,7 @@ When I added these flashcards here, they came with Spaced Repetition's tracking 
 That's almost 100 lines of comments I'd have to remove manually! I was able to do so with the commands `%` `s` `^<!--` `<enter>` `x` `d`, which turned the edit from a three-minute-thing into a one-second-thing. This sequence of commands:
 
 - `%` selects the entire document (this post!)
-- `s` enters "selection mode", so I can search within my selection.
+- `s` selects regex matches within my selection.
 - `^<!--SR` is regex, which searches within my selection for any lines starting with `<!--`. The `^` is important regex for "start of line".
 - `<enter>` confirms my selection, splitting into a separate cursor on each matching line.
 - `x` selects the entire line, and

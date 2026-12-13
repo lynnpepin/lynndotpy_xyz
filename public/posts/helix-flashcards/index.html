@@ -222,7 +222,7 @@
 <p>That's almost 100 lines of comments I'd have to remove manually! I was able to do so with the commands <code>%</code> <code>s</code> <code>^&lt;!--</code> <code>&lt;enter&gt;</code> <code>x</code> <code>d</code>, which turned the edit from a three-minute-thing into a one-second-thing. This sequence of commands:</p>
 <ul>
 <li><code>%</code> selects the entire document (this post!)</li>
-<li><code>s</code> enters "selection mode", so I can search within my selection.</li>
+<li><code>s</code> selects regex matches within my selection.</li>
 <li><code>^&lt;!--SR</code> is regex, which searches within my selection for any lines starting with <code>&lt;!--</code>. The <code>^</code> is important regex for "start of line".</li>
 <li><code>&lt;enter&gt;</code> confirms my selection, splitting into a separate cursor on each matching line.</li>
 <li><code>x</code> selects the entire line, and</li>
