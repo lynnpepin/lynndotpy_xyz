@@ -35,7 +35,7 @@ A good alternative should be:
 
 1. **Open source**, both so we can jump ship if things turn to shit, but also so we can *look at the code*. This is increasingly important in an era of vibe coding. You can **assume anything proprietary is vibe coded**.
 
-2. **Not vibe coded**. There's a difference between code that was created in part using LLMs, and someone lazily asking a chatbot to change a feature. Lots of bad software is being made by vibe coding, and some of them are crazy people who believe vibe-coding is a way to birth God. That's, uh,
+2. **Not vibe coded**. There's a difference between code that was created in part using LLMs, and someone lazily asking a chatbot to change a feature. Lots of bad software is being made by vibe coding, and some of them are crazy people who believe vibe-coding is a way to birth God. That's, uh, not promising.
 
 3. **LLM guidelines that emphasize transparency and quality**. As I'll argue later, *LLM generated code is everywhere now*. There is no way to discern LLM generated code from human generated code, and the only option is to **hold code to a high standard in review**. A contribution policy can never ban LLM generated code, it can only ban people from disclosing when they use LLM generated code. In the interest of quality and transparency, Forgejo's [AI Agreement](https://codeberg.org/forgejo/governance/src/branch/main/AIAgreement.md) is a reasonable one.
 
