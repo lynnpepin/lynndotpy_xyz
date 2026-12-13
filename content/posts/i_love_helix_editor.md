@@ -30,7 +30,7 @@ But, my Vim-curiosity remained. "Try [Neovim](https://neovim.io/)," I was told. 
 
 So, as the story goes, I was stuck with VS Code. It felt like the natural extension of Atom. But VS Code is a Microsoft product, and for decades of reasons, my trust in Microsoft remains low. Watching VS Code's insidious influence grow over the years, spreading through novice and senior developers alike, was a bit existentially concerning! It's bad enough that Microsoft controls GitHub, now they want to control every developer's dev environment too? Have we learned nothing from the years? Now we're stuck with the whole "steal every developer's code and convince orgs they need Copilot in order to keep up" thing.
 
-Ideological reasons aside, with VS Code's slow startup and me being constantly in the terminal, I figured it was time to find greater pastures.
+Ideological reasons aside, with VS Code's slow startup and me being constantly in the terminal, I figured it was time to find greener pastures.
 
 I had been toying with Rust off and on since 2016, but it wasn't until early 2022 [with my "linear time sorting"](https://lynndotpy.dev/posts/linear-sorting/) experiments that I discovered `cargo`. (I had been using `rustc` manually all the time prior!) I fell in love with `cargo` in many ways, but especially as a package manager (`cargo install` my beloved), and later in 2022, I fell in love with the Go project [`caddy`](https://caddyserver.com/) as a web-server. That's when I realized a pretty powerful feature both Rust and Go share: They're both (mostly) statically linked (with only a reliance on libc by default).
 
