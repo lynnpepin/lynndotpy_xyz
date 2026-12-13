@@ -2,6 +2,9 @@
 title = "lynn's projects"
 path = "projects"
 aliases = ["/work/", "/projects.html/"]
+
+[extra]
+og_image = "img/og/projects.jpg"
 +++
 
 

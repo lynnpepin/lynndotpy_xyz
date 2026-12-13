@@ -6,4 +6,6 @@ template = "archive.html"
 #paginate_by = 2
 #sort_by = "date"
 
+[extra]
+og_image = "img/og/archive.jpg"
 +++

@@ -1,6 +1,9 @@
 +++
 title = "lynn's career"
 path = "career"
+
+[extra]
+og_image = "img/og/career.jpg"
 +++
 
 I've been working in a professional capacity since 2015, as a STEM tutor, a PhD student researcher in artificial intelligence and cybersecurity, a GPU server system administrator for my lab, and a full-stack software engineer.
