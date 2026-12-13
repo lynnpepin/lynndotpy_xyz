@@ -7,64 +7,64 @@ tags = ["how-to", "project", "python", "circuitpython", "embedded"]
 +++
 
 > **tldr:** I need a USB mouse wiggler and I want to make it myself. I used a spare [Adafruit Neopixel Trinkey](https://www.adafruit.com/product/4870) with CircuitPython to prototype a simple mouse wiggler, which can be enabled/disabled with a touch. Handling "wiggling" state and input required some debouncing code, which was the most complicated part. The whole `code.py` script is available at the end.
-> 
-> This is a prototype-- I've had a hankering to learn embedded rust, and this is how I made a quick prototype with CircuitPython. [A picture and comments are on my Mastodon](https://mastodon.social/@lynndotpy/112144884913215202). 
+>
+> This is a prototype-- I've had a hankering to learn embedded Rust, and this is how I made a quick prototype with CircuitPython. [A picture and comments are on my Mastodon](https://mastodon.social/@lynndotpy/112144884913215202).
 
 <!-- more -->
 ---
 
 # Life's hard with two laptops that are eager to nap...
 
-> **tldr:** My employer enforces a 10-minute screen shutoff, but I have the atypical case of juggling two laptops which I often have to switch between I dug into my microcontroller reserves with the goal of making a USB mouse wiggler that I can keep active while I am at my desk.
+> **tldr:** My employer enforces a 10-minute screen shutoff, but I have the atypical case of juggling two laptops which I often have to switch between. I dug into my microcontroller reserves with the goal of making a USB mouse wiggler that I can keep active while I am at my desk.
 
-In my day job, I have a problem: I have two laptops, a Mac and a Windows machine, both of which have a mandatory 5-minute screen timeouts.
+In my day job, I have a problem: I have two laptops, a Mac and a Windows machine, both of which have a mandatory 5-minute screen timeout.
 
-I often find myself swapping between both laptops, working on one for a bit, while the other locks. So, I am punished by these screen timeouts, even while sitting infront of both latpops! Logging in several times an hour is laborious and breaks my flow-state, and extended sleep turns off network-connections.
+I often find myself swapping between both laptops, working on one for a bit, while the other locks. So, I am punished by these screen timeouts, even while sitting in front of both laptops! Logging in several times an hour is laborious and breaks my flow-state, and extended sleep turns off network connections.
 
 I've heard of "USB mouse wigglers" as the solution to this, but I can't just *trust* that these won't do something nefarious while it's at it. So, I decided to create one myself. [I am sure I will not regret this.](https://xkcd.com/196/)
 
 My requirements are:
 
-1. A microcontroller (like the PiPico) I can connect via USB C.
+1. A microcontroller (like the Pi Pico) I can connect via USB C.
 2. An integrated button to enable / disable the functionality, and
 3. an LED indicator of whether the functionality is enabled or not.
 
-Over the years, I've purchased many Raspberry Pi's from Adafruit, and many microcontrollers to bring myself over the "free shipping" bump. The [Adafruit Feather RP2040](https://learn.adafruit.com/adafruit-feather-rp2040-pico/overview) with an [USB-C to USB-C adapter](https://www.adafruit.com/product/5328) looked like just the thing I need.
+Over the years, I've purchased many Raspberry Pis from Adafruit, and many microcontrollers to bring myself over the "free shipping" bump. The [Adafruit Feather RP2040](https://learn.adafruit.com/adafruit-feather-rp2040-pico/overview) with a [USB-C to USB-C adapter](https://www.adafruit.com/product/5328) looked like just the thing I need.
 
-This has an integrated button and an LED, and is based on the RP 2040 (the microcontroller powering the Pi Pico). I want to prototype with CircuitPython and eventually reimplement this in Rust. Adafruit products almost universally have good CircuitPython support, and the RP 2040 platform (which powers the Pi Pico) is popular enough that I imagine it must be well-supported for embedded Rust by now. ([Plus, there is also a whole crate titled `adafruit-feather-rp2040`](https://crates.io/crates/adafruit-feather-rp2040), so my hopes are pretty high.])
+This has an integrated button and an LED, and is based on the RP2040 (the microcontroller powering the Pi Pico). I want to prototype with CircuitPython and eventually reimplement this in Rust. Adafruit products almost universally have good CircuitPython support, and the RP2040 platform (which powers the Pi Pico) is popular enough that I imagine it must be well-supported for embedded Rust by now. ([Plus, there is also a whole crate titled `adafruit-feather-rp2040`](https://crates.io/crates/adafruit-feather-rp2040), so my hopes are pretty high.)
 
-This blogpost will cover the prototype in CircuitPython.
+This blog post will cover the prototype in CircuitPython.
 
 # ... And Python makes life too easy.
 
-> **tldr,** I want to prototype with CircuitPython first. Here are the steps to replicate:
-> 
+> **tldr:** I want to prototype with CircuitPython first. Here are the steps to replicate:
+>
 > 1. Install CircuitPython:
->   1. Plug the RP2040 Feather board in to your laptop via USB while holding the `BOOTSEL` button, so it'll act as a flash drive. Then,
->   2. [Download the latest CircuitPython UF2 to the board](https://circuitpython.org/board/adafruit_feather_rp2040/).
+>    1. Plug the RP2040 Feather board in to your laptop via USB while holding the `BOOTSEL` button, so it'll act as a flash drive. Then,
+>    2. [Download the latest CircuitPython UF2 to the board](https://circuitpython.org/board/adafruit_feather_rp2040/).
 > 2. Start the CircuitPython REPL:
->   1. From my terminal, use `ls /dev/tty.*` to find the name of the TTY ("shell") which exposes the CircuitPython REPL.
->   2. Then I use `screen /dev/tty.usbmodem101` to connect to the REPL.
+>    1. From my terminal, use `ls /dev/tty.*` to find the name of the TTY ("shell") which exposes the CircuitPython REPL.
+>    2. Then I use `screen /dev/tty.usbmodem101` to connect to the REPL.
 > 3. Iteratively implement the bits and pieces of work I need to do. During this process, I switch instead to [my Adafruit Neopixel Trinkey](https://www.adafruit.com/product/4870) with a USB A-to-C adapter.
-> 
-> You can skip this section if you're already familiar-- the actual `code.py` you install onto the Trinkey is at the end. 
+>
+> You can skip this section if you're already familiar-- the actual `code.py` you install onto the Trinkey is at the end.
 
 
 ---
 
 ## I want to use CircuitPython to prototype but I need to actually install it first.
 
-> **tldr:** I [download the latest CircuitPython UF2 for this board](https://circuitpython.org/board/adafruit_feather_rp2040/), copy over the `.uf2` file. CircuitPython starts instantly! Then, one uses `ls /dev/tty.*` to find where the REPL lives. For me, it's on `/dev/tty.usbmodel101`, so I run `screen /dev/tty.usbmodem101`, and voila, I'm in the REPL.
+> **tldr:** I [download the latest CircuitPython UF2 for this board](https://circuitpython.org/board/adafruit_feather_rp2040/), copy over the `.uf2` file. CircuitPython starts instantly! Then, one uses `ls /dev/tty.*` to find where the REPL lives. For me, it's on `/dev/tty.usbmodem101`, so I run `screen /dev/tty.usbmodem101`, and voila, I'm in the REPL.
 
 So, an aside: The Feather comes with a USB [UF2 bootloader](https://github.com/microsoft/uf2), which means adding new firmware is *just drag-and-drop*. This is pretty great.
 
 I wanted to do this in Rust, but the Rust code-compile-flash-repeat loop has a lot of questions: How to build to a "hello world"? How exactly to address the LED? How to move the mouse?
 
-... Actually, those are pretty much the only questions I have. [MicroPython](https://github.com/micropython/micropython) and it's easier-fork [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython) are fantastic for iterating. It exposes a USB filesystem with a `code.py` with a REPL and live-reload. 
+... Actually, those are pretty much the only questions I have. [MicroPython](https://github.com/micropython/micropython) and its easier fork [CircuitPython](https://learn.adafruit.com/welcome-to-circuitpython) are fantastic for iterating. It exposes a USB filesystem with a `code.py` with a REPL and live-reload.
 
 Adafruit has examples and code for CircuitPython, so I'm starting by [downloading the latest CircuitPython UF2 for this board](https://circuitpython.org/board/adafruit_feather_rp2040/), which instantly starts running CircuitPython. Hooray :)
 
-[Per Adafruit, on MacOS and Linux,](https://learn.adafruit.com/welcome-to-circuitpython/advanced-serial-console-on-mac-and-linux) you can find the TTY where CircuitPython exposes the terminal using `ls /dev/tty.*`. For me, it's `/dev/tty.usbmodem101`, so I run `screen /dev/tty.usbmodem101` to connect to it.
+[Per Adafruit, on macOS and Linux,](https://learn.adafruit.com/welcome-to-circuitpython/advanced-serial-console-on-mac-and-linux) you can find the TTY where CircuitPython exposes the terminal using `ls /dev/tty.*`. For me, it's `/dev/tty.usbmodem101`, so I run `screen /dev/tty.usbmodem101` to connect to it.
 
 ## Prototype priority one: This LED is hurting my eyes so I want to turn it off
 
@@ -83,7 +83,7 @@ help(nw.neopixel_write)
 # ... okay, that is not helpful
 ```
 
-The `help` in CircuitPython is not as complete as real-Python, so I instead [look at the neopixel docs](https://docs.circuitpython.org/en/9.0.x/shared-bindings/neopixel_write/index.html). From this example, I'm able to push some lines and turn it off.
+The `help` in CircuitPython is not as complete as real-Python, so I instead [look at the neopixel docs](https://docs.circuitpython.org/en/latest/shared-bindings/neopixel_write/index.html). From this example, I'm able to push some lines and turn it off.
 
 ```python
 import board
@@ -112,13 +112,13 @@ _led_off = lambda: neopixel_write(pin, bytearray([0,0,0]))
 _led_red = lambda: neopixel_write(pin, bytearray([0,1,0]))
 ```
 
-(Btw, my neopixel is indexed GRB, and even `[0,1,0]` of 255 is bright enough for me. [This is because these values control wattage and aren't normalized for perceived brightness.](https://mastodon.social/@lynndotpy/112144884913215202).) 
+(Btw, my neopixel is indexed GRB, and even `[0,1,0]` of 255 is bright enough for me. [This is because these values control wattage and aren't normalized for perceived brightness](https://mastodon.social/@lynndotpy/112144884913215202).)
 
 ## Prototype priority two: Oh wait I have a way better Adafruit devboard
 
 > **tldr:** I switched to [my Adafruit Neopixel Trinkey](https://www.adafruit.com/product/4870). I needed to flash a different version of CircuitPython, and because this has four neopixels and not one, I have to push a 12-byte array and not a 3-byte array.
 
-Like I said, I've bought a lot of Adafruit devboards over the years to bump my Raspberry Pi's over to free shipping.
+Like I said, I've bought a lot of Adafruit devboards over the years to bump my Raspberry Pis over to free shipping.
 
 It was at this point I realized [my Adafruit Neopixel Trinkey](https://www.adafruit.com/product/4870) was way more appropriate for this. It has four LEDs, so I write a twelve-byte bytearray.
 
@@ -150,7 +150,7 @@ touch = touchio.TouchIn(board.TOUCH1)
 print(touch.value)
 ```
 
-## Prototype priority four: And let's wiggle that mouse 
+## Prototype priority four: And let's wiggle that mouse
 
 The first reference I ended up finding [was `user/daedalusesq`'s post on `r/raspberrypipico`](https://www.reddit.com/r/raspberrypipico/comments/16accfj/circuitpython_mouse_jiggler/).
 
@@ -198,7 +198,7 @@ _led_red()
 
 while True:
   sleep(0.25)
-  
+
   # If the pads are touched, invert wiggling state
   if touch1.value or touch2.value:
     if not debouncing:
@@ -212,7 +212,7 @@ while True:
     _led_red()
   else:
     _led_off()
-  
+
 ```
 
 
@@ -222,7 +222,7 @@ Awesome. Now all that's left is to add mouse wiggling :)
 
 All that's left is to add the appropriate `mouse.move` and `_led_red()`/`_led_off()` calls.
 
-This will wiggle the mosue every four minutes while active :) This is the code you can copy-and-paste directly into `code.py`. Keep in mind you'll need to change specifics for different Adafruit boards.
+This will wiggle the mouse every four minutes while active :) This is the code you can copy-and-paste directly into `code.py`. Keep in mind you'll need to change specifics for different Adafruit boards.
 
 ```python
 import board
@@ -259,7 +259,7 @@ _led_red()
 # Let's go:
 while True:
   sleep(0.25)
-  
+
   # If the pads are touched, invert wiggling state
   if (touch1.value or touch2.value):
     if not debouncing:
@@ -282,7 +282,7 @@ while True:
       mouse.move(-4, -4)
       time.sleep(0.0625)
       mouse.move( 2,  2)
-    
+
   else:
     start_time = time.monotonic()
     _led_off()
@@ -290,7 +290,7 @@ while True:
 
 # P.S. What's next?
 
-> **tldr:** More complicated LED control, and underclocking. 
+> **tldr:** More complicated LED control, and underclocking.
 
 As a bonus, I replaced `_led_red()` with this function which provides a slow "rotating" effect to the LEDs with a time period of `8` and a maximum brightness of `tt`. As mentioned, brightness is not logarithmic, so it's less of a 'smooth spinning' and more of a rotating blinking. Still, it feels fancy and fun.
 

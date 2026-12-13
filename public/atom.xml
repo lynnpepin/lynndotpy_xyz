@@ -334,7 +334,7 @@ Since September of 2025, Apple has been changing longstanding norms about how th
         
         <summary type="html">&lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;tldr:&lt;/strong&gt; I need a USB mouse wiggler and I want to make it myself. I used a spare &lt;a rel=&quot;external&quot; href=&quot;https://www.adafruit.com/product/4870&quot;&gt;Adafruit Neopixel Trinkey&lt;/a&gt; with CircuitPython to prototype a simple mouse wiggler, which can be enabled/disabled with a touch. Handling &quot;wiggling&quot; state and input required some debouncing code, which was the most complicated part. The whole &lt;code&gt;code.py&lt;/code&gt; script is available at the end.&lt;/p&gt;
-&lt;p&gt;This is a prototype-- I&#39;ve had a hankering to learn embedded rust, and this is how I made a quick prototype with CircuitPython. &lt;a rel=&quot;external&quot; href=&quot;https://mastodon.social/@lynndotpy/112144884913215202&quot;&gt;A picture and comments are on my Mastodon&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;This is a prototype-- I&#39;ve had a hankering to learn embedded Rust, and this is how I made a quick prototype with CircuitPython. &lt;a rel=&quot;external&quot; href=&quot;https://mastodon.social/@lynndotpy/112144884913215202&quot;&gt;A picture and comments are on my Mastodon&lt;/a&gt;.&lt;/p&gt;
 &lt;/blockquote&gt;</summary>
         
     </entry>
