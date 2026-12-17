@@ -223,11 +223,23 @@ $fx-magenta-950: #24131D;
   color: #{$fx-paper};
 }
 
+// Night colours follow the system unless the theme toggle (static/js/theme.js) has
+// set data-theme on <html>: "light" or "dark" overrides the system, no attribute
+// means System. Without JS or storage there is never an attribute.
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     @include night;
     color-scheme: dark;
   }
+}
+
+:root[data-theme="dark"] {
+  @include night;
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
 }
 
 body {

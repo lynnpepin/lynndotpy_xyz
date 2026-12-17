@@ -2,8 +2,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="robots" content="noodp"/>
     <meta name="color-scheme" content="light dark">
-    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
-    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    {%- set theme_light = "#F2F0E5" %}
+    {%- set theme_dark = "#101A24" %}
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="{{ theme_light }}">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="{{ theme_dark }}">
+    {#- Applies a saved light/dark choice (see static/js/theme.js) before the CSS loads,
+        so there's no flash. Sets data-theme on <html> and points both theme-color tags
+        at the chosen background. No saved choice, no JS or no storage: system colours. #}
+    <script>
+    window.applyTheme = (function () {
+      var colors = { light: "{{ theme_light }}", dark: "{{ theme_dark }}" };
+      function apply(mode) {
+        var root = document.documentElement;
+        if (mode !== "light" && mode !== "dark") mode = "system";
+        if (mode === "system") delete root.dataset.theme; else root.dataset.theme = mode;
+        document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
+          var own = m.media.indexOf("dark") > -1 ? "dark" : "light";
+          m.content = colors[mode === "system" ? own : mode];
+        });
+        return mode;
+      }
+      try { apply(localStorage.getItem("theme")); } catch (e) {}
+      return apply;
+    })();
+    </script>
 {%- if config.extra.author %}
     <meta name="author" content="{{ config.extra.author }}">
     <link rel="author" href="{{ config.base_url | safe }}">
@@ -35,3 +57,4 @@
 {% endif -%}
 
     <script defer src="{{ get_url(path="js/copy-code.js", trailing_slash=false) | safe }}"></script>
+    <script defer src="{{ get_url(path="js/theme.js", trailing_slash=false) | safe }}"></script>

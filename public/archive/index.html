@@ -10,6 +10,23 @@
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <script>
+    window.applyTheme = (function () {
+      var colors = { light: "#F2F0E5", dark: "#101A24" };
+      function apply(mode) {
+        var root = document.documentElement;
+        if (mode !== "light" && mode !== "dark") mode = "system";
+        if (mode === "system") delete root.dataset.theme; else root.dataset.theme = mode;
+        document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
+          var own = m.media.indexOf("dark") > -1 ? "dark" : "light";
+          m.content = colors[mode === "system" ? own : mode];
+        });
+        return mode;
+      }
+      try { apply(localStorage.getItem("theme")); } catch (e) {}
+      return apply;
+    })();
+    </script>
     <meta name="author" content="Lynn Pepin">
     <link rel="author" href="https://lynndotpy.dev/">
     <link rel="canonical" href="https://lynndotpy.dev/archive/">
@@ -25,6 +42,7 @@
     <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
     <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
 <script defer src="https://lynndotpy.dev/js/copy-code.js"></script>
+    <script defer src="https://lynndotpy.dev/js/theme.js"></script>
 
         <meta name="description" content="Lynn Pepin&#39;s blogposts">
 
@@ -90,6 +108,12 @@
                     </div>
                 </a>
             </div>
+            <button type="button" class="theme-toggle" data-mode="system" aria-label="Theme" hidden>
+    <svg class="icon icon--system" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 4.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg>
+    <svg class="icon icon--light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <svg class="icon icon--dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.3 6.3 0 0 0 10.1 10.1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+</button>
+
         </div>
 
         
