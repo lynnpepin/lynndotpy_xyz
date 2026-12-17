@@ -2,7 +2,7 @@
 # NEW TODOS
 
 - [ ] Revise every post
-   - [ ] Add description
+   - [x] Add description
    - [ ] Mark posts with math (`katex = true` in `[extra]`?) and load KaTeX only on those, not site-wide
    - [ ] Fix dead links (`zola check`, 2026-12-12; ignore 403/429s and strudel.cc `#` anchors, those are bot-blocking/false alarms):
       - [ ] career: github.com/lynnpepin/tdpcapsnet and github.com/lynnpepin/sdp-cgi (404, renamed or private?)
