@@ -267,6 +267,50 @@ pre {
   }
 }
 
+// Copy button on code blocks, added by static/js/copy-code.js. Code blocks
+// are dark in both modes, so it uses fixed light-on-dark colours. Faint until
+// the block is hovered or the button has focus; always faint on touch screens.
+.code-block {
+  position: relative;
+}
+
+.copy-button {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  margin: 0;
+  padding: 2px 8px;
+  font-family: $mono;
+  font-size: .72rem;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, .7);
+  text-shadow: none;
+  background: rgba(36, 41, 46, .85);
+  border: 1px solid rgba(255, 255, 255, .15);
+  border-radius: 6px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity .15s ease, color .15s ease;
+
+  &:hover {
+    color: rgba(255, 255, 255, .95);
+  }
+
+  &:focus-visible {
+    opacity: 1;
+    outline: 1px solid var(--link);
+    outline-offset: 2px;
+  }
+
+  .code-block:hover & {
+    opacity: 1;
+  }
+
+  @media (hover: none) {
+    opacity: .6;
+  }
+}
+
 // Quotes: a thin accent line on the left and a faint translucent tint, so
 // nested quotes stack both tints. The line alternates accent / link colour
 // with depth.
