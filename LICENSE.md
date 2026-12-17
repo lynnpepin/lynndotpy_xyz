@@ -4,7 +4,7 @@ TLDR:
 
 - This repo contains and uses:
   - Theme, MIT license: `lynndotpy` remix of `pawroman`s adaptation of `panr`s 'Terminal' Hugo theme.
-  - 'Atkinson Round' and 'Atkinson Round Mono' fonts, SIL Open Font License 1.1: rounded derivatives of 'Atkinson Hyperlegible Next' and 'Atkinson Hyperlegible Mono' by the Atkinson Hyperlegible Next Project Authors. (See `static/fonts/atkinson-round/OFL.txt` and `static/fonts/atkinson-round-mono/OFL.txt`)
+  - 'Atkinson Round' and 'Atkinson Round Mono' fonts, SIL Open Font License 1.1: rounded derivatives of 'Atkinson Hyperlegible Next' and 'Atkinson Hyperlegible Mono' by the Atkinson Hyperlegible Next and Atkinson Hyperlegible Mono Project Authors. (See `static/fonts/atkinson-round/OFL.txt` and `static/fonts/atkinson-round-mono/OFL.txt`)
   - 'Hack' Font, MIT and Bitstream Vera license. (See `LICENSE-Hack.md`) Still in the repo from the theme, but no longer loaded by the site.
   - KaTeX (`static/katex/`), MIT License: Khan Academy
   - Flexoki color palette (used in `sass/color/lynn-flexoki.scss`), MIT License: Steph Ango
