@@ -208,7 +208,9 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 
 **Postmill contributions and community sysadmin** *2024-present*
 
-I have made minor documentation and reporting contributions to [Postmill](https://codeberg.org/Postmill/Postmill), a FOSS Reddit-style link aggregator. Postmill is used by institutions including Microsoft, MIT, Carnegie Mellon, NYU, and more in multi-agent AI training arenas.
+On December 2026, I found, disclosed, and fixed an [XSS vulnerability](https://postmill.xyz/2026/12/18/markdown-preview-xss.html) in Postmill's post/comment preview system.
+
+Before that, I have made minor documentation and reporting contributions to [Postmill](https://codeberg.org/Postmill/Postmill), a FOSS Reddit-style link aggregator. In research, I've found numerous Postmill instances used by institutions including Microsoft, MIT, Carnegie Mellon, NYU, and more in multi-agent AI training arenas.
 
 </div>
 
@@ -340,6 +342,7 @@ For use in the Python version of [Reso](#reso).
 
 **Smaller open source contributions**
 
+* [Postmill](https://postmill.xyz/2026/12/18/markdown-preview-xss.html) *2026*: Found, disclosed, and fixed an XSS vulnerability in post and comment previews
 * [Bevy website](https://github.com/bevyengine/bevy-website/pull/1603) *2024*: Light mode for the documentation (draft PR, [later finished by `doup`](https://github.com/bevyengine/bevy-website/pull/1771))
 * [Helix](https://github.com/helix-editor/helix/pull/11356) *2024*: Documented a ulimit fix for integration test errors
 * [oranda](https://github.com/axodotdev/oranda/pull/685) *2024*: Documentation fix
