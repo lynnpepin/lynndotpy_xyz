@@ -208,9 +208,9 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 
 **Postmill contributions and community sysadmin** *2024-present*
 
-On December 2026, I found, disclosed, and fixed an [XSS vulnerability](https://postmill.xyz/2026/12/18/markdown-preview-xss.html) in Postmill's post/comment preview system.
+In December 2026, I found, disclosed, and fixed an [XSS vulnerability](https://postmill.xyz/2026/12/18/markdown-preview-xss.html) in Postmill's post/comment preview system.
 
-Before that, I have made minor documentation and reporting contributions to [Postmill](https://codeberg.org/Postmill/Postmill), a FOSS Reddit-style link aggregator. In research, I've found numerous Postmill instances used by institutions including Microsoft, MIT, Carnegie Mellon, NYU, and more in multi-agent AI training arenas.
+Before that, I made minor documentation and reporting contributions to [Postmill](https://codeberg.org/Postmill/Postmill), a FOSS Reddit-style link aggregator. In research, I've found numerous Postmill instances used by institutions including Microsoft, MIT, Carnegie Mellon, NYU, and more in multi-agent AI training arenas.
 
 </div>
 
