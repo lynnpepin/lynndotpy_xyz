@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="320" viewBox="0 0 752 320" font-family="Atkinson Round, sans-serif">
+  <!-- Card image for Octaves on /slop/: ages on a linear scale (top) and in octaves (bottom). Render: tools/slop/render.sh -->
+  <defs>
+    <style>
+      @font-face { font-family: "Atkinson Round"; src: url(../../static/fonts/atkinson-round/AtkinsonRound-Regular.woff2); }
+    </style>
+  </defs>
+  <rect width="752" height="320" fill="#FFFCF0"/>
+  <!-- linear axis: x = 56 + age * 10 -->
+  <path d="M56 80 H696" stroke="#878580" stroke-width="2"/>
+  <!-- octave axis: x = 56 + log2(age) * 640/6 -->
+  <path d="M56 240 H696" stroke="#878580" stroke-width="2"/>
+  <g stroke="#24837B" stroke-width="2" fill="none" opacity="0.55">
+    <path d="M66 80 C 66 160, 56 160, 56 240"/>
+    <path d="M76 80 C 76 160, 162.7 160, 162.7 240"/>
+    <path d="M96 80 C 96 160, 269.3 160, 269.3 240"/>
+    <path d="M136 80 C 136 160, 376 160, 376 240"/>
+    <path d="M216 80 C 216 160, 482.7 160, 482.7 240"/>
+    <path d="M376 80 C 376 160, 589.3 160, 589.3 240"/>
+    <path d="M696 80 C 696 160, 696 160, 696 240"/>
+  </g>
+  <g fill="#AF3029">
+    <circle cx="66" cy="80" r="5"/><circle cx="76" cy="80" r="5"/><circle cx="96" cy="80" r="5"/>
+    <circle cx="136" cy="80" r="5"/><circle cx="216" cy="80" r="5"/><circle cx="376" cy="80" r="5"/><circle cx="696" cy="80" r="5"/>
+    <circle cx="56" cy="240" r="5"/><circle cx="162.7" cy="240" r="5"/><circle cx="269.3" cy="240" r="5"/>
+    <circle cx="376" cy="240" r="5"/><circle cx="482.7" cy="240" r="5"/><circle cx="589.3" cy="240" r="5"/><circle cx="696" cy="240" r="5"/>
+  </g>
+  <g fill="#575653" font-size="20" text-anchor="middle">
+    <text x="136" y="58">8</text><text x="216" y="58">16</text><text x="376" y="58">32</text><text x="696" y="58">64</text>
+    <text x="56" y="274">1</text><text x="162.7" y="274">2</text><text x="269.3" y="274">4</text><text x="376" y="274">8</text>
+    <text x="482.7" y="274">16</text><text x="589.3" y="274">32</text><text x="696" y="274">64</text>
+  </g>
+  <g fill="#878580" font-size="17">
+    <text x="56" y="58">years</text>
+    <text x="56" y="300">octaves</text>
+  </g>
+</svg>

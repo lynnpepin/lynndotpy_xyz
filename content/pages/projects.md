@@ -35,6 +35,10 @@ This is a page largely chronicling my hobby-craft, extra-professional output, pa
 
 # More projects
 
+<div class="project-grid">
+<a class="project-card project-card--wide project-card--slop" href="/slop/"><span class="project-card__body"><span class="project-card__title">✨ Slop Projects ✨</span><span class="project-card__text">Old side projects I'm finishing off with spare LLM credits. TODO</span></span></a>
+</div>
+
 <!-- Each project has a <div class="project-section"> bubble. Keep blank lines inside so Markdown renders! -->
 
 <div class="project-section">

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="320" viewBox="0 0 752 320">
+  <!-- Card image for the digital ocarina on /slop/. Render: tools/slop/render.sh -->
+  <defs>
+    <radialGradient id="clay" cx="45%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#EC8B49"/>
+      <stop offset="0.6" stop-color="#CB6120"/>
+      <stop offset="1" stop-color="#9D4310"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FCC192" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FCC192" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="752" height="320" fill="#FFFCF0"/>
+  <ellipse cx="330" cy="170" rx="300" ry="150" fill="url(#glow)"/>
+  <!-- staff -->
+  <g stroke="#B7B5AC" stroke-width="1.5" opacity="0.7">
+    <path d="M500 96 H720 M500 112 H720 M500 128 H720 M500 144 H720 M500 160 H720"/>
+  </g>
+  <g fill="#575653" opacity="0.85">
+    <ellipse cx="552" cy="152" rx="8" ry="6" transform="rotate(-20 552 152)"/>
+    <path d="M559 150 V106" stroke="#575653" stroke-width="2"/>
+    <ellipse cx="600" cy="136" rx="8" ry="6" transform="rotate(-20 600 136)"/>
+    <path d="M607 134 V90" stroke="#575653" stroke-width="2"/>
+    <path d="M559 106 L607 90" stroke="#575653" stroke-width="5"/>
+    <ellipse cx="652" cy="120" rx="8" ry="6" transform="rotate(-20 652 120)"/>
+    <path d="M659 118 V74" stroke="#575653" stroke-width="2"/>
+    <path d="M659 74 C 672 84, 676 92, 668 104" stroke="#575653" stroke-width="2" fill="none"/>
+  </g>
+  <!-- ocarina -->
+  <g transform="rotate(-6 330 175)">
+    <ellipse cx="335" cy="262" rx="190" ry="14" fill="#100F0F" opacity="0.08"/>
+    <path d="M104 156 Q 100 170 104 184 L 176 188 L 176 150 Z" fill="#BC5215"/>
+    <path d="M106 158 L 176 153" stroke="#EC8B49" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+    <rect x="100" y="166" width="7" height="10" rx="2" fill="#40200D"/><rect x="176" y="160" width="20" height="9" rx="2" fill="#40200D"/>
+    <path d="M150 175 C 150 110, 260 92, 360 102 C 475 112, 560 140, 560 178 C 560 220, 470 248, 360 248 C 250 248, 150 238, 150 175 Z" fill="url(#clay)"/>
+    <path d="M190 140 C 230 112, 330 106, 400 116" stroke="#FED3AF" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.5"/>
+    <g fill="#40200D">
+      <circle cx="250" cy="150" r="9"/>
+      <circle cx="292" cy="142" r="10"/>
+      <circle cx="336" cy="140" r="10"/>
+      <circle cx="380" cy="142" r="10"/>
+      <circle cx="420" cy="150" r="7"/>
+      <circle cx="270" cy="196" r="9"/>
+      <circle cx="318" cy="192" r="10"/>
+      <circle cx="366" cy="192" r="10"/>
+      <circle cx="412" cy="196" r="9"/>
+      <circle cx="470" cy="176" r="6"/>
+    </g>
+  </g>
+</svg>
