@@ -33,6 +33,23 @@ Goal: skip the copy-paste. Write in Obsidian directly in the repo.
 
 Zola also accepts YAML front matter (`---`), which is what Obsidian's Properties panel writes. Notes can use YAML, and an Obsidian template (core Templates or Templater) can fill in `date` and `tags` with a hotkey. Existing TOML (`+++`) posts can stay as they are. The date must be in a format Zola accepts, e.g. `2026-12-20T14:32:00-05:00`, so build the template around that.
 
+### Images: paste in Obsidian, works in Zola
+
+**Write new posts as page bundles.** No config change or rearranging needed: Zola supports this out of the box, and existing posts stay as they are. Make a folder instead of a file, `content/posts/my-post/index.md`, with the images beside it. Zola copies images that sit beside a post, and relative links like `![alt](photo.jpg)` just work. The URL and slug come from the folder name (`/posts/my-post/`, same as `my-post.md`). It's still a normal post (only `_index.md` makes a section), so it shows up on the home page, archive, feed, and tags as usual. `tools/og_image.py` reads posts from the built site and `open_graph.html` uses `page.slug`, so preview cards work too. Worth one test build with a sample bundled post before relying on it.
+
+**Tell Obsidian to save pasted images there, as standard Markdown** (Settings → Files & Links):
+
+- Default location for new attachments: "Same folder as current file"
+- New link format: "Relative path to file"
+- Use [[Wikilinks]]: off (Zola doesn't understand `![[...]]`)
+
+Then pasting an image saves it next to `index.md` and inserts `![](Pasted%20image%2020261220143200.png)`, which Zola renders as is. This works on the phone too, since images are committed with the note.
+
+Two catches:
+
+- **Alt text:** Obsidian leaves the brackets empty. Fill them in before committing.
+- **File size:** phone screenshots paste in as big PNGs, committed twice (`content/` and `public/`). The community plugin **Image Converter** converts to WebP on paste, shrinks to a max width, and can rename files (e.g. `{note}-{n}.webp`). Set it up once.
+
 ### What changes in the workflow
 
 The phone only commits source files, so `public/` is out of date until the laptop rebuilds. That's fine, since deploys happen from the laptop anyway: back home, `git pull`, then `./update_and_push.sh` as usual.
