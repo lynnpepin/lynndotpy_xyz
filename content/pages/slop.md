@@ -75,3 +75,13 @@ In 2019, I found myself procrastinating on PhD studies by wondering how one migh
 In 2019, I found myself procrastinating on my procrastinating (see above). In a Python terminal, I wrote a script which brute-force searched over a few choices of integer- and non-integer octaves in just-intonation (integer-ratio). I didn't even save that code, but I made a few half-hearted Jupyter notebooks afterward. This project describes the musical scale as an optimization problem, describes the 12-tone chromatic scale as one such solution to it, and then presents _all the other solutions_. I'm so happy to FINALLY get this out of my head.
 
 </div>
+
+<div class="project-section">
+
+# Crosses and Halos
+
+*iOS app for ultimate tic tac toe, and related games*
+
+Ultimate tic-tac-toe and connect 4 are some of my favorite games, because they're complicated enough to be interesting but simple enough to learn, and you can set it up on a pocket notepad in ten seconds. Wanting to play with friends who are distant but not wanting to maintain my own server and auth and everything, I decided to make an iOS app about it.
+
+</div>
