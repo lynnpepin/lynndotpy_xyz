@@ -172,7 +172,7 @@ $fx-magenta-950: #24131D;
   --logo-text-d: #{$fx-orange-600};
   --logo-text-t: #{$fx-cyan-700};
   --logo-emboss-hi: #{rgba($fx-paper, .95)};
-  --logo-emboss-lo: #{rgba($fx-950, .2)};
+  --logo-emboss-lo: #{rgba($fx-950, .38)};
 
   // Academia section on /work/: the page background shifts to these while it's in view
   --academia-bg: #{$fx-orange-50};
@@ -225,8 +225,8 @@ $fx-magenta-950: #24131D;
   --logo-text-c: #{$fx-orange-300};
   --logo-text-d: #{$fx-orange-150};
   --logo-text-t: #{$fx-cyan-200};
-  --logo-emboss-hi: #{rgba($fx-paper, .08)};
-  --logo-emboss-lo: #{rgba($fx-black, .55)};
+  --logo-emboss-hi: #{rgba($fx-paper, .14)};
+  --logo-emboss-lo: #{rgba($fx-black, .8)};
 
   --academia-bg: #{$fx-black};                    // darkest Flexoki tone
   --academia-glow: #{rgba($fx-200, .04)};
