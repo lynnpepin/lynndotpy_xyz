@@ -1,3 +1,5 @@
+@import "variables";
+
 // Logo. Two styles, picked by `extra.logo_style` in config.toml:
 //
 // - default: the site name as letterpressed text. Its fill is the mesh/swirl gradient
@@ -46,12 +48,31 @@
   background-clip: text;
   -webkit-text-fill-color: transparent;
   text-shadow: none;
+  // bigger than the menu, so it reads as the site title
+  align-items: baseline;
+  gap: .45em;
+  font-size: 1.5rem;
+  line-height: 1.2;
+
+  @media (max-width: $phone-max-width) {
+    font-size: 1.3rem;
+  }
   // a highlight 1px below and a shadow 1px above, like the headings' letterpress
   filter: drop-shadow(0 1px 0 var(--lt-hi)) drop-shadow(0 -1px 0 var(--lt-lo));
   transition: filter .12s;
 
   &:hover {
     filter: drop-shadow(0 1px 0 var(--lt-hi)) drop-shadow(0 -1px 0 var(--lt-lo)) brightness(1.12);
+  }
+
+  // the mono tail: no code chip, and it shares the gradient fill
+  .logo__code {
+    background: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+    font-size: .8em;
+    font-weight: normal;
   }
 
   @media (forced-colors: active) {

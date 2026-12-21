@@ -42,7 +42,7 @@
                     <div class="logo{% if config.extra.logo_style and config.extra.logo_style == 'pill' %} logo--pill{% endif %}">
                       {% block logo_content %}
                         {%- if config.extra.logo_text %}
-                            {{ config.extra.logo_text }}
+                            {{ config.extra.logo_text }}{% if config.extra.logo_code %} <code class="logo__code">{{ config.extra.logo_code }}</code>{% endif %}
                         {% else %}
                             Terminimal theme
                         {% endif -%}
