@@ -35,9 +35,11 @@ This is a page largely chronicling my hobby-craft, extra-professional output, pa
 
 # More projects
 
+<!-- Slop link hidden for now:
 <div class="project-grid">
 <a class="project-card project-card--wide project-card--slop" href="/slop/"><span class="project-card__body"><span class="project-card__title">✨ Slop Projects ✨</span><span class="project-card__text">I have had so many ideas for side projects over the years, and so little time. I had the spare LLM tokens, and I wanted to learn the pitfalls one finds when vibe-coding, so why not? Click here to see projects I've made using LLMs to generate large portions of the code.</span></span></a>
 </div>
+-->
 
 <!-- Each project has a <div class="project-section"> bubble. Keep blank lines inside so Markdown renders! -->
 
