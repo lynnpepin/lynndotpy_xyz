@@ -29,7 +29,7 @@
                     {% set logo_link = config.base_url %}
                 {% endif -%}
                 <a href="{{ logo_link | safe }}" style="text-decoration: none;">
-                    <div class="logo">
+                    <div class="logo{% if config.extra.logo_style and config.extra.logo_style == 'pill' %} logo--pill{% endif %}">
                       {% block logo_content %}
                         {%- if config.extra.logo_text %}
                             {{ config.extra.logo_text }}

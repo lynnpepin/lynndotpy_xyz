@@ -1,5 +1,12 @@
-// Logo: a web-2.0 glossy pill filled with a 2020s mesh/swirl gradient,
-// mostly orange with a streak of teal. Static; it brightens on hover.
+// Logo. Two styles, picked by `extra.logo_style` in config.toml:
+//
+// - default: the site name as letterpressed text. Its fill is the mesh/swirl gradient
+//   below, clipped to the letters, in the scheme's --logo-text-* colours (dark in light
+//   mode, light in dark mode). The letterpress is drawn with drop-shadow filters rather
+//   than text-shadow, which would show through the transparent glyphs.
+// - "pill": the older web-2.0 glossy pill filled with the same gradient, mostly orange
+//   with a streak of teal. Kept for later; it brightens on hover.
+//
 // The conic layer's angle is an @property so it can animate.
 @property --logo-swirl {
   syntax: '<angle>';
@@ -8,6 +15,53 @@
 }
 
 .logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: .01em;
+}
+
+.logo:not(.logo--pill) {
+  // fallbacks for schemes that don't set --logo-text-*
+  --lt-a: var(--logo-text-a, var(--accent));
+  --lt-b: var(--logo-text-b, var(--accent-hi));
+  --lt-c: var(--logo-text-c, var(--accent));
+  --lt-d: var(--logo-text-d, var(--accent-hi));
+  --lt-t: var(--logo-text-t, var(--link));
+  --lt-hi: var(--logo-emboss-hi, transparent);
+  --lt-lo: var(--logo-emboss-lo, transparent);
+
+  // the fill is the text; keep the selection and forced-colours text visible
+  color: var(--lt-a);
+  background-color: var(--lt-a);
+  background-image:
+    radial-gradient(55% 120% at 10% 15%, var(--lt-b) 0%, transparent 60%),
+    radial-gradient(30% 110% at 95% 95%, var(--lt-t) 0%, transparent 70%),
+    radial-gradient(50% 120% at 60% 100%, var(--lt-c) 0%, transparent 65%),
+    conic-gradient(from var(--logo-swirl) at 45% 55%,
+      var(--lt-a), var(--lt-c) 20%, var(--lt-d) 40%, var(--lt-b) 58%,
+      var(--lt-t) 65%, var(--lt-a) 71%, var(--lt-c) 88%, var(--lt-a));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+  // a highlight 1px below and a shadow 1px above, like the headings' letterpress
+  filter: drop-shadow(0 1px 0 var(--lt-hi)) drop-shadow(0 -1px 0 var(--lt-lo));
+  transition: filter .12s;
+
+  &:hover {
+    filter: drop-shadow(0 1px 0 var(--lt-hi)) drop-shadow(0 -1px 0 var(--lt-lo)) brightness(1.12);
+  }
+
+  @media (forced-colors: active) {
+    background: none;
+    -webkit-text-fill-color: currentColor;
+    filter: none;
+  }
+}
+
+.logo--pill {
   --logo-a: #ff7a2f;  // orange
   --logo-b: #ffb25e;  // apricot
   --logo-c: #e24e1b;  // deep orange
@@ -15,14 +69,9 @@
   --logo-t: #23a99c;  // teal accent
 
   position: relative;
-  display: flex;
-  align-items: center;
   overflow: hidden;
   isolation: isolate;
-  text-decoration: none;
   padding: 6px 16px;
-  font-weight: bold;
-  letter-spacing: .01em;
   color: #fff;
   text-shadow: 0 1px 1px rgba(90, 30, 0, .5), 0 0 10px rgba(255, 240, 220, .25);
   border-radius: 12px;
