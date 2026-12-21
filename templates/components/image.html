@@ -1,4 +1,4 @@
-{% component image(src="", alt="", position="", style="") %}
+{% component image(src="", alt="", position="", style="", href="") %}
 {% if src %}
   {# If the image's URL is internal to the site... #}
   {% if src is not starting_with(pat="http") %}
@@ -6,6 +6,7 @@
        `config` is not in scope inside a component, so use get_url. #}
     {% set src = get_url(path=src) %}
   {% endif %}
-  <img src="{{ src | safe }}"{% if alt %} alt="{{ alt }}"{% endif %} class="{% if position %}{{ position }}{% else -%} center {%- endif %}" {%- if style %} style="{{ style | safe }}" {%- endif %} decoding="async" loading="lazy"/>
+  {# Optional href makes the image a link; the link takes the position class. #}
+  {% if href %}<a class="image-link {% if position %}{{ position }}{% else -%} center {%- endif %}" href="{{ href | safe }}">{% endif %}<img src="{{ src | safe }}"{% if alt %} alt="{{ alt }}"{% endif %} class="{% if position %}{{ position }}{% else -%} center {%- endif %}" {%- if style %} style="{{ style | safe }}" {%- endif %} decoding="async" loading="lazy"/>{% if href %}</a>{% endif %}
 {% endif %}
 {% endcomponent %}

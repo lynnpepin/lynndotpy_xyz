@@ -36,7 +36,7 @@ This is a page largely chronicling my hobby-craft, extra-professional output, pa
 # More projects
 
 <div class="project-grid">
-<a class="project-card project-card--wide project-card--slop" href="/slop/"><span class="project-card__body"><span class="project-card__title">✨ Slop Projects ✨</span><span class="project-card__text">Old side projects I'm finishing off with spare LLM credits. TODO</span></span></a>
+<a class="project-card project-card--wide project-card--slop" href="/slop/"><span class="project-card__body"><span class="project-card__title">✨ Slop Projects ✨</span><span class="project-card__text">I have had so many ideas for side projects over the years, and so little time. I had the spare LLM tokens, and I wanted to learn the pitfalls one finds when vibe-coding, so why not? Click here to see projects I've made using LLMs to generate large portions of the code.</span></span></a>
 </div>
 
 <!-- Each project has a <div class="project-section"> bubble. Keep blank lines inside so Markdown renders! -->
@@ -50,6 +50,7 @@ This is a page largely chronicling my hobby-craft, extra-professional output, pa
   alt="A Demake86 gameplay screenshot: the orange-clad player in a dark pixel-art cavern, with green text reading 'E VIAL INJECTED'."
   position="center"
   style="width: 384px; image-rendering: pixelated;"
+  href="https://carrion.0xpossum.dev/demake86/"
 /> }}
 
 [Demake86](https://carrion.0xpossum.dev/demake86/), 2024-2026. Demake86, or the Legally Distinct Action Adventure Platforming Game set on a Meteoroid, is a tiny Metroidvania which takes place in an 8^6-pixel meteoroid: 8×8 pixels per tile, 8×8 tiles per room, 8×8 rooms in the whole meteoroid. Can you beat it in 86 seconds?
@@ -73,6 +74,7 @@ Demake86 is a free and open-source tiny Metroidvania, made in homage to Metroid'
   alt="An image of a logo that looks almost like a circuit, blinking with the letters R E S O."
   position="center"
   style=""
+  href="https://resolang.dev/"
 /> }}
 
 [Resolang](https://github.com/lynnpepin/reso) (Python, 2018-2022) is a graph-automata circuit-programming language inspired by redstone and wireworld. It is Turing complete, but not very pretty to use.
@@ -128,6 +130,7 @@ In 2026, Reso hit v0.1.0, with an algorithmic improvement to circuit-design ergo
   alt="A swarm of cyan particle drones circling with motion trails, with matrix visualizations in the corners."
   position="center"
   style="width: 450px;"
+  href="https://github.com/lynnpepin/5095"
 /> }}
 
 [5095](https://github.com/lynnpepin/5095), 2022, course project. This is a toy simulator of networked particle drones communicating on a simulated wireless physical layer, measuring raw broadcast throughput.
@@ -143,6 +146,7 @@ In 2026, Reso hit v0.1.0, with an algorithmic improvement to circuit-design ergo
   alt="A spread of Apocalypse Sirens trading cards with titles like 'Test Print', 'Cease and…' and 'Good Coffee'."
   position=""
   style=""
+  href="https://github.com/lynnpepin/apocalypsesirens_full"
 /> }}
 
 **Apocalypse Sirens**, 2020, is a small GIMP Python (PythonFu) script to automate editing for a trading card game. The rules are forgotten and bad.
@@ -162,6 +166,7 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
   alt="A two-second clip showing a white figure navigating a green landscape, which is distorted so it appears to roll 'away' from the viewer."
   position="center"
   style=""
+  href="https://github.com/lynnpepin/rollinglogshader"
 /> }}
 
 [Rolling Log "Animal Crossing" shader](https://github.com/lynnpepin/rollinglogshader), 2020, Godot 3. This is a vertex shader that recreates the "rolling log" effect that is popular in the Animal Crossing series. Watch as your planar world wraps itself over an invisible cylinder, and hangs as if cloth!
@@ -187,12 +192,14 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
   position="center"
   style=""
   caption="RGBLife"
+  href="https://github.com/lynnpepin/RGBLife"
 /> }} {{ <figure
   src="/posts/images/brainbow_med.gif"
   alt="A Brian's Brain-esque automaton with three colored states, bouncing around."
   position="center"
   style=""
   caption="Brainbow"
+  href="https://github.com/lynnpepin/brainbow"
 /> }}
 </div>
 

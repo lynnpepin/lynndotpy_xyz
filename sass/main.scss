@@ -169,6 +169,30 @@ img {
   }
 }
 
+// Image or figure wrapped in a link (the `href` shortcode argument): the link shrinks
+// to the image, so only the picture is clickable, and takes the image's position.
+a.image-link {
+  display: table;
+
+  &.center {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  &.right {
+    margin-left: auto;
+  }
+
+  img {
+    transition: filter .15s ease;
+  }
+
+  &:hover img,
+  &:focus-visible img {
+    filter: brightness(1.06);
+  }
+}
+
 p {
   margin-bottom: 20px;
 }
