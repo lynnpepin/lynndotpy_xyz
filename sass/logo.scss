@@ -50,7 +50,7 @@
   text-shadow: none;
   // bigger than the menu, so it reads as the site title
   align-items: baseline;
-  gap: .45em;
+  gap: .4em;
   font-size: 1.5rem;
   line-height: 1.2;
 
@@ -63,6 +63,10 @@
 
   &:hover {
     filter: drop-shadow(0 1px 0 var(--lt-hi)) drop-shadow(0 -1px 0 var(--lt-lo)) brightness(1.12);
+  }
+
+  .logo__sep {
+    font-weight: normal;
   }
 
   // the mono tail: no code chip, and it shares the gradient fill

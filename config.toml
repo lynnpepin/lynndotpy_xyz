@@ -1,6 +1,6 @@
 # The URL the site will be built for
 base_url = "https://lynndotpy.dev/"
-title = "// lynndotpy"
+title = "lynndotpy ∙ lynn pepin"
 description = "Lynn Pepin's personal webpage. Posts, projects, and professional career. ᘛ⁐̤ᕐᐷ"
 
 # Sass compilation is required
@@ -21,8 +21,8 @@ theme = "github-dark"
 [extra]
 # Put all your custom variables here
 logo_text = "lynndotpy"
-# shown after logo_text in the mono font, without the usual code background
-logo_code = "//lynn pepin"
+# shown after logo_text and a "∙", in the mono font, without the usual code background
+logo_code = "lynn pepin"
 # "pill" brings back the glossy gradient pill; by default the logo is letterpressed gradient text
 #logo_style = "pill"
 author = "Lynn Pepin"
