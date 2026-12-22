@@ -36,7 +36,7 @@ I'm writing this post in ~~January~~ February 2023. Thankfully, most of the USA 
 
 But there were a glorious two months of 2022 where I was able to happily indulge in *consumption* of media. But being an ex-PhD student, I'm left with an unsatisfied need to provide summaries and notes of all I've read. I yearn to leave notes. So, here they are.
 
-# I'm still browsing Arxiv-Sanity for Machine Learning stuff, but I still can't keep up
+## I'm still browsing Arxiv-Sanity for Machine Learning stuff, but I still can't keep up
 
 
 > TLDR: I'm surprised by ChatGPT and Stable Diffusion. I'm keeping up with deep learning less and less, but Arxiv Sanity is still good.
@@ -71,7 +71,7 @@ For more reading, I recommend [Ted Chiang's "ChatGPT Is a Blurry JPEG of the Web
 > A map of the Boston subway system, generated using Stable Diffusion. It's not even close, of course, and it'd be silly to rely on this. See [the real map](https://www.mbta.com/maps) for comparison.
 
 
-# Phillip Rogaway is one of many incredibly cool cryptographers
+## Phillip Rogaway is one of many incredibly cool cryptographers
 
 > **tldr:** Remember when "crypto" meant "cryptography" and "crypto is a human right" didn't sound so silly? Then you might like to browse Phillip Rogaway's works.
 >
@@ -103,7 +103,7 @@ While writing this post, I found myself re-reading old papers, and came across t
 
 
 
-# Educational YouTube is still great.
+## Educational YouTube is still great.
 
 > **tldr:** 3Blue1Brown's *excellent* videos highlighted my increasing unease over my fading knowledge. Deciding to refresh it, I dug back into KhanAcademy's venerable backlog, starting both the AP Art History and Linear Algebra courses.
 
@@ -120,13 +120,13 @@ Having personal notes is extremely useful for reference, and I wish I did this e
 
 
 
-# The Rustonomicon makes Unsafe Rust fun to read about
+## The Rustonomicon makes Unsafe Rust fun to read about
 
 > **tldr:** The Rustonomicon is a fun read, and might help you understand Rust a bit better. It's written in an engaging and evocative way, but it doesn't detract from the technical content.
 
 I had been stuck on a tricky ownership problem in my little self-educational Rust project (which turned out just to be a type issue). Out of ideas, I started reading [the Rustonomicon](https://doc.rust-lang.org/nomicon/), a cursed text which details unsafe Rust. It starts like this:
 
-> ## The Dark Arts of Unsafe Rust
+> ### The Dark Arts of Unsafe Rust
 >
 > > THE KNOWLEDGE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF UNLEASHING INDESCRIBABLE HORRORS THAT SHATTER YOUR PSYCHE AND SET YOUR MIND ADRIFT IN THE UNKNOWABLY INFINITE COSMOS.
 >
@@ -141,7 +141,7 @@ I really encourage reading this book. There is no narrative, and yet it feels li
 (On a side-note, I discovered that I was a fan of the author of the Rustonomicon for years before I knew her name. [Aria Beingessner](https://faultlore.com/blah/) is also known for her work with good blogposts like ["C Isn't A Programming Language Anymore"](https://faultlore.com/blah/c-isnt-a-language/) and the original Homestuck flash games. Being a Homestuck fan and Rust enjoyer, I'm a big fan of her work and writing.)
 
 
-# FiveThirtyEight's podcasts and models are a fun and scary source for applied Bayesian thinking
+## FiveThirtyEight's podcasts and models are a fun and scary source for applied Bayesian thinking
 
 > **tldr:** If you like US politics and probabilistic thinking, I can recommend the FiveThirtyEight politics podcast.
 
@@ -154,7 +154,7 @@ So I really do appreciate FiveThirtyEight, which takes a fuzzy, probabilistic an
 FiveThirtyEight publishes the results from their model with percent chances on each outcome, but [it also allows you to play with a model given any other kind of win.](https://web.archive.org/web/20221112230651/https://projects.fivethirtyeight.com/2022-flip-senate-house/) This is a Bayesian toy! (FiveThirtyEight has since been shut down.) As the election results came in for each state, I found myself playing with their model, seeing how the model predictions updated with each called race.
 
 
-# Audiobooks are good actually
+## Audiobooks are good actually
 
 > **tldr:** Give audiobooks a try if you haven't. I value the meditative moments an audiobook might fill, but they have given me more to think about in the other moments.
 >
@@ -188,7 +188,7 @@ First, it is easy to get distracted during an audiobook, and to miss what exactl
 
 Second, one has to actively pause their listening in order to reflect and digest what they've just heard. This is not the case when reading text, since we set the pace with our eyes. There is no narrator with a physical book.
 
-# TV got really, really good.
+## TV got really, really good.
 
 TV is the last vestige of the serial-publication format of fiction. A great way to build a community is to have a weekly cliffhanger, to keep the show in someone's mind all week, speculating on what comes next.
 
@@ -206,13 +206,13 @@ Here are some *very good shows* I watched in 2022 and 2023 which I must recommen
 
 
 
-# Outer Wilds is the best videogame I've ever played.
+## Outer Wilds is the best videogame I've ever played.
 
 Outer Wilds (*not* [The Outer Worlds](https://store.steampowered.com/app/578650/The_Outer_Worlds/)) is an adventure game with an emotional story. It's difficult to review, because it's best played with no information whatsoever, because learning and gaining information is the most important part of the gameplay. [Outer Wilds is $25 on Steam](https://store.steampowered.com/app/753640/Outer_Wilds/), and takes about 20 hours to beat. If you're willing to gamble $25 and an hour or two, please consider it. It is one of the most intellectually stimulating pieces of media I've played with.
 
 In the discussion of whether videogames are art, Outer Wilds makes it easy to show they are art. This is because it tells a story that can only be told as a videogame.
 
-# Nope (2022) is my favorite movie of the year, and I don't even like horror or movies! (Mild spoilers)
+## Nope (2022) is my favorite movie of the year, and I don't even like horror or movies! (Mild spoilers)
 
 > **tldr:** *Nope* is a science-fiction horror movie from filmmaker Jordan Peele. *Nope* kept me engaged and thinking the whole time, and for quite some time after. Peele lives up to the high expectations he's set as a filmmaker with his previous films *Get Out* and *Us*. I highly recommend *Nope*, even if you do not like horror.
 

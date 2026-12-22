@@ -19,7 +19,7 @@ The "genius hacker with a million 0days" fear ranked below, say, a giant meteor 
 
 The same number of human defenders had a much higher caseload to deal with. LLMs allowed people without the time, knowledge, or skills to be able to reverse engineer exploits from patches when they wouldn't have been able to otherwise. And longstanding 0days just kept popping up. Everyone will remember php2shell, but that bombshell came *after* the eMudhra private-key-is-four thing earlier that same day.
 
-# I started selfhosting seriously in 2019 as a longtime Linux user in an effort to completely degoogle
+## I started selfhosting seriously in 2019 as a longtime Linux user in an effort to completely degoogle
 
 I started selfhosting seriously in 2019, and while it has paid dividends for me, I became aware over the years that "set it and forget it" was a fantasy. No amount of tooling can change the fact that selfhosting means being a sysadmin, and being a sysadmin means having responsibilities and chores. But for years, it was a normal churn. Your LTS is out of date, you need to fix your dependencies, Docker promises to fix these woes for you, you need to patch this security exploit, etc.
 
@@ -30,7 +30,7 @@ I didn't mind the selfhosting, I actually enjoy it. I certainly don't regret tak
 MelonCube's forced and atrocious migration was around ~Jan 2025, and was the last time I'd been burned by forgoing selfhosting.
 
 
-# December 2019, I felt foreboding about Covid much like I feel foreboding now.
+## December 2019, I felt foreboding about Covid much like I feel foreboding now.
 
 The last time I felt this degree of foreboding was in the time spanning from December 2019 through February 2020.
 
@@ -42,7 +42,7 @@ We don't talk about this much any more. Everyone accepts and understands that 20
 
 So far, at least.
 
-# August 2026, I was offline for a week, an unimaginable luxury now
+## August 2026, I was offline for a week, an unimaginable luxury now
 
 On August 6th, I released a passion project of mine called [Demake86](https://opossumcarrion.itch.io/demake86). I spent over a year crunching hard on it on and off, with the most extreme crunch in the months leading up to release. It was very stressful.
 
@@ -52,7 +52,7 @@ Doesn't that sound lovely? To spend a week offline?
 
 So now, December 2nd 2026, I wonder when the opportunity will arise again.
 
-# Black October 2026 turned me into a doomscroller
+## Black October 2026 turned me into a doomscroller
 
 October 2026 is when I became a doomscroller. I check my phone with frequency now, and for good reason. I never know when I'll need to take down a server or run a patch. I'm happy to have a terminal from my phone.
 
@@ -65,7 +65,7 @@ We call this "Black October". It came to a boil a month later in November 2026. 
 
 Maybe you're reading this in 2027 when this is quaint, old news. Just a few months prior, I was feeling dire over maths like the Unique Games Conjecture being proven, and Terence Tao was predicting the Riemann Hypothesis might get broken open and proven as early as 2050 (which was still considered fantastically early in October 2026. It would have been a ludicrous prediction even in October 2025).
 
-# And then November 2026 saw our biggest math questions shattered and rumors that cryptography was soon to follow.
+## And then November 2026 saw our biggest math questions shattered and rumors that cryptography was soon to follow.
 
 So, questions like "is there a polytime integer factorization algorithm" or "is P=NP" were on the table to be solved at any moment. As I'm writing this, it feels like these could drop at any second.
 
@@ -91,7 +91,7 @@ I consider myself a grateful person, but I was looking at the world with fresh e
 I attended two Thanksgivings this year, carrying the solemn gravity that the world might be upturned by this time next year.
 
 
-# And now, December 2nd 2026. I am emotionally exhausted.
+## And now, December 2nd 2026. I am emotionally exhausted.
 
 Now, December 2nd 2026, [the NSA has published](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) an advisory recommending immediate upgrade to post-quantum cryptography, and [trustworthy cryptography expert Filippo Valsorda](https://words.filippo.io/nsa-advisory/) has published an advisory and summary.
 
@@ -105,7 +105,7 @@ But I'm too high, too on-edge. It's like selfhosting in late 2026 comes with sti
 
 So at the same time, my insomnia has flared up, and I am taking moments to check my phone all day every day. I am scared about the unknowable horrors. I worry about scenarios like getting hospitalized, and finding out I was pwned because I spent a mere 40 hours offline.
 
-# December 3rd, 2026? What about January 2027?
+## December 3rd, 2026? What about January 2027?
 
 I don't know what comes next. I update OpenSSH, Let's Encrypt, Caddy, and so forth? I tell my friends they need to update their phones?
 

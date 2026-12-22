@@ -38,7 +38,7 @@ So I decided to take a look into these apps. I used mitmproxy to inspect and mod
 
 ---
 
-# Boycat: My personal favorite
+## Boycat: My personal favorite
 
 > **TLDR:** Boycat has the cleanest network stack of them all, and has the best UI/UX to boot. It requires no email to scan, only to recommend alternatives or report problems. It does not ping to Google or Facebook or other adware companies or report location data.
 >
@@ -53,7 +53,7 @@ This is going to be a dry post about pretty rote security analysis. This post on
 
 I reached out to the dev on 2024-Feb-21, detailing two issues with the Terms of Service and Privacy Policy, the IP-leakage to third parties when loading images, and an exploit allowing technical users to manipulate votes.
 
-## Suggestions to the devs
+### Suggestions to the devs
 
 1. Currently, devices request images directly from third-party servers, like `walmartimages.com`. Consider proxying images, so that users' IP addresses are not leaked to third parties.
 2. The Terms of Service has a mandatory arbitration clause with no opt-out provision. Consider adding an opt-out provision.
@@ -61,7 +61,7 @@ I reached out to the dev on 2024-Feb-21, detailing two issues with the Terms of 
 4. Users can recommend arbitrary alternatives and manipulate the vote counts. The details are not published in this blog, but details on how to reproduce and fix this bug were sent to the app creator.
 
 
-## The Boycat legal promises
+### The Boycat legal promises
 
 > **TLDR:** Boycat's Privacy Policy has the standard red-flags, including the sale of location data to third-parties. The ToS has a mandatory arbitration clause with no opt-out, but the developer says an opt-out is coming. Until arbitration is opt-out, this is "proceed with caution". But the app thankfully is far less invasive than its ToS and Privacy Policy suggest.
 
@@ -83,7 +83,7 @@ The Privacy Policy permits selling data, including for marketing and advertising
 
 To make things worse, [the Terms of Service](https://www.boycat.io/terms-of-service) has a mandatory arbitration clause. These are widely upheld in the United States and are a red flag for any consumer. *(P.S.! I maintain [arbitration opt-out templates](https://github.com/lynnpepin/arbitration-opt-out-templates/) to make it easier to opt out of these. If Boycat adds an arbitration opt-out, I'll update this at the earliest convenience.)*
 
-## Boycat network activity
+### Boycat network activity
 
 > **TLDR:** This app has a very clean network trace. The only concerning things are calls to third-parties like Walmart Images.
 
@@ -95,7 +95,7 @@ There are **no network pings** when you start the app, which is fantastic, and t
 3. Report a problem or provide an alternative
 
 
-### What happens when you scan an item?
+#### What happens when you scan an item?
 
 > **TLDR:** This app uses Supabase and the network call stack is clean, with HTTP calls only made when necessary. One call to scan the barcode, and another call to load the image of the product. This call to load the image is concerning, since it pings arbitrary IPs with a user agent from the Boycat app, leaking the user's IP to third parties. But otherwise, this is a clean app.
 >
@@ -176,7 +176,7 @@ I'm going to try to find something which returns `"boycott": true`, so I looked 
 
 Nothing surprising or concerning.
 
-### What happens when you sign up?
+#### What happens when you sign up?
 
 > **TLDR:** Nothing surprising or concerning. After signing up, a number of calls are made to fetch boycott and alternatives information. They're `POST` calls, but are used like `GET`. It might be a little inefficient, but this is better than most apps out there.
 
@@ -228,7 +228,7 @@ Then a call to `https://tjqnayzkemnkjthmraae.supabase.co/functions/v1/fetch-rece
 
 
 
-### What happens when you scan an alternative?
+#### What happens when you scan an alternative?
 
 > **TLDR:** Nothing surprising or concerning, but it is possible to push alternatives to the top of the leaderboard by modifying network calls.
 
@@ -275,11 +275,11 @@ I found it was possible to manipulate the vote count, but I won't explain how in
 
 ---
 
-# Boycott for Peace: Close second
+## Boycott for Peace: Close second
 
 The App Store privacy card reports "Data Not Linked to You" might be collected, and [the privacy policy](https://boycottforpeace.org/privacy-policy/) correctly reports that embedded content from other apps might allow them to collect data from you. It's super straightforward.
 
-## Boycott for Peace's network activity
+### Boycott for Peace's network activity
 
 When you start the ['Boycott for Peace'](https://apps.apple.com/us/app/boycott-for-peace/id6472617524) app, it makes one `GET` call to `https://apps.apple.com/us/app/boycott-for-peace/id6472617524` with a body like
 
@@ -378,7 +378,7 @@ and then loads the image. It's a bit less complex than Boycat.
 
 ---
 
-# "No Thanks": Facebook, Google, and no Terms of Service or Privacy Policy
+## "No Thanks": Facebook, Google, and no Terms of Service or Privacy Policy
 
 When I opened the app, it made seven calls to `graph.facebook.com`, four to `googleads.g.doubleclick.net`, four to `pagead2.googlesyndication.com`, one to `googletagservices.com`, and then while I was typing this, four more to `googleapis.com` and two more to `googleads.g.doubleclick.net`.
 

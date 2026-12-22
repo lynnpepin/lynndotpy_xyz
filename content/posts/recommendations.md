@@ -36,7 +36,7 @@ Changelog:
 | 2025-03-09 | Added an enthusiastic positive review for the Helix editor :) |
 | 2025-07-27 | Swapped IWantMyName DNS recommendation for Porkbun |
 
-# Best Linux distribution: Pop! OS
+## Best Linux distribution: Pop! OS
 
 [Pop! OS](https://pop.system76.com/) is my favorite Linux distribution. It's based on Ubuntu, so the vast trove of Ubuntu-related support such as the [AskUbuntu StackExchange](https://askubuntu.com/) still applies. Unlike Ubuntu, Pop! OS offers an installation that comes with Nvidia drivers out-of-the-box, and does not distribute snap packages by default. (I've had a lot of pain with snap packages.) Pop! OS also comes with a custom flavor of GNOME with built-in easy-to-use tiling, which I absolutely love.
 
@@ -44,7 +44,7 @@ When my friends ask me what Linux distro I use or what they should start with, I
 
 
 
-# Best 3D graphics program: Blender.
+## Best 3D graphics program: Blender.
 
 [Blender](https://www.blender.org/) is a 3D graphics program with support for modeling, sculpting, arranging scenes, shader materials, rigging and animations, drawing, video-editing and compositing, and more.
 
@@ -59,7 +59,7 @@ For anyone who tried Blender before and dropped it, reconsider. In 2019 with its
 If you're considering Blender, you already know what you need it for. Have faith in the interface, it had a lot of thought and care put into it. It'll all click eventually, and when it does, it'll feel good.
 
 
-# Best programming languages: It depends, but probably Python or JavaScript.
+## Best programming languages: It depends, but probably Python or JavaScript.
 
 When someone tells me they want to start programming, I recommend Python or JavaScript, since they're the quickest languages to go from zero to "look at what I made!" with.
 
@@ -88,7 +88,7 @@ Python is fantastic combined with [Jupyter Lab](https://jupyter.org/), which let
 
 Whatever you choose, the skills are highly transferable between languages.
 
-# Best password manager: 1Password
+## Best password manager: 1Password
 
 Everyone should use 2FA and a password manager with long unique passwords for each login. This is an old security prescription that I stand by.
 
@@ -100,13 +100,13 @@ I know there are alternatives out there, like Bitwarden or Keepass. I haven't us
 
 I vehemently recommend against LastPass, since it had several severe breaches which led to compromised accounts.
 
-# Best messaging app: Signal
+## Best messaging app: Signal
 
 I'll keep this one short, since others have already said what I have to say. Signal has end-to-end encryption on everything, making passive surveillance (e.g. for marketing and analytics) impossible, while also offering a useful chat app. Signal has implemented reactions, stories, and groupchats without compromising on security, and you can verify client keys in-person. (This is important, because it's easy to MITM key exchange.)
 
 The benefit of Signal comes from the network effect. Nobody I know uses Jabber or Matrix or Session or Element, but I have a few dozen Signal contacts. The more people on Signal, the more people you can talk to on Signal, and so less data is casually and unnecessarily exposed.
 
-# Best notetaking: Obsidian
+## Best notetaking: Obsidian
 
 I love Markdown and I've used it for notetaking for years. I've used gedit, vim, VSCode, StackEdit.io, and NextCloud Notes, but they've all had their shortcomings.
 
@@ -128,7 +128,7 @@ Obsidian is proprietary, but it's backed by the native filesystem with mostly-op
 The only thing Obsidian lacks (as of October 2023) is good handwritten notetaking.
 
 
-# Best handwritten notetaking: Pen and paper, really.
+## Best handwritten notetaking: Pen and paper, really.
 
 As of October 2023, Obsidian lacks good handwritten notetaking. While [Obsidian's Excalidraw plugin](https://github.com/zsviczian/obsidian-excalidraw-plugin) is fine in a pinch, I wouldn't use it regularly.
 
@@ -141,7 +141,7 @@ I think part of my issue is because I write with a .5mm pen, at about 6 characte
 I keep my TODO lists in pen-and-paper as well, copying over a day's unfinished TODOs onto the next. (I find myself doing items I've procrastinated just to avoid the labor of writing them down again!)
 
 
-# Best product recommendations: *Not Reddit.*
+## Best product recommendations: *Not Reddit.*
 
 I'm sure I'm not the only one who has a search history with items like "`site:reddit.com best nail clippers`". I've become way too reliant on Reddit for relevant reviews, so I've been amassing alternatives.
 
@@ -158,7 +158,7 @@ I once relied on Reddit and its communities for recommendations. In 2023, Reddit
 
 The rampant ChatGPT/LLM spam and overwhelming astroturfing has ruined the utility of Reddit. Goodbye, `site:reddit.com`, you adorned my searches well.
 
-# Best screen recording and streaming app: OBS
+## Best screen recording and streaming app: OBS
 
 Roses are red, violets are blue. Unregistered HyperCam 2? I'm leaving you, [for OBS](https://obsproject.com/). When OBS appeared, all other screen recording/streaming software became obsolete.
 
@@ -169,7 +169,7 @@ It's top-of-class, so much so that [TikTok illegally used the codebase for its o
 As a side note: You want [OBS](https://obsproject.com/) and *not* "Streamlabs", a monetized fork which has a prettier interface but with worse performance, a [forced arbitration clause and class action waiver which users cannot opt out of](https://streamlabs.com/terms), a [broad and vague privacy policy that allows them to collect and share users' demographic information such as sexual orientation, what files are on their computers, information from contacts including children](https://streamlabs.com/privacy) and more (as the policy is open ended.) Do not use Streamlabs OBS. [You can't sue Streamlabs](https://github.com/lynnpepin/arbitration-opt-out-templates/) when they do you wrong.
 
 
-# Side note regarding FOSS
+## Side note regarding FOSS
 
 A lot of these recommendations are FOSS or FOSS-adjacent, but not all of them. The reason for this is that FOSS skills I've learned *keep paying off* and I have never felt cheated or regretted investing in learning a FOSS tool. Enshittification hasn't touched me.
 
@@ -180,7 +180,7 @@ Because I became an annoying Linux user at the delicate age of 10, I've found my
 But not all the best software is FOSS, which is why not all my recommendations are FOSS, but I do try to only recommend software that is at least cross-platform. If it doesn't have Linux support, I can't seriously consider or recommend it.
 
 
-# Best video editor: DaVinci Resolve
+## Best video editor: DaVinci Resolve
 
 I've tried a number of FOSS video editors, and [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) blew my mind.
 
@@ -189,7 +189,7 @@ It's proprietary, but it has a powerful free version, and it's cross platform: W
 For anyone who wishes to stick with FOSS, I've tried a lot of video editors and I've found [Kdenlive](https://kdenlive.org/) and Blender's built-in video editor to be the second best I've used.
 
 
-# Command-line / terminal editors: A few, but I like Helix
+## Command-line / terminal editors: A few, but I like Helix
 
 [Micro](https://micro-editor.github.io/) is a terminal editor that's easy to use. It has familiar shortcuts (`ctrl+c`, `ctrl+s`, etc.), mouse support, and syntax highlighting. It's fantastic, and I wholeheartedly recommend it to anyone new to Linux.
 
@@ -199,11 +199,11 @@ There are a lot of very good command-line editors out there. I got good use out 
 
 (Updated 2025-Mar-9; Helix is excellent. I sparingly use anything else in the terminal.)
 
-# Personal email: Fastmail + Porkbun
+## Personal email: Fastmail + Porkbun
 
 I use [Porkbun](https://porkbun.com/) for domains and [Fastmail](https://app.fastmail.com/) for emails. With these two, I'm able to have as many `*@*.lynndotpy.dev` emails as I want.
 
-## Fastmail: $5/mo for everything I need
+### Fastmail: $5/mo for everything I need
 
 I chose Fastmail after using ProtonMail and Tutanota for some time. The latter two make a lot of inconvenience as part of their "encrypted email" offering, but I only wanted to move from Gmail because I wanted a service that doesn't scan my emails for marketing. My threat model doesn't need my emails to be resistant to espionage or subpoenas.
 
@@ -211,7 +211,7 @@ The setup for using custom domains on Fastmail is a bit involved, because I boug
 
 I also chose Fastmail because it was able to replace a lot of what I used NextCloud for. Fastmail supports CalDAV and CardDAV, which lets me sync my contacts, calendars, and reminders easily across all the major desktop and mobile operating systems. (Yes, even iOS and MacOS!)
 
-## Porkbun: My current favorite domain registrar.
+### Porkbun: My current favorite domain registrar.
 
 Google Domains was the last thing I used Google for during a whole de-googling journey (which involved a lot of time with Nextcloud). I wanted to move off Google Domains [because of the long list of product lines Google has killed](https://killedbygoogle.com/), which is 293 items long as of this writing and includes Domains! They sold to *Squarespace*, which I hold in low repute for other reasons.
 
@@ -220,7 +220,7 @@ I used to recommend IWantMyName, but then they were bought by 'TeamInternet'. Th
 I mainly use Porkbun now, although I don't like that Porkbun has a mandatory arbitration clause.
 
 
-# Anti-recommendations
+## Anti-recommendations
 
 Here are some things I would recommend avoiding entirely:
 

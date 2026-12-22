@@ -28,13 +28,13 @@ Well, I care, and this is why.
 
 <!-- more -->
 
-# First, a love letter to Rust's `cargo`
+## First, a love letter to Rust's `cargo`
 
 > **tldr:** Ever pull your hair out over `pip`, `npm`, `make`, etc? Come check out Rust's `cargo`. I <3 `cargo`, because I haven't pulled my hair out over it yet. I have never run into dependency issues. Everything is in one place, `Cargo.toml`, and I've never had any pranks pulled on me.
 
 Before I can tell you *why* I want you to tell me your project is written in Rust, I would like to complain a lot about other languages, primarily Python and `pip`.
 
-## So, first first, a breakup letter to Python's `pip`
+### So, first first, a breakup letter to Python's `pip`
 
 > **tldr:** Properly packaging Python projects is seen as pointless, and so is rarely performed. This presents a problem for programmers who wish to reproduce research papers. It's an error-prone process even for proficient Python programmers.
 >
@@ -53,7 +53,7 @@ Things are worse when you try to *publish* a project. [When I wrote `yodalist`](
 For a better breakdown of the differences between pip and cargo, please see this ["pip and cargo are not the same" (2022) at williammanley.net](https://blog.williammanley.net/2022/02/23/pip-and-cargo-are-not-the-same.html).
 
 
-## A breakup letter to NPM, too
+### A breakup letter to NPM, too
 
 > **tldr:** While `pip` can learn a lot from `npm`, I still quite enjoy my experience with `cargo` compared to `npm`.
 
@@ -63,7 +63,7 @@ One big issue is that `package.json` is used to generate the _real_ list of pack
 
 Generally, being a proper web developer requires using `nvm` (the "node version manager") to manage different versions of `npm`. This is a bit annoying and I've pulled my hair out trying to solve dependency issues with NPM too.
 
-## The rest
+### The rest
 
 There are similar stories for dynamic-linking with libraries built from `C` and `C++`, but I think that's really on me for trying to compile from source.
 
@@ -71,7 +71,7 @@ But `cargo` does static linking by default, which means I never have any problem
 
 This makes Rust projects easy to install. Speaking of which...
 
-# If your project is written in Rust, I know it's easy to install!
+## If your project is written in Rust, I know it's easy to install!
 
 > **tldr:** Most Rust projects I've wanted to try are just one `cargo install` away.
 
@@ -82,7 +82,7 @@ The thing is, once you [install Rust](https://www.rust-lang.org/tools/install), 
 This isn't true for *every* Rust project, just most of them. Some projects choose not to be on crates.io, and some projects use external dependencies. [The Helix editor doesn't use crates.io and so the source must be pulled manually](https://github.com/helix-editor/helix/issues/42), and [the Lapce editor does the same and *also* has dependencies not handled by `cargo`](https://github.com/lapce/lapce/blob/master/docs/building-from-source.md).
 
 
-# If your project is written in Rust, I know it's (probably) faster!
+## If your project is written in Rust, I know it's (probably) faster!
 
 > **tldr:** Memory safety means security *and* it means more consistent speed and memory usage. This is on top of Rust being one of the faster languages.
 >
@@ -98,7 +98,7 @@ When I ported [Reso from Python to Rust](https://github.com/resolang/reso), the 
 
 
 
-# If your project is written in Rust, I know Rust won't die and pull your project down with it
+## If your project is written in Rust, I know Rust won't die and pull your project down with it
 
 > **tldr:** Some projects die because the language it's written in is deprecated, has a dearth of developers, or has dependencies which disappear.
 >
@@ -110,7 +110,7 @@ Rust is also widely adopted to the point where Rust devs will continue to exist 
 
 I compare this to something like Julia, which *seems* excellent, but leaves me worried that I'll learn it well and then see it become deprecated. Even if the language is maintained, today's Julia dependencies might be deprecated tomorrow, and today's Julia developers might be 9 years out-of-date in a decade.
 
-# "Written in Rust" considered cool and good to say
+## "Written in Rust" considered cool and good to say
 
 > **tldr:** I care about technology I use and Rust is one of those. I want to know when your project is written in Rust.
 

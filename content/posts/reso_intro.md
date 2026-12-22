@@ -48,7 +48,7 @@ Ew, right?! This means that Reso is software made *entirely for fun!* And it isn
 
 With that out of the way, I'm happy you're still reading this blog post! Now that you have a good idea of why Reso is bad, let's get into how to actually use it.
 
-# Reso circuits 101
+## Reso circuits 101
 
 I'll assume you -- the reader -- are already familiar with digital logic circuits. That is, you should be comfortable with:
 
@@ -58,7 +58,7 @@ I'll assume you -- the reader -- are already familiar with digital logic circuit
 
 With that out of the way, let's get started!
 
-## Reso's 10-color palette
+### Reso's 10-color palette
 
 ![A full 24-color Reso palette](/posts/images/reso_full_palette.png "A full 24-color Reso palette")
 
@@ -93,7 +93,7 @@ It'd be nice if we could just connect a wire blob to, say, a logical-XOR blob, b
 So, to cheat, we use purple to add input and output nodes for logic. This adds directionality as-needed. With that out of the way...
 
 
-# Logic gates in Reso
+## Logic gates in Reso
 
 ... Let's discuss logic gates!
 
@@ -106,7 +106,7 @@ The magic of Reso is that you can copy-paste these all around. You can perform a
 
 Note that the black and white pixels are *outside* of the palette. They are semantically insignificant! You can use these colors like comments or for diagrams, like I do here! You can make your circuits sparse and readable, or you can tightly knit your gates together.
 
-# Example: A one-bit adder.
+## Example: A one-bit adder.
 
 ![A one-bit half adder in Reso.](/posts/images/reso_adder.png "A one-bit half adder in Reso.")
 
@@ -115,7 +115,7 @@ Here is an example of a one-bit half adder in Reso. It is implemented in two way
 
 Note that the blue and orange wires here cross over one another diagonally: A neat trick in Reso is that wires are the only elements for which contiguity is defined on the diagonals.
 
-# Example: A digital clock
+## Example: A digital clock
 
 ![Three Reso clocks forming a 3-bit counter.](/posts/images/reso_clock.png "Three Reso clocks forming a 3-bit counter.")
 
@@ -124,7 +124,7 @@ Clocks are rather easy to build for small periods. This is a small, 3-bit (8 val
 
 Note the timing of these things. We add an input/output pair at the edge to prevent someone from accidentally messing with the clock by setting the output wire "on". This causes a delay of one timestep, which is accounted for in the design of the clock. The minimum period for a clock is 2 timesteps (i.e. on for one timestep, off for one timestep.)
 
-# The rest?
+## The rest?
 
 So, you can totally build a computer in this and all sorts of other wacky things! It is Turing Complete, after all. But this is an introductory blog post.
 

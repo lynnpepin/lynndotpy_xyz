@@ -1,5 +1,5 @@
 +++
-title = "Slop"
+title = "slop"
 path = "slop"
 +++
 
@@ -9,7 +9,7 @@ Vibecoding is an important part of one's portfolio in 2027, I have spare LLM cre
 
 <div class="project-section">
 
-# Whetstone
+## Whetstone
 
 {{ <image
   src="/img/projects/slop/whetstone.webp"
@@ -27,7 +27,7 @@ After graduating college, I felt my hard-earned skills slipping away. But mainta
 
 <div class="project-section">
 
-# Octave theory of time and aging
+## Octave theory of time and aging
 
 {{ <image
   src="/img/projects/slop/octaves.webp"
@@ -44,7 +44,7 @@ When I was 15 years old, nearing on 16, I had the idea that age might be better 
 
 <div class="project-section">
 
-# Digital ocarina
+## Digital ocarina
 
 {{ <image
   src="/img/projects/slop/ocarina.webp"
@@ -61,7 +61,7 @@ In 2019, I found myself procrastinating on PhD studies by wondering how one migh
 
 <div class="project-section">
 
-# Tones
+## Tones
 
 {{ <image
   src="/img/projects/slop/tones.webp"
@@ -78,7 +78,7 @@ In 2019, I found myself procrastinating on my procrastinating (see above). In a 
 
 <div class="project-section">
 
-# Crosses and Halos
+## Crosses and Halos
 
 *iOS app for ultimate tic tac toe, and related games*
 

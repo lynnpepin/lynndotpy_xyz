@@ -19,4 +19,4 @@ Generally speaking, it's best to avoid letting arbitrary people fill out an ifra
 
 ---
 
-**Update** 2024-July-17th: It appears that Middlesex has recently stopped allowing this iframe manipulation! I made this post after being unable to reach them in any other capacity\-- I guess this post is what finally got through.
+**Update** 2024-July-17th: It appears that Middlesex has recently stopped allowing this iframe manipulation! I made this post after being unable to reach them in any other capacity-- I guess this post is what finally got through.

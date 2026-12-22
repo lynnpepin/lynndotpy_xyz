@@ -14,7 +14,7 @@ tags = ["post", "blog", "games", "demake86"]
 
 <!-- more -->
 
-# I love Metroid
+## I love Metroid
 
 > **tldr**: Metroid was enthralling when I was very young, and this inspired me to dabble in every creative work.
 
@@ -50,7 +50,7 @@ And more importantly, **Metroid was the bedrock for my entire creative soul**.
 
 So, I decided to **pour my entire creative soul** into a passion project, which I have been working on since late 2024. That project is
 
-# DEMAKE86, or, the "Legally Distinct Action Adventure Platforming Game set on a METEOROID"
+## DEMAKE86, or, the "Legally Distinct Action Adventure Platforming Game set on a METEOROID"
 
 [Demake86](https://carrion.0xpossum.dev/demake86/) is my *not fangame* homage to the original NES Metroid. It is releasing on the 40th anniversary: August 6th 2026. It is titled "Demake86" because the project had the aspirational scope of having strictly Less Game than the original.
 
@@ -92,7 +92,7 @@ I think this is a *far more* compelling set of characterizing circumstances for 
 
 Of course, none of this matters. The 64x64 pixel screen is hardly enough to tell much of a narrative on.
 
-# What about Libera Labyrinth?
+## What about Libera Labyrinth?
 
 > **tldr**: Libera Labyrinth was going to be my open source Metroidvania. Demake86 is the new Libera Labyrinth.
 
@@ -105,7 +105,7 @@ Demake86 was originally meant as a stepping-stone project, the idea being that m
 In making Demake86, I've become aware of how infeasible Libera Labyrinth would have been as a solo project. Despite being so tiny, Demake86 is taking a *huge* amount of effort. I wish I could articulate how much work it is to make a game, the site, *everything* on your own. I am sad to have only realized a few days ago that GitHub had not been tracking my commits due to an email snafu, and so my would-be green squares tracking progress are all naught.
 
 
-# This reverses the typical playtime-per-devtime ratio
+## This reverses the typical playtime-per-devtime ratio
 
 A lot of gamedev today tries to maximize the playtime-per-devtime, and so you see a lot of procedural generation, roguelike elements, etc. This is especially true for indie games.
 
@@ -117,7 +117,7 @@ In making such a short game, I hope it is also challenging. You only get one ene
 
 
 
-# in conclusion,
+## in conclusion,
 
 I've been working very very hard on this game. I don't do any tracking or analytics or newsletters. If you want to play a small free Metroidvania that will only take a few minutes of your time (target playtime is 8 minutes, target speedrun time is 86 seconds), please [bookmark the project page](https://carrion.0xpossum.dev/demake86/) and set a reminder for August 6th.
 

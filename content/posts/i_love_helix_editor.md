@@ -11,7 +11,7 @@ Oh Vim, you have been a constant in my life, but try as I might, I cannot love y
 
 <!-- more -->
 
-# Vim-curious, but never embraced.
+## Vim-curious, but never embraced.
 
 I've been programming off and on since the naughts, when my age was in the single digits, making silly GameMaker 5 games and modifying phpBB posting-gamification plugins. I would contort and twist those arcane runes as best I could. I've used Notepad, GameMaker, Gedit, Eclipse, Atom, Sublime, and VS Code as my IDEs.
 
@@ -42,7 +42,7 @@ Anyways, the big impetus for using Helix was that I was also using Caddy... I ne
 Then I heard about the "Helix" editor.
 
 
-# On again, off again, goodbye forever. Helix is my new best friend, forever
+## On again, off again, goodbye forever. Helix is my new best friend, forever
 
 [Helix](https://helix-editor.com/) is wonderful.
 
@@ -76,7 +76,7 @@ While Xi brands itself as the editor "for the next 20 years", I have to say that
 
 It only took a few hours of practice over a week or two to go from "I know `i`/`esc`/`:q`/`:w`" to "Y'know what? `10` `x` `s` `\.` `<enter>` `&`s your list".\*
 
-## Seriously, Helix only took a week of some practice to learn.
+### Seriously, Helix only took a week of some practice to learn.
 
 I spent two hours going through `hx tutor` and making flashcards, which I use with [Obsidian's](https://obsidian.md/) [Spaced Repetition](https://github.com/st3v3nmw/obsidian-spaced-repetition) plugin. Then I think I've spent a cumulative three more hours using the flashcards, and a few dozen cumulative hours actually using Helix. That's what took me over the top to becoming *pretty good with Helix*. It really just took a week of moderate effort! I'm not a genius, and you can learn Helix too!
 

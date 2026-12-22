@@ -18,7 +18,7 @@ I read and Consumed™️ a number of things the first half of 2023. Let me deta
 <!-- more -->
 
 
-# How "Braiding Sweetgrass" helped me come to terms with limitations of science as a philosophy and practice
+## How "Braiding Sweetgrass" helped me come to terms with limitations of science as a philosophy and practice
 
 > **TLDR:** Science™️ is good, but spending time as a scientist showed me the cracks. Disillusionment is hard to reconcile. If you can relate, I highly recommend reading Braiding Sweetgrass.
 
@@ -39,7 +39,7 @@ The only other major lineages of Science that I knew of (and took seriously) wer
 
 I expressed this all to a friend (who was also a PhD student in machine learning) and she recommended [Robin Wall Kimmerer's 2013 "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings of Plants"](https://en.wikipedia.org/wiki/Braiding_Sweetgrass). Part autobiography, part philosophy, part narrative, this book explores academic and Indigenous sciences, humanities, and politics.
 
-## An aside-- On science and learning
+### An aside-- On science and learning
 
 I was a machine learning researcher. I spent a lot of time thinking about *how* we write algorithms which identify correlations and build useful models. We would call this "learning".
 
@@ -50,7 +50,7 @@ There are some good meta-papers analyzing the field of machine learning through 
 More generally, I think machine learning should be thought of as a *humanities*. After all, there's *no way* to be a machine learning researcher without constantly taking deep epistemological shrugs. No free lunch? Kolmogorov complexity? ¯\\\_(ツ)\_/¯
 
 
-# Other books, short books, and podcasts
+## Other books, short books, and podcasts
 
 I listened to an audiobook of [**The Magicians** by Lev Grossman](https://en.wikipedia.org/wiki/The_Magicians_(Grossman_novel)) at the recommendation of a friend. This book series is *excellent*. Often described as "Holden Caulfield goes to Hogwarts", it's a grounded and critical take on the fantasy genre. It subverts without being overly cynical and it grounds the story without taking the fun out. It's almost like science-fiction in some parts, where the author uncompromisingly works to make things *consistent*.
 
@@ -65,7 +65,7 @@ The science fiction in TIHYLTTW was simply too obtuse for me. The two main chara
 I also listened to several podcasts. I recommend [the "Before Me" podcast series](https://www.beforemepodcast.com/episodes). The narrator interviews her mother, a Cambodian-American refugee who arrived in the United States fleeing the Khmer Rouge in Cambodia. It's hard not to be constantly aware that the living memory of historical events is dwindling, dying, and disappearing with each passing year. This podcast is an effort to preserve some of that memory.
 
 
-# Other good papers I read or skimmed
+## Other good papers I read or skimmed
 
 When I read papers as a PhD student, I was actively interested in considering how I would improve or evolve this paper. Without the motivation of imminent implementation, I've found myself absorbing little from most papers.
 

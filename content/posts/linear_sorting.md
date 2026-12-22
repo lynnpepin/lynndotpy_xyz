@@ -17,7 +17,7 @@ tags = ["post", "rust", "python", "project"]
   caption="A log-scale graph showing the linear runtime of count-sort"
 /> }}
 
-> **TLDR:** Yes\-- you can sort numbers in linear time. Yes, including floats! The proof that you can sort in $O(n \log n)$ time is still true, but that assumes you're sorting on the infinite set of real numbers (or integers.) We can sort in linear time because we work with finite sets: Floats and ints. The algorithm is very simple, and is called counting sort (with bin-sort, radix-sort, etc. being similar).
+> **TLDR:** Yes-- you can sort numbers in linear time. Yes, including floats! The proof that you can sort in $O(n \log n)$ time is still true, but that assumes you're sorting on the infinite set of real numbers (or integers.) We can sort in linear time because we work with finite sets: Floats and ints. The algorithm is very simple, and is called counting sort (with bin-sort, radix-sort, etc. being similar).
 > 
 > See the Python notebook wrapping an unoptimized Rust countsort implementation: [github.com/lynnpepin/rust_projects/tree/master/countsort](https://github.com/lynnpepin/rust_projects/tree/master/countsort)
 
@@ -35,7 +35,7 @@ Is this truly $O(n)$? Yes!
 <!-- more -->
 
 
-# ok, how does counting sort work?
+## ok, how does counting sort work?
 
 The idea of the algorithm is that you count how many times a number appears in a list.
 
@@ -62,7 +62,7 @@ for number in set_of_numbers_to_sort:
 
 > Note: This example implementation uses a dict for clarity and generality, so it's technically not guaranteed Θ(k+n)!
 
-# a real-world example of counting sort on integers
+## a real-world example of counting sort on integers
 
 > **TLDR:** Imagine you have a 1-billion letter corpus. Here, n = 1000000000 and k=26. So, the O(n+k) counting-sort algorithm will be faster than the conventional $O(n \log n)$ sorting algorithms.
 
@@ -81,7 +81,7 @@ For this example, let's say you wanted to see the frequency of letters in a 1-bi
 
 This algorithm is `O(|L| + |K|)`. This is also written as `O(n + k)`, where `k` is the size of the set we want to sort.
 
-# tell me more about sorting
+## tell me more about sorting
 
 So far we assume you need to perfectly sort an arbitrary list of values. 
 
@@ -94,7 +94,7 @@ If you're sorting floats, but you know most of your values are NaN or 0.0, you c
 
 What if your sort doesn't need to be super accurate? Say, for a very niche case, you want to sort a histogram on the logarithm of some list of values. Then, you can sort your float64s on the 11-bit exponent, which means `k = 2^11 = 2048`, which means you can use counting-sort!
 
-# okay so what's the take-away here
+## okay so what's the take-away here
 
 Well, I've only ever written sorting algorithms in job-interviews and university exams. I'm happy to say some of them were linear, and I'm very happy to say I've never had to performance-engineer things like this.
 

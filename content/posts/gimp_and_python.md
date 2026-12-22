@@ -21,7 +21,7 @@ tags = ["how-to", "project", "python", "gimp"]
 
 <!-- more -->
 
-# gimp is a good image editor, and you can automate it with python
+## gimp is a good image editor, and you can automate it with python
 
 For those unfamiliar with [GIMP (gimp.org)](https://www.gimp.org/), it is a free and open-source image editor, and one of my favorite tools.
 
@@ -29,7 +29,7 @@ I'm a long-time GIMP user and a long-time Python user. GIMP has this nifty featu
 
 Automating GIMP was useful for me when making a little Yu-Gi-Oh inspired card game. Instead of editing 60+ card titles and descriptions by hand, I used a script to read a spreadsheet and do it for me.
 
-# the dev experience is janky! here's how i do it
+## the dev experience is janky! here's how i do it
 
 > **tldr:** In four corners: GIMP editor, GIMP Python procedure browser for documentation, Python console, and a Python editor. Run scripts by copy and pasting them.
 
@@ -47,7 +47,7 @@ I keep these four windows open on one screen:
 
 For those unfamiliar, the GIMP Python console is interactive. **Paste code into the console, hit enter, and the commands will execute within GIMP.**
 
-# some other tips
+## some other tips
 
 Get your hands dirty, try something out in the console! Most work that one can do manually can also be reproduced in code. (Some exceptions exist, such as text editing). The procedure browser is your friend when exploring and experimenting, and it is the most complete documentation I could find. This hacky workflow was instrumental in a number of small projects I was able to complete, and was one of the best GIMP skills I learned in these past 10 years. :)
 
@@ -60,7 +60,7 @@ Here are some other small things that I wish someone told me from the start:
  * ... But some documented parameters will not match the Python library. For example, the blur plugin "`plug-in-gauss-iir`" lists a "`run-mode`" parameter, but the function "`pdb.plug_in_gauss_iir`" does not use that parameter.
  * GIMP uses Python 2.7, but should be using Python 3 in 2021.
 
-# hello world!
+## hello world!
 
 As a quick "hello world" example, consider the following steps:
 

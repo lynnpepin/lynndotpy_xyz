@@ -17,7 +17,7 @@ This is all fine and dandy, but what about your computer? Your phone? Your passw
 
 Keeping in mind that choosing a good password is not necessarily about having high entropy. A highly-entropic source could generate "password!123" as a random, twelve-character password. The actual goal is to choose a password that your attacker is very unlikely to guess.
 
-In practice, the attacker wants to construct a distribution $P$ of passwords *you* are most likely to have, and you want to anticipate this to choose a password from the complementary distribution $P\'$. It's just the case that a dedicated attacker is usually much smarter than you, and by trying to anticipate what $P\'$ is, you are more likely to choose a password higher up in the ranking implied by $P$ than if you just went with a long, random one to begin with.
+In practice, the attacker wants to construct a distribution $P$ of passwords *you* are most likely to have, and you want to anticipate this to choose a password from the complementary distribution $P'$. It's just the case that a dedicated attacker is usually much smarter than you, and by trying to anticipate what $P'$ is, you are more likely to choose a password higher up in the ranking implied by $P$ than if you just went with a long, random one to begin with.
 
 With all that said... *You still need to memorize some passwords*. Deriving passwords has worked well for me and many others before adopting a password manager.
 
@@ -45,7 +45,7 @@ This post is **part one** of a two-parter. **Part two** has an improved actual p
 ---
 
 
-# Writing down passwords works, but has obvious risks. Memorizing many random passwords is good but difficult.
+## Writing down passwords works, but has obvious risks. Memorizing many random passwords is good but difficult.
 
 > **tldr**: Besides password managers, some people write down passwords (which can be good!) Another opportunity is just to memorize unique, entropic passwords, but this depends on having a strong memory. This does not scale well if you have multiple devices.
 
@@ -61,7 +61,7 @@ Let's assume they can still only remember $N=36$ random characters worth of entr
 
 **Just memorizing passwords** is difficult to recommend. What if you *also* need to memorize, say, passwords for your work phone and laptop? And for a volunteer phone and laptop? Bank PINs? What if you have a bad memory *and* you need to stretch it for a dozen devices?
 
-# "Deriving passwords" lets you get extra entropy 'for free' without burdening your memory. But you can lose most of that entropy with just one leak.
+## "Deriving passwords" lets you get extra entropy 'for free' without burdening your memory. But you can lose most of that entropy with just one leak.
 
 > **tldr**: If you can keep your password derivation scheme private, you can have passwords which might appear highly entropic. But this relies on security by obscurity. Just one leaked password compromises the rest of them. In this example, a password with 165 bits of entropy drops to less than 60 bits of entropy with a compromise of just one other password.
 
@@ -104,7 +104,7 @@ The main benefit comes from the **apparent entropy** from the derived string. In
 
 This all relies on **security by the obscurity of your strategy**, making a more rigorous analysis elusive. Security people are quick to deride any security-by-obscurity schemes, and for good reason. If just one of these passwords leaks, or even two, you can kiss all that extra entropy goodbye for your other passwords. You miss the 7 bits of entropy from the derivation scheme, the ~40 bits of apparent entropy from your pattern, but importantly, **you also lose the base password**. So, you lose ~59 bits from the base password, ~39.9 bits of apparent entropy, and ~7 bits of entropy you get for free from the details of the construction. So, you move from 165 bits of apparent entropy to merely ~59 bits of entropy from your "extra" password.
 
-# Geeze, passwords sound impossible.
+## Geeze, passwords sound impossible.
 
 > **tldr**: Solving this problem requires some kind of derivation scheme which (1) does not rely on obscurity of the scheme and (2) does not compromise every other password if just one leaks.
 
@@ -120,7 +120,7 @@ For my phones, one is a "throwaway" phone and only has a long PIN. My primary ph
 
 But I am still left with *six* random passwords I need to memorize!
 
-# Memory tricks *before* we get to the password scheme
+## Memory tricks *before* we get to the password scheme
 
 > **tldr**: If you are character-limited, I think it's better to use random lowercase characters, and to memorize them using a song, poem, or phrase.
 >
@@ -138,6 +138,6 @@ But I'd say **just go with random words**. 1Password's [wordlist](https://github
 
 To memorize a long password the user will use every day, they can start by writing it down, and destroying one element each day as they commit each word to memory. How to commit something new to your memory is up to you to figure out.
 
-# So, what's the scheme?
+## So, what's the scheme?
 
 That's for part two! I'm still writing it! :)

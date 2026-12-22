@@ -13,7 +13,7 @@ I've been working in a professional capacity since 2015, as a STEM tutor, a PhD 
 You might be interested in [the works and projects I've produced in my non-professional capacity](@/pages/projects.md) as well.
 
 
-# Professional Timeline {#professional-experience}
+## Professional Timeline {#professional-experience}
 
 
 <!-- Timeline ordered by most recent. Each entry is a misc-item with a title line (**role, org** *dates*) and the description. Again, keep blank lines!! -->
@@ -100,7 +100,7 @@ I worked professionally as a tutor for the University of Connecticut, focusing o
 
 <div class="academia">
 
-# Academic Career {#academic-research}
+## Academic Career {#academic-research}
 
 <!-- More bubbles. One <div class="pub"> per publication (title line with *venue, pages, date*, then authors with my name in bold), then the description. Related versions of one work share a bubble. Note to self, again, keep the blank lines or you'll mess up your Markdown rendering -->
 <div class="misc-grid">
@@ -329,5 +329,5 @@ Mostly for coursework: Java:
 
 Only for coursework: SML, Scheme (Dr. Racket, taught it!), more todo
 
-## TODO
+### TODO
 -->

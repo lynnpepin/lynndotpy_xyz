@@ -15,7 +15,7 @@ Flashcards really help with my on-the-fly recollection, which helped me actually
 <!-- more -->
 
 
-# The flashcards
+## The flashcards
 
 Copy this entire code block into any Obsidian note, then install and enable the spaced repetition plugin. :)
 
@@ -105,7 +105,7 @@ Copy this entire code block into any Obsidian note, then install and enable the 
 `<*><v><n>`::: Selection to search, enter visual mode, and add matches to selection
 ```
 
-# p.s. helix made writing this post a lot easier
+## p.s. helix made writing this post a lot easier
 
 When I added these flashcards here, they came with Spaced Repetition's tracking comments. The file looked like this:
 
@@ -133,7 +133,7 @@ That's almost 100 lines of comments I'd have to remove manually! I was able to d
 - `x` selects the entire line, and
 - `d` deletes my selection.
 
-# p.p.s. Here are my regex flashcards too
+## p.p.s. Here are my regex flashcards too
 
 Thanks for reading this far :) Being good at regex was also super helpful. My regex flashcards helped me too. Flashcards are unreasonably effective.
 

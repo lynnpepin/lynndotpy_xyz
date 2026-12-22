@@ -23,7 +23,7 @@ katex=false
 
 ---
 
-# You can opt out of Discord's arbitration clause by sending them an email
+## You can opt out of Discord's arbitration clause by sending them an email
 
 Send an email to [arbitration-opt-out@discord.com](mailto:arbitration-opt-out@discord.com), from the **email address you use for your account**, stating you wish to opt out of the arbitration clause. For good measure, I recommend adding your username!
 
@@ -50,7 +50,7 @@ Of course, please note that I am not a lawyer and I am not your representative!
 **You should do this every time Discord changes their Terms of Service.** This is an unjust world, and you are your best advocate! **Discord is not your friend!** They've had bots which scrape your messages from private servers to share them publicly ([since 2019 or earlier](https://gist.github.com/resynth1943/0185f55207dc4d84be99c8d74da9221d#file-dear_discord-txt)), they've had white supremacist Trump supporters organize deadly movements using Discord and commit mass shootings ([2017](https://www.nytimes.com/2017/08/15/technology/discord-chat-app-alt-right.html), [2018](https://slate.com/technology/2018/10/discord-safe-space-white-supremacists.html), [2019](https://unicornriot.ninja/2019/neo-nazi-hipsters-identity-evropa-exposed-in-discord-chat-leak/), [2022](https://unicornriot.ninja/2022/highland-park-shooter-decried-commies-in-discord-chat/)), etc. You should reserve your right to sue if they mistreat you.
 
 
-# my personal opinions about arbitration
+## my personal opinions about arbitration
 
 > **TLDR:** A forced arbitration clause is when a company says, "Hey, if you have a problem with us, you can't sue us. Sorry sucker! Instead, you have to go through arbitration. Kind of like Judge Judy, except it's not fun, and we get to pick the Judge Judy. We almost always win." You usually can't even join a class action lawsuit if you've signed one of these bad boys.
 

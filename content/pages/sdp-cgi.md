@@ -1,20 +1,20 @@
 +++
-title = "Start Here"
+title = "NLP of Software Test Cases (2018)"
 path = "career/sdp-cgi"
 aliases = ["/work/sdp-cgi/"]
 +++
 
 > **Update from 2026:** Document was exported from Google Docs to Markdown. Document was modified to update with author's professional name and new email, other people's email addresses were removed, and the names of the CGI team members were omitted. The Google Drive folders it refers to are not public.
 
-## An Extensive "README" for the 'Natural Language Processing of Software Test Cases' Project
+### An Extensive "README" for the 'Natural Language Processing of Software Test Cases' Project
 
-# Introduction: Start Here. {#introduction-start-here}
+## Introduction: Start Here. {#introduction-start-here}
 
 The author of this document is Lynn Pepin, the lead of the 2017-2018 UConn Senior Design Team for the "Natural Language Processing of Software Test Cases" project.
 
 The audience (you, presumably) is the new team taking on this project. It's not easy to be given a pile of code and documentation and then to be told, "Pick up where they left off." Hopefully, this document will make that process easier.
 
-# Table of Contents: {#table-of-contents}
+## Table of Contents: {#table-of-contents}
 * [**Introduction: Start Here.**](#introduction-start-here)
 * [**Table of Contents:**](#table-of-contents)
 * [**Prerequisite knowledge**](#prerequisite-knowledge)
@@ -41,7 +41,7 @@ The audience (you, presumably) is the new team taking on this project. It's not 
   * [7\. Decision making / constant learning](#7-decision-making-constant-learning)
 * [**Repository guide**](#repository-guide)
 
-# Prerequisite knowledge {#prerequisite-knowledge}
+## Prerequisite knowledge {#prerequisite-knowledge}
 
 This document presumes you're already familiar with CGI TestSavvyTM and the objectives of this project. There are also a number of things you should be familiar with, or that you should familiarize yourself with over the course of this project. Listed below, these are:
 
@@ -67,11 +67,11 @@ This document presumes you're already familiar with CGI TestSavvyTM and the obje
 
 All of these libraries provide very in-depth documentation.
 
-# People involved {#people-involved}
+## People involved {#people-involved}
 
 A lot of people were involved with this project. In case some names come up, here is a list of people, and a short description of their respective responsibilities:
 
-## The UConn Team {#the-uconn-team}
+### The UConn Team {#the-uconn-team}
 
 There was one faculty advisor (Swapna Gokhale) and there were four undergraduate software engineers (Kristian, Dylan, Lynn, Ian) from UConn. Please be advised: though these emails are provided, these individuals no longer work on the project and are not operating as consultants.
 
@@ -91,16 +91,16 @@ Lynn Pepin was the group leader for this project, and was primarily responsible 
 **Ian Sajkowicz** \- Preprocessing  
 Ian Sajkowicz worked primarily on the preprocessing module alongside Dylan.
 
-## The CGI Team {#the-cgi-team}
+### The CGI Team {#the-cgi-team}
 
 *(Names omitted.)*  
 The CGI Team provided advice and kept us on track with regular meetings. The aforementioned individuals from CGI were involved in these regular meetings and/or were members of the Slack channel we used to communicate. This is written assuming the reader is a member of the CGI team, or is in direct communication with the CGI Team, and so in-depth explanations of their roles are omitted.
 
-# Google Drive Guide {#google-drive-guide}
+## Google Drive Guide {#google-drive-guide}
 
 We wrote a lot of things, and some of them became outdated. We didn't want to delete any of it, so you're left with a big bunch of *stuff*. Here's a guide to what's important and what's not\!
 
-## The highlights {#the-highlights}
+### The highlights {#the-highlights}
 
 Here are the most important documents to consider:
 
@@ -108,7 +108,7 @@ Here are the most important documents to consider:
 * **Living Document:** This is another *really good document*. This was a collaborative document that our team worked on while building the project. It links to learning resources, technology documentation, and more. We hope it will be useful\!  
 * **The Git repository:** Our source code is in a Git repository at https://github.com/lynnpepin/sdp-cgi. Your team should definitely have access to this repository\! A tour of the source code is provided later in this document.
 
-## A more in-depth tour {#a-more-in-depth-tour}
+### A more in-depth tour {#a-more-in-depth-tour}
 
 Here is the guide to the 'Senior Design Project' Google Drive folder. Your team should have access to this folder\!
 
@@ -165,11 +165,11 @@ Files are in **bold**, folders are in ***italic bolds***, and descriptions are n
 * **Start Here**  
   * This is the document you're reading\!
 
-# The Project So Far: A Quick Overview {#the-project-so-far-a-quick-overview}
+## The Project So Far: A Quick Overview {#the-project-so-far-a-quick-overview}
 
 This section provides a quick overview of the project. The Approach section summarizes how our prototype meets parts of the objectives. The last section describes problems in our project and proposes changes to be explored.
 
-## Objective {#objective}
+### Objective {#objective}
 
 This section assumes you are familiar with manual testing, what a test case is, and what a test step is. There are two natural language processing (NLP) goals with this project:
 
@@ -178,11 +178,11 @@ This section assumes you are familiar with manual testing, what a test case is, 
 
 Most of our work so far has been towards meeting goal \#2, with a focus on the (action, data, object) part of the tuple. Our hope was to eventually expand this architecture to identify the parents as well.
 
-## Approach {#approach}
+### Approach {#approach}
 
 We created a prototype that focused on meeting goal \#2, to extract the (action, data, object) tuple. (Note that the 'parent' section is omitted in this approach, to focus on the action,data,object parts of the tuple.) Here is a rough 3-step guide to how our prototype identifies the (action,data,object) tuple:
 
-### Step 1: Read input strings {#step-1-read-input-strings}
+#### Step 1: Read input strings {#step-1-read-input-strings}
 
 ![](/img/projects/sdp-cgi/image1.webp)
 
@@ -190,16 +190,16 @@ In the first step, we use functions from fileIO.py to read in a list of test ste
 
 Consider these three test steps as an example: "Enter Diamond into the username field.", "Enter Hunter2 into the password field.", "Click the log in button."
 
-### Step 2: Prepare the input strings for neural network analysis {#step-2-prepare-the-input-strings-for-neural-network-analysis}
+#### Step 2: Prepare the input strings for neural network analysis {#step-2-prepare-the-input-strings-for-neural-network-analysis}
 
 ![](/img/projects/sdp-cgi/image2.webp)  
-In this next step, we use preprocessing.py's "preprocess\_step()" function to extract a list of ‘input vector’s for our string. This input vector will be used in the neural network in step 3\. Each input vector corresponds to a 'chunk' in the string. This is a two-step process.
+In this next step, we use preprocessing.py's "preprocess\_step()" function to extract a list of 'input vector's for our string. This input vector will be used in the neural network in step 3\. Each input vector corresponds to a 'chunk' in the string. This is a two-step process.
 
 First, preprocessing.py 'chunkifies' the test step, using spaCy. The string "Enter Hunter2 into the password field" becomes four chunks: "Enter", "Hunter2", "into", "the password field". These chunks are represented as a 'doc', a type of object provided by spaCy.
 
 Second, preprocessing.py extracts 'features' from each chunk. Features include the position of the chunk in the step, from 0 (beginning) to 1 (end), the part of speech of the chunk (an enumeration of size 19, mapped to 19 boolean values), and more. With all these features extracted, the end result is an input vector that is suitable as an input into a neural network.
 
-### Step 3: Classification via Neural Network {#step-3-classification-via-neural-network}
+#### Step 3: Classification via Neural Network {#step-3-classification-via-neural-network}
 
 ![](/img/projects/sdp-cgi/image3.webp)
 
@@ -209,7 +209,7 @@ This output vector rates how confident the neural network that a chunk belongs t
 
 Combined with this for all the chunks in a step, a properly-trained neural network can identify the action/data/object tuple for a step with a high percentage of accuracy.
 
-### Training {#training}
+#### Training {#training}
 
 Before reading this section, it's advisable that you learn a little bit about how neural networks learn. (We use *supervised learning*.) Training our neural network requires a number of important tasks to be completed:
 
@@ -225,11 +225,11 @@ Before reading this section, it's advisable that you learn a little bit about ho
 
 Please take the above with a grain of salt and note that *we are not machine/deep learning experts*. This field is rich and constantly changing. In fact, we've already identified a number of problems with our approach that is too late for us to change\! The next section describes problems we've identified, and how they might be fixed.
 
-## How it needs to change {#how-it-needs-to-change}
+### How it needs to change {#how-it-needs-to-change}
 
 As we proceeded with this project, we learned some parts of our approach were not perfect. It was too-late to change these without leaving our project in an unacceptable state for demo day. Here, we identify outstanding issues with out approach.
 
-### 1\. "Chunkifying" is not reliable {#1-chunkifying-is-not-reliable}
+#### 1\. "Chunkifying" is not reliable {#1-chunkifying-is-not-reliable}
 
 With our approach, we assuming spaCy can be used to properly identify and merge noun chunks. However, it makes a number of errors, such as considering "Click Label" to be a single chunk. This is problematic, because we want "Click" to be our action and "Label" to be our object, something not permissible with this current architecture.
 
@@ -277,7 +277,7 @@ Given the above, we can now identify "Enter" as the action, "Hunter2" as the dat
 
 Still, abandoning chunking has the additional benefit of preserving data. When merging a span, spaCy destroys data about each token in the span. For example, "the password field" contains a determiner (the word "the"), and a noun chunk ("password field".) Here, "determiner" and "noun" are parts of speech. Yet, after chunkifying, the span "the password field" is considered to be just a "determiner".
 
-### 2\. We have no architecture for identification of parents (or for a lack of Object/Data) {#2-we-have-no-architecture-for-identification-of-parents-or-for-a-lack-of-object-data}
+#### 2\. We have no architecture for identification of parents (or for a lack of Object/Data) {#2-we-have-no-architecture-for-identification-of-parents-or-for-a-lack-of-object-data}
 
 Identifying the "parent" of a test step is more complicated, because it could be given from a previous test step. Our current model uses a *convolutional neural network*, which contains no 'memory'. The architecture of this project could be expanded to replace the (convolutional) neural network that we use for classification with a *recurrent* neural network, which is able to retain a type of memory.
 
@@ -285,31 +285,31 @@ The design decisions that need to be made for training and using a recurrent neu
 
 In addition, our current architecture fails to identify cases where there is no data (such as "Click the Button") or there is no object (such as "Enter your username"). 
 
-### 3\. Feature selection and extraction {#3-feature-selection-and-extraction}
+#### 3\. Feature selection and extraction {#3-feature-selection-and-extraction}
 
 Currently, we have identified a number of features we believe would be helpful, and written some feature extractors for some of them. Still, the more features we can extract from a piece of input data, the more complicated decisions we can make.
 
 That said, we have not statistically analysed how useful/important each feature is. This is important, as some features might prove extraneous. Extraneous features make training slower and accuracy lower, and so should be pruned. There also may be features that would be useful that we have not identified.
 
-### 4\. We cannot automatically import test cases {#4-we-cannot-automatically-import-test-cases}
+#### 4\. We cannot automatically import test cases {#4-we-cannot-automatically-import-test-cases}
 
 Goal \#1 requires we use natural language processing to automatically identify *where* the test cases are in a given, arbitrary file. The idea here is that different organizations use different formats to store their natural-language test cases, and even then, there are human errors and other inconsistencies within the file.
 
 To meet goal \#1, the FileIO part must be expanded heavily. An approach here has not been explored by our team.
 
-### 5\. We do not have any advice from field experts {#5-we-do-not-have-any-advice-from-field-experts}
+#### 5\. We do not have any advice from field experts {#5-we-do-not-have-any-advice-from-field-experts}
 
 It is expected that this project would benefit immensely from having advice available from those experienced with deep-learning neural network design, natural language processing, and/or linguistics. All of the design decisions for the neural networks were made by undergraduates referring to documentation, YouTube videos, textbook excerpts, and StackExchange questions. 
 
-### 6\. IP Concerns {#6-ip-concerns}
+#### 6\. IP Concerns {#6-ip-concerns}
 
 A number of legal issues were identified (Google Drive folder \-\> Lynn's Stuff \-\> IP Issues.) It's possible that there might be some legal issues that would impede the commercialization of this project.
 
-### 7\. Decision making / constant learning {#7-decision-making-constant-learning}
+#### 7\. Decision making / constant learning {#7-decision-making-constant-learning}
 
 We want the classifying model at the core of the network to learn as it goes, responding to user feedback about the accuracy of its classifications and becoming custom-fitted per organization. This is not currently supported by our prototype. A constantly-learning model could also fall to the 'catastrophic forgetting problem', where new data causes it to suddenly lose everything it learned prior.
 
-# Repository guide {#repository-guide}
+## Repository guide {#repository-guide}
 
 Our repository, previously hosted at the (private) GitHub repository https://github.com/lynnpepin/sdp-cgi, has a few files. These are discussed below:
 

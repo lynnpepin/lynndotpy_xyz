@@ -14,7 +14,7 @@ tags = ["security", "web"]
 
 <!-- more -->
 
-# A Mystery of Malware in My School's Search Results
+## A Mystery of Malware in My School's Search Results
 
 Recently, a colleague of mine was trying to see if our university had any carbon dating expertise. A search on Google for `uconn carbon dating` yielded some results she considered sus:
 
@@ -61,7 +61,7 @@ It seems UConn isn't the only one impacted. While not exclusive to .edu domains,
 So, what's going on here? I think I have an idea.
 
 
-# An Explanation for these Egregious Search Results
+## An Explanation for these Egregious Search Results
 
 So, my guess here is that the attack works like this:
 
@@ -76,7 +76,7 @@ There's surely a name for this kind of attack, but this is my first time seeing 
 And now, a curious mind might wonder, does this work for big search engines? Can one abuse this to do `google.com/search?q=some+arbitrary+text` or `duckduckgo.com/?q=some+arbitrary+text`? No! Why? Let's see.
 
 
-# How to Stop this Salacious Shady Search Meta-SEO
+## How to Stop this Salacious Shady Search Meta-SEO
 
 I'm not a web developer, but one usually doesn't want their search results to be indexed on other search engines. They clutter up results for the end-user, and, as we see here, it opens you up for a rather ugly attack. As far as I can tell, there are two main ways to fix this. Luckily, they're both easy!
 
@@ -85,7 +85,7 @@ I'm not a web developer, but one usually doesn't want their search results to be
 
 We can see both of these in action by observing Google (which uses `robots.txt`) and DuckDuckGo (which uses both `robots.txt` and the `noindex` tag). While not strictly required, major search engines will respect these tags.
 
-## Fix this using robots.txt
+### Fix this using robots.txt
 
 First, let's look at [google.com/robots.txt](https://google.com/robots.txt). The first few lines are copied below:
 
@@ -134,7 +134,7 @@ Here, they don't block crawlers from any part of the site, but will ask crawlers
 **A heads up!** You need to set up your `robots.txt` properly **for every subdomain**. For example, I noticed at least 25 UConn subdomains that had this problem. But the robots.txt at `uconn.edu/robots.txt` had the correct entry, `Disallow: /*?s=`.
 
 
-## Alternatively, fix this using 'noindex'.
+### Alternatively, fix this using 'noindex'.
 
 If one were to search on DuckDuckGo and inspect the page, one would see this in the `<head>` section of the page:
 
@@ -149,7 +149,7 @@ One can also, alternatively, add `X-Robots-Tag: noindex` to the HTTP response he
 Note that `robots.txt` and `noindex` don't stack exactly. A bot following `robots.txt` never sees `noindex`, and Googlebot will still list a blocked URL if it follows another link (which is why Google recommends `noindex` over `robots.txt`).
 
 
-# Neat! So, Did you disclose this disaster?
+## Neat! So, Did you disclose this disaster?
 
 Regarding responsible disclosure, I did give a heads up to UConn's IT department, since I am a UConn student and employee. But given the low impact of this attack and how widespread it is, I figured a blogpost would be more than appropriate. 
 

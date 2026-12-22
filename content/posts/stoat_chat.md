@@ -51,7 +51,7 @@ A good alternative should be:
 > If you're using an "AI detector", then you're using AI. Email me and let me know what your AI thinks of my hand-typed post. Anyways, here are a bunch of em dashes: — — — — — — — — — — — — — — —
 
 
-# The alternatives to Discord
+## The alternatives to Discord
 
 This is what the article is about, so let's get into it:
 
@@ -95,7 +95,7 @@ There are a few others that exist, but I did not go into here. **Sharkord** I di
 
 
 
-# Sorry to say, but LLM generated code is everywhere. You can't avoid it.
+## Sorry to say, but LLM generated code is everywhere. You can't avoid it.
 
 > **tldr tldr**: LLM generated code is unavoidable. I'm sad about it too. It's kind of like microplastics.
 
@@ -125,7 +125,7 @@ LLM generated code is unavoidable. **It didn't have to be this way, but it is**.
 
 So, **[Stoat is an increasingly rare outlier](https://github.com/orgs/stoatchat/discussions/1022) in having a no-LLM stance**. (Again, I think a transparency-focused policy is better than a strict ban, but whatever). They are **still facing bullying and backlash**. Here are some quotes which I will disagree with.
 
-# The Stoat controversy is far, far overblown
+## The Stoat controversy is far, far overblown
 
 > **tldr**: Stoat has a no-AI policy, which puts it ahead of every other Discord alternative. They have also removed the already small LLM generated code.
 >
@@ -172,7 +172,7 @@ Stoat seems like the best alternative, but is disproportionately seeing a lot of
 This has all the elements of a successful FUD campaign.
 
 
-# that's so many words. can you just tell me what to do
+## that's so many words. can you just tell me what to do
 
 1. don't be mean to the stoat devs. they haven't done anything wrong
 2. i think stoat is the best. use stoat. maybe matrix.

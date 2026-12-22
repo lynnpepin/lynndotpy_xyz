@@ -501,7 +501,7 @@ hr {
     padding: 2px 16px 16px;
   }
 
-  > h1:first-child {
+  > h2:first-child {
     font-size: 1.4em;
     color: var(--accent);
     margin: 18px 0 14px;
@@ -989,11 +989,16 @@ a.project-card {
     // more space above than below, so a heading belongs to the text under it
     margin: 1.6em 0 .5em;
 
-    // :where() so this doesn't outrank .project-section > h1:first-child
+    // :where() so this doesn't outrank .project-section > h2:first-child
     &:where(:first-child) {
       margin-top: 0;
     }
   }
+
+  // The page title is the h1, so sections in the text start at h2; size them from there
+  h2 { font-size: 1.6em; }
+  h3 { font-size: 1.3em; }
+  h4 { font-size: 1.15em; }
 
   // a heading straight after another one
   :is(h1, h2, h3, h4, h5, h6) + :is(h1, h2, h3, h4, h5, h6) {

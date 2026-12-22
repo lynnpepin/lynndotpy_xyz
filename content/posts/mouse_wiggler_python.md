@@ -9,12 +9,12 @@ tags = ["how-to", "project", "python", "circuitpython", "embedded"]
 
 > **tldr:** I need a USB mouse wiggler and I want to make it myself. I used a spare [Adafruit Neo Trinkey](https://www.adafruit.com/product/4870) with CircuitPython to prototype a simple mouse wiggler, which can be enabled/disabled with a touch. Handling "wiggling" state and input required some debouncing code, which was the most complicated part. The whole `code.py` script is available at the end.
 >
-> This is a prototype\-- I've had a hankering to learn embedded Rust, and this is how I made a quick prototype with CircuitPython. [A picture and comments are on my Mastodon](https://mastodon.social/@lynndotpy/112144884913215202).
+> This is a prototype-- I've had a hankering to learn embedded Rust, and this is how I made a quick prototype with CircuitPython. [A picture and comments are on my Mastodon](https://mastodon.social/@lynndotpy/112144884913215202).
 
 <!-- more -->
 ---
 
-# Life's hard with two laptops that are eager to nap...
+## Life's hard with two laptops that are eager to nap...
 
 > **tldr:** My employer enforces a 10-minute screen shutoff, but I have the atypical case of juggling two laptops which I often have to switch between. I dug into my microcontroller reserves with the goal of making a USB mouse wiggler that I can keep active while I am at my desk.
 
@@ -36,7 +36,7 @@ This has an integrated button and an LED, and is based on the RP2040 (the microc
 
 This blog post will cover the prototype in CircuitPython.
 
-# ... And Python makes life too easy.
+## ... And Python makes life too easy.
 
 > **tldr:** I want to prototype with CircuitPython first. Here are the steps to replicate:
 >
@@ -53,7 +53,7 @@ This blog post will cover the prototype in CircuitPython.
 
 ---
 
-## I want to use CircuitPython to prototype but I need to actually install it first.
+### I want to use CircuitPython to prototype but I need to actually install it first.
 
 > **tldr:** I [download the latest CircuitPython UF2 for this board](https://circuitpython.org/board/adafruit_feather_rp2040/), copy over the `.uf2` file. CircuitPython starts instantly! Then, one uses `ls /dev/tty.*` to find where the REPL lives. For me, it's on `/dev/tty.usbmodem101`, so I run `screen /dev/tty.usbmodem101`, and voila, I'm in the REPL.
 
@@ -67,7 +67,7 @@ Adafruit has examples and code for CircuitPython, so I'm starting by [downloadin
 
 [Per Adafruit, on macOS and Linux,](https://learn.adafruit.com/welcome-to-circuitpython/advanced-serial-console-on-mac-and-linux) you can find the TTY where CircuitPython exposes the terminal using `ls /dev/tty.*`. For me, it's `/dev/tty.usbmodem101`, so I run `screen /dev/tty.usbmodem101` to connect to it.
 
-## Prototype priority one: This LED is hurting my eyes so I want to turn it off
+### Prototype priority one: This LED is hurting my eyes so I want to turn it off
 
 When plugged in, the bright neopixel activates. This LED (an Adafruit "neopixel") is hurting my eyes, so I want to turn it off. A quick `help("modules")` shows me the `neopixel_write`, so I use `help` to figure things out and...
 
@@ -115,7 +115,7 @@ _led_red = lambda: neopixel_write(pin, bytearray([0,1,0]))
 
 (Btw, my neopixel is indexed GRB, and even `[0,1,0]` of 255 is bright enough for me. [This is because these values control wattage and aren't normalized for perceived brightness](https://mastodon.social/@lynndotpy/112144884913215202).)
 
-## Prototype priority two: Oh wait I have a way better Adafruit devboard
+### Prototype priority two: Oh wait I have a way better Adafruit devboard
 
 > **tldr:** I switched to [my Adafruit Neo Trinkey](https://www.adafruit.com/product/4870). I needed to flash a different version of CircuitPython, and because this has four neopixels and not one, I have to push a 12-byte array and not a 3-byte array.
 
@@ -141,7 +141,7 @@ _led_red = lambda: neopixel_write(pin, bytearray([0,1,0]*4))
 _led_off()
 ```
 
-## Prototype priority three: Okay rad, let's activate those buttons and wiggle that mouse
+### Prototype priority three: Okay rad, let's activate those buttons and wiggle that mouse
 
 [Adafruit's examples make this very straightforward.](https://learn.adafruit.com/adafruit-proximity-trinkey/capacitive-touch)
 
@@ -151,7 +151,7 @@ touch = touchio.TouchIn(board.TOUCH1)
 print(touch.value)
 ```
 
-## Prototype priority four: And let's wiggle that mouse
+### Prototype priority four: And let's wiggle that mouse
 
 The first reference I ended up finding [was `user/daedalusesq`'s post on `r/raspberrypipico`](https://www.reddit.com/r/raspberrypipico/comments/16accfj/circuitpython_mouse_jiggler/).
 
@@ -166,7 +166,7 @@ m.move(0,1)
 m.move(-1,1)
 ```
 
-## Prototype priority five: Handle the basic input.
+### Prototype priority five: Handle the basic input.
 
 > **tldr:** I want to toggle the mouse wiggler by touching either of the capacitive buttons. This requires debouncing the input, otherwise the state will rapidly invert while the buttons are pressed.
 
@@ -219,7 +219,7 @@ while True:
 
 Awesome. Now all that's left is to add mouse wiggling :)
 
-# Prototype complete. 😎 Let's wiggle 😎
+## Prototype complete. 😎 Let's wiggle 😎
 
 All that's left is to add the appropriate `mouse.move` and `_led_red()`/`_led_off()` calls.
 
@@ -289,7 +289,7 @@ while True:
     _led_off()
 ```
 
-# P.S. What's next?
+## P.S. What's next?
 
 > **tldr:** More complicated LED control, and underclocking.
 

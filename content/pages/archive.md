@@ -1,6 +1,6 @@
 +++
 description = "Lynn Pepin's blogposts"
-title = "Archive"
+title = "archive"
 path = "archive"
 template = "archive.html"
 #aliases = ["/index/", "/index.html"]

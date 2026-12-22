@@ -15,7 +15,7 @@ og_image_alt = "Lynn's projects: a dense list of project names and descriptions,
 
 This is a page largely chronicling my hobby-craft, extra-professional output, particularly interesting course projects, and so forth. My [professional career and academic publications are chronicled on my career page](@/pages/career.md).
 
-# Featured projects
+## Featured projects
 
 
 
@@ -33,7 +33,7 @@ This is a page largely chronicling my hobby-craft, extra-professional output, pa
 
 <!-- Demake86, Data analysis and scraping in New Haven, rayhunter -->
 
-# More projects
+## More projects
 
 <!-- Slop link hidden for now:
 <div class="project-grid">
@@ -45,7 +45,7 @@ This is a page largely chronicling my hobby-craft, extra-professional output, pa
 
 <div class="project-section">
 
-# Demake86
+## Demake86
 
 {{ <image
   src="/img/projects/demake86_screenshot.webp"
@@ -69,7 +69,7 @@ Demake86 is a free and open-source tiny Metroidvania, made in homage to Metroid'
 
 <div class="project-section">
 
-# Reso
+## Reso
 
 {{ <image
   src="/posts/images/reso_logo.gif"
@@ -91,7 +91,7 @@ In 2026, Reso hit v0.1.0, with an algorithmic improvement to circuit-design ergo
 
 <div class="project-section">
 
-# DIY static-site-generator
+## DIY static-site-generator
 
 [My old blog engine](https://github.com/lynnpepin/diy-static-site-generator), 2020-2023, Python, HTML, CSS. Using Pandoc for the markdown-to-html heavy lifting, this was a quick-and-dirty static site generator! I started this in 2020 to learn basic web design. I like to think I made a minimal, lightweight, and nice looking static site. :) I've since moved this blog to Zola.
 
@@ -125,7 +125,7 @@ In 2026, Reso hit v0.1.0, with an algorithmic improvement to circuit-design ergo
 
 <div class="project-section">
 
-# 5095: Particle Swarm Network Simulator
+## 5095: Particle Swarm Network Simulator
 
 {{ <image
   src="/img/projects/5095.gif"
@@ -141,7 +141,7 @@ In 2026, Reso hit v0.1.0, with an algorithmic improvement to circuit-design ergo
 
 <div class="project-section">
 
-# Apocalypse Sirens: FOSS Trading Card Game
+## Apocalypse Sirens: FOSS Trading Card Game
 
 {{ <image
   src="/posts/images/sirens_proj.png"
@@ -161,7 +161,7 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 
 <div class="project-section">
 
-# Godot Animal Crossing "rolling log" shader
+## Godot Animal Crossing "rolling log" shader
 
 {{ <image
   src="/posts/images/displacement_video_smol_optimized.gif"
@@ -177,7 +177,7 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 
 <div class="project-section">
 
-# Natural Language Processing of Software Test Cases
+## Natural Language Processing of Software Test Cases
 
 2017-2018. I was the lead for this senior design project. Very constrained by resources and time, I helped invent hacks which are now mainstays of the AI boom, especially data synthesis, augmentation via permutation, and reinforcement learning with human feedback. [Read the 2018 delivered document here.](@/pages/sdp-cgi.md)
 
@@ -185,7 +185,7 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 
 <div class="project-section">
 
-# Cellular Automata
+## Cellular Automata
 
 <div class="figure-row">
 {{ <figure
@@ -212,7 +212,7 @@ Modifying images by hand is a chore, especially when you have 60+ cards that fol
 
 ---
 
-# Miscellaneous Projects {#miscellaneous-projects}
+## Miscellaneous Projects {#miscellaneous-projects}
 
 <!-- Each item is a <div class="misc-item"> with a title line (links, *dates/tech*) and a text line. Keep the blank lines so the Markdown inside is rendered!! -->
 <div class="misc-grid">

@@ -17,7 +17,7 @@ As a note: This is one of the things I really love about Rust. The only painful 
 
 <!-- more -->
 
-# Microsoft products considered harmful
+## Microsoft products considered harmful
 
 > **tldr**: Microsoft bought GitHub in 2018 and started ruining it around 2022. It's gotten worse every year since. We've also seen Microsoft Windows and Office get worse. So, I do not want to use VS Code.
 >
@@ -56,7 +56,7 @@ So, **for Zed to be something I can consider**, I need to be able to build it, a
 
 On macOS, the Zed editor's provided `.dmg` installer *does not work*, which is not a promising sign. So, my first assessment of Zed will be in building it.
 
-# zed is annoying to build on a Mac, but that's because of xcode
+## zed is annoying to build on a Mac, but that's because of xcode
 
 > **tldr**: Building on a Mac sucks because I have to install Xcode (which uses up much of my 512GB space and has other annoyances), because Rust uses a lot of RAM (and my Mac only has 16GB). But it's doable!
 
@@ -110,7 +110,7 @@ cargo run --release
 
 My Mac only has 16GB RAM, so I close out all other applications while this runs.
 
-# the zed experience
+## the zed experience
 
 > **tldr**: It's snappy, and has a simple "Disable AI" toggle for those who don't want a single hint of the stuff. But I didn't do much more editing, since I got stuck on a tab switching annoyance.
 
@@ -126,7 +126,7 @@ I couldn't figure out how to get tabs to behave the way I prefer (like a browser
 
 My laptop battery now nearing 0%, I decide to pack it up and go home. I hope Zed is not difficult to build on Linux.
 
-# Zed is incredibly easy to build on Linux
+## Zed is incredibly easy to build on Linux
 
 Zed was incredibly easy to build on Linux. The installation steps *just work*:
 
@@ -143,7 +143,7 @@ cargo run --release
 
 
 
-# I feel good about Zed
+## I feel good about Zed
 
 So, I'm someone who feels very cautious about VC funding and VC rugpulls. I use Astral's tooling with caution, I use Brave while being ready to jump ship any day, I use TrueNAS while worrying quite a bit about it going proprietary, I use Obsidian (proprietary!) with the hope that the community will be able to create an alternative should the author go haywire.
 

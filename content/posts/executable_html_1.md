@@ -29,7 +29,7 @@ tags  = ["project", "rust", "web"]
 
 <!-- more -->
 
-# First, I wanted to create an HTML preprocessor with a `<md>` tag...
+## First, I wanted to create an HTML preprocessor with a `<md>` tag...
 
 For all its flaws, I write almost everything in Markdown, specifically in Obsidian. I draft posts in Obsidian before pasting them elsewhere. For all the horrors of the LLM era, I have to admit that I very much do love that a mainstream tool is Markdown-first. It's akin to the era when social media sites came with vimbindings by default. (Tumblr still does!)
 
@@ -39,7 +39,7 @@ But it's *painful* to write all those `<p>` tags. Maybe I could write a client-s
 
 But before I start work on this project, I have another.
 
-# But I am insane,
+## But I am insane,
 
 > **tldr**:
 > - Single .html files are the most portable way to distribute software. So, I want to create new tooling in .html files when possible.
@@ -66,7 +66,7 @@ But this would mean combining the CLI, the TUI, *and* the web GUI. So, it would 
 
 I don't really know the best way to do this. I think the best way to climb a mountain is to take a few steps first. So,
 
-# A rough map of the road ahead
+## A rough map of the road ahead
 
 > **tldr**: A few MVPs and sample projects will provide the answers I seek.
 
