@@ -193,7 +193,7 @@
 <span class="giallo-l"><span>    args</span><span style="color: #F97583;"> =</span><span> parser.parse_args()</span></span>
 <span class="giallo-l"><span style="color: #79B8FF;">    print</span><span>(leftpad(args.string[</span><span style="color: #79B8FF;">0</span><span>], args.num))</span></span></code></pre>
 <p>The main functionality and the parser can be imported as <code>leftpad.leftpad(...)</code> and <code>leftpad.parser</code>. These could not be imported if <code>__main__</code> had the definition for <code>leftpad</code> and the instantiation of <code>parser</code>.</p>
-<p>Here’s a template you can use for your Python scripts:</p>
+<p>Here's a template you can use for your Python scripts:</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span style="color: #F97583;">import</span><span> sys</span></span>
 <span class="giallo-l"></span>
 <span class="giallo-l"><span style="color: #F97583;">def</span><span style="color: #B392F0;"> main</span><span>():</span></span>
@@ -208,7 +208,7 @@
 <p>Let me explain why this is good, how it could be worse, and how it could be better.</p>
 <span id="continue-reading"></span>
 <ol>
-<li>This uses the <code>if __name__ == '__main__'</code> block, so <code>import leftpad</code> won’t try to parse args and print them with <code>args = parser.parse_args()</code>.</li>
+<li>This uses the <code>if __name__ == '__main__'</code> block, so <code>import leftpad</code> won't try to parse args and print them with <code>args = parser.parse_args()</code>.</li>
 <li>Very little functionality is kept inside the <code>__main__</code> block. This allows one to <code>import leftpad</code> and use <code>leftpad.leftpad</code> and <code>leftpad.parser</code>. This is good for code reuse, for code testing, etc.</li>
 </ol>
 <p>Compare it to this naive version, where all the functionality lives inside the <code>__main__</code> block. This is bad!</p>
@@ -296,7 +296,7 @@
 <ul>
 <li><a rel="external" href="https://tldp.org/LDP/abs/html/exitcodes.html">tldp.org/LDP/abs/html/exitcodes.html</a> for standard exit codes to exit on with <code>sys.exit()</code></li>
 <li>Read more about <code>__main__</code>, the top-level code environment, and the main-main pattern: <a rel="external" href="https://docs.python.org/3/library/__main__.html">docs.python.org/3/library/__main__.html</a></li>
-<li>The <code>__main__</code> block is not the only special “dunder”. Read more about all the other special names here: <a rel="external" href="https://docs.python.org/3/reference/datamodel.html#special-method-names">docs.python.org/3/reference/datamodel.html#special-method-names</a></li>
+<li>The <code>__main__</code> block is not the only special "dunder". Read more about all the other special names here: <a rel="external" href="https://docs.python.org/3/reference/datamodel.html#special-method-names">docs.python.org/3/reference/datamodel.html#special-method-names</a></li>
 </ul>
 
         </div>

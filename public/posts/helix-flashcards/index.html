@@ -172,9 +172,9 @@
 
         <div class="post-content">
             <p>I compiled these flashcards when going through the <code>hx --tutor</code>. I then put them into my <a rel="external" href="https://obsidian.md/">Obsidian</a>, using the <a rel="external" href="https://forum.obsidian.md/t/plugin-for-flashcards-note-level-spaced-repetition-all-inside-obsidian/16498">spaced repetition</a> plugin. By the time I finished the tutor, I knew enough to mass-edit my notes to the specific format spaced repetition expects.</p>
-<p>Flashcards really help with my on-the-fly recollection, which helped me actually <em>use</em> the more advanced Helix actions in practice. I recommend making your own flashcards, if that’s a thing you do.</p>
-<span id="continue-reading"></span><h1 id="the-flashcards">The flashcards<a class="zola-anchor" href="#the-flashcards" aria-label="Anchor link for: the-flashcards"></a>
-</h1>
+<p>Flashcards really help with my on-the-fly recollection, which helped me actually <em>use</em> the more advanced Helix actions in practice. I recommend making your own flashcards, if that's a thing you do.</p>
+<span id="continue-reading"></span><h2 id="the-flashcards">The flashcards<a class="zola-anchor" href="#the-flashcards" aria-label="Anchor link for: the-flashcards"></a>
+</h2>
 <p>Copy this entire code block into any Obsidian note, then install and enable the spaced repetition plugin. :)</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>#flashcards/helix</span></span>
 <span class="giallo-l"><span>`hjkl`:::move</span></span>
@@ -258,9 +258,9 @@
 <span class="giallo-l"><span>`:vsplit`::: Split into two vertical buffers</span></span>
 <span class="giallo-l"><span>`&lt;t&gt;&lt;enter&gt;&lt;S&gt;&lt; &gt;&lt;enter&gt;&lt;i&gt;&lt;enter&gt;`::: Break spaces to newlines until end of line</span></span>
 <span class="giallo-l"><span>`&lt;10&gt;&lt;x&gt;&lt;s&gt;&lt;char&gt;&lt;enter&gt;&lt;&amp;&gt;`::: Align next 10 lines on character</span></span>
-<span class="giallo-l"><span>`&lt;*&gt;&lt;v&gt;&lt;n&gt;`::: Selection to search, enter visual mode, and add matches to selection</span></span></code></pre><h1 id="p-s-helix-made-writing-this-post-a-lot-easier">p.s. helix made writing this post a lot easier<a class="zola-anchor" href="#p-s-helix-made-writing-this-post-a-lot-easier" aria-label="Anchor link for: p-s-helix-made-writing-this-post-a-lot-easier"></a>
-</h1>
-<p>When I added these flashcards here, they came with Spaced Repetition’s tracking comments. The file looked like this:</p>
+<span class="giallo-l"><span>`&lt;*&gt;&lt;v&gt;&lt;n&gt;`::: Selection to search, enter visual mode, and add matches to selection</span></span></code></pre><h2 id="p-s-helix-made-writing-this-post-a-lot-easier">p.s. helix made writing this post a lot easier<a class="zola-anchor" href="#p-s-helix-made-writing-this-post-a-lot-easier" aria-label="Anchor link for: p-s-helix-made-writing-this-post-a-lot-easier"></a>
+</h2>
+<p>When I added these flashcards here, they came with Spaced Repetition's tracking comments. The file looked like this:</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>#flashcards/helix</span></span>
 <span class="giallo-l"></span>
 <span class="giallo-l"><span> `hjkl`:::move</span></span>
@@ -273,19 +273,19 @@
 <span class="giallo-l"><span>&lt;!--SR:!2024-08-02,12,274!2024-08-01,12,277--&gt;</span></span>
 <span class="giallo-l"><span>`I`::: insert start of line</span></span>
 <span class="giallo-l"><span>(and so forth)</span></span></code></pre>
-<p>That’s almost 100 lines of comments I’d have to remove manually! I was able to do so with the commands <code>%</code> <code>s</code> <code>^&lt;!--</code> <code>&lt;enter&gt;</code> <code>x</code> <code>d</code>, which turned the edit from a three-minute-thing into a one-second-thing. This sequence of commands:</p>
+<p>That's almost 100 lines of comments I'd have to remove manually! I was able to do so with the commands <code>%</code> <code>s</code> <code>^&lt;!--</code> <code>&lt;enter&gt;</code> <code>x</code> <code>d</code>, which turned the edit from a three-minute-thing into a one-second-thing. This sequence of commands:</p>
 <ul>
 <li><code>%</code> selects the entire document (this post!)</li>
 <li><code>s</code> selects regex matches within my selection.</li>
-<li><code>^&lt;!--SR</code> is regex, which searches within my selection for any lines starting with <code>&lt;!--</code>. The <code>^</code> is important regex for “start of line”.</li>
+<li><code>^&lt;!--SR</code> is regex, which searches within my selection for any lines starting with <code>&lt;!--</code>. The <code>^</code> is important regex for "start of line".</li>
 <li><code>&lt;enter&gt;</code> confirms my selection, splitting into a separate cursor on each matching line.</li>
 <li><code>x</code> selects the entire line, and</li>
 <li><code>d</code> deletes my selection.</li>
 </ul>
-<h1 id="p-p-s-here-are-my-regex-flashcards-too">p.p.s. Here are my regex flashcards too<a class="zola-anchor" href="#p-p-s-here-are-my-regex-flashcards-too" aria-label="Anchor link for: p-p-s-here-are-my-regex-flashcards-too"></a>
-</h1>
+<h2 id="p-p-s-here-are-my-regex-flashcards-too">p.p.s. Here are my regex flashcards too<a class="zola-anchor" href="#p-p-s-here-are-my-regex-flashcards-too" aria-label="Anchor link for: p-p-s-here-are-my-regex-flashcards-too"></a>
+</h2>
 <p>Thanks for reading this far :) Being good at regex was also super helpful. My regex flashcards helped me too. Flashcards are unreasonably effective.</p>
-<p>Sorry, “learning but never remembering regex”, I’ve fallen in love with “learning and remembering regex”.</p>
+<p>Sorry, "learning but never remembering regex", I've fallen in love with "learning and remembering regex".</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>#flashcards/regex</span></span>
 <span class="giallo-l"></span>
 <span class="giallo-l"><span>`\`:::Escape character</span></span>

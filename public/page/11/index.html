@@ -52,8 +52,8 @@
     <meta property="og:site_name" content="lynndotpy.dev">
     <meta property="og:url" content="https://lynndotpy.dev/">
 
-    <meta property="og:image" content="https://lynndotpy.dev/img/og/default.jpg?h=d899b7ed6466c483e49a">
-    <meta name="twitter:image" content="https://lynndotpy.dev/img/og/default.jpg?h=d899b7ed6466c483e49a">
+    <meta property="og:image" content="https://lynndotpy.dev/img/og/default.jpg?h=27cc538d146d7f8ce42c">
+    <meta name="twitter:image" content="https://lynndotpy.dev/img/og/default.jpg?h=27cc538d146d7f8ce42c">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="lynndotpy.dev logo above the site menu (archive, about, projects, career) and the subtitle &quot;Lynn Pepin&#39;s personal webpage&quot;">
@@ -171,8 +171,8 @@
 <p><strong>TLDR:</strong> Leaving a PhD gives someone a lot of time to read new things. Here are some of my takeaways:</p>
 <ul>
 <li>ChatGPT and Stable Diffusion are scary and new and cool.</li>
-<li>Phillip Rogaway’s work presents some important ethical considerations for cryptographers.</li>
-<li>3Blue1Brown is one of many educational YouTubers that I’m enjoying.</li>
+<li>Phillip Rogaway's work presents some important ethical considerations for cryptographers.</li>
+<li>3Blue1Brown is one of many educational YouTubers that I'm enjoying.</li>
 <li>Anyone writing Rust would benefit from reading the cursed words in the Rustonomicon.</li>
 <li>As usual, 538 podcasts are worth listening to around elections.</li>
 <li>Audiobooks are good actually.</li>
@@ -296,15 +296,15 @@
         <div class="post-content">
             <figure class="center"><img src="https://lynndotpy.dev/posts/images/countsort_graph.jpeg" alt="A log-scale graph showing the runtime (ns) of sorting N elements for different integer depths. They all show a trend towards linear runtime for large N." width="1072" height="775" style="width:70%" decoding="async" loading="lazy"/><figcaption class="center">A log-scale graph showing the linear runtime of count-sort</figcaption></figure>
 <blockquote>
-<p><strong>TLDR:</strong> Yes-- you can sort numbers in linear time. Yes, including floats! The proof that you can sort in $O(n \log n)$ time is still true, but that assumes you’re sorting on the infinite set of real numbers (or integers.) We can sort in linear time because we work with finite sets: Floats and ints. The algorithm is very simple, and is called counting sort (with bin-sort, radix-sort, etc. being similar).</p>
+<p><strong>TLDR:</strong> Yes-- you can sort numbers in linear time. Yes, including floats! The proof that you can sort in $O(n \log n)$ time is still true, but that assumes you're sorting on the infinite set of real numbers (or integers.) We can sort in linear time because we work with finite sets: Floats and ints. The algorithm is very simple, and is called counting sort (with bin-sort, radix-sort, etc. being similar).</p>
 <p>See the Python notebook wrapping an unoptimized Rust countsort implementation: <a rel="external" href="https://github.com/lynnpepin/rust_projects/tree/master/countsort">github.com/lynnpepin/rust_projects/tree/master/countsort</a></p>
 </blockquote>
 <hr />
 <p>Is this truly $O(n)$? Yes!</p>
 <ul>
 <li>Counting sort is not a randomized algorithm, it always outputs the correct solution.</li>
-<li>Counting sort is not a parallelized algorithm. (And you can’t use parallelism to speed past a worst-case big-O run time anyway!)</li>
-<li>Counting sort is not an amortized algorithm. It is truly $O(n)$, not ‘expected’ or ‘amortized’ $O(n)$.</li>
+<li>Counting sort is not a parallelized algorithm. (And you can't use parallelism to speed past a worst-case big-O run time anyway!)</li>
+<li>Counting sort is not an amortized algorithm. It is truly $O(n)$, not 'expected' or 'amortized' $O(n)$.</li>
 <li>Counting sort is $Θ(n)$, technically $Θ(n+k)$, that is, the worst and best case running time is linear.</li>
 <li>This can be used in the real world.</li>
 <li>However, it is not an in-place sorting algorithm.</li>
