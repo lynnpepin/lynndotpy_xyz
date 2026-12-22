@@ -4,9 +4,11 @@
   {% if src is not starting_with(pat="http") %}
     {# ... then prepend the site's base URL to the image's URL.
        `config` is not in scope inside a component, so use get_url. #}
+    {# The real size, as width/height attributes, so the page does not jump as images load. #}
+    {% set size = get_image_metadata(path=src, allow_missing=true) %}
     {% set src = get_url(path=src) %}
   {% endif %}
   {# Optional href makes the image a link; the link takes the position class. #}
-  {% if href %}<a class="image-link {% if position %}{{ position }}{% else -%} center {%- endif %}" href="{{ href | safe }}">{% endif %}<img src="{{ src | safe }}"{% if alt %} alt="{{ alt }}"{% endif %} class="{% if position %}{{ position }}{% else -%} center {%- endif %}" {%- if style %} style="{{ style | safe }}" {%- endif %} decoding="async" loading="lazy"/>{% if href %}</a>{% endif %}
+  {% if href %}<a class="image-link {% if position %}{{ position }}{% else -%} center {%- endif %}" href="{{ href | safe }}">{% endif %}<img src="{{ src | safe }}"{% if alt %} alt="{{ alt }}"{% endif %} class="{% if position %}{{ position }}{% else -%} center {%- endif %}"{% if size %} width="{{ size.width }}" height="{{ size.height }}"{% endif %} {%- if style %} style="{{ style | safe }}" {%- endif %} decoding="async" loading="lazy"/>{% if href %}</a>{% endif %}
 {% endif %}
 {% endcomponent %}

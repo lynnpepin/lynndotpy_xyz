@@ -11,10 +11,6 @@
   margin: 20px auto;
   padding: 20px 0;
 
-  @media (max-width: $tablet-max-width) {
-    max-width: 660px;
-  }
-
   &:not(:last-of-type) {
     border-bottom: 1px solid var(--border-color);
   }
@@ -42,7 +38,7 @@
     padding-bottom: 14px;
     // engraved underline: dark groove + highlight
     border-bottom: 1px solid var(--emboss-lo);
-    box-shadow: 0 1px 0 var(--emboss-hi);
+    box-shadow: 0 1px 0 var(--rule-hi, var(--emboss-hi));
     font-weight: bold;
     letter-spacing: -.005em;
 
@@ -141,6 +137,7 @@
   grid-template-columns: max-content max-content 1fr;
   column-gap: .45em;
   align-items: baseline;
+  margin-bottom: .3em;
 
   .post-date {
     color: var(--accent-muted);
@@ -153,10 +150,8 @@
     text-decoration: none;
   }
 
-  .post-list-title {
-  }
-
   .post-tag {
     color: var(--accent-muted);
+    white-space: nowrap; // don't break inside tags like #how-to
   }
 }

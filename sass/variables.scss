@@ -1,2 +1,7 @@
 $phone-max-width: 683px;
 $tablet-max-width: 899px;
+
+// Corner radii. xs: barely rounded (quotes, career bubbles); sm: cards, images, chips; lg: code blocks.
+$radius-xs: 2px;
+$radius-sm: 4px;
+$radius-lg: 8px;

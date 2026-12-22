@@ -33,7 +33,8 @@
       text-align: center;
     }
 
-    & > *:first-child:not(:only-child) {
+    // the theme's own two-span footer only, not links inside copyright_html
+    &:not(.copyright--user) > *:first-child:not(:only-child) {
       margin-right: 10px;
 
        @media (max-width: $tablet-max-width) {

@@ -73,6 +73,12 @@ body {
   padding-right: env(safe-area-inset-right);
 }
 
+// One keyboard-focus ring for links, buttons, and anything else focusable
+:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
 // "Skip to content": off-screen until it gets keyboard focus (the first Tab on a page), then a small
 // pill at the top left. The target is the .content wrapper (id="main-content", tabindex="-1").
 .skip-link {
@@ -117,6 +123,7 @@ h1, h2, h3, h4, h5, h6 {
   align-items: center;
   font-weight: bold;
   line-height: 1.25;
+  text-wrap: balance;
   text-shadow: var(--text-emboss-heading, var(--text-emboss));
 
   // linked headings (e.g. post titles) keep the heading weight, not the link one
@@ -154,6 +161,7 @@ strong, b {
 img {
   display: block;
   max-width: 100%;
+  height: auto; // the width/height attributes only reserve space (templates/components/)
 
   &.left {
     margin-right: auto;
@@ -197,6 +205,10 @@ p {
   margin-bottom: 20px;
 }
 
+p, li, figcaption {
+  text-wrap: pretty;
+}
+
 figure {
   display: table;
   max-width: 100%;
@@ -216,7 +228,7 @@ figure {
   }
 
   img {
-    border-radius: 6px;
+    border-radius: $radius-sm;
   }
 
   figcaption {
@@ -259,7 +271,10 @@ code {
   background: var(--code-bg);
   padding: 1px 5px;
   margin: 0 1px;
-  border-radius: 5px;
+  border-radius: $radius-sm;
+  // a chip that wraps keeps its padding and corners on both lines
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 pre {
@@ -270,7 +285,7 @@ pre {
   line-height: 1.5;
   overflow: auto;
   border: 1px solid rgba(0, 0, 0, .35);
-  border-radius: 10px;
+  border-radius: $radius-lg;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08), var(--shadow-sm);
 
   @media (max-width: $phone-max-width) {
@@ -311,7 +326,7 @@ pre {
   text-shadow: none;
   background: rgba(36, 41, 46, .85);
   border: 1px solid rgba(255, 255, 255, .15);
-  border-radius: 6px;
+  border-radius: $radius-sm;
   cursor: pointer;
   opacity: 0;
   transition: opacity .15s ease, color .15s ease;
@@ -322,8 +337,6 @@ pre {
 
   &:focus-visible {
     opacity: 1;
-    outline: 1px solid var(--link);
-    outline-offset: 2px;
   }
 
   .code-block:hover & {
@@ -342,7 +355,7 @@ blockquote {
   margin: 1em 0;
   padding: .6em .9em .6em 1.6em;
   border-left: 1px solid var(--accent);
-  border-radius: 2px;
+  border-radius: $radius-xs;
   background: color-mix(in srgb, var(--color) 5%, transparent);
   box-shadow: inset 0 1px 4px color-mix(in srgb, var(--emboss-lo) 25%, transparent);
 
@@ -375,20 +388,43 @@ $_bq: blockquote;
   }
 }
 
-table {
-  table-layout: fixed;
-  border-collapse: collapse;
-  width: 100%;
-  margin: 40px 0;
+// Tables sit in a .table-wrap (added by partials/post_content.html), which scrolls
+// sideways when the columns don't fit instead of breaking words apart.
+.table-wrap {
+  overflow-x: auto;
+  margin: 28px 0;
 }
 
-table, th, td {
-  border: 1px dashed var(--accent);
-  padding: 10px;
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: .92em;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
 }
 
 th {
   color: var(--accent);
+  border-bottom-color: color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+// Markdown tables always have a header row. When it's empty (the about page), the table
+// is a label/value list: no header, and a label column only as wide as it needs to be.
+table:not(:has(th:not(:empty))) {
+  thead {
+    display: none;
+  }
+
+  td:first-child {
+    width: 1%;
+    padding-right: 20px;
+    white-space: nowrap;
+    color: var(--color-soft);
+  }
 }
 
 ul, ol {
@@ -431,7 +467,7 @@ hr {
   border: none;
   height: 0;
   border-top: 1px solid var(--emboss-lo);
-  border-bottom: 1px solid var(--emboss-hi);
+  border-bottom: 1px solid var(--rule-hi, var(--emboss-hi));
   margin: 2.2em 0;
 }
 
@@ -456,7 +492,7 @@ hr {
 .project-section {
   background: var(--surface) var(--gloss) no-repeat;
   background-size: 100% 48px;
-  border-radius: 4px;
+  border-radius: $radius-sm;
   padding: 4px 26px 22px;
   margin: 22px 0;
   box-shadow: inset 0 1px 0 var(--emboss-hi), var(--shadow-md);
@@ -650,14 +686,14 @@ hr {
 .misc-item {
   background: var(--surface) var(--gloss) no-repeat;
   background-size: 100% 28px;
-  border-radius: 4px;
+  border-radius: $radius-sm;
   padding: 12px 16px 14px;
   box-shadow: inset 0 1px 0 var(--emboss-hi), var(--shadow-sm);
   font-size: .9em;
 
   // Professional experience and academic research: only barely rounded.
   .timeline > &, .academia & {
-    border-radius: 2px;
+    border-radius: $radius-xs;
   }
   line-height: 1.5;
 
@@ -689,6 +725,13 @@ hr {
     margin-top: .6em;
   }
 
+  // lists read as part of the description
+  ul {
+    margin-top: .6em;
+    margin-bottom: 0;
+    color: var(--color-soft);
+  }
+
   // author lists: keep the emphasized name (mine) in full ink color
   p + p strong {
     color: var(--color);
@@ -706,7 +749,7 @@ hr {
     margin-top: 10px;
     padding-top: 10px;
     border-top: 1px solid var(--emboss-lo);
-    box-shadow: inset 0 1px 0 var(--emboss-hi);
+    box-shadow: inset 0 1px 0 var(--rule-hi, var(--emboss-hi));
   }
 
   .pub ~ p {
@@ -731,7 +774,7 @@ hr {
     content: '';
     flex: 1;
     border-top: 1px solid var(--emboss-lo);
-    box-shadow: 0 1px 0 var(--emboss-hi);
+    box-shadow: 0 1px 0 var(--rule-hi, var(--emboss-hi));
   }
 
   &:first-child {
@@ -766,7 +809,7 @@ a.project-card {
   color: var(--color);
   text-decoration: none;
   background: var(--surface);
-  border-radius: 6px;
+  border-radius: $radius-sm;
   overflow: hidden;
   box-shadow: inset 0 1px 0 var(--emboss-hi), var(--shadow-md);
   transition: transform .15s ease, box-shadow .15s ease;
@@ -943,6 +986,23 @@ a.project-card {
 .post-content {
   h1, h2, h3, h4, h5, h6 {
     display: block;
+    // more space above than below, so a heading belongs to the text under it
+    margin: 1.6em 0 .5em;
+
+    // :where() so this doesn't outrank .project-section > h1:first-child
+    &:where(:first-child) {
+      margin-top: 0;
+    }
+  }
+
+  // a heading straight after another one
+  :is(h1, h2, h3, h4, h5, h6) + :is(h1, h2, h3, h4, h5, h6) {
+    margin-top: .8em;
+  }
+
+  // KaTeX's default 1.21em is too big next to this font
+  .katex {
+    font-size: 1.1em;
   }
 }
 

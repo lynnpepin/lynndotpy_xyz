@@ -11,6 +11,9 @@
         <link rel="alternate" type="application/atom+xml" title="RSS" href="{{ get_url(path="atom.xml") | safe }}">
     {% endif -%}
 
+    {%- if config.extra.katex %}
+        {% include "partials/katex.html" %}
+    {% endif %}
 
     {%- block extra_head %}
     {% endblock extra_head -%}

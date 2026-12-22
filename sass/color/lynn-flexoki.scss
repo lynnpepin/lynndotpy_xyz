@@ -206,6 +206,8 @@ $fx-magenta-950: #24131D;
 
   --emboss-hi: #{rgba($fx-paper, .045)};
   --emboss-lo: #{rgba($fx-black, .5)};
+  // lower edge of divider lines (hr, title underlines): --emboss-hi alone is invisible on this background
+  --rule-hi: #{rgba($fx-paper, .11)};
   // Engraved, as in light mode: a faint light catch along the bottom edge and a
   // darker shadow along the top, so text reads as cut into the surface.
   --text-emboss-soft: 0 1px 0 #{rgba($fx-paper, .035)}, 0 -1px 0 #{rgba($fx-black, .28)};

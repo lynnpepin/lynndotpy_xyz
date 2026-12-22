@@ -38,11 +38,14 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
+      gap: 10px 20px;
       list-style: none;
-      margin: 0;
+      margin: 0 0 10px;
       padding: 0;
 
       li {
+        flex: 0 0 auto;
+
         a {
           text-decoration: none;
           font-weight: bold;
@@ -53,16 +56,10 @@
           text-shadow: var(--text-emboss);
         }
 
-        &:not(:last-of-type) {
-          margin-right: 20px;
-          margin-bottom: 10px;
-          flex: 0 0 auto;
-        }
-
         // pushed to the right end of the menu row
         &.menu__right {
           margin-left: auto;
-          margin-bottom: 10px;
+          display: flex; // no line box around the icon, so it centers on the menu text
         }
 
         // later right-hand items sit beside the first instead of splitting the free space
@@ -130,12 +127,13 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  margin: 0 0 0 12px;
+  // pulled right by the padding plus the glyph's own inset, so it lines up with the menu icons
+  margin: 0 -6px 0 12px;
   padding: 4px;
   color: var(--color-soft);
   background: none;
   border: 0;
-  border-radius: 6px;
+  border-radius: $radius-sm;
   box-shadow: none;
   opacity: .7;
   transition: opacity .15s ease;
@@ -150,8 +148,6 @@
 
   &:focus-visible {
     opacity: 1;
-    outline: 1px solid var(--link);
-    outline-offset: 2px;
   }
 
   .icon {

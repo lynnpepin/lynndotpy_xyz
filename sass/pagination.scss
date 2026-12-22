@@ -38,6 +38,53 @@
     @media (max-width: $phone-max-width) {
       flex-direction: column;
     }
+
+    // Under a post: the neighbouring posts' titles, one at each side, on up to two lines
+    &--posts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 32px;
+      align-items: start;
+
+      @media (max-width: $phone-max-width) {
+        grid-template-columns: 1fr;
+      }
+
+      .button {
+        max-width: none;
+        margin: 0;
+        justify-content: flex-start;
+        text-align: left;
+      }
+
+      .next {
+        grid-column: -2;
+        justify-content: flex-end;
+        text-align: right;
+      }
+
+      .button a {
+        padding: 4px 0;
+        white-space: normal;
+      }
+
+      // the arrow follows the end of the title
+      .next a {
+        align-items: flex-end;
+      }
+
+      .button__icon {
+        flex: none;
+      }
+
+      .button__text {
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        white-space: normal;
+        text-wrap: balance;
+      }
+    }
   }
 }
 
