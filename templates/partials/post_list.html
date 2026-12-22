@@ -6,7 +6,7 @@
             {% continue %}
         {% endif -%}
         {%- if show_years and page.year != last_year %}
-        <li class="post-list-year" aria-hidden="true">--- {{ page.year }} ---</li>
+        <li aria-hidden="true"><span class="post-list-year">{{ page.year }}</span></li>
         {%- set_global last_year = page.year %}
         {%- endif %}
         {#- three columns: date | :: | title and tags, so wrapped titles stay aligned -#}

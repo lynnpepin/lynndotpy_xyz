@@ -131,17 +131,27 @@
   }
 }
 
-// "--- 2026 ---" on the archive page: background-colored, so only the letterpress edges show
+// Year separator on the archive page: the year between two short engraved lines, all faint
 .post-list-year {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .7em;
   margin: 1.1em 0 .5em;
-  text-align: center;
   font-weight: bold;
   letter-spacing: .08em;
-  color: var(--background);
-  text-shadow: 0 1px 0 var(--logo-emboss-hi, var(--emboss-hi)), 0 -1px 0 var(--logo-emboss-lo, var(--emboss-lo));
-  user-select: none;
+  color: color-mix(in srgb, var(--color-soft) 60%, var(--background));
+  text-shadow: var(--text-emboss);
 
-  &:first-child {
+  &::before,
+  &::after {
+    content: '';
+    width: 3em; // about three em dashes
+    border-top: 1px solid var(--emboss-lo);
+    border-bottom: 1px solid var(--rule-hi, var(--emboss-hi));
+  }
+
+  li:first-child > & {
     margin-top: 0;
   }
 }
