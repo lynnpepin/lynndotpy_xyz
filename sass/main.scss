@@ -2,6 +2,7 @@
 
 html {
   box-sizing: border-box;
+  scroll-padding-top: env(safe-area-inset-top); // #links stop below the status-bar strip
 }
 
 *,
@@ -71,6 +72,9 @@ body {
   // sideways in landscape. env() is 0 on devices without a cutout, so this is a no-op elsewhere.
   padding-left: env(safe-area-inset-left);
   padding-right: env(safe-area-inset-right);
+  // Full-screen web views (e.g. Brave on iOS) report the top inset too, and the strip below covers
+  // that area, so start the page under it. Safari reports 0 there in portrait.
+  padding-top: env(safe-area-inset-top);
 }
 
 // One keyboard-focus ring for links, buttons, and anything else focusable
