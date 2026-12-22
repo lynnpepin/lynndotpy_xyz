@@ -67,6 +67,28 @@
 
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
     
+        <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
+<script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/mathtex-script-type.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/auto-render.min.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: "$$", right: "$$", display: true},
+          {left: "$", right: "$", display: false},
+          {left: "\\begin{equation}", right: "\\end{equation}", display: true},
+          {left: "\\begin{align}", right: "\\end{align}", display: true},
+          {left: "\\begin{alignat}", right: "\\end{alignat}", display: true},
+          {left: "\\begin{gather}", right: "\\end{gather}", display: true},
+          {left: "\\(", right: "\\)", display: false},
+          {left: "\\[", right: "\\]", display: true}
+      ]
+      });
+  });
+</script>
+
+    
     </head>
 
 <body class="">
@@ -146,11 +168,11 @@
     
 
                     <div class="post-content">
-            <p>I can't believe what I'm about to type, simply because it's such an insane and egregious bit of deceit. It's just what I wrote in the title.</p>
-<p>I know a lot of Apple users, myself included, have strong opinions about Apple's very sudden change in human interface standards, and would prefer not to be on Liquid Glass.
+            <p>I can’t believe what I’m about to type, simply because it’s such an insane and egregious bit of deceit. It’s just what I wrote in the title.</p>
+<p>I know a lot of Apple users, myself included, have strong opinions about Apple’s very sudden change in human interface standards, and would prefer not to be on Liquid Glass.
 Since September of 2025, Apple has been changing longstanding norms about how they push updates to our devices, to try and raise adoption rates for Liquid Glass. A lot of us, myself included, believe Apple has been acting deceptively there.</p>
-<p>If you, like me, have been trying to stay off Liquid Glass on any of your devices, you should know that Apple recently pushed a new update for iOS 18 users. The update has the iOS 18 icon, but an "Update to iOS 26" label, and then a fuller page which explains that the update will <strong>install iOS 18.7.8</strong>, not 26.5.</p>
-<p>To put it simply, it's a dirty lie. Apple lied about the software that was installed. As far as I know, this is something they've never done before. This is even worse than Microsoft's <a rel="external" href="https://tech.slashdot.org/story/16/05/24/171215/windows-10-upgrade-activates-by-clicking-red-x-close-button-in-prompt-message">"press X to upgrade to Windows 10"</a> trickery from a decade ago.</p>
+<p>If you, like me, have been trying to stay off Liquid Glass on any of your devices, you should know that Apple recently pushed a new update for iOS 18 users. The update has the iOS 18 icon, but an “Update to iOS 26” label, and then a fuller page which explains that the update will <strong>install iOS 18.7.8</strong>, not 26.5.</p>
+<p>To put it simply, it’s a dirty lie. Apple lied about the software that was installed. As far as I know, this is something they’ve never done before. This is even worse than Microsoft’s <a rel="external" href="https://tech.slashdot.org/story/16/05/24/171215/windows-10-upgrade-activates-by-clicking-red-x-close-button-in-prompt-message">“press X to upgrade to Windows 10”</a> trickery from a decade ago.</p>
 
         </div>
 
@@ -183,7 +205,7 @@ Since September of 2025, Apple has been changing longstanding norms about how th
         <div class="post-content">
             <blockquote>
 <p><strong>Update</strong>: <a href="https://lynndotpy.dev/posts/demake86/">Demake86 is out now!</a></p>
-<p><strong>TLDR</strong> I'm making a free tiny Metroidvania as a very heavy homage to the original. It is very good and I am working very hard on it. It will release August 6th 2026, <a rel="external" href="https://carrion.0xpossum.dev/demake86/">check out details here on my other site</a>.</p>
+<p><strong>TLDR</strong> I’m making a free tiny Metroidvania as a very heavy homage to the original. It is very good and I am working very hard on it. It will release August 6th 2026, <a rel="external" href="https://carrion.0xpossum.dev/demake86/">check out details here on my other site</a>.</p>
 </blockquote>
         </div>
         <div>
@@ -228,9 +250,9 @@ Since September of 2025, Apple has been changing longstanding norms about how th
 <li>Use a password manager, with strong (highly entropic) and unique passwords.</li>
 </ol>
 <p>This is all fine and dandy, but what about your computer? Your phone? Your password manager itself? These are passwords you do <em>not</em> store in your password manager, and you should memorize strong and unique passwords for these.</p>
-<p>Keeping in mind that choosing a good password is not necessarily about having high entropy. A highly-entropic source could generate "password!123" as a random, twelve-character password. The actual goal is to choose a password that your attacker is very unlikely to guess.</p>
-<p>In practice, the attacker wants to construct a distribution $P$ of passwords <em>you</em> are most likely to have, and you want to anticipate this to choose a password from the complementary distribution $P'$. It's just the case that a dedicated attacker is usually much smarter than you, and by trying to anticipate what $P'$ is, you are more likely to choose a password higher up in the ranking implied by $P$ than if you just went with a long, random one to begin with.</p>
-<p>With all that said... <em>You still need to memorize some passwords</em>. Deriving passwords has worked well for me and many others before adopting a password manager.</p>
+<p>Keeping in mind that choosing a good password is not necessarily about having high entropy. A highly-entropic source could generate “password!123” as a random, twelve-character password. The actual goal is to choose a password that your attacker is very unlikely to guess.</p>
+<p>In practice, the attacker wants to construct a distribution $P$ of passwords <em>you</em> are most likely to have, and you want to anticipate this to choose a password from the complementary distribution $P'$. It’s just the case that a dedicated attacker is usually much smarter than you, and by trying to anticipate what $P'$ is, you are more likely to choose a password higher up in the ranking implied by $P$ than if you just went with a long, random one to begin with.</p>
+<p>With all that said… <em>You still need to memorize some passwords</em>. Deriving passwords has worked well for me and many others before adopting a password manager.</p>
         </div>
         <div>
             <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
@@ -311,7 +333,7 @@ Since September of 2025, Apple has been changing longstanding norms about how th
             <blockquote>
 <p><strong>TLDR</strong>:</p>
 <ul>
-<li><strong>Discord is already bad</strong>, but now it's going to require IDs and video selfies.</li>
+<li><strong>Discord is already bad</strong>, but now it’s going to require IDs and video selfies.</li>
 <li><strong>Stoat looks like the best</strong>. I think it is the ship to jump to.
 <ul>
 <li>Of the alternatives, all of them are either proprietary or use LLM-generated code, and a lot of the proprietary ones seem Evil.</li>
@@ -320,7 +342,7 @@ Since September of 2025, Apple has been changing longstanding norms about how th
 </li>
 <li>The Stoat LLM controversy is blown out of proportion, since (1) Stoat has a very rare anti-AI policy, and (2) almost everything else has AI in it now anyways. You are definitely using software with LLM-generated code in it, directly and indirectly.</li>
 </ul>
-<p>This article goes over the criteria for an alternative, why TeamSpeak, Mumble, etc. aren't up to par, and why the "LLM controversy" about Stoat is ill-informed.</p>
+<p>This article goes over the criteria for an alternative, why TeamSpeak, Mumble, etc. aren’t up to par, and why the “LLM controversy” about Stoat is ill-informed.</p>
 </blockquote>
 <p>In a few weeks, it will be March, and Discord will require every user to upload their ID or a video-selfie (<a rel="external" href="https://www.theverge.com/tech/875309/discord-age-verification-global-roll-out">The Verge</a>), the latter of which will be analyzed using AI, and both of which will be sent to a third-party vendor, only months after one of those vendors suffered a data breach.</p>
         </div>
@@ -364,7 +386,7 @@ Since September of 2025, Apple has been changing longstanding norms about how th
     
     <footer class="footer">
         <div class="footer__inner">
-                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by  pawroman, panr</div>
+                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by pawroman, panr</div>
             </div>
     </footer>
     

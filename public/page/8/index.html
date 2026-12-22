@@ -67,6 +67,28 @@
 
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
     
+        <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
+<script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/mathtex-script-type.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/auto-render.min.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: "$$", right: "$$", display: true},
+          {left: "$", right: "$", display: false},
+          {left: "\\begin{equation}", right: "\\end{equation}", display: true},
+          {left: "\\begin{align}", right: "\\end{align}", display: true},
+          {left: "\\begin{alignat}", right: "\\end{alignat}", display: true},
+          {left: "\\begin{gather}", right: "\\end{gather}", display: true},
+          {left: "\\(", right: "\\)", display: false},
+          {left: "\\[", right: "\\]", display: true}
+      ]
+      });
+  });
+</script>
+
+    
     </head>
 
 <body class="">
@@ -146,10 +168,10 @@
 
                     
         <div class="post-content">
-            <p>2023 has been my year of Rust. I've gotten 50% of the way on my fantasy assembly language <a rel="external" href="https://github.com/lynnpepin/phantasm">Phantasm</a>, and the <a rel="external" href="https://github.com/resolang/reso">Rust implementation of Reso</a> is nearing the <code>0.1.0</code> release. I'm also preparing a Commodore 64 emulator Christmas gift for my mother-in-law.</p>
-<p>I've also started publishing <a rel="external" href="https://github.com/lynnpepin/arbitration-opt-out-templates">arbitration opt-out templates</a> to make it easier for people to opt out of arbitration.</p>
-<p>In projects not-even-near completion, I've been drafting up a puzzler with 5 space and 2 time dimensions, and I'm resurrecting drafts for a cryptographic hash primitive with a variable Hamming weight digest.</p>
-<p>For me, my biggest side project right now is definitely Reso. I'm super proud of it. The language implementation work is done, and I'm excited to build tooling to make it easy and fun to use.</p>
+            <p>2023 has been my year of Rust. I’ve gotten 50% of the way on my fantasy assembly language <a rel="external" href="https://github.com/lynnpepin/phantasm">Phantasm</a>, and the <a rel="external" href="https://github.com/resolang/reso">Rust implementation of Reso</a> is nearing the <code>0.1.0</code> release. I’m also preparing a Commodore 64 emulator Christmas gift for my mother-in-law.</p>
+<p>I’ve also started publishing <a rel="external" href="https://github.com/lynnpepin/arbitration-opt-out-templates">arbitration opt-out templates</a> to make it easier for people to opt out of arbitration.</p>
+<p>In projects not-even-near completion, I’ve been drafting up a puzzler with 5 space and 2 time dimensions, and I’m resurrecting drafts for a cryptographic hash primitive with a variable Hamming weight digest.</p>
+<p>For me, my biggest side project right now is definitely Reso. I’m super proud of it. The language implementation work is done, and I’m excited to build tooling to make it easy and fun to use.</p>
         </div>
         <div>
             <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
@@ -185,9 +207,9 @@
                     
         <div class="post-content">
             <blockquote>
-<p><strong>TLDR:</strong> In 2014, SSDs were unreliable but cool and new. They've become more reliable over the years, but going into 2024, they're showing a streak of unreliability again. I've had an SSD fail, an enclosure fail, and an SSD+enclosure which seemed to break each other.</p>
+<p><strong>TLDR:</strong> In 2014, SSDs were unreliable but cool and new. They’ve become more reliable over the years, but going into 2024, they’re showing a streak of unreliability again. I’ve had an SSD fail, an enclosure fail, and an SSD+enclosure which seemed to break each other.</p>
 <p>The worst offenders are SanDisk, Western Digital, Samsung. <a rel="external" href="https://www.backblaze.com/blog/ssd-edition-2023-mid-year-drive-stats-review/">Backblaze reports</a> roughly confirm this. See <a rel="external" href="https://www.backblaze.com/cloud-storage/resources/hard-drive-test-data">their full stats page</a> here.</p>
-<p>I didn't even know Dell made SSDs, but Backblaze reports Dell as having the lowest failure rate.</p>
+<p>I didn’t even know Dell made SSDs, but Backblaze reports Dell as having the lowest failure rate.</p>
 </blockquote>
         </div>
         <div>
@@ -225,9 +247,9 @@
 
                     
         <div class="post-content">
-            <p>I maintain an SSH bastion server for all my beloved VPSes. The server I host this blog on only accepts SSH connections from the IP of that bastion, and I keep that bastion hardened. It's a minimal Alpine install with nothing but an SSH server.</p>
+            <p>I maintain an SSH bastion server for all my beloved VPSes. The server I host this blog on only accepts SSH connections from the IP of that bastion, and I keep that bastion hardened. It’s a minimal Alpine install with nothing but an SSH server.</p>
 <p>So I felt some dismay when I found the server got a score of F on <a rel="external" href="https://www.ssh-audit.com/">ssh-audit.com</a>. I got an F! My bastion failed 2 of 5 host key tests, 4 of 9 key-exchange tests, and 7 of 10 MAC tests.</p>
-<p>These are the steps I took. Although I'm on Alpine, I was able to cherry pick commands from <a rel="external" href="https://www.ssh-audit.com/hardening_guides.html">the Debian-focused server hardening guides on ssh-audit.com.</a></p>
+<p>These are the steps I took. Although I’m on Alpine, I was able to cherry pick commands from <a rel="external" href="https://www.ssh-audit.com/hardening_guides.html">the Debian-focused server hardening guides on ssh-audit.com.</a></p>
 <p><strong>TLDR</strong> provided below the cut, with a script to do the work for you.</p>
         </div>
         <div>
@@ -270,7 +292,7 @@
     
     <footer class="footer">
         <div class="footer__inner">
-                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by  pawroman, panr</div>
+                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by pawroman, panr</div>
             </div>
     </footer>
     

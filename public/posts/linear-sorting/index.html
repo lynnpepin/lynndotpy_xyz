@@ -57,8 +57,8 @@
     <meta property="article:tag" content="python">
     <meta property="article:tag" content="project">
 
-    <meta property="og:image" content="https://lynndotpy.dev/img/og/posts/linear-sorting.jpg?h=a67068b014e3734a28d5">
-    <meta name="twitter:image" content="https://lynndotpy.dev/img/og/posts/linear-sorting.jpg?h=a67068b014e3734a28d5">
+    <meta property="og:image" content="https://lynndotpy.dev/img/og/posts/linear-sorting.jpg?h=b609358e00723b10ce84">
+    <meta name="twitter:image" content="https://lynndotpy.dev/img/og/posts/linear-sorting.jpg?h=b609358e00723b10ce84">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="You can sort in linear time!, posted 2022-01-07, tagged post, rust, python, project, with the post&#39;s opening lines">
@@ -69,7 +69,7 @@
     <meta name="twitter:title" content="You can sort in linear time!">
     <meta property="twitter:domain" content="lynndotpy.dev/">
     <meta property="twitter:url" content="https://lynndotpy.dev/posts/linear-sorting/">
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"You can sort in linear time!","description":"You can sort in linear time! This isn't a secret or an advancement, it's called countsort","url":"https://lynndotpy.dev/posts/linear-sorting/","mainEntityOfPage":"https://lynndotpy.dev/posts/linear-sorting/","datePublished":"2022-01-07","image":"https://lynndotpy.dev/img/og/posts/linear-sorting.jpg?h=a67068b014e3734a28d5","keywords":["post","rust","python","project"],"author":{"@type":"Person","name":"Lynn Pepin","url":"https://lynndotpy.dev/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"You can sort in linear time!","description":"You can sort in linear time! This isn't a secret or an advancement, it's called countsort","url":"https://lynndotpy.dev/posts/linear-sorting/","mainEntityOfPage":"https://lynndotpy.dev/posts/linear-sorting/","datePublished":"2022-01-07","image":"https://lynndotpy.dev/img/og/posts/linear-sorting.jpg?h=b609358e00723b10ce84","keywords":["post","rust","python","project"],"author":{"@type":"Person","name":"Lynn Pepin","url":"https://lynndotpy.dev/"}}</script>
 
             
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
@@ -173,17 +173,17 @@
     
 
         <div class="post-content">
-            <figure class="center"><img src="https://lynndotpy.dev/posts/images/countsort_graph.jpeg" alt="A log-scale graph showing the runtime (ns) of sorting N elements for different integer depths. They all show a trend towards linear runtime for large N." style="width:70%" decoding="async" loading="lazy"/><figcaption class="center">A log-scale graph showing the linear runtime of count-sort</figcaption></figure>
+            <figure class="center"><img src="https://lynndotpy.dev/posts/images/countsort_graph.jpeg" alt="A log-scale graph showing the runtime (ns) of sorting N elements for different integer depths. They all show a trend towards linear runtime for large N." width="1072" height="775" style="width:70%" decoding="async" loading="lazy"/><figcaption class="center">A log-scale graph showing the linear runtime of count-sort</figcaption></figure>
 <blockquote>
-<p><strong>TLDR:</strong> Yes-- you can sort numbers in linear time. Yes, including floats! The proof that you can sort in $O(n \log n)$ time is still true, but that assumes you're sorting on the infinite set of real numbers (or integers.) We can sort in linear time because we work with finite sets: Floats and ints. The algorithm is very simple, and is called counting sort (with bin-sort, radix-sort, etc. being similar).</p>
+<p><strong>TLDR:</strong> Yes-- you can sort numbers in linear time. Yes, including floats! The proof that you can sort in $O(n \log n)$ time is still true, but that assumes you’re sorting on the infinite set of real numbers (or integers.) We can sort in linear time because we work with finite sets: Floats and ints. The algorithm is very simple, and is called counting sort (with bin-sort, radix-sort, etc. being similar).</p>
 <p>See the Python notebook wrapping an unoptimized Rust countsort implementation: <a rel="external" href="https://github.com/lynnpepin/rust_projects/tree/master/countsort">github.com/lynnpepin/rust_projects/tree/master/countsort</a></p>
 </blockquote>
 <hr />
 <p>Is this truly $O(n)$? Yes!</p>
 <ul>
 <li>Counting sort is not a randomized algorithm, it always outputs the correct solution.</li>
-<li>Counting sort is not a parallelized algorithm. (And you can't use parallelism to speed past a worst-case big-O run time anyway!)</li>
-<li>Counting sort is not an amortized algorithm. It is truly $O(n)$, not 'expected' or 'amortized' $O(n)$.</li>
+<li>Counting sort is not a parallelized algorithm. (And you can’t use parallelism to speed past a worst-case big-O run time anyway!)</li>
+<li>Counting sort is not an amortized algorithm. It is truly $O(n)$, not ‘expected’ or ‘amortized’ $O(n)$.</li>
 <li>Counting sort is $Θ(n)$, technically $Θ(n+k)$, that is, the worst and best case running time is linear.</li>
 <li>This can be used in the real world.</li>
 <li>However, it is not an in-place sorting algorithm.</li>
@@ -197,7 +197,7 @@
 <li>For each item in <code>L</code>, increment the corresponding element in <code>S</code> by one.</li>
 <li>Then, for each item <code>k in K</code>, output <code>k</code> a total of <code>S[k]</code> times each.</li>
 </ol>
-<p>Here's a simple implementation in Python.</p>
+<p>Here’s a simple implementation in Python.</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span>set_of_numbers_to_sort</span><span style="color: #F97583;"> =</span><span style="color: #79B8FF;"> list</span><span>(</span><span style="color: #79B8FF;">range</span><span>(</span><span style="color: #79B8FF;">0</span><span>,</span><span style="color: #79B8FF;"> 256</span><span>)) </span></span>
 <span class="giallo-l"><span>counted_numbers</span><span style="color: #F97583;"> =</span><span> {kk :</span><span style="color: #79B8FF;"> 0</span><span style="color: #F97583;"> for</span><span> kk</span><span style="color: #F97583;"> in</span><span> set_of_numbers_to_sort}</span></span>
 <span class="giallo-l"></span>
@@ -210,7 +210,7 @@
 <span class="giallo-l"><span style="color: #F97583;">    for</span><span> _</span><span style="color: #F97583;"> in</span><span style="color: #79B8FF;"> range</span><span>(counted_numbers[number]):</span></span>
 <span class="giallo-l"><span style="color: #79B8FF;">        print</span><span>(number)</span></span></code></pre>
 <blockquote>
-<p>Note: This example implementation uses a dict for clarity and generality, so it's technically not guaranteed Θ(k+n)!</p>
+<p>Note: This example implementation uses a dict for clarity and generality, so it’s technically not guaranteed Θ(k+n)!</p>
 </blockquote>
 <h1 id="a-real-world-example-of-counting-sort-on-integers">a real-world example of counting sort on integers<a class="zola-anchor" href="#a-real-world-example-of-counting-sort-on-integers" aria-label="Anchor link for: a-real-world-example-of-counting-sort-on-integers"></a>
 </h1>
@@ -218,7 +218,7 @@
 <p><strong>TLDR:</strong> Imagine you have a 1-billion letter corpus. Here, n = 1000000000 and k=26. So, the O(n+k) counting-sort algorithm will be faster than the conventional $O(n \log n)$ sorting algorithms.</p>
 </blockquote>
 <p>So, counting-sort can be used in the real world when you have to sort a very large list of values that belong to a relatively small set. This could be 8-bit or 16-bit floats or ints, or even smaller sets like the 26-character alphabet.</p>
-<p>For this example, let's say you wanted to see the frequency of letters in a 1-billion-character English text. You can count each character to see how many of the 26 letters appear. This is equivalent to sorting.</p>
+<p>For this example, let’s say you wanted to see the frequency of letters in a 1-billion-character English text. You can count each character to see how many of the 26 letters appear. This is equivalent to sorting.</p>
 <ol>
 <li>
 <p>Get an input <code>L</code> which is the 1-billion-character text, where <code>K = {A, B, C, ..., X, Y, Z}</code>.</p>
@@ -230,7 +230,7 @@
 <p>For each character in <code>L</code>, increase the corresponding element in <code>S</code> by one.</p>
 <ul>
 <li>
-<p>E.g. For 'C', we get <code>S = {A : 0, B : 0, C : 1, ..., Z : 0}</code>.</p>
+<p>E.g. For ‘C’, we get <code>S = {A : 0, B : 0, C : 1, ..., Z : 0}</code>.</p>
 </li>
 <li>
 <p>E.g. And then if we get an A for the next, we get <code>S = {A : 1, B : 0, C : 1, ... }</code>.</p>
@@ -250,20 +250,20 @@
 <li>You know something about the distribution of values, or</li>
 <li>You know something about the application of the sort.</li>
 </ol>
-<p>If you're sorting floats, but you know most of your values are NaN or 0.0, you can use counting-sort for NaN and 0.0, and use a traditional sort on the rest.</p>
-<p>What if your sort doesn't need to be super accurate? Say, for a very niche case, you want to sort a histogram on the logarithm of some list of values. Then, you can sort your float64s on the 11-bit exponent, which means <code>k = 2^11 = 2048</code>, which means you can use counting-sort!</p>
-<h1 id="okay-so-what-s-the-take-away-here">okay so what's the take-away here<a class="zola-anchor" href="#okay-so-what-s-the-take-away-here" aria-label="Anchor link for: okay-so-what-s-the-take-away-here"></a>
+<p>If you’re sorting floats, but you know most of your values are NaN or 0.0, you can use counting-sort for NaN and 0.0, and use a traditional sort on the rest.</p>
+<p>What if your sort doesn’t need to be super accurate? Say, for a very niche case, you want to sort a histogram on the logarithm of some list of values. Then, you can sort your float64s on the 11-bit exponent, which means <code>k = 2^11 = 2048</code>, which means you can use counting-sort!</p>
+<h1 id="okay-so-what-s-the-take-away-here">okay so what’s the take-away here<a class="zola-anchor" href="#okay-so-what-s-the-take-away-here" aria-label="Anchor link for: okay-so-what-s-the-take-away-here"></a>
 </h1>
-<p>Well, I've only ever written sorting algorithms in job-interviews and university exams. I'm happy to say some of them were linear, and I'm very happy to say I've never had to performance-engineer things like this.</p>
-<p>There is a small rift between the model of computing used in computer-science and the actual computers we use. The space between that rift is really cool, and leads to fun facts like "you can sort in linear time".</p>
+<p>Well, I’ve only ever written sorting algorithms in job-interviews and university exams. I’m happy to say some of them were linear, and I’m very happy to say I’ve never had to performance-engineer things like this.</p>
+<p>There is a small rift between the model of computing used in computer-science and the actual computers we use. The space between that rift is really cool, and leads to fun facts like “you can sort in linear time”.</p>
 <p>Remember to like, comment, and subscribe* for more fun blog-posts, such as:</p>
 <ol>
-<li>"Sorry Amdahl, but parallel computing DOES give you superlinear speedup"</li>
-<li>"P and NP don't matter if you're not in aerospace because randomized algorithms are magic"</li>
-<li>"Moore's Law isn't exponential, and it's not sigmoidal either. It's a distribution, I'm afraid we're nearing its peak, and I'm frightened about the world beyond it: A Short Treatise on Why 640KB ought to be enough for anyone because you won't have a choice in 200 years"</li>
+<li>“Sorry Amdahl, but parallel computing DOES give you superlinear speedup”</li>
+<li>“P and NP don’t matter if you’re not in aerospace because randomized algorithms are magic”</li>
+<li>“Moore’s Law isn’t exponential, and it’s not sigmoidal either. It’s a distribution, I’m afraid we’re nearing its peak, and I’m frightened about the world beyond it: A Short Treatise on Why 640KB ought to be enough for anyone because you won’t have a choice in 200 years”</li>
 </ol>
 <hr />
-<p>*This is a joke, I'm not actually writing these blogposts, and you can't like, comment, or subscribe.</p>
+<p>*This is a joke, I’m not actually writing these blogposts, and you can’t like, comment, or subscribe.</p>
 
         </div>
 
@@ -273,7 +273,7 @@
                     <span class="pagination__title-h">(„• ֊ •„)੭</span>
                     <hr />
                 </div>
-                <div class="pagination__buttons">
+                <div class="pagination__buttons pagination__buttons--posts">
                         <span class="button previous">
                             <a href="https://lynndotpy.dev/posts/reso-intro/">
                                 <span class="button__icon">←</span>&nbsp;
@@ -298,7 +298,7 @@
     
     <footer class="footer">
         <div class="footer__inner">
-                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by  pawroman, panr</div>
+                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by pawroman, panr</div>
             </div>
     </footer>
     

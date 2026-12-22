@@ -68,6 +68,28 @@
 
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
     
+        <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
+<script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/mathtex-script-type.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/auto-render.min.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: "$$", right: "$$", display: true},
+          {left: "$", right: "$", display: false},
+          {left: "\\begin{equation}", right: "\\end{equation}", display: true},
+          {left: "\\begin{align}", right: "\\end{align}", display: true},
+          {left: "\\begin{alignat}", right: "\\end{alignat}", display: true},
+          {left: "\\begin{gather}", right: "\\end{gather}", display: true},
+          {left: "\\(", right: "\\)", display: false},
+          {left: "\\[", right: "\\]", display: true}
+      ]
+      });
+  });
+</script>
+
+    
     </head>
 
 <body class="">
@@ -128,7 +150,7 @@
         
         <div class="posts">
             <div class="home-intro">
-                <p>You've reached the personal blog of professional computer person <strong>Lynn Pepin</strong>. Please click the links above to learn more about me, or see some of my recent writings below.</p>
+                <p>You’ve reached the personal blog of professional computer person <strong>Lynn Pepin</strong>. Please click the links above to learn more about me, or see some of my recent writings below.</p>
 
             </div>
             <!-- This points `index.html` to `posts` -->
@@ -191,7 +213,7 @@
 
                     
         <div class="post-content">
-            <p>Hi, this post was written hastily. It's not a technical post. This is a blogpost about the emotional turmoil of the AI-driven cybersecurity era of late 2026, and the foreboding of what is to come.</p>
+            <p>Hi, this post was written hastily. It’s not a technical post. This is a blogpost about the emotional turmoil of the AI-driven cybersecurity era of late 2026, and the foreboding of what is to come.</p>
 <p>I feel stressed right now, and I wanted to chronicle this moment in time.</p>
         </div>
         <div>
@@ -228,11 +250,11 @@
 
                     
         <div class="post-content">
-            <p>This is a small list of useful words or phrases I am seeing misused as general-purpose intensifiers. For the most part, these are lost causes. Linguists say language is always changing, and I think it's pointless to try and take up arms against that, even when someone is <em>using words wrong</em>.</p>
+            <p>This is a small list of useful words or phrases I am seeing misused as general-purpose intensifiers. For the most part, these are lost causes. Linguists say language is always changing, and I think it’s pointless to try and take up arms against that, even when someone is <em>using words wrong</em>.</p>
 <blockquote>
-<p><strong>tldr</strong>: Exponentially. Ontologically. Epistemic. Cognitive dissonance. Bad faith. I love most of these words and phrases, but they're hard to use without taking on the pallor of using a commonly-misused-word, even if correctly. These phrases are suffering the same loss-of-utility that the word "literally" has suffered for centuries.</p>
+<p><strong>tldr</strong>: Exponentially. Ontologically. Epistemic. Cognitive dissonance. Bad faith. I love most of these words and phrases, but they’re hard to use without taking on the pallor of using a commonly-misused-word, even if correctly. These phrases are suffering the same loss-of-utility that the word “literally” has suffered for centuries.</p>
 </blockquote>
-<p><em>btw - I'm a person writing this by hand. I use <strong>bolds</strong> and I add <a rel="external" href="https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)"><strong>links</strong></a> as appropriate. I will never put LLM-generated prose on your screen, even if it looks like that because I use markdown</em>.</p>
+<p><em>btw - I’m a person writing this by hand. I use <strong>bolds</strong> and I add <a rel="external" href="https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)"><strong>links</strong></a> as appropriate. I will never put LLM-generated prose on your screen, even if it looks like that because I use markdown</em>.</p>
         </div>
         <div>
             <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
@@ -267,7 +289,7 @@
     
     <footer class="footer">
         <div class="footer__inner">
-                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by  pawroman, panr</div>
+                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by pawroman, panr</div>
             </div>
     </footer>
     

@@ -67,6 +67,28 @@
 
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
     
+        <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
+<script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/mathtex-script-type.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/auto-render.min.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: "$$", right: "$$", display: true},
+          {left: "$", right: "$", display: false},
+          {left: "\\begin{equation}", right: "\\end{equation}", display: true},
+          {left: "\\begin{align}", right: "\\end{align}", display: true},
+          {left: "\\begin{alignat}", right: "\\end{alignat}", display: true},
+          {left: "\\begin{gather}", right: "\\end{gather}", display: true},
+          {left: "\\(", right: "\\)", display: false},
+          {left: "\\[", right: "\\]", display: true}
+      ]
+      });
+  });
+</script>
+
+    
     </head>
 
 <body class="">
@@ -150,7 +172,7 @@
             <blockquote>
 <p><strong>TLDR</strong>:</p>
 <ul>
-<li><strong>Discord is already bad</strong>, but now it's going to require IDs and video selfies.</li>
+<li><strong>Discord is already bad</strong>, but now it’s going to require IDs and video selfies.</li>
 <li><strong>Stoat looks like the best</strong>. I think it is the ship to jump to.
 <ul>
 <li>Of the alternatives, all of them are either proprietary or use LLM-generated code, and a lot of the proprietary ones seem Evil.</li>
@@ -159,7 +181,7 @@
 </li>
 <li>The Stoat LLM controversy is blown out of proportion, since (1) Stoat has a very rare anti-AI policy, and (2) almost everything else has AI in it now anyways. You are definitely using software with LLM-generated code in it, directly and indirectly.</li>
 </ul>
-<p>This article goes over the criteria for an alternative, why TeamSpeak, Mumble, etc. aren't up to par, and why the "LLM controversy" about Stoat is ill-informed.</p>
+<p>This article goes over the criteria for an alternative, why TeamSpeak, Mumble, etc. aren’t up to par, and why the “LLM controversy” about Stoat is ill-informed.</p>
 </blockquote>
 <p>In a few weeks, it will be March, and Discord will require every user to upload their ID or a video-selfie (<a rel="external" href="https://www.theverge.com/tech/875309/discord-age-verification-global-roll-out">The Verge</a>), the latter of which will be analyzed using AI, and both of which will be sent to a third-party vendor, only months after one of those vendors suffered a data breach.</p>
         </div>
@@ -197,9 +219,9 @@
 
                     
         <div class="post-content">
-            <p><strong>tldr</strong>: I have very low trust in Microsoft and their products. I am in the market for a GUI code editor to recommend and use in lieu of VS Code. I've used Atom, KATE, Lapce, VS Code, and VS Codium.</p>
+            <p><strong>tldr</strong>: I have very low trust in Microsoft and their products. I am in the market for a GUI code editor to recommend and use in lieu of VS Code. I’ve used Atom, KATE, Lapce, VS Code, and VS Codium.</p>
 <p>At a minimum, I want something that is open source and easy to build. Zed was annoying to build on macOS because of Xcode, but <strong>Zed was effortless to build on Linux!</strong> This makes me think Zed would be less likely to be able to do a successful rugpull. (Plus, Zed does not have the same market position as Microsoft).</p>
-<p>Zed is familiar and good and it's easy to disable all the AI features with one toggle.</p>
+<p>Zed is familiar and good and it’s easy to disable all the AI features with one toggle.</p>
 <p>As a note: This is one of the things I really love about Rust. The only painful thing about the build was that it took a while to bake. But I had no debugging steps or effort to do when building Zed (on Linux).</p>
         </div>
         <div>
@@ -278,7 +300,7 @@
     
     <footer class="footer">
         <div class="footer__inner">
-                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by  pawroman, panr</div>
+                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by pawroman, panr</div>
             </div>
     </footer>
     

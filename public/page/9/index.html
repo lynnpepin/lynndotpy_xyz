@@ -67,6 +67,28 @@
 
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
     
+        <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
+<script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/mathtex-script-type.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/auto-render.min.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: "$$", right: "$$", display: true},
+          {left: "$", right: "$", display: false},
+          {left: "\\begin{equation}", right: "\\end{equation}", display: true},
+          {left: "\\begin{align}", right: "\\end{align}", display: true},
+          {left: "\\begin{alignat}", right: "\\end{alignat}", display: true},
+          {left: "\\begin{gather}", right: "\\end{gather}", display: true},
+          {left: "\\(", right: "\\)", display: false},
+          {left: "\\[", right: "\\]", display: true}
+      ]
+      });
+  });
+</script>
+
+    
     </head>
 
 <body class="">
@@ -157,11 +179,11 @@
 <li>Wirecutter and Rtings for product reviews (to replace Reddit.)</li>
 <li>OBS for screen recording and streaming.</li>
 <li>DaVinci Resolve for video editing.</li>
-<li>micro for an easy-to-use terminal editor... But also Helix, for those wanting a more powerful terminal editor.</li>
+<li>micro for an easy-to-use terminal editor… But also Helix, for those wanting a more powerful terminal editor.</li>
 <li>Fastmail + Porkbun for personal email.</li>
 </ul>
 </blockquote>
-<p>I've had friends ask me for recommendations for software. They ask me this because I am a hollow person who has spent too much of my life on the computer. I love when people ask me these questions, because my strong opinions on software are usually otherwise "off-putting" and considered a "personality flaw".</p>
+<p>I’ve had friends ask me for recommendations for software. They ask me this because I am a hollow person who has spent too much of my life on the computer. I love when people ask me these questions, because my strong opinions on software are usually otherwise “off-putting” and considered a “personality flaw”.</p>
 <p>All jokes aside, I wanted one place to chronicle recommendations I tend to make. In no particular order, here are some of my favorites.</p>
         </div>
         <div>
@@ -200,9 +222,9 @@
             <p>I read and Consumed™️ a number of things the first half of 2023. Let me detail some of them:</p>
 <ul>
 <li><em>Braiding Sweetgrass</em> by Robin Wall Kimmerer helped me reconcile disillusionment and frustration I had with academic science, and helped me appreciate different philosophies of thought.</li>
-<li><em>The Magicians</em> by Lev Grossman is a grounded examination of the fantasy genre within a well-fleshed fantasy world. If "Holden Caulfield seeks Narnia but goes to Hogwarts" sounds interesting, then check this out.</li>
-<li><em>This is How You Lose the Time War</em> by Amal El-Mohtar and Max Gladstone is a novella about star-crossed lovers from two advanced, warring, timeline-hopping scifi empires. I didn't like it that much, but it was 200 pages and fun to read.</li>
-<li>The <em>Before Me</em> podcast series is a well-constructed narrative built around interviews with the narrator's mother, who arrived in America fleeing the Khmer Rouge in Cambodia. It's worth a listen.</li>
+<li><em>The Magicians</em> by Lev Grossman is a grounded examination of the fantasy genre within a well-fleshed fantasy world. If “Holden Caulfield seeks Narnia but goes to Hogwarts” sounds interesting, then check this out.</li>
+<li><em>This is How You Lose the Time War</em> by Amal El-Mohtar and Max Gladstone is a novella about star-crossed lovers from two advanced, warring, timeline-hopping scifi empires. I didn’t like it that much, but it was 200 pages and fun to read.</li>
+<li>The <em>Before Me</em> podcast series is a well-constructed narrative built around interviews with the narrator’s mother, who arrived in America fleeing the Khmer Rouge in Cambodia. It’s worth a listen.</li>
 </ul>
         </div>
         <div>
@@ -249,7 +271,7 @@
 <span class="giallo-l"><span>    Permissions-Policy &quot;interest-cohort=(),browsing-topics=()&quot;</span></span>
 <span class="giallo-l"><span>  }</span></span>
 <span class="giallo-l"><span>}</span></span></code></pre>
-<p>To confirm the header is set, you can use Firefox or Chrome's devtools, open the Network tab, and look for the Permissions-Policy response header. More context below the cut.</p>
+<p>To confirm the header is set, you can use Firefox or Chrome’s devtools, open the Network tab, and look for the Permissions-Policy response header. More context below the cut.</p>
         </div>
         <div>
             <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
@@ -291,7 +313,7 @@
     
     <footer class="footer">
         <div class="footer__inner">
-                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by  pawroman, panr</div>
+                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by pawroman, panr</div>
             </div>
     </footer>
     

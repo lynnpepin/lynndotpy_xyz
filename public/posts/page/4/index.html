@@ -67,6 +67,28 @@
 
         <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
     
+        <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
+<script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/mathtex-script-type.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/auto-render.min.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: "$$", right: "$$", display: true},
+          {left: "$", right: "$", display: false},
+          {left: "\\begin{equation}", right: "\\end{equation}", display: true},
+          {left: "\\begin{align}", right: "\\end{align}", display: true},
+          {left: "\\begin{alignat}", right: "\\end{alignat}", display: true},
+          {left: "\\begin{gather}", right: "\\end{gather}", display: true},
+          {left: "\\(", right: "\\)", display: false},
+          {left: "\\[", right: "\\]", display: true}
+      ]
+      });
+  });
+</script>
+
+    
     </head>
 
 <body class="">
@@ -188,8 +210,8 @@
                     
         <div class="post-content">
             <blockquote>
-<p><strong>tldr:</strong> I need a USB mouse wiggler and I want to make it myself. I used a spare <a rel="external" href="https://www.adafruit.com/product/4870">Adafruit Neo Trinkey</a> with CircuitPython to prototype a simple mouse wiggler, which can be enabled/disabled with a touch. Handling "wiggling" state and input required some debouncing code, which was the most complicated part. The whole <code>code.py</code> script is available at the end.</p>
-<p>This is a prototype-- I've had a hankering to learn embedded Rust, and this is how I made a quick prototype with CircuitPython. <a rel="external" href="https://mastodon.social/@lynndotpy/112144884913215202">A picture and comments are on my Mastodon</a>.</p>
+<p><strong>tldr:</strong> I need a USB mouse wiggler and I want to make it myself. I used a spare <a rel="external" href="https://www.adafruit.com/product/4870">Adafruit Neo Trinkey</a> with CircuitPython to prototype a simple mouse wiggler, which can be enabled/disabled with a touch. Handling “wiggling” state and input required some debouncing code, which was the most complicated part. The whole <code>code.py</code> script is available at the end.</p>
+<p>This is a prototype-- I’ve had a hankering to learn embedded Rust, and this is how I made a quick prototype with CircuitPython. <a rel="external" href="https://mastodon.social/@lynndotpy/112144884913215202">A picture and comments are on my Mastodon</a>.</p>
 </blockquote>
         </div>
         <div>
@@ -225,10 +247,10 @@
     
 
                     <div class="post-content">
-            <p>I was searching for hits on a CreditKarma.com error phrase "It looks like we're having some trouble accessing your Credit Karma account" when I found a result at <code>https://www.middlesex.mass.edu/templateinframes/?Site=Help&amp;Url=https://lrmdz.bartikus.site</code>.</p>
+            <p>I was searching for hits on a CreditKarma.com error phrase “It looks like we’re having some trouble accessing your Credit Karma account” when I found a result at <code>https://www.middlesex.mass.edu/templateinframes/?Site=Help&amp;Url=https://lrmdz.bartikus.site</code>.</p>
 <p>Look at the structure of this URL! You can put <code>https://www.middlesex.mass.edu/templateinframes/?Site=Help&amp;Url={ANYTHING YOU WANT}</code>, and in this case, it looks like <code>bartikus.site</code> is using the legitimacy of Middlesex Community College to host a Credit Karma phishing link.</p>
-<p>This is similar to <a href="https://lynndotpy.dev/posts/seo-dating-spam/">how scam sites abuse improperly-configured internal search engines to hit Google's front page</a>.</p>
-<p>Generally speaking, it's best to avoid letting arbitrary people fill out an iframe on your website. <a rel="external" href="https://www.middlesex.mass.edu/templateinframes/?Site=Help&amp;Url=https://lynndotpy.xyz/posts/iframe-manipulation/">To prove this point, I'm sending this webpage to Middlesex Community College within an iframe on their own site.</a> One could easily replace my post with a URL to malware, pornography, etc.</p>
+<p>This is similar to <a href="https://lynndotpy.dev/posts/seo-dating-spam/">how scam sites abuse improperly-configured internal search engines to hit Google’s front page</a>.</p>
+<p>Generally speaking, it’s best to avoid letting arbitrary people fill out an iframe on your website. <a rel="external" href="https://www.middlesex.mass.edu/templateinframes/?Site=Help&amp;Url=https://lynndotpy.xyz/posts/iframe-manipulation/">To prove this point, I’m sending this webpage to Middlesex Community College within an iframe on their own site.</a> One could easily replace my post with a URL to malware, pornography, etc.</p>
 <hr />
 <p><strong>Update</strong> 2024-July-17th: It appears that Middlesex has recently stopped allowing this iframe manipulation! I made this post after being unable to reach them in any other capacity-- I guess this post is what finally got through.</p>
 
@@ -262,21 +284,21 @@
                     
         <div class="post-content">
             <blockquote>
-<p><strong>Super short TLDR:</strong> I looked at three barcode-scanning boycott apps. "Boycat" and "Boycott for Peace" have reasonable network traces, but loading images exposes your IP to third parties. "No Thanks" has no Privacy Policy, falsely claims to collect no data, and makes numerous unnecessary calls to Facebook and Google.</p>
+<p><strong>Super short TLDR:</strong> I looked at three barcode-scanning boycott apps. “Boycat” and “Boycott for Peace” have reasonable network traces, but loading images exposes your IP to third parties. “No Thanks” has no Privacy Policy, falsely claims to collect no data, and makes numerous unnecessary calls to Facebook and Google.</p>
 </blockquote>
 <br>
 <blockquote>
 <p><strong>Longer TLDR:</strong></p>
 <p>The iOS versions of these apps were analyzed in February.</p>
-<p><a rel="external" href="https://apps.apple.com/us/app/boycat/id6474510742">"Boycat"</a> and <a rel="external" href="https://apps.apple.com/us/app/boycott-for-peace/id6472617524">"Boycott for Peace"</a> expose your IPs to some third parties to load images, and have similar features. Both are good and easy to recommend, but Boycat has an overly-broad Privacy Policy and a Terms of Service which includes Arbitration.</p>
+<p><a rel="external" href="https://apps.apple.com/us/app/boycat/id6474510742">“Boycat”</a> and <a rel="external" href="https://apps.apple.com/us/app/boycott-for-peace/id6472617524">“Boycott for Peace”</a> expose your IPs to some third parties to load images, and have similar features. Both are good and easy to recommend, but Boycat has an overly-broad Privacy Policy and a Terms of Service which includes Arbitration.</p>
 <p>Boycat aims to be a more general-purpose boycotting platform, whereas Boycott for Peace is focused singularly on the BDS movement.</p>
-<p>"No Thanks" makes many tracking calls to Facebook and Google and has integrated advertisements. It offers no compelling features over Boycat or Boycott for Peace, and cannot be recommended. Further, it does not have a working link to a Privacy Policy, and falsely claims "No Data Collected" on the iOS app store.</p>
+<p>“No Thanks” makes many tracking calls to Facebook and Google and has integrated advertisements. It offers no compelling features over Boycat or Boycott for Peace, and cannot be recommended. Further, it does not have a working link to a Privacy Policy, and falsely claims “No Data Collected” on the iOS app store.</p>
 </blockquote>
 <br>
 <hr />
 <p>Boycotting a corporation is hard to do when there are so many corporations to keep track of.</p>
-<p>There are a number of apps coming out lately which promise to make it easier to participate <a rel="external" href="https://en.wikipedia.org/wiki/Boycott,_Divestment_and_Sanctions">in BDS boycotts</a>. Thirty-seven US states <a rel="external" href="https://en.wikipedia.org/wiki/Anti-BDS_laws">have passed anti-BDS laws</a> alongside Canada, France, Germany, Spain, and the UK. Given the US Government's long history of using apps to spy, <a rel="external" href="https://www.vice.com/en/article/jgqm5x/us-military-location-data-xmode-locate-x">such as with the U.S. Military buying location data from Muslim prayer and Quran apps</a>, I'm wary of any app that could reveal who is participating.</p>
-<p>I'm one of those big skeptical privacy freaks. Apps, either through malice or unawareness, can leak huge amounts of data that can later be used to surveil and suppress people.</p>
+<p>There are a number of apps coming out lately which promise to make it easier to participate <a rel="external" href="https://en.wikipedia.org/wiki/Boycott,_Divestment_and_Sanctions">in BDS boycotts</a>. Thirty-seven US states <a rel="external" href="https://en.wikipedia.org/wiki/Anti-BDS_laws">have passed anti-BDS laws</a> alongside Canada, France, Germany, Spain, and the UK. Given the US Government’s long history of using apps to spy, <a rel="external" href="https://www.vice.com/en/article/jgqm5x/us-military-location-data-xmode-locate-x">such as with the U.S. Military buying location data from Muslim prayer and Quran apps</a>, I’m wary of any app that could reveal who is participating.</p>
+<p>I’m one of those big skeptical privacy freaks. Apps, either through malice or unawareness, can leak huge amounts of data that can later be used to surveil and suppress people.</p>
 <p>So I decided to take a look into these apps. I used mitmproxy to inspect and modify traffic between the app and the server for this analysis, but I did not touch the server or internal code in any other way.</p>
         </div>
         <div>
@@ -317,7 +339,7 @@
             <blockquote>
 <p><strong>tldr:</strong> Reso has been re-implemented in Rust, deprecating the Python original. The underlying data structure is new, with an incidence-map based algorithm. This makes Reso very fast, at about 20000x faster than the original in some cases.</p>
 </blockquote>
-<p>Reso is a logic circuit language and simulator, <a href="https://lynndotpy.dev/posts/reso-intro/">first written in Python</a> and now revived in Rust. It's a visual language, where inputs and outputs are both <code>.png</code> images, making MS Paint a totally appropriate IDE. :)</p>
+<p>Reso is a logic circuit language and simulator, <a href="https://lynndotpy.dev/posts/reso-intro/">first written in Python</a> and now revived in Rust. It’s a visual language, where inputs and outputs are both <code>.png</code> images, making MS Paint a totally appropriate IDE. :)</p>
 <p>This post assumes you already know the idea behind Reso. You can <a rel="external" href="https://github.com/resolang/reso">check Reso out on GitHub</a> and <a rel="external" href="https://crates.io/crates/reso">crates.io</a>. You can install it with <code>cargo install reso</code>.</p>
         </div>
         <div>
@@ -360,7 +382,7 @@
     
     <footer class="footer">
         <div class="footer__inner">
-                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by  pawroman, panr</div>
+                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by pawroman, panr</div>
             </div>
     </footer>
     
