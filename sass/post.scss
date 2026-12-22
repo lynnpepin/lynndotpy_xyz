@@ -131,6 +131,21 @@
   }
 }
 
+// "--- 2026 ---" on the archive page: background-colored, so only the letterpress edges show
+.post-list-year {
+  margin: 1.1em 0 .5em;
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: .08em;
+  color: var(--background);
+  text-shadow: 0 1px 0 var(--logo-emboss-hi, var(--emboss-hi)), 0 -1px 0 var(--logo-emboss-lo, var(--emboss-lo));
+  user-select: none;
+
+  &:first-child {
+    margin-top: 0;
+  }
+}
+
 // date | :: | title + tags, so wrapped titles line up after the ::
 .post-list {
   display: grid;

@@ -10,6 +10,6 @@
 
         {% set section = get_section(path="posts/_index.md") %}
 
-        {% set pages = section.pages %}{% include "partials/post_list.html" %}
+        {% set pages = section.pages %}{% set show_years = true %}{% include "partials/post_list.html" %}
     </div>
 {% endblock content %}

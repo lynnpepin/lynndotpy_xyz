@@ -1,9 +1,14 @@
-{#- Expects: pages -#}
+{#- Expects: pages, show_years (a separator above each year's posts) -#}
     <ul class="post-list-items">
+    {%- set_global last_year = 0 %}
     {%- for page in pages %}
         {%- if page.draft %}
             {% continue %}
         {% endif -%}
+        {%- if show_years and page.year != last_year %}
+        <li class="post-list-year" aria-hidden="true">--- {{ page.year }} ---</li>
+        {%- set_global last_year = page.year %}
+        {%- endif %}
         {#- three columns: date | :: | title and tags, so wrapped titles stay aligned -#}
         <li class="post-list">
             <a class="post-list-date" href="{{ page.permalink | safe }}" tabindex="-1" aria-hidden="true"><span class="post-date">{{ page.date }}</span></a>

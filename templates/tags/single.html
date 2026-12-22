@@ -16,6 +16,6 @@
             Show all tags
         </a>
 
-        {% set pages = term.pages %}{% include "partials/post_list.html" %}
+        {% set pages = term.pages %}{% set show_years = false %}{% include "partials/post_list.html" %}
     </div>
 {% endblock content %}
