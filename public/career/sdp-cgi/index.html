@@ -397,18 +397,18 @@ The CGI Team provided advice and kept us on track with regular meetings. The afo
 <p>We created a prototype that focused on meeting goal #2, to extract the (action, data, object) tuple. (Note that the 'parent' section is omitted in this approach, to focus on the action,data,object parts of the tuple.) Here is a rough 3-step guide to how our prototype identifies the (action,data,object) tuple:</p>
 <h4 id="step-1-read-input-strings">Step 1: Read input strings<a class="zola-anchor" href="#step-1-read-input-strings" aria-label="Anchor link for: step-1-read-input-strings"></a>
 </h4>
-<p><img src="/img/projects/sdp-cgi/image1.webp" alt="" /></p>
+<img src="https://lynndotpy.dev/img/projects/sdp-cgi/image1.webp" alt="" class="left" width="155" height="319" decoding="async" loading="lazy"/>
 <p>In the first step, we use functions from fileIO.py to read in a list of test step strings. Currently, fileIO.py does <em>not</em> automatically identify and extract these test steps from files with complicated formats.</p>
 <p>Consider these three test steps as an example: "Enter Diamond into the username field.", "Enter Hunter2 into the password field.", "Click the log in button."</p>
 <h4 id="step-2-prepare-the-input-strings-for-neural-network-analysis">Step 2: Prepare the input strings for neural network analysis<a class="zola-anchor" href="#step-2-prepare-the-input-strings-for-neural-network-analysis" aria-label="Anchor link for: step-2-prepare-the-input-strings-for-neural-network-analysis"></a>
 </h4>
-<p><img src="/img/projects/sdp-cgi/image2.webp" alt="" /><br />
-In this next step, we use preprocessing.py's "preprocess_step()" function to extract a list of 'input vector's for our string. This input vector will be used in the neural network in step 3. Each input vector corresponds to a 'chunk' in the string. This is a two-step process.</p>
+<img src="https://lynndotpy.dev/img/projects/sdp-cgi/image2.webp" alt="" class="left" width="160" height="421" decoding="async" loading="lazy"/>  
+In this next step, we use preprocessing.py's "preprocess\_step()" function to extract a list of 'input vector's for our string. This input vector will be used in the neural network in step 3\. Each input vector corresponds to a 'chunk' in the string. This is a two-step process.
 <p>First, preprocessing.py 'chunkifies' the test step, using spaCy. The string "Enter Hunter2 into the password field" becomes four chunks: "Enter", "Hunter2", "into", "the password field". These chunks are represented as a 'doc', a type of object provided by spaCy.</p>
 <p>Second, preprocessing.py extracts 'features' from each chunk. Features include the position of the chunk in the step, from 0 (beginning) to 1 (end), the part of speech of the chunk (an enumeration of size 19, mapped to 19 boolean values), and more. With all these features extracted, the end result is an input vector that is suitable as an input into a neural network.</p>
 <h4 id="step-3-classification-via-neural-network">Step 3: Classification via Neural Network<a class="zola-anchor" href="#step-3-classification-via-neural-network" aria-label="Anchor link for: step-3-classification-via-neural-network"></a>
 </h4>
-<p><img src="/img/projects/sdp-cgi/image3.webp" alt="" /></p>
+<img src="https://lynndotpy.dev/img/projects/sdp-cgi/image3.webp" alt="" class="left" width="155" height="356" decoding="async" loading="lazy"/>
 <p>The input vector is fed into a trained neural network using Keras. (Training will be explained later.) The classification vector output is of size 4, with a float representing one of 4 possible classifications: Action, Data, Object, or none-of-the-above. (This should be expanded to include the Parent classification.)</p>
 <p>This output vector rates how confident the neural network that a chunk belongs to a certain class. For example, the output vector corresponding to "Enter" may be (.82, .11, .02, .05), meaning it is very confident that "Enter" is an Action.</p>
 <p>Combined with this for all the chunks in a step, a properly-trained neural network can identify the action/data/object tuple for a step with a high percentage of accuracy.</p>

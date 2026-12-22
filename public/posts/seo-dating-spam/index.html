@@ -163,9 +163,7 @@
 
     
         <span class="post-tags-inline">
-                :: tags:&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/security/">#security</a>&nbsp;
-                <a class="post-tag" href="https://lynndotpy.dev/tags/web/">#web</a></span>
+                :: tags:&nbsp;<a class="post-tag" href="https://lynndotpy.dev/tags/security/">#security</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/web/">#web</a></span>
     
 
         <div class="post-content">
@@ -175,7 +173,7 @@
 <span id="continue-reading"></span><h2 id="a-mystery-of-malware-in-my-school-s-search-results">A Mystery of Malware in My School's Search Results<a class="zola-anchor" href="#a-mystery-of-malware-in-my-school-s-search-results" aria-label="Anchor link for: a-mystery-of-malware-in-my-school-s-search-results"></a>
 </h2>
 <p>Recently, a colleague of mine was trying to see if our university had any carbon dating expertise. A search on Google for <code>uconn carbon dating</code> yielded some results she considered sus:</p>
-<p><img src="/posts/images/datego-edu-spam-uconn.png" alt="A screenshot of a Google Search for &#39;UConn Carbon Dating&#39;, showing some malicious looking results promoting some malicious dating sites." title="A screenshot of a Google Search for &#39;UConn Carbon Dating&#39;, showing some malicious looking results promoting some malicious dating sites." /></p>
+<img src="https://lynndotpy.dev/posts/images/datego-edu-spam-uconn.png" alt="A screenshot of a Google Search for 'UConn Carbon Dating', showing some malicious looking results promoting some malicious dating sites." title="A screenshot of a Google Search for 'UConn Carbon Dating', showing some malicious looking results promoting some malicious dating sites." class="left" width="718" height="537" decoding="async" loading="lazy"/>
 <p>Like any fool, I clicked through the link to see what was going on. Here's that first link, with linebreaks to make it easier to interpret:</p>
 <pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>https://chemistry.uconn.edu/?s=</span></span>
 <span class="giallo-l"><span>%F0%9F%AA%80%E2%9D%A4%EF%B8%8F%EF%B8%8Fwww.datego.xyz</span></span>
@@ -201,7 +199,7 @@
 <p>where '🪀' and '❤️️', if you can't see it, are Yo-Yo and Heart emojis, respectively. Upon inspection, it seems that these are just searches abusing the site's internal search engine. They become emoji in the URL.</p>
 <p>It's pretty standard, you can make searches for arbitrary text. For example, <code>chemistry.uconn.edu/?s=some+arbitrary+text</code> yields such a URL: <a rel="external" href="https://chemistry.uconn.edu/?s=some+arbitrary+text">https://chemistry.uconn.edu/?s=some+arbitrary+text</a></p>
 <p>It seems UConn isn't the only one impacted. While not exclusive to .edu domains, it looks like they're the primary targets. Here, we see the same thing for other .edu domains:</p>
-<p><img src="/posts/images/datego-edu-spam.png" alt="A screenshot of a Google Search for &#39;datego.xyz site:edu&#39;, showing some malicious looking results promoting some malicious dating sites." title="A screenshot of a Google Search for &#39;datego.xyz site:edu&#39;, showing some malicious looking results promoting some malicious dating sites." /></p>
+<img src="https://lynndotpy.dev/posts/images/datego-edu-spam.png" alt="A screenshot of a Google Search for 'datego.xyz site:edu', showing some malicious looking results promoting some malicious dating sites." title="A screenshot of a Google Search for 'datego.xyz site:edu', showing some malicious looking results promoting some malicious dating sites." class="left" width="720" height="711" decoding="async" loading="lazy"/>
 <p>So, what's going on here? I think I have an idea.</p>
 <h2 id="an-explanation-for-these-egregious-search-results">An Explanation for these Egregious Search Results<a class="zola-anchor" href="#an-explanation-for-these-egregious-search-results" aria-label="Anchor link for: an-explanation-for-these-egregious-search-results"></a>
 </h2>

@@ -20,7 +20,7 @@
         <id>https://lynndotpy.dev/posts/rounded-atkinson-hyperlegible-next/</id>
         
         <summary type="html">&lt;p&gt;I took the excellent &lt;a rel=&quot;external&quot; href=&quot;https://en.wikipedia.org/wiki/Atkinson_Hyperlegible&quot;&gt;Atkinson Hyperlegible Next&lt;/a&gt; font from &lt;a rel=&quot;external&quot; href=&quot;https://www.brailleinstitute.org/freefont/&quot;&gt;the Braille Institute&lt;/a&gt; and used a script to round its corners to make it more like &lt;a rel=&quot;external&quot; href=&quot;https://fonts.adobe.com/fonts/nunito&quot;&gt;Nunito&lt;/a&gt;. As of this post, I use this new typeface everywhere on this site.&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;/posts/images/atkinson_round_comparison.svg&quot; alt=&quot;The letter A in Atkinson Hyperlegible Next and in Atkinson Round, with a close-up of the bottom-left of the A and its crossbar, showing the rounded shape over a teal silhouette of the original.&quot; /&gt;&lt;/p&gt;
+&lt;img src=&quot;https://lynndotpy.dev/posts/images/atkinson_round_comparison.svg&quot; alt=&quot;The letter A in Atkinson Hyperlegible Next and in Atkinson Round, with a close-up of the bottom-left of the A and its crossbar, showing the rounded shape over a teal silhouette of the original.&quot; class=&quot;left&quot; width=&quot;1200&quot; height=&quot;500&quot; decoding=&quot;async&quot; loading=&quot;lazy&quot;/&gt;
 &lt;p&gt;You can &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lynnpepin/lynndotpy_xyz/tree/main/static/fonts/atkinson-round&quot;&gt;download the rounded variant of Atkinson Hyperlegible Next&lt;/a&gt;.&lt;/p&gt;</summary>
         
     </entry>
@@ -793,7 +793,7 @@ Since September of 2025, Apple has been changing longstanding norms about how th
         <id>https://lynndotpy.dev/posts/reso-intro/</id>
         
         <summary type="html">&lt;p&gt;Reso is a circuit design language and simulator where the inputs and outputs are bitmap images!&lt;/p&gt;
-&lt;p&gt;&lt;img src=&quot;/posts/images/reso_logo.gif&quot; alt=&quot;Reso logo, incrementing over a truth table in an artistically-crafted circuit. Outputting AND, OR, and XOR to the diamonds.&quot; title=&quot;Reso logo, incrementing over a truth table in an artistically-crafted circuit. Outputting AND, OR, and XOR to the diamonds.&quot; /&gt;&lt;/p&gt;
+&lt;img src=&quot;https://lynndotpy.dev/posts/images/reso_logo.gif&quot; alt=&quot;Reso logo, incrementing over a truth table in an artistically-crafted circuit. Outputting AND, OR, and XOR to the diamonds.&quot; title=&quot;Reso logo, incrementing over a truth table in an artistically-crafted circuit. Outputting AND, OR, and XOR to the diamonds.&quot; class=&quot;left&quot; width=&quot;576&quot; height=&quot;288&quot; decoding=&quot;async&quot; loading=&quot;lazy&quot;/&gt;
 &lt;p&gt;Reso is a pet project of mine that I&#39;ve been working on in my free time for a little while. This logo is actually an animation of the execution of a Reso circuit.&lt;/p&gt;</summary>
         
     </entry>
