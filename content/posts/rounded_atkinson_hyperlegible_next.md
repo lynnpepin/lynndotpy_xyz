@@ -9,7 +9,7 @@ tags = ["post", "project", "web"]
 
 I took the excellent [Atkinson Hyperlegible Next](https://en.wikipedia.org/wiki/Atkinson_Hyperlegible) font from [the Braille Institute](https://www.brailleinstitute.org/freefont/) and used a script to round its corners to make it more like [Nunito](https://fonts.adobe.com/fonts/nunito). As of this post, I use this new typeface everywhere on this site.
 
-![The letter A in Atkinson Hyperlegible Next and in Atkinson Round, with a close-up of the bottom-left of the A and its crossbar, showing the rounded shape over a teal silhouette of the original.](/posts/images/atkinson_round_comparison.svg)
+{{ <image src="/posts/images/atkinson_round_comparison.svg" alt="The letter A in Atkinson Hyperlegible Next and in Atkinson Round, with a close-up of the bottom-left of the A and its crossbar, showing the rounded shape over a teal silhouette of the original." position="left" /> }}
 
 You can [download the rounded variant of Atkinson Hyperlegible Next](https://github.com/lynnpepin/lynndotpy_xyz/tree/main/static/fonts/atkinson-round).
 

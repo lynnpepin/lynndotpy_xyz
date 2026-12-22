@@ -209,6 +209,12 @@ p, li, figcaption {
   text-wrap: pretty;
 }
 
+// Images from the image component aren't inside a paragraph; space them as if they were
+:where(.post-content, blockquote) > img {
+  margin-top: 1em;
+  margin-bottom: 20px;
+}
+
 figure {
   display: table;
   max-width: 100%;

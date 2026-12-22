@@ -1,14 +1,12 @@
-{% component image(src="", alt="", position="", style="", href="") %}
-{% if src %}
-  {# If the image's URL is internal to the site... #}
-  {% if src is not starting_with(pat="http") %}
-    {# ... then prepend the site's base URL to the image's URL.
-       `config` is not in scope inside a component, so use get_url. #}
-    {# The real size, as width/height attributes, so the page does not jump as images load. #}
-    {% set size = get_image_metadata(path=src, allow_missing=true) %}
-    {% set src = get_url(path=src) %}
-  {% endif %}
-  {# Optional href makes the image a link; the link takes the position class. #}
-  {% if href %}<a class="image-link {% if position %}{{ position }}{% else -%} center {%- endif %}" href="{{ href | safe }}">{% endif %}<img src="{{ src | safe }}"{% if alt %} alt="{{ alt }}"{% endif %} class="{% if position %}{{ position }}{% else -%} center {%- endif %}"{% if size %} width="{{ size.width }}" height="{{ size.height }}"{% endif %} {%- if style %} style="{{ style | safe }}" {%- endif %} decoding="async" loading="lazy"/>{% if href %}</a>{% endif %}
-{% endif %}
+{% component image(src="", alt="", title="", position="", style="", href="") %}
+{#- Output is re-parsed as Markdown: keep it on one unindented line with nothing around it,
+    or it breaks out of blockquotes.
+    Images on this site get their base URL (`config` is not in scope inside a component, so use
+    get_url) and their real size as width/height, so the page does not jump as they load.
+    Optional href makes the image a link; the link takes the position class. -#}
+{%- if src -%}
+{%- if src is not starting_with(pat="http") %}{% set size = get_image_metadata(path=src, allow_missing=true) %}{% set src = get_url(path=src) %}{% endif -%}
+{%- if not position %}{% set position = "center" %}{% endif -%}
+{%- if href %}<a class="image-link {{ position }}" href="{{ href | safe }}">{% endif %}<img src="{{ src | safe }}" alt="{{ alt }}"{% if title %} title="{{ title }}"{% endif %} class="{{ position }}"{% if size %} width="{{ size.width }}" height="{{ size.height }}"{% endif %}{% if style %} style="{{ style | safe }}"{% endif %} decoding="async" loading="lazy"/>{% if href %}</a>{% endif -%}
+{%- endif -%}
 {% endcomponent %}

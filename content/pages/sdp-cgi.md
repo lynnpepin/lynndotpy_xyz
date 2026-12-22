@@ -184,7 +184,7 @@ We created a prototype that focused on meeting goal \#2, to extract the (action,
 
 #### Step 1: Read input strings {#step-1-read-input-strings}
 
-![](/img/projects/sdp-cgi/image1.webp)
+{{ <image src="/img/projects/sdp-cgi/image1.webp" position="left" /> }}
 
 In the first step, we use functions from fileIO.py to read in a list of test step strings. Currently, fileIO.py does *not* automatically identify and extract these test steps from files with complicated formats.
 
@@ -192,7 +192,7 @@ Consider these three test steps as an example: "Enter Diamond into the username 
 
 #### Step 2: Prepare the input strings for neural network analysis {#step-2-prepare-the-input-strings-for-neural-network-analysis}
 
-![](/img/projects/sdp-cgi/image2.webp)  
+{{ <image src="/img/projects/sdp-cgi/image2.webp" position="left" /> }}  
 In this next step, we use preprocessing.py's "preprocess\_step()" function to extract a list of 'input vector's for our string. This input vector will be used in the neural network in step 3\. Each input vector corresponds to a 'chunk' in the string. This is a two-step process.
 
 First, preprocessing.py 'chunkifies' the test step, using spaCy. The string "Enter Hunter2 into the password field" becomes four chunks: "Enter", "Hunter2", "into", "the password field". These chunks are represented as a 'doc', a type of object provided by spaCy.
@@ -201,7 +201,7 @@ Second, preprocessing.py extracts 'features' from each chunk. Features include t
 
 #### Step 3: Classification via Neural Network {#step-3-classification-via-neural-network}
 
-![](/img/projects/sdp-cgi/image3.webp)
+{{ <image src="/img/projects/sdp-cgi/image3.webp" position="left" /> }}
 
 The input vector is fed into a trained neural network using Keras. (Training will be explained later.) The classification vector output is of size 4, with a float representing one of 4 possible classifications: Action, Data, Object, or none-of-the-above. (This should be expanded to include the Parent classification.)
 
