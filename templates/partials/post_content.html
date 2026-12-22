@@ -1,13 +1,12 @@
 {#- Expects: page, summary, show_only_description -#}
-{#- The replace filters: smart punctuation (config.toml) turns "--" into an en dash, and this puts
-    the hyphens back; tables get a wrapper that can scroll sideways (.table-wrap in main.scss). -#}
+{#- The replace filters give each table a wrapper that can scroll sideways (.table-wrap in main.scss). -#}
     {%- if show_only_description %}
         <div class="post-content">
             {{ page.description | safe }}
         </div>
     {% elif summary and page.summary %}
         <div class="post-content">
-            {{ page.summary | replace(from="–", to="--") | replace(from="<table>", to='<div class="table-wrap"><table>') | replace(from="</table>", to="</table></div>") | safe }}
+            {{ page.summary | replace(from="<table>", to='<div class="table-wrap"><table>') | replace(from="</table>", to="</table></div>") | safe }}
         </div>
         <div>
             <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
@@ -19,6 +18,6 @@
     {% else %}
         {#- full content -#}
         <div class="post-content">
-            {{ page.content | replace(from="–", to="--") | replace(from="<table>", to='<div class="table-wrap"><table>') | replace(from="</table>", to="</table></div>") | safe }}
+            {{ page.content | replace(from="<table>", to='<div class="table-wrap"><table>') | replace(from="</table>", to="</table></div>") | safe }}
         </div>
     {%- endif %}

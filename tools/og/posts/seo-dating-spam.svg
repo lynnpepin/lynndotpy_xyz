@@ -37,13 +37,13 @@ text { font-family: "Atkinson Round", sans-serif; }
 <text x="80" font-size="28" font-weight="400" xml:space="preserve" y="370.5" fill="#1C1B1A" fill-opacity="0.12"><tspan>2021-04-30</tspan><tspan> :: tags: #security #web</tspan></text>
 <text x="80" font-size="28" font-weight="400" xml:space="preserve" y="373.5" fill="#FFFCF0" fill-opacity="0.85"><tspan>2021-04-30</tspan><tspan> :: tags: #security #web</tspan></text>
 <text x="80" font-size="28" font-weight="400" xml:space="preserve" y="372" fill="#575653"><tspan fill="#942822">2021-04-30</tspan><tspan fill="#575653"> :: tags: #security #web</tspan></text>
-<text x="80" font-size="32" font-weight="400"  y="434" fill="#1C1B1A" fill-opacity="0.05">tldr: Malicious entities are abusing sites’ internal search engines to</text>
-<text x="80" font-size="32" font-weight="400"  y="438" fill="#FFFCF0" fill-opacity="0.5">tldr: Malicious entities are abusing sites’ internal search engines to</text>
-<text x="80" font-size="32" font-weight="400"  y="436" fill="#100F0F">tldr: Malicious entities are abusing sites’ internal search engines to</text>
+<text x="80" font-size="32" font-weight="400"  y="434" fill="#1C1B1A" fill-opacity="0.05">tldr: Malicious entities are abusing sites&#x27; internal search engines to</text>
+<text x="80" font-size="32" font-weight="400"  y="438" fill="#FFFCF0" fill-opacity="0.5">tldr: Malicious entities are abusing sites&#x27; internal search engines to</text>
+<text x="80" font-size="32" font-weight="400"  y="436" fill="#100F0F">tldr: Malicious entities are abusing sites&#x27; internal search engines to</text>
 <text x="80" font-size="32" font-weight="400"  y="480" fill="#1C1B1A" fill-opacity="0.05">promote their own URLs. This effectively allows them to advertise using</text>
 <text x="80" font-size="32" font-weight="400"  y="484" fill="#FFFCF0" fill-opacity="0.5">promote their own URLs. This effectively allows them to advertise using</text>
 <text x="80" font-size="32" font-weight="400"  y="482" fill="#100F0F">promote their own URLs. This effectively allows them to advertise using</text>
-<text x="80" font-size="32" font-weight="400"  y="526" fill="#1C1B1A" fill-opacity="0.05">the target site’s domain in the search results of major search engines. If…</text>
-<text x="80" font-size="32" font-weight="400"  y="530" fill="#FFFCF0" fill-opacity="0.5">the target site’s domain in the search results of major search engines. If…</text>
-<text x="80" font-size="32" font-weight="400"  y="528" fill="#100F0F">the target site’s domain in the search results of major search engines. If…</text>
+<text x="80" font-size="32" font-weight="400"  y="526" fill="#1C1B1A" fill-opacity="0.05">the target site&#x27;s domain in the search results of major search engines. If…</text>
+<text x="80" font-size="32" font-weight="400"  y="530" fill="#FFFCF0" fill-opacity="0.5">the target site&#x27;s domain in the search results of major search engines. If…</text>
+<text x="80" font-size="32" font-weight="400"  y="528" fill="#100F0F">the target site&#x27;s domain in the search results of major search engines. If…</text>
 </svg>

@@ -26,14 +26,14 @@ text { font-family: "Atkinson Round", sans-serif; }
 <text x="80" font-size="80" font-weight="700"  y="133" fill="#1C1B1A" fill-opacity="0.32">lynndotpy.dev</text>
 <text x="80" font-size="80" font-weight="700"  y="139" fill="#FFFCF0" fill-opacity="0.95">lynndotpy.dev</text>
 <text x="80" font-size="80" font-weight="700"  y="136" fill="#CB6120">lynndotpy.dev</text>
-<text x="80" font-size="54" font-weight="700"  y="226" fill="#1C1B1A" fill-opacity="0.2">lynn’s career</text>
-<text x="80" font-size="54" font-weight="700"  y="230" fill="#FFFCF0" fill-opacity="0.95">lynn’s career</text>
-<text x="80" font-size="54" font-weight="700"  y="228" fill="#AF3029">lynn’s career</text>
+<text x="80" font-size="54" font-weight="700"  y="226" fill="#1C1B1A" fill-opacity="0.2">lynn&#x27;s career</text>
+<text x="80" font-size="54" font-weight="700"  y="230" fill="#FFFCF0" fill-opacity="0.95">lynn&#x27;s career</text>
+<text x="80" font-size="54" font-weight="700"  y="228" fill="#AF3029">lynn&#x27;s career</text>
 <rect x="80" y="258" width="1040" height="2" fill="#1C1B1A" fill-opacity=".22"/>
 <rect x="80" y="260" width="1040" height="2" fill="#FFFCF0" fill-opacity=".9"/>
-<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="318" fill="#1C1B1A" fill-opacity="0.05"><tspan font-weight="400">A brief accounting of Lynn Pepin’s professional career. Click for my</tspan></text>
-<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="322" fill="#FFFCF0" fill-opacity="0.5"><tspan font-weight="400">A brief accounting of Lynn Pepin’s professional career. Click for my</tspan></text>
-<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="320" fill="#100F0F"><tspan font-weight="400" fill="#100F0F">A brief accounting of Lynn Pepin’s professional career. Click for my</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="318" fill="#1C1B1A" fill-opacity="0.05"><tspan font-weight="400">A brief accounting of Lynn Pepin&#x27;s professional career. Click for my</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="322" fill="#FFFCF0" fill-opacity="0.5"><tspan font-weight="400">A brief accounting of Lynn Pepin&#x27;s professional career. Click for my</tspan></text>
+<text x="80" font-size="34" font-weight="400" xml:space="preserve" y="320" fill="#100F0F"><tspan font-weight="400" fill="#100F0F">A brief accounting of Lynn Pepin&#x27;s professional career. Click for my</tspan></text>
 <text x="80" font-size="34" font-weight="400" xml:space="preserve" y="368" fill="#1C1B1A" fill-opacity="0.05"><tspan font-weight="700">professional timeline</tspan><tspan font-weight="400">, as well as my</tspan><tspan font-weight="700"> academic research and</tspan></text>
 <text x="80" font-size="34" font-weight="400" xml:space="preserve" y="372" fill="#FFFCF0" fill-opacity="0.5"><tspan font-weight="700">professional timeline</tspan><tspan font-weight="400">, as well as my</tspan><tspan font-weight="700"> academic research and</tspan></text>
 <text x="80" font-size="34" font-weight="400" xml:space="preserve" y="370" fill="#100F0F"><tspan font-weight="700" fill="#1C6C66">professional timeline</tspan><tspan font-weight="400" fill="#100F0F">, as well as my</tspan><tspan font-weight="700" fill="#1C6C66"> academic research and</tspan></text>

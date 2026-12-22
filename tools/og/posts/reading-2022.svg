@@ -40,7 +40,7 @@ text { font-family: "Atkinson Round", sans-serif; }
 <text x="80" font-size="32" font-weight="400"  y="416" fill="#1C1B1A" fill-opacity="0.05">Here are some of my takeaways: ChatGPT and Stable Diffusion are scary</text>
 <text x="80" font-size="32" font-weight="400"  y="420" fill="#FFFCF0" fill-opacity="0.5">Here are some of my takeaways: ChatGPT and Stable Diffusion are scary</text>
 <text x="80" font-size="32" font-weight="400"  y="418" fill="#100F0F">Here are some of my takeaways: ChatGPT and Stable Diffusion are scary</text>
-<text x="80" font-size="32" font-weight="400"  y="462" fill="#1C1B1A" fill-opacity="0.05">and new and cool. Phillip Rogaway’s work presents some important…</text>
-<text x="80" font-size="32" font-weight="400"  y="466" fill="#FFFCF0" fill-opacity="0.5">and new and cool. Phillip Rogaway’s work presents some important…</text>
-<text x="80" font-size="32" font-weight="400"  y="464" fill="#100F0F">and new and cool. Phillip Rogaway’s work presents some important…</text>
+<text x="80" font-size="32" font-weight="400"  y="462" fill="#1C1B1A" fill-opacity="0.05">and new and cool. Phillip Rogaway&#x27;s work presents some important…</text>
+<text x="80" font-size="32" font-weight="400"  y="466" fill="#FFFCF0" fill-opacity="0.5">and new and cool. Phillip Rogaway&#x27;s work presents some important…</text>
+<text x="80" font-size="32" font-weight="400"  y="464" fill="#100F0F">and new and cool. Phillip Rogaway&#x27;s work presents some important…</text>
 </svg>

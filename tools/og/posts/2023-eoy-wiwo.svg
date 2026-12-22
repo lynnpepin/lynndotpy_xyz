@@ -34,13 +34,13 @@ text { font-family: "Atkinson Round", sans-serif; }
 <text x="80" font-size="28" font-weight="400" xml:space="preserve" y="306.5" fill="#1C1B1A" fill-opacity="0.12"><tspan>2023-12-14</tspan><tspan> :: tags: #blog #post</tspan></text>
 <text x="80" font-size="28" font-weight="400" xml:space="preserve" y="309.5" fill="#FFFCF0" fill-opacity="0.85"><tspan>2023-12-14</tspan><tspan> :: tags: #blog #post</tspan></text>
 <text x="80" font-size="28" font-weight="400" xml:space="preserve" y="308" fill="#575653"><tspan fill="#942822">2023-12-14</tspan><tspan fill="#575653"> :: tags: #blog #post</tspan></text>
-<text x="80" font-size="32" font-weight="400"  y="370" fill="#1C1B1A" fill-opacity="0.05">2023 has been my year of Rust. I’ve gotten 50% of the way on my</text>
-<text x="80" font-size="32" font-weight="400"  y="374" fill="#FFFCF0" fill-opacity="0.5">2023 has been my year of Rust. I’ve gotten 50% of the way on my</text>
-<text x="80" font-size="32" font-weight="400"  y="372" fill="#100F0F">2023 has been my year of Rust. I’ve gotten 50% of the way on my</text>
-<text x="80" font-size="32" font-weight="400"  y="416" fill="#1C1B1A" fill-opacity="0.05">fantasy assembly language Phantasm, and the Rust implementation of</text>
-<text x="80" font-size="32" font-weight="400"  y="420" fill="#FFFCF0" fill-opacity="0.5">fantasy assembly language Phantasm, and the Rust implementation of</text>
-<text x="80" font-size="32" font-weight="400"  y="418" fill="#100F0F">fantasy assembly language Phantasm, and the Rust implementation of</text>
-<text x="80" font-size="32" font-weight="400"  y="462" fill="#1C1B1A" fill-opacity="0.05">Reso is nearing the 0.1.0 release. I’m also preparing a Commodore 64…</text>
-<text x="80" font-size="32" font-weight="400"  y="466" fill="#FFFCF0" fill-opacity="0.5">Reso is nearing the 0.1.0 release. I’m also preparing a Commodore 64…</text>
-<text x="80" font-size="32" font-weight="400"  y="464" fill="#100F0F">Reso is nearing the 0.1.0 release. I’m also preparing a Commodore 64…</text>
+<text x="80" font-size="32" font-weight="400"  y="370" fill="#1C1B1A" fill-opacity="0.05">2023 has been my year of Rust. I&#x27;ve gotten 50% of the way on my fantasy</text>
+<text x="80" font-size="32" font-weight="400"  y="374" fill="#FFFCF0" fill-opacity="0.5">2023 has been my year of Rust. I&#x27;ve gotten 50% of the way on my fantasy</text>
+<text x="80" font-size="32" font-weight="400"  y="372" fill="#100F0F">2023 has been my year of Rust. I&#x27;ve gotten 50% of the way on my fantasy</text>
+<text x="80" font-size="32" font-weight="400"  y="416" fill="#1C1B1A" fill-opacity="0.05">assembly language Phantasm, and the Rust implementation of Reso is</text>
+<text x="80" font-size="32" font-weight="400"  y="420" fill="#FFFCF0" fill-opacity="0.5">assembly language Phantasm, and the Rust implementation of Reso is</text>
+<text x="80" font-size="32" font-weight="400"  y="418" fill="#100F0F">assembly language Phantasm, and the Rust implementation of Reso is</text>
+<text x="80" font-size="32" font-weight="400"  y="462" fill="#1C1B1A" fill-opacity="0.05">nearing the 0.1.0 release. I&#x27;m also preparing a Commodore 64 emulator…</text>
+<text x="80" font-size="32" font-weight="400"  y="466" fill="#FFFCF0" fill-opacity="0.5">nearing the 0.1.0 release. I&#x27;m also preparing a Commodore 64 emulator…</text>
+<text x="80" font-size="32" font-weight="400"  y="464" fill="#100F0F">nearing the 0.1.0 release. I&#x27;m also preparing a Commodore 64 emulator…</text>
 </svg>

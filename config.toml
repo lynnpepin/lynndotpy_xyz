@@ -16,10 +16,6 @@ taxonomies = [
     {name = "tags"},
 ]
 
-[markdown]
-# Curly quotes and ellipses. It also makes en dashes from "--"; partials/post_content.html undoes that.
-smart_punctuation = true
-
 # Code highlighting
 [markdown.highlighting]
 style = "inline"

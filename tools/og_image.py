@@ -3,7 +3,7 @@
 
 - Site cards (static/img/og/<name>.jpg):
   default   logo, menu row, and the DEFAULT_SUBTITLE
-  archive   "Archive" headline, then the newest posts (date :: title), fading out
+  archive   "archive" headline, then the newest posts (date :: title), fading out
   posts     the same, headlined "posts" (for /posts/)
   about     "about lynn" headline, then the start of the about page's text
   projects  "lynn's projects" headline, then a dense PROJECTS list, fading out
@@ -42,7 +42,7 @@ BROWSER = sys.argv[1] if len(sys.argv) > 1 else "/Applications/Firefox.app/Conte
 
 MENU = ["archive", "about", "projects", "career"]
 
-DEFAULT_SUBTITLE = "Lynn Pepin’s personal webpage"  # set in italics
+DEFAULT_SUBTITLE = "Lynn Pepin's personal webpage"  # set in italics
 
 # Rich text is a list of (text, style) runs; see STYLES.
 SEP = (" ◆ ", "sep")
@@ -63,7 +63,7 @@ PROJECTS = [
     ("Post~mill", "title"), (" sys~tem ad~min~is~tra~tion and misc con~tri~bu~tions", "text"),
 ]
 CAREER_TEXT = [
-    ("A brief accounting of Lynn Pepin’s professional career. Click for my ", "text"),
+    ("A brief accounting of Lynn Pepin's professional career. Click for my ", "text"),
     ("professional timeline", "title"),
     (", as well as my ", "text"),
     ("academic research and publications", "title"),
@@ -452,7 +452,7 @@ def post_card(post):
 
 class PostParser(html.parser.HTMLParser):
     """Pulls the title, date, tags and leading body text out of a rendered page."""
-    BLOCKS = {"p", "li", "h2", "h3", "h4", "h5", "h6", "dd", "dt"}
+    BLOCKS = {"p", "li", "h3", "h4", "h5", "h6", "dd", "dt"}
     SKIP = {"pre", "figure", "figcaption", "script", "style", "sup", "table", "nav", "details"}
 
     def __init__(self):
@@ -606,11 +606,11 @@ def main():
         about = parse_page(site / "about/index.html")
         cards = {
             "default": default_card(),
-            "archive": list_card("Archive", archive),
+            "archive": list_card("archive", archive),
             "posts": list_card("posts", archive),
             "about": text_card("about lynn", plain_math(" ".join(about.blocks))),
-            "projects": rich_card("lynn’s projects", PROJECTS, 34, 50, fade=True, justify=True),
-            "career": rich_card("lynn’s career", CAREER_TEXT, 34, 50, fade=False),
+            "projects": rich_card("lynn's projects", PROJECTS, 34, 50, fade=True, justify=True),
+            "career": rich_card("lynn's career", CAREER_TEXT, 34, 50, fade=False),
         }
         jobs = [(SVG_DIR / f"{n}.svg", JPG_DIR / f"{n}.jpg", svg) for n, svg in cards.items()]
         posts = read_posts(site)

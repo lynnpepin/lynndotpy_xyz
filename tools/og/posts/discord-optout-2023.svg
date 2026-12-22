@@ -43,7 +43,7 @@ text { font-family: "Atkinson Round", sans-serif; }
 <text x="80" font-size="32" font-weight="400"  y="480" fill="#1C1B1A" fill-opacity="0.05">associated with your Discord account. For good measure, add your</text>
 <text x="80" font-size="32" font-weight="400"  y="484" fill="#FFFCF0" fill-opacity="0.5">associated with your Discord account. For good measure, add your</text>
 <text x="80" font-size="32" font-weight="400"  y="482" fill="#100F0F">associated with your Discord account. For good measure, add your</text>
-<text x="80" font-size="32" font-weight="400"  y="526" fill="#1C1B1A" fill-opacity="0.05">username. Template below! (btw, i’m not a lawyer and i’m not your…</text>
-<text x="80" font-size="32" font-weight="400"  y="530" fill="#FFFCF0" fill-opacity="0.5">username. Template below! (btw, i’m not a lawyer and i’m not your…</text>
-<text x="80" font-size="32" font-weight="400"  y="528" fill="#100F0F">username. Template below! (btw, i’m not a lawyer and i’m not your…</text>
+<text x="80" font-size="32" font-weight="400"  y="526" fill="#1C1B1A" fill-opacity="0.05">username. Template below! (btw, i&#x27;m not a lawyer and i&#x27;m not your…</text>
+<text x="80" font-size="32" font-weight="400"  y="530" fill="#FFFCF0" fill-opacity="0.5">username. Template below! (btw, i&#x27;m not a lawyer and i&#x27;m not your…</text>
+<text x="80" font-size="32" font-weight="400"  y="528" fill="#100F0F">username. Template below! (btw, i&#x27;m not a lawyer and i&#x27;m not your…</text>
 </svg>

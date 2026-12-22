@@ -40,10 +40,10 @@ text { font-family: "Atkinson Round", sans-serif; }
 <text x="80" font-size="32" font-weight="400"  y="434" fill="#1C1B1A" fill-opacity="0.05">tldr: Open the Python-Fu console (Filters &gt; Python-Fu &gt; Console) and</text>
 <text x="80" font-size="32" font-weight="400"  y="438" fill="#FFFCF0" fill-opacity="0.5">tldr: Open the Python-Fu console (Filters &gt; Python-Fu &gt; Console) and</text>
 <text x="80" font-size="32" font-weight="400"  y="436" fill="#100F0F">tldr: Open the Python-Fu console (Filters &gt; Python-Fu &gt; Console) and</text>
-<text x="80" font-size="32" font-weight="400"  y="480" fill="#1C1B1A" fill-opacity="0.05">reference GIMP’s built-in pdb documentation (Help &gt; Procedure browser).</text>
-<text x="80" font-size="32" font-weight="400"  y="484" fill="#FFFCF0" fill-opacity="0.5">reference GIMP’s built-in pdb documentation (Help &gt; Procedure browser).</text>
-<text x="80" font-size="32" font-weight="400"  y="482" fill="#100F0F">reference GIMP’s built-in pdb documentation (Help &gt; Procedure browser).</text>
-<text x="80" font-size="32" font-weight="400"  y="526" fill="#1C1B1A" fill-opacity="0.05">A simple ‘hello world’ is presented: For those unfamiliar with GIMP…</text>
-<text x="80" font-size="32" font-weight="400"  y="530" fill="#FFFCF0" fill-opacity="0.5">A simple ‘hello world’ is presented: For those unfamiliar with GIMP…</text>
-<text x="80" font-size="32" font-weight="400"  y="528" fill="#100F0F">A simple ‘hello world’ is presented: For those unfamiliar with GIMP…</text>
+<text x="80" font-size="32" font-weight="400"  y="480" fill="#1C1B1A" fill-opacity="0.05">reference GIMP&#x27;s built-in pdb documentation (Help &gt; Procedure browser).</text>
+<text x="80" font-size="32" font-weight="400"  y="484" fill="#FFFCF0" fill-opacity="0.5">reference GIMP&#x27;s built-in pdb documentation (Help &gt; Procedure browser).</text>
+<text x="80" font-size="32" font-weight="400"  y="482" fill="#100F0F">reference GIMP&#x27;s built-in pdb documentation (Help &gt; Procedure browser).</text>
+<text x="80" font-size="32" font-weight="400"  y="526" fill="#1C1B1A" fill-opacity="0.05">A simple &#x27;hello world&#x27; is presented: For those unfamiliar with GIMP…</text>
+<text x="80" font-size="32" font-weight="400"  y="530" fill="#FFFCF0" fill-opacity="0.5">A simple &#x27;hello world&#x27; is presented: For those unfamiliar with GIMP…</text>
+<text x="80" font-size="32" font-weight="400"  y="528" fill="#100F0F">A simple &#x27;hello world&#x27; is presented: For those unfamiliar with GIMP…</text>
 </svg>

@@ -43,7 +43,7 @@ text { font-family: "Atkinson Round", sans-serif; }
 <text x="80" font-size="32" font-weight="400"  y="480" fill="#1C1B1A" fill-opacity="0.05">host this blog on only accepts SSH connections from the IP of that</text>
 <text x="80" font-size="32" font-weight="400"  y="484" fill="#FFFCF0" fill-opacity="0.5">host this blog on only accepts SSH connections from the IP of that</text>
 <text x="80" font-size="32" font-weight="400"  y="482" fill="#100F0F">host this blog on only accepts SSH connections from the IP of that</text>
-<text x="80" font-size="32" font-weight="400"  y="526" fill="#1C1B1A" fill-opacity="0.05">bastion, and I keep that bastion hardened. It’s a minimal Alpine install…</text>
-<text x="80" font-size="32" font-weight="400"  y="530" fill="#FFFCF0" fill-opacity="0.5">bastion, and I keep that bastion hardened. It’s a minimal Alpine install…</text>
-<text x="80" font-size="32" font-weight="400"  y="528" fill="#100F0F">bastion, and I keep that bastion hardened. It’s a minimal Alpine install…</text>
+<text x="80" font-size="32" font-weight="400"  y="526" fill="#1C1B1A" fill-opacity="0.05">bastion, and I keep that bastion hardened. It&#x27;s a minimal Alpine install…</text>
+<text x="80" font-size="32" font-weight="400"  y="530" fill="#FFFCF0" fill-opacity="0.5">bastion, and I keep that bastion hardened. It&#x27;s a minimal Alpine install…</text>
+<text x="80" font-size="32" font-weight="400"  y="528" fill="#100F0F">bastion, and I keep that bastion hardened. It&#x27;s a minimal Alpine install…</text>
 </svg>

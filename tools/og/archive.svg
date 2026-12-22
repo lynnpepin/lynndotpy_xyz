@@ -26,9 +26,9 @@ text { font-family: "Atkinson Round", sans-serif; }
 <text x="80" font-size="80" font-weight="700"  y="133" fill="#1C1B1A" fill-opacity="0.32">lynndotpy.dev</text>
 <text x="80" font-size="80" font-weight="700"  y="139" fill="#FFFCF0" fill-opacity="0.95">lynndotpy.dev</text>
 <text x="80" font-size="80" font-weight="700"  y="136" fill="#CB6120">lynndotpy.dev</text>
-<text x="80" font-size="54" font-weight="700"  y="226" fill="#1C1B1A" fill-opacity="0.2">Archive</text>
-<text x="80" font-size="54" font-weight="700"  y="230" fill="#FFFCF0" fill-opacity="0.95">Archive</text>
-<text x="80" font-size="54" font-weight="700"  y="228" fill="#AF3029">Archive</text>
+<text x="80" font-size="54" font-weight="700"  y="226" fill="#1C1B1A" fill-opacity="0.2">archive</text>
+<text x="80" font-size="54" font-weight="700"  y="230" fill="#FFFCF0" fill-opacity="0.95">archive</text>
+<text x="80" font-size="54" font-weight="700"  y="228" fill="#AF3029">archive</text>
 <rect x="80" y="258" width="1040" height="2" fill="#1C1B1A" fill-opacity=".22"/>
 <rect x="80" y="260" width="1040" height="2" fill="#FFFCF0" fill-opacity=".9"/>
 <linearGradient id="fade-g" gradientUnits="userSpaceOnUse" x1="0" y1="288" x2="0" y2="606">
