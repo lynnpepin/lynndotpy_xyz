@@ -193,7 +193,7 @@ Consider these three test steps as an example: "Enter Diamond into the username 
 ### Step 2: Prepare the input strings for neural network analysis {#step-2-prepare-the-input-strings-for-neural-network-analysis}
 
 ![](/img/projects/sdp-cgi/image2.webp)  
-In this next step, we use preprocessing.py's "preprocess\_step()" function to extract a list of 'input vector's for our string. This input vector will be used in the neural network in step 3\. Each input vector corresponds to a 'chunk' in the string. This is a two-step process.
+In this next step, we use preprocessing.py's "preprocess\_step()" function to extract a list of ‘input vector’s for our string. This input vector will be used in the neural network in step 3\. Each input vector corresponds to a 'chunk' in the string. This is a two-step process.
 
 First, preprocessing.py 'chunkifies' the test step, using spaCy. The string "Enter Hunter2 into the password field" becomes four chunks: "Enter", "Hunter2", "into", "the password field". These chunks are represented as a 'doc', a type of object provided by spaCy.
 

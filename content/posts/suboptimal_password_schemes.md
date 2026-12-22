@@ -17,7 +17,7 @@ This is all fine and dandy, but what about your computer? Your phone? Your passw
 
 Keeping in mind that choosing a good password is not necessarily about having high entropy. A highly-entropic source could generate "password!123" as a random, twelve-character password. The actual goal is to choose a password that your attacker is very unlikely to guess.
 
-In practice, the attacker wants to construct a distribution $P$ of passwords *you* are most likely to have, and you want to anticipate this to choose a password from the complementary distribution $P'$. It's just the case that a dedicated attacker is usually much smarter than you, and by trying to anticipate what $P'$ is, you are more likely to choose a password higher up in the ranking implied by $P$ than if you just went with a long, random one to begin with.
+In practice, the attacker wants to construct a distribution $P$ of passwords *you* are most likely to have, and you want to anticipate this to choose a password from the complementary distribution $P\'$. It's just the case that a dedicated attacker is usually much smarter than you, and by trying to anticipate what $P\'$ is, you are more likely to choose a password higher up in the ranking implied by $P$ than if you just went with a long, random one to begin with.
 
 With all that said... *You still need to memorize some passwords*. Deriving passwords has worked well for me and many others before adopting a password manager.
 

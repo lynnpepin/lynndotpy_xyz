@@ -111,7 +111,7 @@ I worked professionally as a tutor for the University of Connecticut, focusing o
 
 <div class="pub">
 
-[A Multi-Agent Reinforcement Learning Approach for Safe and Efficient Behavior Planning of Connected Autonomous Vehicles](https://arxiv.org/pdf/2003.04371) *IEEE Transactions on Intelligent Transportation Systems, 25(5): 3654–3670, December 2023*
+[A Multi-Agent Reinforcement Learning Approach for Safe and Efficient Behavior Planning of Connected Autonomous Vehicles](https://arxiv.org/pdf/2003.04371) *IEEE Transactions on Intelligent Transportation Systems, 25(5): 3654-3670, December 2023*
 
 Songyang Han, Shanglin Zhou, **Lynn Pepin**, Jiangwei Wang, Caiwen Ding, Jie Fu, and Fei Miao
 
@@ -125,7 +125,7 @@ I was responsible for the design of CARLA simulator experiments, the Linux GPU A
 
 <div class="pub">
 
-[Surrogate Lagrangian Relaxation: A Path to Retrain-free Deep Neural Network Pruning](https://dl.acm.org/doi/10.1145/3624476) *ACM Transactions on Design Automation of Electronic Systems (TODAES), 28(6): 1–19, November 2023*
+[Surrogate Lagrangian Relaxation: A Path to Retrain-free Deep Neural Network Pruning](https://dl.acm.org/doi/10.1145/3624476) *ACM Transactions on Design Automation of Electronic Systems (TODAES), 28(6): 1-19, November 2023*
 
 Shanglin Zhou, Mikhail Bragin, Deniz Gurevin, **Lynn Pepin**, Fei Miao, and Caiwen Ding
 
@@ -133,7 +133,7 @@ Shanglin Zhou, Mikhail Bragin, Deniz Gurevin, **Lynn Pepin**, Fei Miao, and Caiw
 
 <div class="pub">
 
-[Enabling Retrain-free Deep Neural Network Pruning using Surrogate Lagrangian Relaxation](https://www.ijcai.org/proceedings/2021/344) *International Joint Conference on Artificial Intelligence (IJCAI), pp. 2497–2504, August 2021*
+[Enabling Retrain-free Deep Neural Network Pruning using Surrogate Lagrangian Relaxation](https://www.ijcai.org/proceedings/2021/344) *International Joint Conference on Artificial Intelligence (IJCAI), pp. 2497-2504, August 2021*
 
 Deniz Gurevin, Mikhail Bragin, Caiwen Ding, Shanglin Zhou, **Lynn Pepin**, Bingbing Li, and Fei Miao
 
@@ -147,7 +147,7 @@ A neural network weight-pruning method that improved on the state of the art in 
 
 <div class="pub">
 
-[Data-Driven Distributionally Robust Electric Vehicle Balancing for Autonomous Mobility-on-Demand Systems under Demand and Supply Uncertainties](https://arxiv.org/pdf/2211.13797) *IEEE Transactions on Intelligent Transportation Systems, 24(5): 5199–5215, May 2023*
+[Data-Driven Distributionally Robust Electric Vehicle Balancing for Autonomous Mobility-on-Demand Systems under Demand and Supply Uncertainties](https://arxiv.org/pdf/2211.13797) *IEEE Transactions on Intelligent Transportation Systems, 24(5): 5199-5215, May 2023*
 
 Sihong He, Zhili Zhang, Shuo Han, **Lynn Pepin**, Guang Wang, Desheng Zhang, John Stankovic, and Fei Miao
 
@@ -155,7 +155,7 @@ Sihong He, Zhili Zhang, Shuo Han, **Lynn Pepin**, Guang Wang, Desheng Zhang, Joh
 
 <div class="pub">
 
-[Data-Driven Distributionally Robust Electric Vehicle Balancing for Mobility-on-Demand Systems under Demand and Supply Uncertainties](https://ieeexplore.ieee.org/document/9341481) *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 2165–2172, October 2020*
+[Data-Driven Distributionally Robust Electric Vehicle Balancing for Mobility-on-Demand Systems under Demand and Supply Uncertainties](https://ieeexplore.ieee.org/document/9341481) *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), pp. 2165-2172, October 2020*
 
 Sihong He, **Lynn Pepin**, Guang Wang, Desheng Zhang, and Fei Miao
 
@@ -241,7 +241,7 @@ Improvement on PassGAN for state-of-the-art password cracking by improving neura
 
 <div class="pub">
 
-[Securing Power Distribution Grid Against Power Botnet Attacks](https://par.nsf.gov/servlets/purl/10181657) *IEEE Power & Energy Society General Meeting (PESGM), pp. 1–5, August 2019 (NSF-funded)*
+[Securing Power Distribution Grid Against Power Botnet Attacks](https://par.nsf.gov/servlets/purl/10181657) *IEEE Power & Energy Society General Meeting (PESGM), pp. 1-5, August 2019 (NSF-funded)*
 
 Lizhi Wang, **Lynn Pepin**, Yan Li, Fei Miao, Amir Herzberg, Peng Zhang, and Christopher Leigh
 

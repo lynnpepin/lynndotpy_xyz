@@ -43,7 +43,7 @@ text { font-family: "Atkinson Round", sans-serif; }
 <text x="80" font-size="32" font-weight="400"  y="480" fill="#1C1B1A" fill-opacity="0.05">market for a GUI code editor to recommend and use in lieu of VS Code.</text>
 <text x="80" font-size="32" font-weight="400"  y="484" fill="#FFFCF0" fill-opacity="0.5">market for a GUI code editor to recommend and use in lieu of VS Code.</text>
 <text x="80" font-size="32" font-weight="400"  y="482" fill="#100F0F">market for a GUI code editor to recommend and use in lieu of VS Code.</text>
-<text x="80" font-size="32" font-weight="400"  y="526" fill="#1C1B1A" fill-opacity="0.05">I&#x27;ve used Atom, KATE, Lapce, VS Code, and VS Codium. At a minimum, I…</text>
-<text x="80" font-size="32" font-weight="400"  y="530" fill="#FFFCF0" fill-opacity="0.5">I&#x27;ve used Atom, KATE, Lapce, VS Code, and VS Codium. At a minimum, I…</text>
-<text x="80" font-size="32" font-weight="400"  y="528" fill="#100F0F">I&#x27;ve used Atom, KATE, Lapce, VS Code, and VS Codium. At a minimum, I…</text>
+<text x="80" font-size="32" font-weight="400"  y="526" fill="#1C1B1A" fill-opacity="0.05">I’ve used Atom, KATE, Lapce, VS Code, and VS Codium. At a minimum, I…</text>
+<text x="80" font-size="32" font-weight="400"  y="530" fill="#FFFCF0" fill-opacity="0.5">I’ve used Atom, KATE, Lapce, VS Code, and VS Codium. At a minimum, I…</text>
+<text x="80" font-size="32" font-weight="400"  y="528" fill="#100F0F">I’ve used Atom, KATE, Lapce, VS Code, and VS Codium. At a minimum, I…</text>
 </svg>

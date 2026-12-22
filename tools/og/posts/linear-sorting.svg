@@ -40,7 +40,7 @@ text { font-family: "Atkinson Round", sans-serif; }
 <text x="80" font-size="32" font-weight="400"  y="416" fill="#1C1B1A" fill-opacity="0.05">The proof that you can sort in O(n log n) time is still true, but that</text>
 <text x="80" font-size="32" font-weight="400"  y="420" fill="#FFFCF0" fill-opacity="0.5">The proof that you can sort in O(n log n) time is still true, but that</text>
 <text x="80" font-size="32" font-weight="400"  y="418" fill="#100F0F">The proof that you can sort in O(n log n) time is still true, but that</text>
-<text x="80" font-size="32" font-weight="400"  y="462" fill="#1C1B1A" fill-opacity="0.05">assumes you&#x27;re sorting on the infinite set of real numbers (or integers.)…</text>
-<text x="80" font-size="32" font-weight="400"  y="466" fill="#FFFCF0" fill-opacity="0.5">assumes you&#x27;re sorting on the infinite set of real numbers (or integers.)…</text>
-<text x="80" font-size="32" font-weight="400"  y="464" fill="#100F0F">assumes you&#x27;re sorting on the infinite set of real numbers (or integers.)…</text>
+<text x="80" font-size="32" font-weight="400"  y="462" fill="#1C1B1A" fill-opacity="0.05">assumes you’re sorting on the infinite set of real numbers (or integers.)…</text>
+<text x="80" font-size="32" font-weight="400"  y="466" fill="#FFFCF0" fill-opacity="0.5">assumes you’re sorting on the infinite set of real numbers (or integers.)…</text>
+<text x="80" font-size="32" font-weight="400"  y="464" fill="#100F0F">assumes you’re sorting on the infinite set of real numbers (or integers.)…</text>
 </svg>

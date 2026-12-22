@@ -9,7 +9,7 @@ tags = ["how-to", "project", "python", "circuitpython", "embedded"]
 
 > **tldr:** I need a USB mouse wiggler and I want to make it myself. I used a spare [Adafruit Neo Trinkey](https://www.adafruit.com/product/4870) with CircuitPython to prototype a simple mouse wiggler, which can be enabled/disabled with a touch. Handling "wiggling" state and input required some debouncing code, which was the most complicated part. The whole `code.py` script is available at the end.
 >
-> This is a prototype-- I've had a hankering to learn embedded Rust, and this is how I made a quick prototype with CircuitPython. [A picture and comments are on my Mastodon](https://mastodon.social/@lynndotpy/112144884913215202).
+> This is a prototype\-- I've had a hankering to learn embedded Rust, and this is how I made a quick prototype with CircuitPython. [A picture and comments are on my Mastodon](https://mastodon.social/@lynndotpy/112144884913215202).
 
 <!-- more -->
 ---

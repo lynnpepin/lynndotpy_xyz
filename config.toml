@@ -3,6 +3,9 @@ base_url = "https://lynndotpy.dev/"
 title = "lynndotpy · lynn pepin"
 description = "Lynn Pepin's personal webpage. Posts, projects, and professional career. ᘛ⁐̤ᕐᐷ"
 
+# Author name in the Atom feed
+author = "Lynn Pepin"
+
 # Sass compilation is required
 compile_sass = true
 generate_feeds = true
@@ -12,6 +15,10 @@ feed_filenames = ["atom.xml"]
 taxonomies = [
     {name = "tags"},
 ]
+
+[markdown]
+# Curly quotes and ellipses. It also makes en dashes from "--"; partials/post_content.html undoes that.
+smart_punctuation = true
 
 # Code highlighting
 [markdown.highlighting]
@@ -26,7 +33,7 @@ logo_code = "lynn pepin"
 # "pill" brings back the glossy gradient pill; by default the logo is letterpressed gradient text
 #logo_style = "pill"
 author = "Lynn Pepin"
-copyright_html = "© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by  pawroman, panr"
+copyright_html = "© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by pawroman, panr"
 katex = true
 
 # One of: blue, green, orange, pink, red, dark (background)
