@@ -956,6 +956,8 @@ a.project-card {
       background-position: 0 0;
       -webkit-background-clip: text;
       background-clip: text;
+      // letterpress as drop-shadows: text-shadow would show through the clear glyphs
+      filter: drop-shadow(0 1px 0 var(--emboss-link-c)) drop-shadow(0 -1px 0 var(--emboss-link-top-c));
     }
 
     &:hover, &:focus-visible {

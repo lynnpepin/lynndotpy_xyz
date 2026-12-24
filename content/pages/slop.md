@@ -9,7 +9,7 @@ Vibecoding is an important part of one's portfolio in 2027, I have spare LLM cre
 
 <div class="project-section">
 
-## Whetstone
+## Whetstone 
 
 {{ <image
   src="/img/projects/slop/whetstone.webp"
@@ -35,16 +35,55 @@ After graduating college, I felt my hard-earned skills slipping away. But mainta
   alt="A screenshot of 'Arbitration Be Gone', showing the logo and header over a grid of terms."
   position="center"
   style=""
-  href="https://arbitration-be-gone.lynndotpy.dev/"
+  href="https://arbitration.lynndotpy.dev/"
 /> }}
 
-*[The natural evolution of arbitration opt-out templates](https://arbitration-be-gone.lynndotpy.dev/)*
+*[The natural evolution of arbitration opt-out templates](https://arbitration.lynndotpy.dev/)*
 
 I learned about arbitration when I was in high school, reading Terms of Service. I thought I surely must be misunderstanding what I was reading. I was *incensed, disgusted, disillusioned, indignant*. I could not believe that these Terms existed and, even worse, that the courts regularly upheld them! After a decade of opting out of these, in 2023, [I started an "arbitration opt-out templates" repository](https://github.com/lynnpepin/arbitration-opt-out-templates), after a mildly successful post [urging people to opt out of Discord's arbitration](https://lynndotpy.dev/posts/discord-optout-2023/). I figured I'd share the knowledge and labor I was putting into these.
 
 But even as an indignant, proficient English speaker who knows what to look for, I found the burden of labor onerous. The repo is out of date. Keeping it current is simply too much work, and even then, the repo doesn't greatly increase the accessibility of opting out. The dream (a dedicated webpage which generates printable templates for you) was a back-burner project of too much work for too little payoff.
 
 Code is cheap now, but LLM agents like ChatGPT Dot, Claude Duet, and Meta Muse serve corporate interests, so they aren't proactively searching for these Terms for people to opt out of. So, (1) arbitration opt-out tooling is still underserved even in the LLM era and (2) this seems like a useful tool for normal people as well as people who use AI. This is the tool I've had in mind for ~15 years and I am dogfooding it as of Dec 2026. I hope this can be useful.
+
+</div>
+
+
+<div class="project-section">
+
+## Reso (web editor)
+
+{{ <image
+  src="/img/projects/slop/reso-editor.webp"
+  alt="The Reso editor, running the Reso logo"
+  position="center"
+  style=""
+  href="https://resolang.dev/"
+/> }}
+
+*[My (non-AI) bitmap logic language, in an accessible in-browser (AI-coded) GUI app](https://resolang.dev/)*
+
+I first started toying with the idea of Reso in 2015, and I implemented it in 2018, with a [major revision for !!Con in 2021](@/posts/reso_intro.md) and a [rewrite in Rust in 2024](@/posts/reso_2023.md). But Reso had remained shackled to the command line. This is onerous for anyone to use, especially those stuck on Windows, and completely inaccessible for those using iOS devices. Reso was always meant to be a toy for experimenting with digital logic.
+
+So at the end of 2026, in embracing the slop, I put Reso on the web. Reso is now running under Wasm, with a [dedicated editor](https://resolang.dev/editor/) and component library, and replete with examples.
+</div>
+
+
+<div class="project-section">
+
+## Atkinson Hyperlegible Next Rounded
+
+{{ <image
+  src="/posts/images/atkinson_round_comparison.svg"
+  alt="The letter A in Atkinson Hyperlegible Next and in Atkinson Round, with a close-up of the bottom-left of the A and its crossbar, showing the rounded shape over a teal silhouette of the original."
+  position="center"
+  style=""
+  href="/posts/rounded-atkinson-hyperlegible-next/"
+/> }}
+
+*[A modification of the Atkinson Hyperlegible Next font, with round endings, made just for this site](@/posts/rounded_atkinson_hyperlegible_next.md)*
+
+I've wanted a rounded variant of [Atkinson Hyperlegible Next](https://en.wikipedia.org/wiki/Atkinson_Hyperlegible) for years, valuing the aesthetics of a round-corner font and the legibility of Atkinson Round. For the scant value for great effort it required, this was a permanent backburner item, until I could get a robot to do it for me. Yay. You can [download the rounded variant](https://github.com/lynnpepin/lynndotpy_xyz/tree/main/static/fonts/atkinson-round), or see [`roundfont.py`](https://github.com/lynnpepin/lynndotpy_xyz/blob/main/tools/roundfont.py) which converted it in the first place.
 
 </div>
 
