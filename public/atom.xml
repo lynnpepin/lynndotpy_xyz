@@ -5,8 +5,34 @@
     <link rel="self" type="application/atom+xml" href="https://lynndotpy.dev/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://lynndotpy.dev/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-12-11T00:00:00+00:00</updated>
+    <updated>2026-12-24T00:00:00+00:00</updated>
     <id>https://lynndotpy.dev/atom.xml</id>
+    <entry xml:lang="en">
+        <title>A December 2026 update from me: Reso web editor, arbitration templates, and my experiences with &#39;vibecoding&#39;.</title>
+        <published>2026-12-24T00:00:00+00:00</published>
+        <updated>2026-12-24T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Lynn Pepin</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://lynndotpy.dev/posts/dec-2026-update/"/>
+        <id>https://lynndotpy.dev/posts/dec-2026-update/</id>
+        
+        <summary type="html">&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;tldr&lt;/strong&gt;: This post is a retrospective on December projects, and some personal thoughts on the experience of vibecoding. I&#39;ve started embracing LLMs to finish some side-projects and other years-old backburner projects. I now have a &lt;a rel=&quot;external&quot; href=&quot;https://lynndotpy.dev/slop/&quot;&gt;slop section&lt;/a&gt; dedicated to listing projects written with heavy LLM-aided development. These include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The &lt;a rel=&quot;external&quot; href=&quot;https://resolang.dev/&quot;&gt;web editor for Reso&lt;/a&gt;, putting my (non-AI) bitmap logic language into an accessible in-browser GUI app,&lt;/li&gt;
+&lt;li&gt;&lt;a rel=&quot;external&quot; href=&quot;https://arbitration.lynndotpy.dev/&quot;&gt;Arbitration Be Gone&lt;/a&gt;, taking my &lt;a rel=&quot;external&quot; href=&quot;https://github.com/lynnpepin/arbitration-opt-out-templates&quot;&gt;2023 arbitration-opt-out-templates&lt;/a&gt; to a much more accessible place,&lt;/li&gt;
+&lt;li&gt;I updated the style of this site and &lt;a rel=&quot;external&quot; href=&quot;https://lynndotpy.dev/posts/rounded-atkinson-hyperlegible-next/&quot;&gt;introduced a custom font&lt;/a&gt; for style and legibility.&lt;/li&gt;
+&lt;li&gt;I also updated the &lt;a rel=&quot;external&quot; href=&quot;https://lynndotpy.dev/projects/&quot;&gt;Projects&lt;/a&gt; and &lt;a rel=&quot;external&quot; href=&quot;https://lynndotpy.dev/career/&quot;&gt;Career&lt;/a&gt; pages to more accurately reflect the output of my career.&lt;/li&gt;
+&lt;li&gt;As well as some projects coming soon: An &lt;a rel=&quot;external&quot; href=&quot;https://joeysboard.app/&quot;&gt;iOS keyboard&lt;/a&gt; that doesn&#39;t suck, a microtonal scale solver and playground, a tool for measuring perceived durations in octaves, and an ultimate tic-tac-toe app.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This post ends with a small journal describing my experience slowly embracing LLMs for these kinds of uses.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;More below:&lt;/p&gt;</summary>
+        
+    </entry>
     <entry xml:lang="en">
         <title>Introducing a variation on a typeface: Atkinson Hyperlegible Next Rounded</title>
         <published>2026-12-11T00:00:00+00:00</published>

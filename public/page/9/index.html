@@ -151,6 +151,43 @@
             <!-- This points `index.html` to `posts` -->
             
                 <div class="post on-list">
+                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/hardening-bastion/">ssh-audit.com gave my Bastion an F, now it&#39;s an A+</a></h1>
+    <div class="post-meta-inline">
+        <span class="post-date">
+            2023-11-22
+        </span>
+
+    </div>
+
+    
+        <span class="post-tags-inline">
+                :: tags:&nbsp;<a class="post-tag" href="https://lynndotpy.dev/tags/linux/">#linux</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/security/">#security</a></span>
+    
+
+                    
+        <div class="post-content">
+            <p>I maintain an SSH bastion server for all my beloved VPSes. The server I host this blog on only accepts SSH connections from the IP of that bastion, and I keep that bastion hardened. It's a minimal Alpine install with nothing but an SSH server.</p>
+<p>So I felt some dismay when I found the server got a score of F on <a rel="external" href="https://www.ssh-audit.com/">ssh-audit.com</a>. I got an F! My bastion failed 2 of 5 host key tests, 4 of 9 key-exchange tests, and 7 of 10 MAC tests.</p>
+<p>These are the steps I took. Although I'm on Alpine, I was able to cherry pick commands from <a rel="external" href="https://www.ssh-audit.com/hardening_guides.html">the Debian-focused server hardening guides on ssh-audit.com.</a></p>
+<p><strong>TLDR</strong> provided below the cut, with a script to do the work for you.</p>
+        </div>
+        <div>
+            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
+            <a class="read-more button" href="https://lynndotpy.dev/posts/hardening-bastion/">
+                <span class="button__text">Read more</span>&nbsp;
+                <span class="button__icon">&#8617;&#xFE0E;</span>
+            </a>
+        </div>
+    
+
+                </div>
+                <!--
+                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
+                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
+                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
+                -->
+            
+                <div class="post on-list">
                     <h1 class="post-title"><a href="https://lynndotpy.dev/posts/recommendations/">Software I recommend</a></h1>
     <div class="post-meta-inline">
         <span class="post-date">
@@ -228,49 +265,6 @@
         <div>
             <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
             <a class="read-more button" href="https://lynndotpy.dev/posts/reading-2023/">
-                <span class="button__text">Read more</span>&nbsp;
-                <span class="button__icon">&#8617;&#xFE0E;</span>
-            </a>
-        </div>
-    
-
-                </div>
-                <!--
-                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
-                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
-                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
-                -->
-            
-                <div class="post on-list">
-                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/caddy-topics-optout/">How to Opt Out of Chrome Topics API on Caddy servers</a></h1>
-    <div class="post-meta-inline">
-        <span class="post-date">
-            2023-07-13
-        </span>
-
-    </div>
-
-    
-        <span class="post-tags-inline">
-                :: tags:&nbsp;<a class="post-tag" href="https://lynndotpy.dev/tags/caddy/">#caddy</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/how-to/">#how-to</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/privacy/">#privacy</a></span>
-    
-
-                    
-        <div class="post-content">
-            <blockquote>
-<p><strong>TLDR:</strong> Set the following in your Caddyfile for each site: <code>header Permissions-Policy "interest-cohort=(),browsing-topics=()"</code>. This disables both the old FLoC and the new Topics.</p>
-</blockquote>
-<p>Here is an abbreviated version of my Caddyfile, showing how I set the <code>header</code> directive in my Caddyfile for <code>lynndotpy.dev</code>:</p>
-<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="plain"><span class="giallo-l"><span>lynndotpy.dev {</span></span>
-<span class="giallo-l"><span>  header {</span></span>
-<span class="giallo-l"><span>    Permissions-Policy &quot;interest-cohort=(),browsing-topics=()&quot;</span></span>
-<span class="giallo-l"><span>  }</span></span>
-<span class="giallo-l"><span>}</span></span></code></pre>
-<p>To confirm the header is set, you can use Firefox or Chrome's devtools, open the Network tab, and look for the Permissions-Policy response header. More context below the cut.</p>
-        </div>
-        <div>
-            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
-            <a class="read-more button" href="https://lynndotpy.dev/posts/caddy-topics-optout/">
                 <span class="button__text">Read more</span>&nbsp;
                 <span class="button__icon">&#8617;&#xFE0E;</span>
             </a>

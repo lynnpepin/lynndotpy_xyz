@@ -28,6 +28,9 @@
         <loc>https://lynndotpy.dev/page/12/</loc>
     </url>
     <url>
+        <loc>https://lynndotpy.dev/page/13/</loc>
+    </url>
+    <url>
         <loc>https://lynndotpy.dev/page/2/</loc>
     </url>
     <url>
@@ -81,6 +84,10 @@
     <url>
         <loc>https://lynndotpy.dev/posts/caddy-topics-optout/</loc>
         <lastmod>2023-07-13</lastmod>
+    </url>
+    <url>
+        <loc>https://lynndotpy.dev/posts/dec-2026-update/</loc>
+        <lastmod>2026-12-24</lastmod>
     </url>
     <url>
         <loc>https://lynndotpy.dev/posts/demake86/</loc>
