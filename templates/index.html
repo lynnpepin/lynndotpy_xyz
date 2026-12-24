@@ -22,6 +22,10 @@
         {% include "partials/katex.html" %}
     {% endif %}
 
+    {%- if page and page.extra.mermaid %}
+        {% include "partials/mermaid.html" %}
+    {% endif %}
+
     {%- block extra_head %}
     {% endblock extra_head -%}
 </head>

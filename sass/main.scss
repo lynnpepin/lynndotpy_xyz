@@ -358,6 +358,17 @@ pre {
   }
 }
 
+// Mermaid diagrams (static/js/mermaid-init.js), scaled down to fit narrow screens.
+.mermaid-diagram {
+  margin: 1.5em 0;
+  text-align: center;
+
+  svg {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
 // Quotes: a thin accent line on the left and a faint translucent tint, so
 // nested quotes stack both tints. The line alternates accent / link colour
 // with depth.
