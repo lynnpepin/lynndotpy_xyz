@@ -25,6 +25,31 @@ After graduating college, I felt my hard-earned skills slipping away. But mainta
 
 </div>
 
+
+<div class="project-section">
+
+## Arbitration Be Gone
+
+{{ <image
+  src="/img/projects/slop/arbitration-be-gone.webp"
+  alt="A screenshot of 'Arbitration Be Gone', showing the logo and header over a grid of terms."
+  position="center"
+  style=""
+  href="https://arbitration-be-gone.lynndotpy.dev/"
+/> }}
+
+*[The natural evolution of arbitration opt-out templates](https://arbitration-be-gone.lynndotpy.dev/)*
+
+I learned about arbitration when I was in high school, reading Terms of Service. I thought I surely must be misunderstanding what I was reading. I was *incensed, disgusted, disillusioned, indignant*. I could not believe that these Terms existed, and even worse, the courts regularly upheld them! After a decade of opting out of these, in 2023, [I started an "arbitration opt-out templates" repository](https://github.com/lynnpepin/arbitration-opt-out-templates), after a mildly successful post [urging people to opt out of Discord's arbitration](https://lynndotpy.dev/posts/discord-optout-2023/). I figured I'd share the knowledge and labor I was putting into these.
+
+But even as an indignant, proficient English speaker who knows what to look for, I found the burden of labor onerous. The repo is out of date. It's simply too much work, and even then, it doesn't greatly increase the accessibility of opting out. The dream (a dedicated webpage which generates printable templates for you) was a back-burner project of too much work for too little payoff.
+
+Code is cheap now, but LLM agents like ChatGPT Dot, Claude Duet, and Meta Muse serve corporate interests, and so are not proactively searching for these Terms for people to opt out of. So, (1) arbitration opt-out tooling is still underserved even in the LLM era and (2) this seems like a useful tool for normal people as well as people who use AI. This is the tool I've had in mind for ~15 years and I am dogfooding it as of Dec 2026. I hope this can be useful.
+
+</div>
+
+
+<!-- Octave theory
 <div class="project-section">
 
 ## Octave theory of time and aging
@@ -41,7 +66,9 @@ After graduating college, I felt my hard-earned skills slipping away. But mainta
 When I was 15 years old, nearing on 16, I had the idea that age might be better measured by *maturity*, which grows sub-linearly. This is not a unique observation: A 60 year old is not much more experienced or wiser than a 50 year old, but a 10 year old is fantastically more than a newborn. With how much natural phenomena is perceived logarithmically, it is only sensible age is too. **Octave theory** replaces decades, years, and days with octaves, steps, and cents, and provides a way of discussing perceptually-linear expanses of time across age.
 
 </div>
+-->
 
+<!-- digital ocarina and tones
 <div class="project-section">
 
 ## Digital ocarina
@@ -75,13 +102,26 @@ In 2019, I found myself procrastinating on PhD studies by wondering how one migh
 In 2019, I found myself procrastinating on my procrastinating (see above). In a Python terminal, I wrote a script which brute-force searched over a few choices of integer- and non-integer octaves in just-intonation (integer-ratio). I didn't even save that code, but I made a few half-hearted Jupyter notebooks afterward. This project describes the musical scale as an optimization problem, describes the 12-tone chromatic scale as one such solution to it, and then presents _all the other solutions_. I'm so happy to FINALLY get this out of my head.
 
 </div>
+-->
 
+<!-- ultimate tic tac toe
 <div class="project-section">
 
-## Crosses and Halos
+## Crosses and Halos (iOS)
 
 *iOS app for ultimate tic tac toe, and related games*
 
 Ultimate tic-tac-toe and connect 4 are some of my favorite games, because they're complicated enough to be interesting but simple enough to learn, and you can set it up on a pocket notepad in ten seconds. Wanting to play with friends who are distant but not wanting to maintain my own server and auth and everything, I decided to make an iOS app about it.
 
 </div>
+
+<div class="project-section">
+
+## Crosses and Halos (web)
+
+*Rust-based web app for ultimate tic tac toe, and related games*
+
+An experiment in vibe-cloning an iOS app to the web, with the added benefit of making for a more accessible game. The goal was gameplay feature-parity (save for bots, local wireless, and crossplay).
+
+</div>
+-->
