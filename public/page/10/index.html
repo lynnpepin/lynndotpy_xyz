@@ -151,6 +151,46 @@
             <!-- This points `index.html` to `posts` -->
             
                 <div class="post on-list">
+                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/reading-2023/">Things I read, first half of 2023</a></h1>
+    <div class="post-meta-inline">
+        <span class="post-date">
+            2023-08-26
+        </span>
+
+    </div>
+
+    
+        <span class="post-tags-inline">
+                :: tags:&nbsp;<a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a></span>
+    
+
+                    
+        <div class="post-content">
+            <p>I read and Consumed™️ a number of things the first half of 2023. Let me detail some of them:</p>
+<ul>
+<li><em>Braiding Sweetgrass</em> by Robin Wall Kimmerer helped me reconcile disillusionment and frustration I had with academic science, and helped me appreciate different philosophies of thought.</li>
+<li><em>The Magicians</em> by Lev Grossman is a grounded examination of the fantasy genre within a well-fleshed fantasy world. If "Holden Caulfield seeks Narnia but goes to Hogwarts" sounds interesting, then check this out.</li>
+<li><em>This is How You Lose the Time War</em> by Amal El-Mohtar and Max Gladstone is a novella about star-crossed lovers from two advanced, warring, timeline-hopping scifi empires. I didn't like it that much, but it was 200 pages and fun to read.</li>
+<li>The <em>Before Me</em> podcast series is a well-constructed narrative built around interviews with the narrator's mother, who arrived in America fleeing the Khmer Rouge in Cambodia. It's worth a listen.</li>
+</ul>
+        </div>
+        <div>
+            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
+            <a class="read-more button" href="https://lynndotpy.dev/posts/reading-2023/">
+                <span class="button__text">Read more</span>&nbsp;
+                <span class="button__icon">&#8617;&#xFE0E;</span>
+            </a>
+        </div>
+    
+
+                </div>
+                <!--
+                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
+                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
+                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
+                -->
+            
+                <div class="post on-list">
                     <h1 class="post-title"><a href="https://lynndotpy.dev/posts/caddy-topics-optout/">How to Opt Out of Chrome Topics API on Caddy servers</a></h1>
     <div class="post-meta-inline">
         <span class="post-date">
@@ -222,76 +262,6 @@
         <div>
             <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
             <a class="read-more button" href="https://lynndotpy.dev/posts/bluesky-and-bitcoin/">
-                <span class="button__text">Read more</span>&nbsp;
-                <span class="button__icon">&#8617;&#xFE0E;</span>
-            </a>
-        </div>
-    
-
-                </div>
-                <!--
-                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
-                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
-                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
-                -->
-            
-                <div class="post on-list">
-                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/python-main-main/">protip.py: the main-main pattern</a></h1>
-    <div class="post-meta-inline">
-        <span class="post-date">
-            2023-06-24
-        </span>
-
-    </div>
-
-    
-        <span class="post-tags-inline">
-                :: tags:&nbsp;<a class="post-tag" href="https://lynndotpy.dev/tags/how-to/">#how-to</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/python/">#python</a></span>
-    
-
-                    
-        <div class="post-content">
-            <blockquote>
-<p><strong>TLDR:</strong> Your Python program will be better if you define a <code>main()</code> function separate from the <code>__main__</code> block.</p>
-</blockquote>
-<p>Consider a Python program <code>leftpad.py</code>, which takes an input string (say, <code>trans rights</code>), and pads it to the left (so, <code>python leftpad.py -s 'trans rights' -n 16</code> prints <code>'    trans rights'</code>.)</p>
-<p>This is a great way to structure it:</p>
-<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span style="color: #6A737D;"># leftpad.py</span></span>
-<span class="giallo-l"><span style="color: #F97583;">import</span><span> argparse</span></span>
-<span class="giallo-l"></span>
-<span class="giallo-l"><span style="color: #6A737D;"># leftpad function in global scope can be imported</span></span>
-<span class="giallo-l"><span style="color: #F97583;">def</span><span style="color: #B392F0;"> leftpad</span><span>(string, num_chars):</span></span>
-<span class="giallo-l"><span style="color: #F97583;">    if</span><span style="color: #79B8FF;"> len</span><span>(string)</span><span style="color: #F97583;"> &gt;=</span><span> num_chars:</span></span>
-<span class="giallo-l"><span style="color: #F97583;">        return</span><span> string</span></span>
-<span class="giallo-l"><span style="color: #F97583;">    else</span><span>:</span></span>
-<span class="giallo-l"><span>        pad</span><span style="color: #F97583;"> =</span><span style="color: #9ECBFF;"> &#39; &#39;</span><span style="color: #F97583;"> *</span><span> (num_chars</span><span style="color: #F97583;"> -</span><span style="color: #79B8FF;"> len</span><span>(string))</span></span>
-<span class="giallo-l"><span style="color: #F97583;">        return</span><span> pad</span><span style="color: #F97583;"> +</span><span> string</span></span>
-<span class="giallo-l"></span>
-<span class="giallo-l"><span>parser</span><span style="color: #F97583;"> =</span><span> argparse.ArgumentParser()</span></span>
-<span class="giallo-l"><span>parser.add_argument(</span><span style="color: #9ECBFF;">&quot;--string&quot;</span><span>,</span><span style="color: #9ECBFF;"> &quot;-s&quot;</span><span>,</span><span style="color: #FFAB70;"> type</span><span style="color: #F97583;">=</span><span style="color: #79B8FF;">str</span><span>,</span><span style="color: #FFAB70;"> nargs</span><span style="color: #F97583;">=</span><span style="color: #79B8FF;">1</span><span>)</span></span>
-<span class="giallo-l"><span>parser.add_argument(</span><span style="color: #9ECBFF;">&quot;--num&quot;</span><span>,</span><span style="color: #9ECBFF;">&quot;-n&quot;</span><span>,</span><span style="color: #FFAB70;"> type</span><span style="color: #F97583;">=</span><span style="color: #79B8FF;">int</span><span>)</span></span>
-<span class="giallo-l"></span>
-<span class="giallo-l"><span style="color: #F97583;">if</span><span style="color: #79B8FF;"> __name__</span><span style="color: #F97583;"> ==</span><span style="color: #9ECBFF;"> &#39;__main__&#39;</span><span>:</span></span>
-<span class="giallo-l"><span>    args</span><span style="color: #F97583;"> =</span><span> parser.parse_args()</span></span>
-<span class="giallo-l"><span style="color: #79B8FF;">    print</span><span>(leftpad(args.string[</span><span style="color: #79B8FF;">0</span><span>], args.num))</span></span></code></pre>
-<p>The main functionality and the parser can be imported as <code>leftpad.leftpad(...)</code> and <code>leftpad.parser</code>. These could not be imported if <code>__main__</code> had the definition for <code>leftpad</code> and the instantiation of <code>parser</code>.</p>
-<p>Here's a template you can use for your Python scripts:</p>
-<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="python"><span class="giallo-l"><span style="color: #F97583;">import</span><span> sys</span></span>
-<span class="giallo-l"></span>
-<span class="giallo-l"><span style="color: #F97583;">def</span><span style="color: #B392F0;"> main</span><span>():</span></span>
-<span class="giallo-l"><span style="color: #F97583;">    try</span><span>:</span></span>
-<span class="giallo-l"><span style="color: #6A737D;">        # your code here</span></span>
-<span class="giallo-l"><span style="color: #F97583;">        return</span><span style="color: #79B8FF;"> 0</span></span>
-<span class="giallo-l"><span style="color: #F97583;">    except</span><span>:</span></span>
-<span class="giallo-l"><span style="color: #F97583;">        return</span><span style="color: #79B8FF;"> 1</span></span>
-<span class="giallo-l"></span>
-<span class="giallo-l"><span style="color: #F97583;">if</span><span style="color: #79B8FF;"> __name__</span><span style="color: #F97583;"> ==</span><span style="color: #9ECBFF;"> &#39;__main__&#39;</span><span>:</span></span>
-<span class="giallo-l"><span>    sys.exit(main())</span></span></code></pre>
-<p>Let me explain why this is good, how it could be worse, and how it could be better.</p>
-        </div>
-        <div>
-            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
-            <a class="read-more button" href="https://lynndotpy.dev/posts/python-main-main/">
                 <span class="button__text">Read more</span>&nbsp;
                 <span class="button__icon">&#8617;&#xFE0E;</span>
             </a>

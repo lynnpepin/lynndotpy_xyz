@@ -5,8 +5,26 @@
     <link rel="self" type="application/atom+xml" href="https://lynndotpy.dev/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://lynndotpy.dev/"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
-    <updated>2026-12-24T00:00:00+00:00</updated>
+    <updated>2026-12-25T00:00:00+00:00</updated>
     <id>https://lynndotpy.dev/atom.xml</id>
+    <entry xml:lang="en">
+        <title>My 2026 retrospective in full - How I spent my sabbatical</title>
+        <published>2026-12-25T00:00:00+00:00</published>
+        <updated>2026-12-25T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Lynn Pepin</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://lynndotpy.dev/posts/2026-retrospective/"/>
+        <id>https://lynndotpy.dev/posts/2026-retrospective/</id>
+        
+        <summary type="html">&lt;p&gt;Another year, another recap :)&lt;/p&gt;
+&lt;p&gt;This is going to be different than my usual recap. Over 2026 I took the opportunity to go on &lt;strong&gt;sabbatical&lt;/strong&gt; for the first time in my life. I figure I might never get the opportunity again, and if I do, my body might be too aged to spend the time the way I&#39;d like to.&lt;/p&gt;
+&lt;p&gt;I&#39;d never before had this much free time to myself. I wanted to spend this time on goals orthogonal to my career: Hikes, traveling, visiting old friends and family, making new relationships, cooking new meals, and learning new skills. This was a year full of meaning for me, and I feel &lt;em&gt;very lucky&lt;/em&gt; to have been able to spend it the way I did. My game project, the night I spent under the stars, the mornings I spent in the sea, and the October I spent chasing peaks were life-changing experiences for me.&lt;/p&gt;
+&lt;p&gt;This post will be a short journal of how I spent this year.&lt;/p&gt;</summary>
+        
+    </entry>
     <entry xml:lang="en">
         <title>A December 2026 update from me: Reso web editor, arbitration templates, and my experiences with &#39;vibecoding&#39;.</title>
         <published>2026-12-24T00:00:00+00:00</published>

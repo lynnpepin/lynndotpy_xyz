@@ -52,8 +52,8 @@
     <meta property="og:site_name" content="lynndotpy.dev">
     <meta property="og:url" content="https://lynndotpy.dev/posts/">
 
-    <meta property="og:image" content="https://lynndotpy.dev/img/og/posts.jpg?h=5e4ff953d3eec54254cd">
-    <meta name="twitter:image" content="https://lynndotpy.dev/img/og/posts.jpg?h=5e4ff953d3eec54254cd">
+    <meta property="og:image" content="https://lynndotpy.dev/img/og/posts.jpg?h=c1bfcf3c0eec83125907">
+    <meta name="twitter:image" content="https://lynndotpy.dev/img/og/posts.jpg?h=c1bfcf3c0eec83125907">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Posts: Lynn Pepin&#39;s newest blog posts with their dates">
@@ -149,6 +149,43 @@
         
         <div class="posts">
             <!-- This points `index.html` to `posts` -->
+            
+                <div class="post on-list">
+                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/2026-retrospective/">My 2026 retrospective in full - How I spent my sabbatical</a></h1>
+    <div class="post-meta-inline">
+        <span class="post-date">
+            2026-12-25
+        </span>
+
+    </div>
+
+    
+        <span class="post-tags-inline">
+                :: tags:&nbsp;<a class="post-tag" href="https://lynndotpy.dev/tags/blog/">#blog</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/demake86/">#demake86</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/life/">#life</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a></span>
+    
+
+                    
+        <div class="post-content">
+            <p>Another year, another recap :)</p>
+<p>This is going to be different than my usual recap. Over 2026 I took the opportunity to go on <strong>sabbatical</strong> for the first time in my life. I figure I might never get the opportunity again, and if I do, my body might be too aged to spend the time the way I'd like to.</p>
+<p>I'd never before had this much free time to myself. I wanted to spend this time on goals orthogonal to my career: Hikes, traveling, visiting old friends and family, making new relationships, cooking new meals, and learning new skills. This was a year full of meaning for me, and I feel <em>very lucky</em> to have been able to spend it the way I did. My game project, the night I spent under the stars, the mornings I spent in the sea, and the October I spent chasing peaks were life-changing experiences for me.</p>
+<p>This post will be a short journal of how I spent this year.</p>
+        </div>
+        <div>
+            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
+            <a class="read-more button" href="https://lynndotpy.dev/posts/2026-retrospective/">
+                <span class="button__text">Read more</span>&nbsp;
+                <span class="button__icon">&#8617;&#xFE0E;</span>
+            </a>
+        </div>
+    
+
+                </div>
+                <!--
+                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
+                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
+                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
+                -->
             
                 <div class="post on-list">
                     <h1 class="post-title"><a href="https://lynndotpy.dev/posts/dec-2026-update/">A December 2026 update from me: Reso web editor, arbitration templates, and my experiences with &#39;vibecoding&#39;.</a></h1>
@@ -291,55 +328,6 @@
         <div>
             <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
             <a class="read-more button" href="https://lynndotpy.dev/posts/theyre-not-intensifiers/">
-                <span class="button__text">Read more</span>&nbsp;
-                <span class="button__icon">&#8617;&#xFE0E;</span>
-            </a>
-        </div>
-    
-
-                </div>
-                <!--
-                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
-                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
-                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
-                -->
-            
-                <div class="post on-list">
-                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/executable-html-1/">Before I write my markdown-tag preprocessor, I want to create a new standard for distributing software tools: The executable .html</a></h1>
-    <div class="post-meta-inline">
-        <span class="post-date">
-            2026-09-25
-        </span>
-
-    </div>
-
-    
-        <span class="post-tags-inline">
-                :: tags:&nbsp;<a class="post-tag" href="https://lynndotpy.dev/tags/project/">#project</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/rust/">#rust</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/web/">#web</a></span>
-    
-
-                    
-        <div class="post-content">
-            <blockquote>
-<p><strong>tldr tldr</strong>: I want to reboot my blog tooling with a <code>&lt;md&gt;</code> preprocessor tag. I want to write that in the executable <code>.html</code> files, with a combined GUI-TUI-CLI specification. I need to get these two ideas out of my head and into the real world.</p>
-</blockquote>
-<blockquote>
-<p><strong>tldr</strong>: I want to eschew static site generators in favor of writing almost-pure HTML. But I write all my posts in Markdown.</p>
-<p>Before I do that, I want to write a preprocessor which recognizes and processes a <code>&lt;md&gt;</code> tag.</p>
-<p>But I want to write it as a single-file HTML app, since I want to write the most portable code possible.</p>
-<p>But I also want to be able to execute this in the command line. So, I need to:</p>
-<ul>
-<li>Come up with a specification for combining GUI, interactive TUI, and CLI arguments.</li>
-<li>Come up with a specification for denoting CLI-accessible functionality inside a web browser.</li>
-<li>Come up with a (probably Rust) executable that exposes functionality in .html to a terminal user using a webdriver.</li>
-</ul>
-<p>As a first use case, I have <a rel="external" href="https://bbbradsmith.github.io/ipstool/">this IPS patcher</a> in my sights.</p>
-<p>Incidentally, I also want to get good at "vibe coding". Employability and whatnot. Rest assured I will never put LLM-generated prose in a post. Not even in this summary.</p>
-</blockquote>
-        </div>
-        <div>
-            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
-            <a class="read-more button" href="https://lynndotpy.dev/posts/executable-html-1/">
                 <span class="button__text">Read more</span>&nbsp;
                 <span class="button__icon">&#8617;&#xFE0E;</span>
             </a>

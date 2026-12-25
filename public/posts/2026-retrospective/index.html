@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>My 2026 retrospective in full - How I spent my sabbatical | lynndotpy · lynn pepin</title>
+        <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="robots" content="noodp"/>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <script>
+    window.applyTheme = (function () {
+      var colors = { light: "#F2F0E5", dark: "#101A24" };
+      function apply(mode) {
+        var root = document.documentElement;
+        if (mode !== "light" && mode !== "dark") mode = "system";
+        if (mode === "system") delete root.dataset.theme; else root.dataset.theme = mode;
+        document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
+          var own = m.media.indexOf("dark") > -1 ? "dark" : "light";
+          m.content = colors[mode === "system" ? own : mode];
+        });
+        return mode;
+      }
+      try { apply(localStorage.getItem("theme")); } catch (e) {}
+      return apply;
+    })();
+    </script>
+    <meta name="author" content="Lynn Pepin">
+    <link rel="author" href="https://lynndotpy.dev/">
+    <link rel="canonical" href="https://lynndotpy.dev/posts/2026-retrospective/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://lynndotpy.dev/favicon_package/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://lynndotpy.dev/favicon_package/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://lynndotpy.dev/favicon_package/apple-touch-icon.png">
+    <link rel="manifest" href="https://lynndotpy.dev/favicon_package/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@lynndotpy">
+    <meta name="fediverse:creator" content="@lynndotpy@mastodon.social">
+
+    <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
+    <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
+<script defer src="https://lynndotpy.dev/js/copy-code.js"></script>
+    <script defer src="https://lynndotpy.dev/js/theme.js"></script>
+<meta name="description" content="I spent 2026 on sabbatical, largely focusing on personal development goals outside my professional capacity. I feel transformed by the experience and I am happy I spent my time as I did.">
+
+    <meta property="og:description" content="I spent 2026 on sabbatical, largely focusing on personal development goals outside my professional capacity. I feel transformed by the experience and I am happy I spent my time as I did.">
+    <meta property="og:title" content="My 2026 retrospective in full - How I spent my sabbatical">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="lynndotpy.dev">
+    <meta property="og:url" content="https://lynndotpy.dev/posts/2026-retrospective/">
+    <meta property="article:published_time" content="2026-12-25">
+    <meta property="article:author" content="https://lynndotpy.dev/">
+    <meta property="article:tag" content="post">
+    <meta property="article:tag" content="blog">
+    <meta property="article:tag" content="life">
+    <meta property="article:tag" content="demake86">
+
+    <meta property="og:image" content="https://lynndotpy.dev/img/og/posts/2026-retrospective.jpg?h=461c25d4da05516e141e">
+    <meta name="twitter:image" content="https://lynndotpy.dev/img/og/posts/2026-retrospective.jpg?h=461c25d4da05516e141e">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="My 2026 retrospective in full - How I spent my sabbatical, posted 2026-12-25, tagged post, blog, life, demake86, with the post&#39;s opening lines">
+    <meta name="twitter:image:alt" content="My 2026 retrospective in full - How I spent my sabbatical, posted 2026-12-25, tagged post, blog, life, demake86, with the post&#39;s opening lines">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="twitter:description" content="I spent 2026 on sabbatical, largely focusing on personal development goals outside my professional capacity. I feel transformed by the experience and I am happy I spent my time as I did.">
+    <meta name="twitter:title" content="My 2026 retrospective in full - How I spent my sabbatical">
+    <meta property="twitter:domain" content="lynndotpy.dev/">
+    <meta property="twitter:url" content="https://lynndotpy.dev/posts/2026-retrospective/">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"My 2026 retrospective in full - How I spent my sabbatical","description":"I spent 2026 on sabbatical, largely focusing on personal development goals outside my professional capacity. I feel transformed by the experience and I am happy I spent my time as I did.","url":"https://lynndotpy.dev/posts/2026-retrospective/","mainEntityOfPage":"https://lynndotpy.dev/posts/2026-retrospective/","datePublished":"2026-12-25","image":"https://lynndotpy.dev/img/og/posts/2026-retrospective.jpg?h=461c25d4da05516e141e","keywords":["post","blog","life","demake86"],"author":{"@type":"Person","name":"Lynn Pepin","url":"https://lynndotpy.dev/"}}</script>
+
+            
+        <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
+    
+        <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
+<script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/mathtex-script-type.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/auto-render.min.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: "$$", right: "$$", display: true},
+          {left: "$", right: "$", display: false},
+          {left: "\\begin{equation}", right: "\\end{equation}", display: true},
+          {left: "\\begin{align}", right: "\\end{align}", display: true},
+          {left: "\\begin{alignat}", right: "\\end{alignat}", display: true},
+          {left: "\\begin{gather}", right: "\\end{gather}", display: true},
+          {left: "\\(", right: "\\)", display: false},
+          {left: "\\[", right: "\\]", display: true}
+      ]
+      });
+  });
+</script>
+
+    
+    </head>
+
+<body class="">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="container">
+    
+    <header class="header">
+        <div class="header__inner">
+            <div class="header__logo">
+                    
+                <a href="https://lynndotpy.dev/" style="text-decoration: none;">
+                    <div class="logo">
+                      
+                            lynndotpy <span class="logo__sep" aria-hidden="true">·</span> <code class="logo__code">lynn pepin</code>
+                        
+                    </div>
+                </a>
+            </div>
+            <button type="button" class="theme-toggle" data-mode="system" aria-label="Theme" hidden>
+    <svg class="icon icon--system" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><clipPath id="theme-sun-half"><path d="M0 0H22L0 22z"/></clipPath><clipPath id="theme-moon-half"><path d="M24 2V24H2z"/></clipPath></defs><g clip-path="url(#theme-sun-half)"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></g><g clip-path="url(#theme-moon-half)"><path transform="matrix(-1 0 0 1 24 0)" d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.3 6.3 0 0 0 10.1 10.1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></g></svg>
+    <svg class="icon icon--light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <svg class="icon icon--dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path transform="matrix(-1 0 0 1 24 0)" d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.3 6.3 0 0 0 10.1 10.1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+</button>
+
+        </div>
+
+        
+        <nav class="menu">
+            <ul class="menu__inner"><li>
+                    <a href="https://lynndotpy.dev/archive">archive</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/about">about</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/projects">projects</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/career">career</a>
+                </li>
+            <li class="menu__right">
+                    <a href="https://lynndotpy.dev/atom.xml" class="menu__icon" aria-label="RSS feed" title="RSS feed"><svg class="icon icon--badge" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><mask id="icon-mask-rss"><rect width="16" height="16" rx="4" fill="#fff"/><circle cx="4.5" cy="11.5" r="1" fill="#000"/><path d="M4.5 8A3.5 3.5 0 0 1 8 11.5M4.5 4.5A7 7 0 0 1 11.5 11.5" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"/></mask><rect width="16" height="16" rx="4" fill="currentColor" mask="url(#icon-mask-rss)"/></svg>
+</a>
+                </li>
+            <li class="menu__right">
+                    <a href="https://github.com/lynnpepin" class="menu__icon" aria-label="github" title="github" target="_blank" rel="noopener noreferrer"><svg class="icon icon--badge" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><mask id="icon-mask-github"><rect width="16" height="16" rx="4" fill="#fff"/><path fill="#000" transform="translate(8 8) scale(0.75) translate(-8 -8)" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></mask><rect width="16" height="16" rx="4" fill="currentColor" mask="url(#icon-mask-github)"/></svg>
+</a>
+                </li>
+            </ul>
+        </nav>
+    
+    
+        
+    </header>
+    
+
+    <div class="content" id="main-content" tabindex="-1">
+        
+    <div class="post">
+        <h1 class="post-title"><a href="https://lynndotpy.dev/posts/2026-retrospective/">My 2026 retrospective in full - How I spent my sabbatical</a></h1>
+    <div class="post-meta-inline">
+        <span class="post-date">
+            2026-12-25
+        </span>
+
+    </div>
+
+    
+        <span class="post-tags-inline">
+                :: tags:&nbsp;<a class="post-tag" href="https://lynndotpy.dev/tags/blog/">#blog</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/demake86/">#demake86</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/life/">#life</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a></span>
+    
+
+        <div class="post-content">
+            <p>Another year, another recap :)</p>
+<p>This is going to be different than my usual recap. Over 2026 I took the opportunity to go on <strong>sabbatical</strong> for the first time in my life. I figure I might never get the opportunity again, and if I do, my body might be too aged to spend the time the way I'd like to.</p>
+<p>I'd never before had this much free time to myself. I wanted to spend this time on goals orthogonal to my career: Hikes, traveling, visiting old friends and family, making new relationships, cooking new meals, and learning new skills. This was a year full of meaning for me, and I feel <em>very lucky</em> to have been able to spend it the way I did. My game project, the night I spent under the stars, the mornings I spent in the sea, and the October I spent chasing peaks were life-changing experiences for me.</p>
+<p>This post will be a short journal of how I spent this year.</p>
+<span id="continue-reading"></span>
+<hr />
+<h2 id="hikes-and-finishing-demake86-dominated-the-first-seven-months-of-my-year">Hikes and finishing Demake86 dominated the first seven months of my year<a class="zola-anchor" href="#hikes-and-finishing-demake86-dominated-the-first-seven-months-of-my-year" aria-label="Anchor link for: hikes-and-finishing-demake86-dominated-the-first-seven-months-of-my-year"></a>
+</h2>
+<p>The <strong>hikes</strong> I got up to this year were myriad, largely in Connecticut and Massachusetts. In March, the weather got forgiving enough for this. Black Rock State Park is beautiful and lush, and Mount Tom (in Litchfield) offers some of the best views you can get without traveling further into Massachusetts. Throughout the year, I made frequent visits to some favorite peaks: West Rock Ridge and East Rock in New Haven, and the trail to Castle Craig on the Hanging Hills in Meriden. I also visited various smaller peaks and trails, such as Giuffrida Park, Talcott Mountain, Veeder trail, Naugatuck Forest, Penwood, and Mount Sugarloaf (in Massachusetts). While not a hike, I made a point to also visit the coast I now live near, with Silver Sands and Walnut Beach being regular spots to read and write. But my most constant companion was the Sleeping Giant State Park in Hamden, which I visited at least once a month from March through December. But my favorite hike was to the peak of Mount Greylock - more on that shortly.</p>
+<p>But January through August 6th, I had one main project in mind: <a rel="external" href="https://carrion.0xpossum.dev/demake86/"><strong>Demake86</strong></a>. As discussed <a rel="external" href="https://lynndotpy.dev/posts/my-game-coming-soon/">in another post</a>, Demake86 was a solo project, developed with no AI. This project was important to me for three reasons:</p>
+<ol>
+<li>This had been a <strong>creative goal of mine since childhood</strong>. While I'd matured since then, I spent many of my years as a child wanting to make a Metroid game. It was a large creative outlet of mine, and so many ideas had time to marinate in my head.</li>
+<li><strong>Demake86 was a <a rel="external" href="https://en.wiktionary.org/wiki/master_copy">master study</a></strong>. For a solo project, Demake86 put me through the wringer, and it required I touch almost everything that exists in Godot. It's an amazing bit of complexity just to get every detail right. A master study gives one a direction that an original work would not. (Further, if it took off as a "fan game", this would have launched me with an audience for a subsequent original work. But ultimately that was not in the cards.)</li>
+<li>This was created with <strong>absolutely no AI</strong>, during what's an inflection point <em>for all of human creation</em>. I'd been programming games in some form since I was about 8, but largely small dinky games for an audience of my friends. I'd never actually made a proper release. I am far from an anti-AI absolutist, but it was important to me. It feels like I've cast my stone during the final hours of an era of human creation.</li>
+</ol>
+<p>The release of Demake86 also proved to me that I can endure prolonged periods of crunch. I've still got it, baby.</p>
+<hr />
+<h2 id="travel-and-vacation-dominated-august-and-september">Travel and vacation dominated August and September...<a class="zola-anchor" href="#travel-and-vacation-dominated-august-and-september" aria-label="Anchor link for: travel-and-vacation-dominated-august-and-september"></a>
+</h2>
+<p>Immediately after release, I went on a spate of travel. I spent a week in <strong>a cabin in rural Maine</strong>, disconnected from the internet, swimming in a lake, looking at stars, reading Don Quixote, with my partner's extended family. It was the first proper <em>leisure</em> time I spent during the sabbatical.</p>
+<p>Then I traveled to <strong>North Carolina State University</strong> in Raleigh. I reconnected with an old, close friend from my undergrad and visited his computational geometry lab as I entertained the idea of re-entering academia. It was good to hear that autoencoders were still a popular idea. The trip was impactful for many reasons. It was also a 14-hour drive each way, which was big for me, and it taught me that I never want to do that again.</p>
+<p>Next I traveled to <strong>Wilmington Beach</strong> in a separate trip with my partner's family, in September. Another spate of leisure, and my first time actually swimming in the ocean proper. Unlike the beaches on Connecticut's shores, the sand is soft and the waves are large enough to engulf you. The sun rises with colors like cotton candy and sets with dramatic fiery streaks. A beach away from a highway leaves you only with the sounds of gulls and crashing waves. Maybe that's old news to you, but nobody ever told me how beautiful the beach can get. I want to go back.</p>
+<h2 id="mount-greylock-was-a-life-changing-punctuation-to-my-sabbatical">Mount Greylock was a life-changing punctuation to my sabbatical<a class="zola-anchor" href="#mount-greylock-was-a-life-changing-punctuation-to-my-sabbatical" aria-label="Anchor link for: mount-greylock-was-a-life-changing-punctuation-to-my-sabbatical"></a>
+</h2>
+<p>My travels ended during the last week of October, with a trip to <a rel="external" href="https://en.wikipedia.org/wiki/Mount_Greylock"><strong>Mount Greylock</strong></a>. The day before I spent on <a rel="external" href="https://en.wikipedia.org/wiki/Mount_Tom_Range">Mount Tom</a>, visiting Dry Knoll and Goat Peak. The next day was my trip to Greylock. I started the trip to Mount Greylock with a short excursion on the <a rel="external" href="https://en.wikipedia.org/wiki/Mohawk_Trail">Mohawk Trail</a>, with a dramatic sunrise view from <a rel="external" href="https://peakbagger.com/peak.aspx?pid=41511">Whitcomb Hill</a>, before I parked at the base. I had never been on a peak this high before, and the views on my trip were dramatic to me, but I was left agape at the top. I arrived on what I believed was the last day the observation tower would be open. When I arrived, it was locked, but then someone came to unlock it. I felt remarkably lucky. It was only ~100 or so extra feet, but hey.</p>
+<p>This must be old hat to many people: The ocean is relaxing, tall mountain peaks are beautiful, sure. But <em>they are, dammit!</em> They're <em>so beautiful</em>. These are the things my heart yearns for, it is the air I want to breathe. A thousand intangible things click into place and I feel fulfillment of needs I never knew were unmet.</p>
+<p>Finishing a lifelong goal in <em>Demake86</em> in August, and then immediately spending a week without internet, swimming in the night to a platform in the middle of a lake to look at the stars as twilight slipped away. A month later, waking up to swim into the ocean as the sun climbs through the horizon. A month after that, climbing to the highest peak I've been on during the final crimson days of autumn.</p>
+<p>My words fail me, I am not a poet, so all I can say is: These excursions were <em>life-changing experiences for me</em>.</p>
+<hr />
+<h2 id="aside-what-i-read">Aside: What I read...<a class="zola-anchor" href="#aside-what-i-read" aria-label="Anchor link for: aside-what-i-read"></a>
+</h2>
+<p>During the times I wasn't programming or hiking, I spent my year on other activities.</p>
+<p>As for my <strong>reading</strong>: I acquired the remaining books in the "Dangerous Books" series and spent some time leafing through them. The <a rel="external" href="https://howtowritefunny.com/">How to Write Funny</a> book left me a little funnier and a lot more analytical of comedy. I was gifted the <a rel="external" href="https://archive.org/details/fieldbookofnatur0000maye">Fieldbook of Nature Photography</a>, from a time when black-and-white film photography was the default, and my main takeaway: <em>Wow</em>, color photography really sacrifices the ability to use hue to mediate value, which is important given value is the most important part of the visual language of photography. I found <a rel="external" href="https://en.wikipedia.org/wiki/Strange_Houses">Strange Houses</a> enjoyable when studying the architectural diagrams (I studied Drafting in high school!) but I found the writing and narrative lacking (perhaps a translation issue). The <a rel="external" href="https://en.wikipedia.org/wiki/Trans/Rad/Fem">Trans / Rad / Fem</a> series of essays was an appreciated perspective but I found myself alienated by the author making use of satire predicated on the intimate knowledge of Hbomberguy YouTube drama (I don't watch YouTube). Following <em>Careless People</em> in 2025, I read <a rel="external" href="https://en.wikipedia.org/wiki/Character_Limit%3A_How_Elon_Musk_Destroyed_Twitter">Character Limit</a> but it wasn't nearly as revelatory or scandalous with no "monster-at-the-end-of-this-book" like Facebook's genocide in Myanmar. I re-read <a rel="external" href="https://en.wikipedia.org/wiki/Nineteen_Eighty-Four">Nineteen Eighty-Four</a>, and I maintain these two hot takes: (1) This novel is Orwell negotiating over his trauma living in an alienating Esperantist household and (2) Nobody understands the antagonists <em>literally</em> trying to perform time-travel by assuming entropy is a necessarily <a rel="external" href="https://en.wikipedia.org/wiki/Injective_function">non-injective</a> process. I also read a translation of Sun Tzu's <a rel="external" href="https://en.wikipedia.org/wiki/The_Art_of_War">Art of War</a> and a translation of Machiavelli's <a rel="external" href="https://en.wikipedia.org/wiki/The_Prince">The Prince</a>, because they were short books and easy to carry. I read and largely enjoyed <a rel="external" href="https://en.wikipedia.org/wiki/The_Song_of_Achilles">Song of Achilles</a>, appreciating it as a product of its time, and for being another entry in the long lineage of tradition we might call "Iliad fanfiction". I read <em>Galatea</em>, a short story by the same author. The latest was <a rel="external" href="https://en.wikipedia.org/wiki/Solaris_(novel)"><em>Solaris</em></a> by Lem. While I can appreciate this as a foundational work of science fiction, I cannot appreciate the impact the same way, as its concepts, themes, and the psychological-horror elements have been so widely disseminated, digested, and built upon by science fiction in general that it comes to me as old hat.</p>
+<p>Like absolutely everyone, I read <a rel="external" href="https://en.wikipedia.org/wiki/Bad_Blood:_Secrets_and_Lies_in_a_Silicon_Valley_Startup">Bad Blood</a> ahead of <a rel="external" href="https://en.wikipedia.org/wiki/You_Can_See_Everything">You Can See Everything</a>. I'd been a longtime fan of Nathan Fielder, following his work since <em>Nathan For You</em>, but I don't have much to be said that hasn't been said about this movie. I'll only add: I think the title is meant to be understood in permutations: <em>Everything you can see</em>, <em>can you see everything</em>, <em>see everything you can</em>.</p>
+<p>This year, I also got an Xteink X4 (USB-C edition, whew) for reading short-form poetry on, as well as a print copy of <a rel="external" href="https://en.wikipedia.org/wiki/The_Cantos">A Draft of XXX Cantos</a> by Ezra Pound. I knew <em>nothing</em> about the author other than that he wished to return to the format of the <em>long poem</em> during an era of short poetry, and that this book was on sale and prominently displayed. I'd later go on to actually read his Wikipedia page and learn that the front and back cover, while effusively praising Pound, totally failed to mention his support of Mussolini, of Hitler, of eugenics, and the Holocaust. So I don't feel so encouraged to continue to read his Cantos.</p>
+<p>I also started a number of books. I started on <a rel="external" href="https://en.wikipedia.org/wiki/Don_Quixote">Don Quixote</a>, and IMO it's best enjoyed in short bursts, like a book of newspaper comics. I am surprised by how <em>hilarious</em> this 1600s story written during an era of wanky over-verbosity is. I started reading lobotomy survivor <a rel="external" href="https://en.wikipedia.org/wiki/Howard_Dully#Memoir">Howard Dully's memoir <em>My Lobotomy</em></a>, which is gripping. I can't recall why I put it down - I am wont to continue it, asap. Most recently I picked up <a rel="external" href="https://en.wikipedia.org/wiki/There_Is_No_Antimemetics_Division">Qntm's <em>There Is No Antimemetics Division</em></a> and I am finding myself almost overly critical of the work. The writing doesn't really capture me and, for a novel about the structure of memory, it feels thematically devoid so far. But I am scarcely 50 pages in, and it's a short novel, so I'll surely persist.</p>
+<h2 id="and-what-i-watched-and-played">... And what I watched (and played)<a class="zola-anchor" href="#and-what-i-watched-and-played" aria-label="Anchor link for: and-what-i-watched-and-played"></a>
+</h2>
+<p>I don't maintain as extensive a list of what I watch and play, but there were certainly a few standouts.</p>
+<p>Apple continues to release must-watch bangers and <a rel="external" href="https://en.wikipedia.org/wiki/Widow%27s_Bay">Widow's Bay</a> is the most recent. It's unique among comedy-horror in that its comedy works <em>with</em> its horror to good effect, not <em>cutting</em> the tension but instead working alongside it.</p>
+<p>I came to appreciate a lot of horror this year. I played <a rel="external" href="https://en.wikipedia.org/wiki/Faith:_The_Unholy_Trinity">Faith: The Unholy Trinity</a> on September 21st while in Connecticut, which was a coincidence that really heightened my appreciation of the game. I have much chagrin at the narrative (the <em>real</em> horror of the Satanic panic was the ritual abuse <em>committed by priests</em> in the form of exorcisms! I have friends who were exorcised) but the presentation is amazing. It makes a very maximal use of its limited fidelity, to good effect.</p>
+<p>For other games, <em>Slay the Spire 2</em> was fun, but I have no interest in finding the "true ending". I am currently enjoying <em>Disco Elysium</em> and I am appreciating it very much for what it is. Deltarune is one of the games which I will always play on-release, and Chapter 5 was no exception. It was alright. I tried playing through the Zelda series, but I remembered I dislike Zelda. I started playing Subnautica but I felt turned away by the broken meshes near the end and its otherwise buggy presentation - how did this get so well reviewed? <em>Tenebris Somnia</em> was an enjoyable enough game, but I am not usually a fan of this style of adventure games, and some major bugs and unclear boss design really ruined the climax. But I guess I don't play many games nowadays.</p>
+<p>I came to appreciate the fact that I prefer horror that doesn't emphasize supernatural elements. <a rel="external" href="https://en.wikipedia.org/wiki/Obsession_(2025_film)">Obsession</a> is an exception for me, since its supernatural element is limited and comes with rules, almost like a good sci-fi story. I <em>very</em> much appreciated Obsession, and I believe it's best understood from Nikki's perspective: <em>Nikki</em> is the main character and main victim of the horror story, suddenly beset by some overpowering supernatural force, which gets stronger as she resists against it, with an imperative to love Baron more than anyone else.</p>
+<p>I also came to enjoy Zach Cregger's filmography, of what I might call "social justice horror". These are films with themes that dig into real-world fears that have enough <em>bite</em> that I can place it in my real-world. <a rel="external" href="https://en.wikipedia.org/wiki/Barbarian_(2022_film)">Barbarian</a> was on-the-nose, and I give you this theory: It's called that because the main monster goes "bah bah bah", or "bar bar bar". The film <a rel="external" href="https://en.wikipedia.org/wiki/Weapons_(2025_film)">Weapons</a> has some comedy which arises naturally from the absurdity of the horror situation they're placed in, and while the film features supernatural witchcraft magic, the film frugally depicts it as something with tangible rules that must be contended with (even if the audience is not privy to those). His most recent work, <a rel="external" href="https://en.wikipedia.org/wiki/Resident_Evil_(2026_film)">Resident Evil (the film)</a>, had excellent pacing and visual language in the first act. The rest of the movie was decent too, and I've gotta credit him with making the first good video game movie for adults, ever.</p>
+<p>I also watched <a rel="external" href="https://en.wikipedia.org/wiki/My_Dinner_with_Andre">My Dinner with Andre</a>. I have to admit that I expected this to be a boring film that people only pretended to love, but I was immediately captivated by the dry comedy of the aging failprotagonist, the antics of his interlocutor, the occasional reactions of the waiter in the background, and just the visuals of the film. I guess I've been hit by the curse that everyone who approaches the age of 30 starts to annoyingly appreciate fine cinema.</p>
+<h2 id="in-the-final-months-i-ended-my-sabbatical-with-professional-development-and-projects">In the final months, I ended my sabbatical with professional development and projects<a class="zola-anchor" href="#in-the-final-months-i-ended-my-sabbatical-with-professional-development-and-projects" aria-label="Anchor link for: in-the-final-months-i-ended-my-sabbatical-with-professional-development-and-projects"></a>
+</h2>
+<p>As noted in <a rel="external" href="https://lynndotpy.dev/posts/dec-2026-update/">my recent post</a>, I started focusing on (1) side projects and (2) professional development. I am anxiously aware that software development has moved to largely emphasize "vibe-coding", something which I had only toyed around with. So I spent November revamping this blog and my various resumes, CVs, etc. to be replete with the work I'd done over my life, and especially in December, I started experimenting with vibe-coding in earnest.</p>
+<p>I started with "spite-driven development": Things which were <em>annoying</em> to me, or more onerous than any anti-AI concerns I had, were the first targets of the tokens for my $20/month subscription. Annoyances on macOS, the poor keyboard on iOS, etc. From there, I started tackling projects.</p>
+<p>Again, <a rel="external" href="https://lynndotpy.dev/posts/dec-2026-update/">read my December 2026 projects update</a> for more.</p>
+<h2 id="looking-forward-to-2027">Looking forward to 2027...<a class="zola-anchor" href="#looking-forward-to-2027" aria-label="Anchor link for: looking-forward-to-2027"></a>
+</h2>
+<p>Looking back on a productive four years in artificial intelligence academia, I feel as if I've wasted some of that time by leaving my PhD. I am torn between pursuing employment in my industry, or taking a nontraditional path and finishing my PhD under another advisor. The world is uncertain, shifting, and moving fast. It's electrifying, it's fast-paced, and I like it.</p>
+<p>Either way, my sabbatical is ending, and I am better for it. I am looking forward to what the future brings for me, and what I can bring to the future.</p>
+
+        </div>
+
+        
+            <div class="pagination">
+                <div class="pagination__title">
+                    <span class="pagination__title-h">❖</span>
+                    <hr />
+                </div>
+                <div class="pagination__buttons pagination__buttons--posts">
+                        <span class="button previous">
+                            <a href="https://lynndotpy.dev/posts/dec-2026-update/">
+                                <span class="button__icon">←</span>&nbsp;
+                                <span class="button__text">A December 2026 update from me: Reso web editor, arbitration templates, and my experiences with &#39;vibecoding&#39;.</span>
+                            </a>
+                        </span>
+                    
+                    </div>
+            </div>
+        
+    </div>
+
+    </div>
+
+    
+    <footer class="footer">
+        <div class="footer__inner">
+                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by pawroman, panr</div>
+            </div>
+    </footer>
+    
+
+</div>
+</body>
+
+</html>
