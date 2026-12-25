@@ -2,6 +2,7 @@
 title = "Instagram is an AI App - Part one: Your Instagram feed is a chatbot"
 date = 2026-12-26
 description = "The first in a six-part series where I explain how Instagram is an app that is largely powered by AI, including its most common features. Scrolling Reels is like scrolling AI."
+draft = true
 
 [taxonomies]
 tags = ["Instagram", "Facebook", "blog", "privacy", "AI", "internet", "post", "PSA", "web"]
@@ -16,6 +17,7 @@ Like every other AI app, you use Instagram by interacting with an LLM produced b
 
 If you use Instagram every day, you use AI every day. This is a series meant to provide sources and citations on that. But this has grown too large for one post, so I decided to break it up. In each part, I will be going into one aspect, breaking down *how* and *why* Instagram is best understood as an AI app, *especially in 2026*, and what that means for you.
 
+<!-- more -->
 
 | Post                                                                                                                                                   |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -31,13 +33,12 @@ If you use Instagram every day, you use AI every day. This is a series meant to 
 
 ---
 
-In this post, I will:
+In this part, I will:
 
 - Argue that feed curation is generative AI,
 - Show that Meta agrees: Their feed curation is generative AI; they call it **generative recommendations**,
 - and diagram how scrolling your LLM-powered feed is the same as talking to an LLM chatbot.
 
-<!-- more -->
 
 ## Feed curation *is* generative AI
 
