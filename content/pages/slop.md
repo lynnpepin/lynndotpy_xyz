@@ -87,6 +87,15 @@ I've wanted a rounded variant of [Atkinson Hyperlegible Next](https://en.wikiped
 
 </div>
 
+## Misc projects
+
+<div class="misc-item">
+
+[Stories Maker](https://lynndotpy.dev/tools/storiesmaker.html), Dec 2026
+
+A tool to make it easier to create "Stories" posts for Signal, Instagram, etc.
+</div>
+
 
 <!-- Octave theory
 <div class="project-section">
