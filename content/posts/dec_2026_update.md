@@ -26,9 +26,9 @@ More below:
 
 ## On LLMs:
 
-The writing has been on the wall since 2024: LLMs are changing how software is produced, *forever*. Even the ever-shrinking never-AI crowd must contend with this new world.
+The writing has been on the wall, LLMs are changing how software is produced, *forever*. I guess I gotta face the music eventually. Even the ever-shrinking never-AI crowd must contend with this new world. I  used to be in this crowd, until I realized, say, I hated the iOS keyboard or forced arbitration clauses _more_ than I hated LLMs. In lieu of the phrase vibecoding, I call this "spite driven development".
 
-This is why it was important for me to finish and publish [Demake86 in 2026](https://lynndotpy.dev/posts/demake86/) using absolutely no AI. I wanted to bring one public, personal project *to 100%* the traditional way.
+But I get ahead of myself. We're in an inflection point, and it feels like the old way of producing art is slipping out of our hands, like sand in our fingers. This is why it was important for me to finish and publish [Demake86 in 2026](https://lynndotpy.dev/posts/demake86/) using absolutely no AI. I wanted to bring one public, personal project *to 100%* the traditional way.
 
 While I found LLMs useful as far back as the earliest offerings in 2022, I've long resisted them, for their already-well-discussed ethical and quality concerns. But, as I finish my sabbatical, I am looking at an employment market which demands experience with LLMs. There is now a professional onus to have a portfolio of slop.
 
