@@ -52,8 +52,8 @@
     <meta property="og:site_name" content="lynndotpy.dev">
     <meta property="og:url" content="https://lynndotpy.dev/posts/">
 
-    <meta property="og:image" content="https://lynndotpy.dev/img/og/posts.jpg?h=c1bfcf3c0eec83125907">
-    <meta name="twitter:image" content="https://lynndotpy.dev/img/og/posts.jpg?h=c1bfcf3c0eec83125907">
+    <meta property="og:image" content="https://lynndotpy.dev/img/og/posts.jpg?h=8c02bce10ab01507198c">
+    <meta name="twitter:image" content="https://lynndotpy.dev/img/og/posts.jpg?h=8c02bce10ab01507198c">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Posts: Lynn Pepin&#39;s newest blog posts with their dates">
@@ -149,6 +149,54 @@
         
         <div class="posts">
             <!-- This points `index.html` to `posts` -->
+            
+                <div class="post on-list">
+                    <h1 class="post-title"><a href="https://lynndotpy.dev/posts/linear-sorting/">You can sort in linear time!</a></h1>
+    <div class="post-meta-inline">
+        <span class="post-date">
+            2022-01-07
+        </span>
+
+    </div>
+
+    
+        <span class="post-tags-inline">
+                :: tags:&nbsp;<a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/project/">#project</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/python/">#python</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/rust/">#rust</a></span>
+    
+
+                    
+        <div class="post-content">
+            <figure class="center"><img src="https://lynndotpy.dev/posts/images/countsort_graph.jpeg" alt="A log-scale graph showing the runtime (ns) of sorting N elements for different integer depths. They all show a trend towards linear runtime for large N." width="1072" height="775" style="width:70%" decoding="async" loading="lazy"/><figcaption class="center">A log-scale graph showing the linear runtime of count-sort</figcaption></figure>
+<blockquote>
+<p><strong>TLDR:</strong> Yes-- you can sort numbers in linear time. Yes, including floats! The proof that you can sort in $O(n \log n)$ time is still true, but that assumes you're sorting on the infinite set of real numbers (or integers.) We can sort in linear time because we work with finite sets: Floats and ints. The algorithm is very simple, and is called counting sort (with bin-sort, radix-sort, etc. being similar).</p>
+<p>See the Python notebook wrapping an unoptimized Rust countsort implementation: <a rel="external" href="https://github.com/lynnpepin/rust_projects/tree/master/countsort">github.com/lynnpepin/rust_projects/tree/master/countsort</a></p>
+</blockquote>
+<hr />
+<p>Is this truly $O(n)$? Yes!</p>
+<ul>
+<li>Counting sort is not a randomized algorithm, it always outputs the correct solution.</li>
+<li>Counting sort is not a parallelized algorithm. (And you can't use parallelism to speed past a worst-case big-O run time anyway!)</li>
+<li>Counting sort is not an amortized algorithm. It is truly $O(n)$, not 'expected' or 'amortized' $O(n)$.</li>
+<li>Counting sort is $Θ(n)$, technically $Θ(n+k)$, that is, the worst and best case running time is linear.</li>
+<li>This can be used in the real world.</li>
+<li>However, it is not an in-place sorting algorithm.</li>
+</ul>
+        </div>
+        <div>
+            <!-- &#xFE0E; -- force text style - some devices render this as emoji -->
+            <a class="read-more button" href="https://lynndotpy.dev/posts/linear-sorting/">
+                <span class="button__text">Read more</span>&nbsp;
+                <span class="button__icon">&#8617;&#xFE0E;</span>
+            </a>
+        </div>
+    
+
+                </div>
+                <!--
+                <p style="text-align: center; margin: 0; padding: 0; line-height: 1">❖◈◆◈❖</p>
+                <p style="text-align: center; margin: -0.6em; padding: 0; line-height: 1">❖◈◈❖</p>
+                <p style="text-align: center; margin: -0.5em; padding: 0; line-height: 1">◆</p>
+                -->
             
                 <div class="post on-list">
                     <h1 class="post-title"><a href="https://lynndotpy.dev/posts/reso-intro/">Reso, a colorful pixel-art circuit simulator</a></h1>

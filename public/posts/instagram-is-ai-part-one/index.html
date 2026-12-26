@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Instagram is an AI App - Part one: Your Instagram feed is a chatbot | lynndotpy · lynn pepin</title>
+        <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="robots" content="noodp"/>
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F0E5">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101A24">
+    <script>
+    window.applyTheme = (function () {
+      var colors = { light: "#F2F0E5", dark: "#101A24" };
+      function apply(mode) {
+        var root = document.documentElement;
+        if (mode !== "light" && mode !== "dark") mode = "system";
+        if (mode === "system") delete root.dataset.theme; else root.dataset.theme = mode;
+        document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
+          var own = m.media.indexOf("dark") > -1 ? "dark" : "light";
+          m.content = colors[mode === "system" ? own : mode];
+        });
+        return mode;
+      }
+      try { apply(localStorage.getItem("theme")); } catch (e) {}
+      return apply;
+    })();
+    </script>
+    <meta name="author" content="Lynn Pepin">
+    <link rel="author" href="https://lynndotpy.dev/">
+    <link rel="canonical" href="https://lynndotpy.dev/posts/instagram-is-ai-part-one/">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://lynndotpy.dev/favicon_package/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://lynndotpy.dev/favicon_package/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://lynndotpy.dev/favicon_package/apple-touch-icon.png">
+    <link rel="manifest" href="https://lynndotpy.dev/favicon_package/site.webmanifest">
+
+    <link rel="me" href="https://mastodon.social/@lynndotpy">
+    <meta name="fediverse:creator" content="@lynndotpy@mastodon.social">
+
+    <link rel="stylesheet" href="https://lynndotpy.dev/style.css">
+    <link rel="stylesheet" href="https://lynndotpy.dev/color/lynn-flexoki.css">
+<script defer src="https://lynndotpy.dev/js/copy-code.js"></script>
+    <script defer src="https://lynndotpy.dev/js/theme.js"></script>
+<meta name="description" content="The first in a six-part series where I explain how Instagram is an app that is largely powered by AI, including its most common features. Scrolling Reels is like scrolling AI.">
+
+    <meta property="og:description" content="The first in a six-part series where I explain how Instagram is an app that is largely powered by AI, including its most common features. Scrolling Reels is like scrolling AI.">
+    <meta property="og:title" content="Instagram is an AI App - Part one: Your Instagram feed is a chatbot">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="lynndotpy.dev">
+    <meta property="og:url" content="https://lynndotpy.dev/posts/instagram-is-ai-part-one/">
+    <meta property="article:published_time" content="2026-12-26">
+    <meta property="article:author" content="https://lynndotpy.dev/">
+    <meta property="article:tag" content="Instagram">
+    <meta property="article:tag" content="Facebook">
+    <meta property="article:tag" content="blog">
+    <meta property="article:tag" content="privacy">
+    <meta property="article:tag" content="AI">
+    <meta property="article:tag" content="internet">
+    <meta property="article:tag" content="post">
+    <meta property="article:tag" content="PSA">
+    <meta property="article:tag" content="web">
+
+    <meta property="og:image" content="https://lynndotpy.dev/img/og/posts/instagram-is-ai-part-one.jpg?h=a6552f95f81b1f8feae3">
+    <meta name="twitter:image" content="https://lynndotpy.dev/img/og/posts/instagram-is-ai-part-one.jpg?h=a6552f95f81b1f8feae3">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Instagram is an AI App - Part one: Your Instagram feed is a chatbot, posted 2026-12-26, tagged Instagram, Facebook, blog, privacy, AI, internet, post, PSA, web, with the post&#39;s opening lines">
+    <meta name="twitter:image:alt" content="Instagram is an AI App - Part one: Your Instagram feed is a chatbot, posted 2026-12-26, tagged Instagram, Facebook, blog, privacy, AI, internet, post, PSA, web, with the post&#39;s opening lines">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="twitter:description" content="The first in a six-part series where I explain how Instagram is an app that is largely powered by AI, including its most common features. Scrolling Reels is like scrolling AI.">
+    <meta name="twitter:title" content="Instagram is an AI App - Part one: Your Instagram feed is a chatbot">
+    <meta property="twitter:domain" content="lynndotpy.dev/">
+    <meta property="twitter:url" content="https://lynndotpy.dev/posts/instagram-is-ai-part-one/">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Instagram is an AI App - Part one: Your Instagram feed is a chatbot","description":"The first in a six-part series where I explain how Instagram is an app that is largely powered by AI, including its most common features. Scrolling Reels is like scrolling AI.","url":"https://lynndotpy.dev/posts/instagram-is-ai-part-one/","mainEntityOfPage":"https://lynndotpy.dev/posts/instagram-is-ai-part-one/","datePublished":"2026-12-26","image":"https://lynndotpy.dev/img/og/posts/instagram-is-ai-part-one.jpg?h=a6552f95f81b1f8feae3","keywords":["Instagram","Facebook","blog","privacy","AI","internet","post","PSA","web"],"author":{"@type":"Person","name":"Lynn Pepin","url":"https://lynndotpy.dev/"}}</script>
+
+            
+        <link rel="alternate" type="application/atom+xml" title="RSS" href="https://lynndotpy.dev/atom.xml">
+    
+        <link rel="stylesheet" href="https://lynndotpy.dev/katex/katex.min.css">
+<script defer src="https://lynndotpy.dev/katex/katex.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/mathtex-script-type.min.js"></script>
+<script defer src="https://lynndotpy.dev/katex/auto-render.min.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: "$$", right: "$$", display: true},
+          {left: "$", right: "$", display: false},
+          {left: "\\begin{equation}", right: "\\end{equation}", display: true},
+          {left: "\\begin{align}", right: "\\end{align}", display: true},
+          {left: "\\begin{alignat}", right: "\\end{alignat}", display: true},
+          {left: "\\begin{gather}", right: "\\end{gather}", display: true},
+          {left: "\\(", right: "\\)", display: false},
+          {left: "\\[", right: "\\]", display: true}
+      ]
+      });
+  });
+</script>
+
+    
+        
+    <script defer src="https://lynndotpy.dev/mermaid/mermaid.min.js"></script>
+    <script defer src="https://lynndotpy.dev/js/mermaid-init.js"></script>
+
+    
+    </head>
+
+<body class="">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="container">
+    
+    <header class="header">
+        <div class="header__inner">
+            <div class="header__logo">
+                    
+                <a href="https://lynndotpy.dev/" style="text-decoration: none;">
+                    <div class="logo">
+                      
+                            lynndotpy <span class="logo__sep" aria-hidden="true">·</span> <code class="logo__code">lynn pepin</code>
+                        
+                    </div>
+                </a>
+            </div>
+            <button type="button" class="theme-toggle" data-mode="system" aria-label="Theme" hidden>
+    <svg class="icon icon--system" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><clipPath id="theme-sun-half"><path d="M0 0H22L0 22z"/></clipPath><clipPath id="theme-moon-half"><path d="M24 2V24H2z"/></clipPath></defs><g clip-path="url(#theme-sun-half)"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></g><g clip-path="url(#theme-moon-half)"><path transform="matrix(-1 0 0 1 24 0)" d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.3 6.3 0 0 0 10.1 10.1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></g></svg>
+    <svg class="icon icon--light" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <svg class="icon icon--dark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path transform="matrix(-1 0 0 1 24 0)" d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.3 6.3 0 0 0 10.1 10.1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+</button>
+
+        </div>
+
+        
+        <nav class="menu">
+            <ul class="menu__inner"><li>
+                    <a href="https://lynndotpy.dev/archive">archive</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/about">about</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/projects">projects</a>
+                </li>
+            <li>
+                    <a href="https://lynndotpy.dev/career">career</a>
+                </li>
+            <li class="menu__right">
+                    <a href="https://lynndotpy.dev/atom.xml" class="menu__icon" aria-label="RSS feed" title="RSS feed"><svg class="icon icon--badge" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><mask id="icon-mask-rss"><rect width="16" height="16" rx="4" fill="#fff"/><circle cx="4.5" cy="11.5" r="1" fill="#000"/><path d="M4.5 8A3.5 3.5 0 0 1 8 11.5M4.5 4.5A7 7 0 0 1 11.5 11.5" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round"/></mask><rect width="16" height="16" rx="4" fill="currentColor" mask="url(#icon-mask-rss)"/></svg>
+</a>
+                </li>
+            <li class="menu__right">
+                    <a href="https://github.com/lynnpepin" class="menu__icon" aria-label="github" title="github" target="_blank" rel="noopener noreferrer"><svg class="icon icon--badge" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><mask id="icon-mask-github"><rect width="16" height="16" rx="4" fill="#fff"/><path fill="#000" transform="translate(8 8) scale(0.75) translate(-8 -8)" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></mask><rect width="16" height="16" rx="4" fill="currentColor" mask="url(#icon-mask-github)"/></svg>
+</a>
+                </li>
+            </ul>
+        </nav>
+    
+    
+        
+    </header>
+    
+
+    <div class="content" id="main-content" tabindex="-1">
+        
+    <div class="post">
+        <h1 class="post-title"><a href="https://lynndotpy.dev/posts/instagram-is-ai-part-one/">Instagram is an AI App - Part one: Your Instagram feed is a chatbot</a></h1>
+    <div class="post-meta-inline">
+        <span class="post-date">
+            2026-12-26
+        </span>
+
+    </div>
+
+    
+        <span class="post-tags-inline">
+                :: tags:&nbsp;<a class="post-tag" href="https://lynndotpy.dev/tags/ai/">#AI</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/facebook/">#Facebook</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/instagram/">#Instagram</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/psa/">#PSA</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/blog/">#blog</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/internet/">#internet</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/post/">#post</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/privacy/">#privacy</a>&nbsp; <a class="post-tag" href="https://lynndotpy.dev/tags/web/">#web</a></span>
+    
+
+        <div class="post-content">
+            <p><strong>Instagram is an AI app</strong>, run by an AI company called Meta, and every common Instagram feature requires interfacing with an AI. Scrolling Instagram Reels is similar to chatting with an AI chatbot.</p>
+<p>Like every other AI app, you use Instagram by interacting with an LLM produced by an AI company. The only difference is that the LLM isn't powering a chatbot, it's powering your Feed (among other things). Scrolling your feed is bad for the environment and can be bad for your brain, just like using any other AI app. Instagram is not alone in this - this is true of its competitors as well. But Instagram is <em>particularly</em> evil.</p>
+<p>If you use Instagram every day, you use AI every day. This is a series meant to provide sources and citations on that. But this has grown too large for one post, so I decided to break it up. In each part, I will be going into one aspect, breaking down <em>how</em> and <em>why</em> Instagram is best understood as an AI app, <em>especially in 2026</em>, and what that means for you.</p>
+<span id="continue-reading"></span><div class="table-wrap"><table><thead><tr><th>Post</th></tr></thead><tbody>
+<tr><td><strong>Part 1: Your Instagram feed is a chatbot</strong> - <em>You are here</em></td></tr>
+<tr><td>Part 2: Meta is one of the largest AI companies</td></tr>
+<tr><td>Part 3: Scrolling Reels harms the environment, just like using any other AI</td></tr>
+<tr><td>Part 4: Your feed is giving you "AI psychosis"</td></tr>
+<tr><td>Part 5: It's not just Instagram: This is true of TikTok, YouTube, and others</td></tr>
+<tr><td>Part 6: Teen suicides, Trump's election, genocide in Myanmar, and WhatsApp gives the US power in the EU. We should have dumped Instagram a decade ago.</td></tr>
+</tbody></table></div>
+<blockquote>
+<p><strong>About me</strong> - I'm a published researcher in artificial intelligence and cybersecurity. In 2022, I left research over ethical concerns about the dual-use harms of my research. I've been critical of Facebook since 2012, and I largely stopped using Facebook in 2020 over various concerns, including about the ecological toll Facebook and Instagram's datacenters have on the environment. While most of my peers are active Instagram users <em>and</em> consider themselves anti-AI, I believe few people are aware to the extent to which Instagram is an AI app. So, I thought I'd write this post on the matter.</p>
+</blockquote>
+<hr />
+<p>In this part, I will:</p>
+<ul>
+<li>Argue that feed curation is generative AI,</li>
+<li>Show that Meta agrees: Their feed curation is generative AI; they call it <strong>generative recommendations</strong>,</li>
+<li>and diagram how scrolling your LLM-powered feed is the same as talking to an LLM chatbot.</li>
+</ul>
+<h2 id="feed-curation-is-generative-ai">Feed curation <em>is</em> generative AI<a class="zola-anchor" href="#feed-curation-is-generative-ai" aria-label="Anchor link for: feed-curation-is-generative-ai"></a>
+</h2>
+<blockquote>
+<p><strong>tldr</strong>: There's no two ways about it. Instagram's feed recommendations are generative AI, just like ChatGPT or Claude.</p>
+<p>Meta says it themself. It's not a secret: Meta makes their money on <strong>generative recommendations</strong>.</p>
+</blockquote>
+<p>In this section, I will argue that Instagram's features (like its Reels feed) are generative AI. Most importantly, Meta has said this themselves on countless occasions.</p>
+<ul>
+<li>Meta's Vice President of Global Affairs Nick Clegg, <a rel="external" href="https://nickclegg.medium.com/you-and-the-algorithm-it-takes-two-to-tango-7722b19aa1c2">in 2021</a>, which lays out - with <a rel="external" href="https://miro.medium.com/v2/resize:fit:1400/format:webp/1*CXuNuzx_gVUxeMxp8dLBEg.png">helpful diagrams</a> - how "the algorithm" works, while putting the onus on users to "train their algorithm".</li>
+<li>Meta's <a rel="external" href="https://engineering.fb.com/2021/01/26/ml-applications/news-feed-ranking/">January 2021</a> post describing the recommendation feeds as "powered by state-of-the-art ML, such as multitask learning on neural networks, embeddings, and <a rel="external" href="https://ai.facebook.com/blog/online-and-offline-tests-to-improve-news-feed-ranking/">offline learning systems</a>".</li>
+<li>Meta's <a rel="external" href="https://about.fb.com/news/2023/06/how-ai-ranks-content-on-facebook-and-instagram/">2023 post</a> "sharing more details about how our AI systems rank content for your Feed, Reels, Stories, and other surfaces".</li>
+<li><a rel="external" href="https://arxiv.org/abs/2402.17152">Meta's 2024 paper</a> introducing huge 1-trillion-parameter models and <strong>Generative Recommenders</strong>.</li>
+<li>Meta's 2025 <a rel="external" href="https://engineering.fb.com/2025/11/10/ml-applications/metas-generative-ads-model-gem-the-central-brain-accelerating-ads-recommendation-ai-innovation/">Generative Ads Model</a>, which they call "GEM".</li>
+</ul>
+<p>But this ramped up in the latter half of 2026, with Meta keeping their recommendation system on track with AI:</p>
+<ul>
+<li><a rel="external" href="https://transparency.meta.com/features/explaining-ranking/ig-feed-recommendations">Meta's "Instagram Feed Recommendations" AI system</a> page, as of December 2026, details the <em>numerous</em> ways AI models interface with very fine-grained information you provide by scrolling.</li>
+<li>Meta's <a rel="external" href="https://arxiv.org/pdf/2609.18148">2026 LIGE-GR</a> paper, a "generative recommendation paradigm" which successfully increases time spent on Instagram Reels and Facebook Video.</li>
+<li>Meta's <a rel="external" href="https://arxiv.org/abs/2607.12281">July 2026 preprint</a>, SlimPer, describes a new transformer-based recommendation system deployed on Instagram Reels and Feed, describing the discriminative problem of recommendation in terms of the generative modeling task that LLMs perform.</li>
+<li>Especially blatant are <a rel="external" href="https://s21.q4cdn.com/399680738/files/doc_financials/2026/q2/META-Q2-2026-Earnings-Call-Transcript.pdf">Meta's 2026 Q2 earnings call</a> and <a rel="external" href="https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf">Meta's 2026 Q3 earnings call</a>, cited exhaustively at the end.</li>
+<li>Meta's <a rel="external" href="https://about.instagram.com/blog/announcements/reels-algorithm-control/">December 2026 "Your Algo"</a> feature, stressing "now using AI, your algorithm can change with you".</li>
+</ul>
+<p>Put simply, interacting with Instagram's feed looks much the same as interacting with a chatbot. They're both powered by an LLM, like so:</p>
+<!--
+mermaid
+flowchart LR
+    U1[User] -- "input prompt" --\> C[ChatGPT chatbot LLM]
+    C -- "response text" --\> U1
+
+    U2[User] -- "scrolling and engagement" --\> I[Instagram's recommendation LLM]
+    I -- "post recommendations" --\> U2
+-->
+<pre class="giallo" style="color: #E1E4E8; background-color: #24292E;" ><code data-lang="mermaid"><span class="giallo-l"><span style="color: #F97583;">flowchart</span><span style="color: #B392F0;"> TB</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    subgraph</span><span style="color: #B392F0;"> ChatGPT</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">        direction TB</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">        A1</span><span style="color: #F97583;">[</span><span style="color: #9ECBFF;">&quot;User input&lt;br/&gt;text (prompt)&quot;</span><span style="color: #F97583;">] --&gt;</span><span style="color: #FFAB70;"> A2</span><span style="color: #F97583;">[</span><span style="color: #9ECBFF;">&quot;Model&quot;</span><span style="color: #F97583;">]</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">        A2 </span><span style="color: #F97583;">--&gt;</span><span style="color: #FFAB70;"> A3</span><span style="color: #F97583;">[</span><span style="color: #9ECBFF;">&quot;Output&lt;br/&gt;next text&quot;</span><span style="color: #F97583;">]</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">        A3 </span><span style="color: #F97583;">--</span><span style="color: #9ECBFF;"> &quot;user replies, repeat&quot; </span><span style="color: #F97583;">--&gt;</span><span style="color: #FFAB70;"> A1</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    end</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span style="color: #F97583;">    subgraph</span><span style="color: #B392F0;"> Instagram</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">        direction TB</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">        B1</span><span style="color: #F97583;">[</span><span style="color: #9ECBFF;">&quot;User input&lt;br/&gt;watch time, scrolling,&lt;br/&gt;likes, shares, follows&quot;</span><span style="color: #F97583;">] --&gt;</span><span style="color: #FFAB70;"> B2</span><span style="color: #F97583;">[</span><span style="color: #9ECBFF;">&quot;Models&quot;</span><span style="color: #F97583;">]</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">        B2 </span><span style="color: #F97583;">--&gt;</span><span style="color: #FFAB70;"> B3</span><span style="color: #F97583;">[</span><span style="color: #9ECBFF;">&quot;Output&lt;br/&gt;next posts and Reels&quot;</span><span style="color: #F97583;">]</span></span>
+<span class="giallo-l"><span style="color: #FFAB70;">        B3 </span><span style="color: #F97583;">--</span><span style="color: #9ECBFF;"> &quot;user scrolls, repeat&quot; </span><span style="color: #F97583;">--&gt;</span><span style="color: #FFAB70;"> B1</span></span>
+<span class="giallo-l"><span style="color: #F97583;">    end</span></span></code></pre>
+<p>... That's really all there is to it! There's no two ways about it.</p>
+<p>The rest of this post is supporting text.</p>
+<h2 id="addendum-1-excerpts-from-meta-s-q2-july-29th-2026-earnings-call">Addendum 1: Excerpts from Meta's Q2 <a rel="external" href="https://s21.q4cdn.com/399680738/files/doc_financials/2026/q2/META-Q2-2026-Earnings-Call-Transcript.pdf">July 29th 2026 Earnings Call</a><a class="zola-anchor" href="#addendum-1-excerpts-from-meta-s-q2-july-29th-2026-earnings-call" aria-label="Anchor link for: addendum-1-excerpts-from-meta-s-q2-july-29th-2026-earnings-call"></a>
+</h2>
+<blockquote>
+<blockquote>
+<p>This section is excerpts from Meta's 2026 Q2 earnings call, emphasis and elisions mine, largely from page 6. Note that Instagram is optimizing to maximize time spent on your feed: <strong>The point is to get you addicted to AI</strong>.</p>
+</blockquote>
+<p>On Instagram, <strong>global time spent this quarter grew double digits</strong> year-over-year, largely driven by improvements to our Feed and Reels recommendations. On Facebook video time spent increased 9% globally year over year and over 10% within the US &amp; Canada, where it was driven by ranking improvements.</p>
+<p>We are finding that <strong>LLMs are increasingly capable of delivering ranking and recommendations gains</strong>. First, they make our existing systems smarter by understanding what the content is actually about and generating better training data. And second, LLM-powered agents are also helping with engineering development by evaluating content quality, detecting trends, and testing ranking changes.</p>
+<p>Earlier this year we reached a milestone of <strong>every public Reels and Feed post on Instagram being automatically processed through an LLM</strong> and analyzed across dimensions from topics to tone, and we're working towards including more surfaces on Facebook as well. These signals can then be passed to downstream applications across ranking, recommendations, and content policy enforcement, which is a key building block toward greater personalization. This quarter we also began using our Muse family of models to conduct content understanding across signals like video topic classification and summarization, and we've seen positive early results.</p>
+<p>Finally, our recommendations are also becoming more personalized, surfacing more fresh content while giving people more direct control over what they see.</p>
+<p>On Reels, we shipped our largest single-release ranking improvement to date, combining <strong>faster inference with a new architecture</strong> [<em>Note: "inference" and "architecture" implies they are using an AI model here</em>] that draws on deeper user history to improve predictions. This drove a 15 basis point increase in sessions on Instagram, with particular strength in reshares and time spent, which are both strong indicators of better content-to-user matching. We are now bringing this to Feed, where early results look comparable.</p>
+<p>...</p>
+<p>We’re also giving people more direct control of the content they see. Today, Instagram users can visit the “Your Algo” page, which lets users write <strong>natural-language prompts to tune their recommendations</strong>. [<em>Note: This is only possible because they use a generative AI recommendation system</em>.] Similarly, on Facebook, we launched “Shape Your Feed”. Early results show over 80% retention among users who engage with it.</p>
+<p>Looking forward, we are executing on our longer-term efforts to develop the next generation of our recommendation systems. This includes building foundation models that are designed to power <strong>organic content and ads recommendations</strong> simultaneously, as well as developing LLM-native recommender systems. ...</p>
+</blockquote>
+<h2 id="addendum-2-excerpts-from-meta-s-q3-october-21st-2026-earnings-call">Addendum 2: Excerpts from Meta's Q3 <a rel="external" href="https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf">October 21st 2026 Earnings Call</a><a class="zola-anchor" href="#addendum-2-excerpts-from-meta-s-q3-october-21st-2026-earnings-call" aria-label="Anchor link for: addendum-2-excerpts-from-meta-s-q3-october-21st-2026-earnings-call"></a>
+</h2>
+<blockquote>
+<blockquote>
+<p>This section is excerpts from Meta's 2026 Q3 earnings call. Continuing with the above theme, Meta is full-steam ahead on making Instagram a 100% AI app. In short: Meta is building out massive compute to power Muse, and they can afford to do so from the profits of their large user base.</p>
+<p>Again, notes, emphasis, and elisions are mine.</p>
+</blockquote>
+<p>[<em>From Mark Zuckerberg</em>]: In the last few months we have had several major milestones towards our goal of delivering <strong>personal superintelligence to everyone</strong>. We had one of our most successful launches ever with the Muse personal agent; we shipped Muse Wonder as our first frontier model; and we shipped several new glasses and gadgets with Muse integration, including coming soon to our new audio glasses. ...</p>
+<p>In just a month and a half, <strong>more than 10 million people in the US and Canada have set up Muse personal agents</strong>. Growth continues to be strong and we have been #1 in the App Store almost every day.</p>
+<p>[<em>Susan Li, CFO speaking now</em>]: On the first, we continue to see significant gains from our <strong>content recommendation initiatives</strong>. On Instagram, global time spent per user reached an all-time high and grew double-digits year-over-year in Q3, with strength across both Reels and Feed. On Facebook, Reels time spent reached all-time highs both globally and in the US, with both growing double-digits year-over-year. ...</p>
+<p>On Facebook Feed and Reels, we completed the global launch of a <strong>new generative retrieval architecture which, inspired by LLMs</strong>, labels pieces of content with semantic representations and generates potential recommendations, helping our systems surface relevant new posts before they’ve accumulated significant engagement. This new architecture is now rolled out to roughly one-quarter of unconnected Feed views and half of Reels views and increased Reels watch time by 1%. ...</p>
+<p><strong>LLMs are also helping us</strong> understand content more deeply. We continue to <strong>process public Instagram posts each day through LLM-based content-understanding systems</strong>. These signals have improved the engagement with Instagram search results by 1% through the end of this quarter. ...</p>
+<p>Our <strong>AI investments</strong> are already delivering substantial incremental advertising revenue through stronger engagement, <strong>better recommendations</strong>, and more efficient monetization. ...</p>
+</blockquote>
+<h2 id="addendum-3-what-generative-ai-is">Addendum 3: What generative AI is<a class="zola-anchor" href="#addendum-3-what-generative-ai-is" aria-label="Anchor link for: addendum-3-what-generative-ai-is"></a>
+</h2>
+<blockquote>
+<p><strong>Section TLDR</strong>: It might be worth some notes on what generative AI <em>is</em>, and specifically, why Meta's apps <em>really are generative AI now</em>.</p>
+</blockquote>
+<p>"Models" refers generally to <em>statistical</em> models, which can be used to describe or analyze data. <em>Generative</em> models describe the distribution of data, as opposed to <em>discriminative models</em> which are used to learn a mapping, i.e. to classify or make decisions on the data. Generative models are so called because they describe the data well enough that they can be used to <em>generate</em> data about it, too.</p>
+<p>"Generative AI" is a term coined by the AI industry in a way that is somewhat divorced from the original statistical meaning of a "generative model". Like all taxonomies, it lacks hard boundaries. It's a useful term to have, but when you adopt a taxonomy, you adopt constraining language. Trying to define "generative AI" in this modern time might be like trying to define humans as "featherless bipeds".</p>
+<p>When discussed in the news, we think of generative AI as models which produce content for direct human consumption. Text, images, audio, but also post recommendations, email sorting, and more.</p>
+<p>Older recommendation systems are best described as discriminative, but Meta's new recommendation systems are <em>definitely generative AI models</em>.</p>
+<h2 id="addendum-4-how-generative-ai-is-implemented-nowadays">Addendum 4: How generative AI is implemented nowadays<a class="zola-anchor" href="#addendum-4-how-generative-ai-is-implemented-nowadays" aria-label="Anchor link for: addendum-4-how-generative-ai-is-implemented-nowadays"></a>
+</h2>
+<blockquote>
+<p><strong>Section TLDR</strong>: It might be worth some notes on what generative AI <em>is</em>. Some words worth knowing when reading sources: <strong>Transformers</strong> are the dominant generative AI architecture, using <strong>attention</strong> mechanisms. <strong>Tokens</strong> are the basic units or "chunks" these models work with.</p>
+</blockquote>
+<p>When <a rel="external" href="https://arxiv.org/abs/1706.03762">"Attention is All You Need"</a> introduced the Transformer architecture in 2017, it quickly became the dominant sequence-to-sequence (seq2seq) model, as well as the dominant generative model. There were two other dominant architectures at that time:</p>
+<ul>
+<li>The <a rel="external" href="https://arxiv.org/abs/1312.6114">variational auto-encoder</a> (VAE) from 2013. This improves on the "auto-encoder" architecture. One half is optimized to compress the input to the much-smaller "latent space", and the other half is optimized to generate the original input from this "latent space".</li>
+<li>The <a rel="external" href="https://arxiv.org/abs/1406.2661">generative-adversarial network</a> (GAN) from 2014. This pits two networks in a game: A generator network which is optimized to fool its opponent, a discriminator network which is optimized to tell whether it's getting an input from the real-world dataset or from its generator opponent.</li>
+<li>Then later, in 2020, the <a rel="external" href="https://arxiv.org/abs/2006.11239">diffusion model</a> was released, which is still used today with transformer architectures. This works by training it to remove noise (static) from an image. Then you take that trained model and throw pure noise at it.</li>
+</ul>
+<p>Because it's worth understanding some of this vocabulary: <strong>Tokens</strong> are the basic unit of input and output to LLMs. Transformers work by repeatedly sending the input through "multi-headed attention mechanisms" to identify relational aspects of the input. Further layers identify more complex, higher-order relations, before outputting one new token. Then the <em>whole thing</em> starts over again on the input, with the new token concatenated onto it.</p>
+
+        </div>
+
+        
+            <div class="pagination">
+                <div class="pagination__title">
+                    <span class="pagination__title-h">❖</span>
+                    <hr />
+                </div>
+                <div class="pagination__buttons pagination__buttons--posts">
+                        <span class="button previous">
+                            <a href="https://lynndotpy.dev/posts/2026-retrospective/">
+                                <span class="button__icon">←</span>&nbsp;
+                                <span class="button__text">My 2026 retrospective in full - How I spent my sabbatical</span>
+                            </a>
+                        </span>
+                    
+                    </div>
+            </div>
+        
+    </div>
+
+    </div>
+
+    
+    <footer class="footer">
+        <div class="footer__inner">
+                <div class="copyright copyright--user">© Lynn Pepin, and <a href='https://creativecommons.org/licenses/by-nc-sa/4.0/'>cc by-nc-sa</a> except where specified.<br>Based on the <a href='https://github.com/pawroman/zola-theme-terminimal/'>Terminal theme</a> by pawroman, panr</div>
+            </div>
+    </footer>
+    
+
+</div>
+</body>
+
+</html>

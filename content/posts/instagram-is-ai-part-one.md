@@ -2,7 +2,6 @@
 title = "Instagram is an AI App - Part one: Your Instagram feed is a chatbot"
 date = 2026-12-26
 description = "The first in a six-part series where I explain how Instagram is an app that is largely powered by AI, including its most common features. Scrolling Reels is like scrolling AI."
-draft = true
 
 [taxonomies]
 tags = ["Instagram", "Facebook", "blog", "privacy", "AI", "internet", "post", "PSA", "web"]
