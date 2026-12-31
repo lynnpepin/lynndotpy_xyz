@@ -33,7 +33,7 @@ After graduating college, I felt my hard-earned skills slipping away. But mainta
 
 {{ <image
   src="/img/projects/slop/arbitration-be-gone.webp"
-  alt="A screenshot of 'Arbitration Be Gone', showing the logo and header over a grid of terms."
+  alt="A screenshot of 'Arbitration Be Gone', showing the logo and header."
   position="center"
   style=""
   href="https://arbitration.lynndotpy.dev/"
