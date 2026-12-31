@@ -132,7 +132,7 @@ $fx-magenta-950: #24131D;
   --background-glow-size: 60% 40%;
   --surface: #{$fx-paper};
   --surface-2: #{$fx-100};
-  --surface-tint: #{$fx-black}; // .project-section--tinted (= --color; see inverted-card)
+  --surface-tint: #{$fx-red-600}; // .project-section--tinted (= --accent; see red-card)
   --color: #{$fx-black};
   --color-soft: #{$fx-700};
   --border-color: #{rgba($fx-950, .16)};
@@ -265,13 +265,16 @@ $fx-magenta-950: #24131D;
   color-scheme: light;
 }
 
-// In light mode the tinted card (Whetstone on /slop/) is inverted: the page's background color
-// as text on its text color. The night colours inside keep headings and links readable.
-@mixin inverted-card {
+// In light mode the tinted card (Whetstone on /slop/) is red ink with all its text, heading and
+// links included, in the page's tan background color. The night letterpress suits the dark red.
+@mixin red-card {
   .project-section--tinted {
     @include night;
-    --surface-tint: #{$fx-black};
+    --surface-tint: #{$fx-red-600};
     --color: #{$fx-50};
+    --accent: #{$fx-50};
+    --link: #{$fx-50};
+    --link-hover: #{$fx-red-100};
     --shadow-md: 0 2px 4px #{rgba($fx-950, .08)}, 0 10px 24px -8px #{rgba($fx-950, .25)};  // light mode's shadow: the card still sits on paper
     color: var(--color);
     text-shadow: var(--text-emboss-soft);
@@ -280,12 +283,12 @@ $fx-magenta-950: #24131D;
 
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
-    @include inverted-card;
+    @include red-card;
   }
 }
 
 :root[data-theme="light"] {
-  @include inverted-card;
+  @include red-card;
 }
 
 body {
