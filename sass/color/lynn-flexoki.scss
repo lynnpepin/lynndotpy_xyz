@@ -132,6 +132,7 @@ $fx-magenta-950: #24131D;
   --background-glow-size: 60% 40%;
   --surface: #{$fx-paper};
   --surface-2: #{$fx-100};
+  --surface-tint: #{$fx-blue-50}; // .project-section--tinted
   --color: #{$fx-black};
   --color-soft: #{$fx-700};
   --border-color: #{rgba($fx-950, .16)};
@@ -187,6 +188,7 @@ $fx-magenta-950: #24131D;
   // cards/bubbles: the blue-950 page lifted by Flexoki paper at 5% (9% for nested panels)
   --surface: color-mix(in srgb, #{$fx-blue-950}, #{$fx-paper} 5%);
   --surface-2: color-mix(in srgb, #{$fx-blue-950}, #{$fx-paper} 9%);
+  --surface-tint: #{$fx-blue-900}; // .project-section--tinted
   --color: #{$fx-200};
   --color-soft: #{$fx-400};
   --border-color: #{rgba($fx-paper, .12)};

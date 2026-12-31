@@ -7,14 +7,14 @@ Vibecoding is an important part of one's portfolio in 2027, I have spare LLM cre
 
 <!-- Each project has a <div class="project-section"> bubble, like /projects/. Keep blank lines inside so Markdown renders! -->
 
-<div class="project-section">
+<div class="project-section project-section--tinted">
 
 ## Whetstone 
 
 {{ <image
   src="/img/projects/slop/whetstone-light.webp"
   src_dark="/img/projects/slop/whetstone-dark.webp"
-  alt="The Whetstone home page: a short description of the daily practice problems, then a search box for finding a section."
+  alt="A screenshot of Whetstone, showing Probability questions."
   position="center"
   style=""
   href="https://whetstone.lynndotpy.dev/"

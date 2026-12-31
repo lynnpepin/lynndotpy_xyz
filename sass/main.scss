@@ -560,6 +560,12 @@ hr {
   }
 }
 
+// A card in a different color, for a screenshot whose background matches --surface
+// (Whetstone on /slop/, which also uses Flexoki).
+.project-section--tinted {
+  background-color: var(--surface-tint, var(--surface-2));
+}
+
 // Miscellaneous projects: small bubbles, title line then text.
 // Academia section on /career/: the whole page background shifts while the section is in view.
 // Scroll-driven (no JS): a fixed layer behind everything fades in on the section's view timeline.
