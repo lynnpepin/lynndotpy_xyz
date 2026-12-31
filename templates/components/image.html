@@ -1,12 +1,15 @@
-{% component image(src="", alt="", title="", position="", style="", href="") %}
+{% component image(src="", alt="", title="", position="", style="", href="", src_dark="") %}
 {#- Output is re-parsed as Markdown: keep it on one unindented line with nothing around it,
     or it breaks out of blockquotes.
     Images on this site get their base URL (`config` is not in scope inside a component, so use
     get_url) and their real size as width/height, so the page does not jump as they load.
-    Optional href makes the image a link; the link takes the position class. -#}
+    Optional href makes the image a link; the link takes the position class.
+    Optional src_dark is a second picture for dark mode: both are in the page, and sass/main.scss
+    shows one by theme (the hidden one is lazy, so it is not downloaded). -#}
 {%- if src -%}
 {%- if src is not starting_with(pat="http") %}{% set size = get_image_metadata(path=src, allow_missing=true) %}{% set src = get_url(path=src) %}{% endif -%}
+{%- if src_dark and src_dark is not starting_with(pat="http") %}{% set size_dark = get_image_metadata(path=src_dark, allow_missing=true) %}{% set src_dark = get_url(path=src_dark) %}{% endif -%}
 {%- if not position %}{% set position = "center" %}{% endif -%}
-{%- if href %}<a class="image-link {{ position }}" href="{{ href | safe }}">{% endif %}<img src="{{ src | safe }}" alt="{{ alt }}"{% if title %} title="{{ title }}"{% endif %} class="{{ position }}"{% if size %} width="{{ size.width }}" height="{{ size.height }}"{% endif %}{% if style %} style="{{ style | safe }}"{% endif %} decoding="async" loading="lazy"/>{% if href %}</a>{% endif -%}
+{%- if href %}<a class="image-link {{ position }}" href="{{ href | safe }}">{% endif %}<img src="{{ src | safe }}" alt="{{ alt }}"{% if title %} title="{{ title }}"{% endif %} class="{{ position }}{% if src_dark %} light-only{% endif %}"{% if size %} width="{{ size.width }}" height="{{ size.height }}"{% endif %}{% if style %} style="{{ style | safe }}"{% endif %} decoding="async" loading="lazy"/>{% if src_dark %}<img src="{{ src_dark | safe }}" alt="{{ alt }}"{% if title %} title="{{ title }}"{% endif %} class="{{ position }} dark-only"{% if size_dark %} width="{{ size_dark.width }}" height="{{ size_dark.height }}"{% endif %}{% if style %} style="{{ style | safe }}"{% endif %} decoding="async" loading="lazy"/>{% endif %}{% if href %}</a>{% endif -%}
 {%- endif -%}
 {% endcomponent %}

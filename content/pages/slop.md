@@ -12,8 +12,9 @@ Vibecoding is an important part of one's portfolio in 2027, I have spare LLM cre
 ## Whetstone 
 
 {{ <image
-  src="/img/projects/slop/whetstone.webp"
-  alt="The Whetstone home page in dark mode: a short description of the daily problem sets, then collapsible sections for Elementary Mathematics and Further Mathematics."
+  src="/img/projects/slop/whetstone-light.webp"
+  src_dark="/img/projects/slop/whetstone-dark.webp"
+  alt="The Whetstone home page: a short description of the daily practice problems, then a search box for finding a section."
   position="center"
   style=""
   href="https://whetstone.lynndotpy.dev/"
@@ -54,7 +55,8 @@ Code is cheap now, but LLM agents like ChatGPT Dot, Claude Duet, and Meta Muse s
 ## Reso (web editor)
 
 {{ <image
-  src="/img/projects/slop/reso-editor.webp"
+  src="/img/projects/slop/reso-editor-light.webp"
+  src_dark="/img/projects/slop/reso-editor-dark.webp"
   alt="The Reso editor, running the Reso logo"
   position="center"
   style=""

@@ -181,6 +181,32 @@ img {
   }
 }
 
+// The two pictures of an `image` with src_dark. Same selectors as the night colours in
+// sass/color/lynn-flexoki.scss, so they follow the theme toggle too.
+img.dark-only {
+  display: none;
+}
+
+@mixin dark-images {
+  img.light-only {
+    display: none;
+  }
+
+  img.dark-only {
+    display: block;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    @include dark-images;
+  }
+}
+
+:root[data-theme="dark"] {
+  @include dark-images;
+}
+
 // Image or figure wrapped in a link (the `href` shortcode argument): the link shrinks
 // to the image, so only the picture is clickable, and takes the image's position.
 a.image-link {
