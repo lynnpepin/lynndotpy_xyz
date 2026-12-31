@@ -132,7 +132,7 @@ $fx-magenta-950: #24131D;
   --background-glow-size: 60% 40%;
   --surface: #{$fx-paper};
   --surface-2: #{$fx-100};
-  --surface-tint: #{$fx-blue-50}; // .project-section--tinted
+  --surface-tint: #{$fx-black}; // .project-section--tinted (= --color; see inverted-card)
   --color: #{$fx-black};
   --color-soft: #{$fx-700};
   --border-color: #{rgba($fx-950, .16)};
@@ -263,6 +263,29 @@ $fx-magenta-950: #24131D;
 
 :root[data-theme="light"] {
   color-scheme: light;
+}
+
+// In light mode the tinted card (Whetstone on /slop/) is inverted: the page's background color
+// as text on its text color. The night colours inside keep headings and links readable.
+@mixin inverted-card {
+  .project-section--tinted {
+    @include night;
+    --surface-tint: #{$fx-black};
+    --color: #{$fx-50};
+    --shadow-md: 0 2px 4px #{rgba($fx-950, .08)}, 0 10px 24px -8px #{rgba($fx-950, .25)};  // light mode's shadow: the card still sits on paper
+    color: var(--color);
+    text-shadow: var(--text-emboss-soft);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    @include inverted-card;
+  }
+}
+
+:root[data-theme="light"] {
+  @include inverted-card;
 }
 
 body {
